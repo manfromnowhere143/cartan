@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const css=read('style.css')+read('interior.css')+read('theme.css'),app=read('app.mjs'),html=read('index.html');
+const css=read('style.css')+read('interior.css')+read('theme.css')+read('workspace.css'),app=read('app.mjs'),html=read('index.html');
 // Parse nested CSS blocks so a hover rule outside a capability query fails.
 function rules(text,parents=[]){
   text=text.replace(/\/\*[\s\S]*?\*\//g,'');const out=[];let start=0;
@@ -16,9 +16,17 @@ function rules(text,parents=[]){
   }return out;
 }
 const parsed=rules(css);
+test('view adjustments stay in normal layout flow and cannot cover the schematic',()=>{
+  const controls=parsed.filter(r=>/\.view-reading|\.camera-controls|\.stage-controls/.test(r.selector));
+  assert.ok(controls.length);
+  for(const r of controls)assert.doesNotMatch(r.body,/position\s*:\s*(fixed|absolute)|transform\s*:|backdrop-filter/);
+  assert.match(html, /id="workspace-view"[^>]*aria-controls="view-reading"[^>]*aria-expanded="false"/);
+  assert.doesNotMatch(html, /id="workspace-view"[^>]*aria-haspopup="dialog"/);
+});
 test('route and component changes cannot blank, translate or animate a surface',()=>{
   assert.doesNotMatch(app,/\.animate\s*\(|startViewTransition|currentTransition/);
-  assert.doesNotMatch(css,/backdrop-filter|mix-blend-mode|data-view=laboratory/);
+  assert.doesNotMatch(css,/mix-blend-mode|data-view=laboratory/);
+  for(const r of parsed.filter(r=>/backdrop-filter\s*:[^;}]*blur/.test(r.body)))assert.match(r.selector,/#workspace-inspector$/,'only the small inspector frame can filter its backdrop');
   for(const r of parsed.filter(r=>/opacity\s*:/.test(r.body))) {
     assert.doesNotMatch(r.selector,/\.surface|\.study-art|\.site-header|:focus|:hover/);
   }

@@ -10,18 +10,18 @@ test('every selection round-trips without hidden state, including evidence conte
       const u=new URL(path,'https://cartan.danielwahnich.dev');u.searchParams.set('part',part);u.searchParams.set('record',record);
       const state=parse(u.href),canonical=parse(workspaceURL(state));
       assert.equal(canonical.view,state.view);assert.equal(canonical.part,state.part);
-      assert.equal(canonical.detail,state.detail);assert.equal(canonical.from,state.from);
+      assert.equal(canonical.panel,state.panel);assert.equal(canonical.from,state.from);
       if(state.view==='evidence')assert.equal(canonical.record,record);
     }
   }
 });
 test('unknown query states cannot become a selected part or evidence category',()=>{
-  assert.deepEqual(parse('/laboratory/?part=thruster&detail=release&record=success&from=control'),{view:'laboratory',part:'module',detail:null,record:'planned',from:null});
+  assert.deepEqual(parse('/laboratory/?part=thruster&detail=release&record=success&from=control'),{view:'laboratory',part:'module',selected:false,panel:null,record:'planned',from:null});
   assert.equal(parse('/#interruption').part,'retention');
 });
 test('Escape follows interface, part and containing view while preserving the object',()=>{
   let s=parse('/evidence/?part=support&from=interruption');
-  for(const expected of ['interruption','laboratory','laboratory','laboratory','home']){s=parentState(s);assert.equal(s.view,expected);}
+  for(const expected of ['interruption','laboratory','laboratory','home']){s=parentState(s);assert.equal(s.view,expected);}
   assert.equal(s.part,'module');
 });
 test('comparison is exactly the pinned candidates, without derived geometry or probability',()=>{
@@ -35,7 +35,7 @@ test('comparison is exactly the pinned candidates, without derived geometry or p
 test('camera, orbit, diagram layout and reading surface round-trip without changing research selection',()=>{
   const s=parse('/laboratory/?part=isolation&detail=interface&camera=profile&az=-175&el=65&layout=separated&render=drawing&notes=closed');
   assert.deepEqual(parse(workspaceURL(s)),s);
-  assert.equal(parentState(s).camera,'profile');assert.equal(parentState(s).detail,null);
+  assert.equal(parentState(s).camera,'profile');assert.equal(parentState(s).panel,null);
   for(const query of ['az=176&el=-16','az=NaN&el=2.5','az=Infinity&el=999','az=1e2&el=']){
     const invalid=parse('/laboratory/?'+query);assert.equal(invalid.az,undefined);assert.equal(invalid.el,undefined);
   }

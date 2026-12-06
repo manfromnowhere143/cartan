@@ -1,0 +1,365 @@
+{
+  "origin": "http://127.0.0.1:4182",
+  "profile": {
+    "profile": "local",
+    "package": "cartan-steady-candidate-20261123-ui011-r2",
+    "cpu": "unthrottled",
+    "cache": "no-store",
+    "reportDirectory": "steady-2026-11-23"
+  },
+  "checks": [
+    {
+      "name": "exact served bytes /404.html",
+      "pass": true
+    },
+    {
+      "name": "success /404.html",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /adapter.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /adapter.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /app.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /app.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /assets/cartan/CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4",
+      "pass": true
+    },
+    {
+      "name": "success /assets/cartan/CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /assets/cartan/cartan-hero-desktop-720p.mp4",
+      "pass": true
+    },
+    {
+      "name": "success /assets/cartan/cartan-hero-desktop-720p.mp4",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /assets/cartan/cartan-hero-mobile-540p.mp4",
+      "pass": true
+    },
+    {
+      "name": "success /assets/cartan/cartan-hero-mobile-540p.mp4",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /assets/cartan/cartan-hero-opening-540p.webp",
+      "pass": true
+    },
+    {
+      "name": "success /assets/cartan/cartan-hero-opening-540p.webp",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /assets/cartan/cartan-hero-opening-720p.webp",
+      "pass": true
+    },
+    {
+      "name": "success /assets/cartan/cartan-hero-opening-720p.webp",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /assets/cartan/cartan-hero-poster-mobile.jpg",
+      "pass": true
+    },
+    {
+      "name": "success /assets/cartan/cartan-hero-poster-mobile.jpg",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /assets/cartan/cartan-hero-poster.jpg",
+      "pass": true
+    },
+    {
+      "name": "success /assets/cartan/cartan-hero-poster.jpg",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /assets/cartan-logo.png",
+      "pass": true
+    },
+    {
+      "name": "success /assets/cartan-logo.png",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /assets/icons/favicon.svg",
+      "pass": true
+    },
+    {
+      "name": "success /assets/icons/favicon.svg",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /assets/scenes/assembly.png",
+      "pass": true
+    },
+    {
+      "name": "success /assets/scenes/assembly.png",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /comparison/",
+      "pass": true
+    },
+    {
+      "name": "success /comparison/",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /contract-adapter.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /contract-adapter.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /evidence/",
+      "pass": true
+    },
+    {
+      "name": "success /evidence/",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /focus-presentation.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /focus-presentation.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /hero-controller.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /hero-controller.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /",
+      "pass": true
+    },
+    {
+      "name": "success /",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /interior.css",
+      "pass": true
+    },
+    {
+      "name": "success /interior.css",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /interruption/",
+      "pass": true
+    },
+    {
+      "name": "success /interruption/",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /laboratory/",
+      "pass": true
+    },
+    {
+      "name": "success /laboratory/",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /llms.txt",
+      "pass": true
+    },
+    {
+      "name": "success /llms.txt",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /research/",
+      "pass": true
+    },
+    {
+      "name": "success /research/",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /robots.txt",
+      "pass": true
+    },
+    {
+      "name": "success /robots.txt",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /routes.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /routes.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /scene-annotation.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /scene-annotation.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /scene-geometry.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /scene-geometry.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /site.webmanifest",
+      "pass": true
+    },
+    {
+      "name": "success /site.webmanifest",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /sitemap.xml",
+      "pass": true
+    },
+    {
+      "name": "success /sitemap.xml",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /sources/",
+      "pass": true
+    },
+    {
+      "name": "success /sources/",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /spatial-scene.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /spatial-scene.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /style.css",
+      "pass": true
+    },
+    {
+      "name": "success /style.css",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /theme.css",
+      "pass": true
+    },
+    {
+      "name": "success /theme.css",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /theme.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /theme.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /vendor/cartan/v1/fixture.json",
+      "pass": true
+    },
+    {
+      "name": "success /vendor/cartan/v1/fixture.json",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /vision/",
+      "pass": true
+    },
+    {
+      "name": "success /vision/",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /webgl-scene.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /webgl-scene.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /workspace-shell.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /workspace-shell.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /workspace-state.mjs",
+      "pass": true
+    },
+    {
+      "name": "success /workspace-state.mjs",
+      "pass": true
+    },
+    {
+      "name": "exact served bytes /workspace.css",
+      "pass": true
+    },
+    {
+      "name": "success /workspace.css",
+      "pass": true
+    },
+    {
+      "name": "direct selected URL /laboratory/?part=retention&panel=interface",
+      "pass": true
+    },
+    {
+      "name": "direct selected URL /evidence/?from=interruption&part=retention",
+      "pass": true
+    },
+    {
+      "name": "direct selected URL /research/?camera=profile",
+      "pass": true
+    },
+    {
+      "name": "real unknown-route 404",
+      "pass": true
+    },
+    {
+      "name": "media range",
+      "pass": true
+    },
+    {
+      "name": "correct local package",
+      "pass": true
+    }
+  ],
+  "scope": "Loopback HTTP byte checks, not browser render, cold-entry performance or hosting verification"
+}

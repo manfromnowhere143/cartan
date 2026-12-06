@@ -1,0 +1,93 @@
+{
+  "kind": "Package/source weights, not browser performance or transferred resource measurements",
+  "hardware": "Apple M1 Pro, 16 GiB RAM, macOS 14.4",
+  "installedNotTested": {
+    "Chrome": "158.0.8127.36",
+    "Safari": "17.4 (19618.1.15.11.12)"
+  },
+  "throttle": "None; browser CPU/network throttles not exercised",
+  "baseline": {
+    "packageBytes": 29522040,
+    "publicFiles": 38,
+    "initialModules": {
+      "files": [
+        "adapter.mjs",
+        "app.mjs",
+        "contract-adapter.mjs",
+        "focus-presentation.mjs",
+        "hero-controller.mjs",
+        "routes.mjs",
+        "theme.mjs",
+        "workspace-state.mjs"
+      ],
+      "rawBytes": 49186,
+      "gzipBytes": 17295
+    },
+    "styles": {
+      "files": [
+        "interior.css",
+        "style.css",
+        "theme.css"
+      ],
+      "rawBytes": 41178,
+      "gzipBytes": 10339
+    },
+    "sceneModules": {
+      "files": [
+        "scene-geometry.mjs",
+        "spatial-scene.mjs",
+        "webgl-scene.mjs"
+      ],
+      "rawBytes": 18486,
+      "gzipBytes": 7550
+    }
+  },
+  "candidate": {
+    "packageBytes": 29558437,
+    "publicFiles": 41,
+    "initialModules": {
+      "files": [
+        "adapter.mjs",
+        "app.mjs",
+        "contract-adapter.mjs",
+        "focus-presentation.mjs",
+        "hero-controller.mjs",
+        "routes.mjs",
+        "theme.mjs",
+        "workspace-shell.mjs",
+        "workspace-state.mjs"
+      ],
+      "rawBytes": 61879,
+      "gzipBytes": 21899
+    },
+    "styles": {
+      "files": [
+        "interior.css",
+        "style.css",
+        "theme.css",
+        "workspace.css"
+      ],
+      "rawBytes": 49842,
+      "gzipBytes": 12868
+    },
+    "sceneModules": {
+      "files": [
+        "scene-geometry.mjs",
+        "spatial-scene.mjs",
+        "webgl-scene.mjs",
+        "scene-annotation.mjs"
+      ],
+      "rawBytes": 21635,
+      "gzipBytes": 8774
+    }
+  },
+  "unmeasured": [
+    "cold browser entry",
+    "repeated-selection interaction delay",
+    "long tasks",
+    "dropped frames",
+    "device or field performance"
+  ],
+  "deltaBytes": 36397,
+  "initialCodeAndStylesGzipDelta": 7133
+}

@@ -1,5 +1,8 @@
 # Scene focus correction — 23 November 2026
 
+Subsequently approved and published: [production release and SEO audit](RELEASE-2026-11-23.md).
+The original local-candidate snapshot below retains its exact evidence and limitations.
+
 **Combined local candidate UI 009. Actual browser acceptance remains open.**
 Reload http://127.0.0.1:4182/laboratory/?camera=interface&layout=separated.
 This replaces the earlier UI 007 preview at the same address and includes all

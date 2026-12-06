@@ -1,0 +1,227 @@
+--- a/app.mjs
++++ b/app.mjs
+@@ -274,8 +274,8 @@
+   $('.interior-shell').hidden=view==='home';
+   $('#module-scene').hidden=view==='home'||view==='vision';
+   renderSelection(state);
+-  const heading=view==='home'?surfaces.get('home').querySelector('h1,h2'):workspace.heading;
+   workspace.sync(state);
++  const heading=view==='home'?surfaces.get('home').querySelector('h1,h2'):workspace.activeFocus();
+   updateSpatial(previous.camera!==state.camera||previous.az!==state.az||previous.el!==state.el);
+   heroMedia.sync();
+   if(view==='interruption'||view==='evidence')void ensureFixture();
+@@ -290,8 +290,8 @@
+   updateMetadata(view);
+   const restoreNode=restore?.cartanFocus?document.getElementById(restore.cartanFocus):null;
+   const requested=focusTarget?document.getElementById(focusTarget):null;
+-  const eligible=node=>node&&!node.closest('.interior-shell .surface')&&!node.closest('.interior-shell #view-reading')&&!node.closest('[hidden],[inert]')&&(!workspace.modal.open||workspace.modal.contains(node))&&!node.closest('dialog:not([open])');
+-  if(focus||(workspace.modal.open&&!hasShown)) {
++  const eligible=node=>node&&!node.closest('.interior-shell .surface')&&!node.closest('[hidden],[inert]')&&(!workspace.modal.open||workspace.modal.contains(node))&&!node.closest('dialog:not([open])');
++  if(focus||((workspace.modal.open||state.panel==='view')&&!hasShown)) {
+     const target=eligible(restoreNode)?restoreNode:eligible(requested)?requested:workspace.modal.open?workspace.title:heading;
+     if(/^H[1-6]$/.test(target.tagName))target.tabIndex=-1;
+     target.focus({preventScroll:true});
+@@ -309,7 +309,7 @@
+   if(history.state?.cartanPanelParent){
+     rememberEntry();pendingDismiss={carry:Object.fromEntries(['camera','az','el','layout','render','record'].map(key=>[key,currentState[key]]))};history.back();
+   }
+-  else navigate({...currentState,panel:null},{replace:true,focusTarget:currentState.panel==='part'||currentState.panel==='interface'?'part-'+currentState.part:'inspector-toggle'});
++  else navigate({...currentState,panel:null},{replace:true,focusTarget:currentState.panel==='part'||currentState.panel==='interface'?'part-'+currentState.part:currentState.panel==='view'?'workspace-view':'inspector-toggle'});
+ }
+ function navigate(next,options={}) {
+   if(!routes[next.view])return;
+@@ -354,7 +354,7 @@
+   if(event.defaultPrevented||event.key!=='Escape'||dialog.open||currentState.view==='home')return;
+   if(event.target.closest?.('input,textarea,select,[contenteditable="true"]'))return;
+   event.preventDefault();
+-  if(workspace.modal.open){closePanel();return;}
++  if(currentState.panel){closePanel();return;}
+   const targets={interruption:'inspect-transfer',evidence:'inspect-evidence',comparison:'evidence-title',sources:'question-title'};
+   const focusTarget=currentState.selected&&currentState.view==='laboratory'?'part-'+currentState.part:targets[currentState.view]??null;
+   navigate(parentState(currentState),{focusTarget});
+--- a/comparison/index.html
++++ b/comparison/index.html
+@@ -66,7 +66,7 @@
+   </div>
+ </section>
+ <div class="interior-shell">
+-<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-haspopup="dialog">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
++<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-controls="view-reading" aria-expanded="false">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
+ <div class="route-anchor" id="route-anchor" hidden><p class="eyebrow" id="anchor-kind"></p><h3 id="anchor-title"></h3><div id="anchor-content"></div><a id="anchor-next" class="text-action" href="/interruption/">Inspect the paused transfer</a></div>
+ <aside class="module-scene" id="module-scene" aria-label="Prepared module explanatory schematic">
+   <div class="scene-heading"><div><p class="eyebrow scene-kicker">CARTAN / SPATIAL LABORATORY</p><p class="scene-name">The prepared module</p></div><span class="scene-edition">STUDY 01</span></div>
+--- a/evidence/index.html
++++ b/evidence/index.html
+@@ -66,7 +66,7 @@
+   </div>
+ </section>
+ <div class="interior-shell">
+-<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-haspopup="dialog">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
++<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-controls="view-reading" aria-expanded="false">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
+ <div class="route-anchor" id="route-anchor" hidden><p class="eyebrow" id="anchor-kind"></p><h3 id="anchor-title"></h3><div id="anchor-content"></div><a id="anchor-next" class="text-action" href="/interruption/">Inspect the paused transfer</a></div>
+ <aside class="module-scene" id="module-scene" aria-label="Prepared module explanatory schematic">
+   <div class="scene-heading"><div><p class="eyebrow scene-kicker">CARTAN / SPATIAL LABORATORY</p><p class="scene-name">The prepared module</p></div><span class="scene-edition">STUDY 01</span></div>
+--- a/index.html
++++ b/index.html
+@@ -66,7 +66,7 @@
+   </div>
+ </section>
+ <div class="interior-shell">
+-<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-haspopup="dialog">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
++<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-controls="view-reading" aria-expanded="false">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
+ <div class="route-anchor" id="route-anchor" hidden><p class="eyebrow" id="anchor-kind"></p><h3 id="anchor-title"></h3><div id="anchor-content"></div><a id="anchor-next" class="text-action" href="/interruption/">Inspect the paused transfer</a></div>
+ <aside class="module-scene" id="module-scene" aria-label="Prepared module explanatory schematic">
+   <div class="scene-heading"><div><p class="eyebrow scene-kicker">CARTAN / SPATIAL LABORATORY</p><p class="scene-name">The prepared module</p></div><span class="scene-edition">STUDY 01</span></div>
+--- a/interruption/index.html
++++ b/interruption/index.html
+@@ -66,7 +66,7 @@
+   </div>
+ </section>
+ <div class="interior-shell">
+-<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-haspopup="dialog">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
++<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-controls="view-reading" aria-expanded="false">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
+ <div class="route-anchor" id="route-anchor" hidden><p class="eyebrow" id="anchor-kind"></p><h3 id="anchor-title"></h3><div id="anchor-content"></div><a id="anchor-next" class="text-action" href="/interruption/">Inspect the paused transfer</a></div>
+ <aside class="module-scene" id="module-scene" aria-label="Prepared module explanatory schematic">
+   <div class="scene-heading"><div><p class="eyebrow scene-kicker">CARTAN / SPATIAL LABORATORY</p><p class="scene-name">The prepared module</p></div><span class="scene-edition">STUDY 01</span></div>
+--- a/laboratory/index.html
++++ b/laboratory/index.html
+@@ -66,7 +66,7 @@
+   </div>
+ </section>
+ <div class="interior-shell">
+-<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-haspopup="dialog">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
++<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-controls="view-reading" aria-expanded="false">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
+ <div class="route-anchor" id="route-anchor" hidden><p class="eyebrow" id="anchor-kind"></p><h3 id="anchor-title"></h3><div id="anchor-content"></div><a id="anchor-next" class="text-action" href="/interruption/">Inspect the paused transfer</a></div>
+ <aside class="module-scene" id="module-scene" aria-label="Prepared module explanatory schematic">
+   <div class="scene-heading"><div><p class="eyebrow scene-kicker">CARTAN / SPATIAL LABORATORY</p><p class="scene-name">The prepared module</p></div><span class="scene-edition">STUDY 01</span></div>
+--- a/research/index.html
++++ b/research/index.html
+@@ -66,7 +66,7 @@
+   </div>
+ </section>
+ <div class="interior-shell">
+-<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-haspopup="dialog">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
++<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-controls="view-reading" aria-expanded="false">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
+ <div class="route-anchor" id="route-anchor" hidden><p class="eyebrow" id="anchor-kind"></p><h3 id="anchor-title"></h3><div id="anchor-content"></div><a id="anchor-next" class="text-action" href="/interruption/">Inspect the paused transfer</a></div>
+ <aside class="module-scene" id="module-scene" aria-label="Prepared module explanatory schematic">
+   <div class="scene-heading"><div><p class="eyebrow scene-kicker">CARTAN / SPATIAL LABORATORY</p><p class="scene-name">The prepared module</p></div><span class="scene-edition">STUDY 01</span></div>
+--- a/sources/index.html
++++ b/sources/index.html
+@@ -66,7 +66,7 @@
+   </div>
+ </section>
+ <div class="interior-shell">
+-<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-haspopup="dialog">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
++<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-controls="view-reading" aria-expanded="false">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
+ <div class="route-anchor" id="route-anchor" hidden><p class="eyebrow" id="anchor-kind"></p><h3 id="anchor-title"></h3><div id="anchor-content"></div><a id="anchor-next" class="text-action" href="/interruption/">Inspect the paused transfer</a></div>
+ <aside class="module-scene" id="module-scene" aria-label="Prepared module explanatory schematic">
+   <div class="scene-heading"><div><p class="eyebrow scene-kicker">CARTAN / SPATIAL LABORATORY</p><p class="scene-name">The prepared module</p></div><span class="scene-edition">STUDY 01</span></div>
+--- a/vision/index.html
++++ b/vision/index.html
+@@ -66,7 +66,7 @@
+   </div>
+ </section>
+ <div class="interior-shell">
+-<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-haspopup="dialog">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
++<header class="destination-heading" id="destination-heading" hidden><div><p class="eyebrow" id="destination-kicker">CARTAN / LABORATORY</p><h2 id="destination-title" tabindex="-1">The prepared module</h2><p id="destination-orientation">Select a function. Select it again for details.</p></div><div class="destination-tools"><button id="workspace-view" type="button" aria-controls="view-reading" aria-expanded="false">View</button><button id="inspector-toggle" type="button" aria-haspopup="dialog" aria-expanded="false">Read details</button></div></header>
+ <div class="route-anchor" id="route-anchor" hidden><p class="eyebrow" id="anchor-kind"></p><h3 id="anchor-title"></h3><div id="anchor-content"></div><a id="anchor-next" class="text-action" href="/interruption/">Inspect the paused transfer</a></div>
+ <aside class="module-scene" id="module-scene" aria-label="Prepared module explanatory schematic">
+   <div class="scene-heading"><div><p class="eyebrow scene-kicker">CARTAN / SPATIAL LABORATORY</p><p class="scene-name">The prepared module</p></div><span class="scene-edition">STUDY 01</span></div>
+--- a/workspace-shell.mjs
++++ b/workspace-shell.mjs
+@@ -26,9 +26,11 @@
+  const field=d.createElement('div');field.className='workspace-field';field.id='workspace-field';heading.after(field);
+  field.append($('#module-scene'),anchor);
+  const controls=d.createElement('div');controls.className='stage-controls';controls.id='stage-controls';field.after(controls);
+- controls.append($('.part-selector'));
+- const viewReading=d.createElement('div');viewReading.id='view-reading';viewReading.className='view-reading';shell.append(viewReading);
+- viewReading.append($('.camera-controls'),$('.scene-source'));
++ const partSelector=$('.part-selector');controls.append(partSelector);
++ const viewReading=d.createElement('div');viewReading.id='view-reading';viewReading.className='view-reading';viewReading.hidden=true;
++ viewReading.setAttribute('role','group');viewReading.setAttribute('aria-label','Schematic view controls');controls.append(viewReading);
++ viewReading.append($('.camera-controls'));
++ $('#part-reading').append($('.scene-source'));
+  const visionImage=reading.get('vision').querySelector('img');slot(visionImage);
+  visionImage.addEventListener('error',()=>{visionImage.hidden=true;updateAnchor();});
+  const back=$('#view-back');slot(back);
+@@ -90,7 +92,7 @@
+   syncing=false;
+  }
+  modal.addEventListener('cancel',e=>{e.preventDefault();closePanel();});
+- modal.addEventListener('close',()=>{if(!syncing&&current?.panel)closePanel();});
++ modal.addEventListener('close',()=>{if(!syncing&&current?.panel&&current.panel!=='view')closePanel();});
+  $('#inspector-close').addEventListener('click',closePanel);
+  modal.addEventListener('keydown',e=>{
+   if(e.key==='Escape'){e.preventDefault();e.stopPropagation();closePanel();}
+@@ -109,7 +111,7 @@
+   if(fallback&&modal.open&&!modal.contains(e.target)){e.preventDefault();e.stopImmediatePropagation();}
+  },true);
+  d.addEventListener('focusin',e=>{if(fallback&&modal.open&&!modal.contains(e.target))title.focus({preventScroll:true});});
+- $('#workspace-view').addEventListener('click',()=>openPanel('view'));
++ $('#workspace-view').addEventListener('click',()=>current?.panel==='view'?closePanel():openPanel('view'));
+  $('#scene-annotation').addEventListener('click',()=>openPanel('part'));
+  const lowPower=()=>{d.documentElement.dataset.lowPower=String(Boolean(w.navigator.connection?.saveData));};lowPower();
+  w.navigator.connection?.addEventListener?.('change',lowPower);
+@@ -122,8 +124,12 @@
+   sync(state){
+    const changed=current?.view!==state.view||current?.panel!==state.panel||current?.part!==state.part;
+    current=state;shell.dataset.destination=state.view;
+-   heading.hidden=state.view==='home';controls.hidden=state.view!=='laboratory';
+-   $('#workspace-view').hidden=['home','vision'].includes(state.view);
++   heading.hidden=state.view==='home';
++   const viewOpen=state.panel==='view';controls.hidden=state.view!=='laboratory'&&!viewOpen;
++   partSelector.hidden=state.view!=='laboratory'||viewOpen;viewReading.hidden=!viewOpen;
++   const viewButton=$('#workspace-view');viewButton.hidden=['home','vision'].includes(state.view);
++   viewButton.textContent=viewOpen?'Done':'View';viewButton.setAttribute('aria-expanded',String(viewOpen));
++   viewButton.setAttribute('aria-label',viewOpen?'Close view controls':'View controls');
+    if(state.view!=='home'){
+     const [kind,name,orientation,label]=DESTINATIONS[state.view];
+     $('#destination-kicker').textContent='CARTAN / '+kind;$('#destination-title').textContent=name;$('#destination-orientation').textContent=orientation;
+@@ -131,12 +137,12 @@
+     move(back,$('.destination-tools'));
+    }else restore(back);
+    updateAnchor();
+-   const content=state.panel==='part'?$('#part-reading'):state.panel==='interface'?$('#interface-detail'):state.panel==='view'?viewReading:state.panel==='reading'?reading.get(state.view):null;
++   const content=state.panel==='part'?$('#part-reading'):state.panel==='interface'?$('#interface-detail'):state.panel==='reading'?reading.get(state.view):null;
+    if(mounted!==content){unmount();if(content){move(content,body);mounted=content;}}
+-   title.textContent=state.panel==='part'?$('#component-title').textContent:state.panel==='interface'?'The interface relationship':state.panel==='view'?'View the schematic':DESTINATIONS[state.view]?.[3]??'Details';
++   title.textContent=state.panel==='part'?$('#component-title').textContent:state.panel==='interface'?'The interface relationship':DESTINATIONS[state.view]?.[3]??'Details';
+    modalVisibility(Boolean(content));if(changed)body.scrollTop=0;
+    return content?title:$('#destination-title');
+   },
+-  activeFocus(){return modal.open?title:$('#destination-title');},
++  activeFocus(){return modal.open?title:current?.panel==='view'?viewReading.querySelector('[data-camera][aria-pressed="true"]')??viewReading.querySelector('[data-camera]'):$('#destination-title');},
+  };
+ }
+--- a/workspace.css
++++ b/workspace.css
+@@ -18,7 +18,11 @@
+ .has-workspace .scene-function{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0;margin:0;white-space:nowrap}
+ .has-workspace .scene-caption{margin:0;padding:4px 0;font:10px/1.5 var(--mono);color:var(--ink)}
+ .has-workspace .scene-caption span{font:inherit;display:inline!important;margin-left:8px!important;max-width:none}
+-.has-workspace .view-reading{display:none}
++/* View adjustments occupy the stage's controls row, never the scene/top layer. */
++.has-workspace .view-reading{min-width:0}
++.view-reading .camera-controls{justify-content:center;padding:0;gap:0 clamp(16px,3vw,40px)}
++.view-reading .camera-controls button{min-height:44px;font-size:12px;padding:4px 0}
++#workspace-view[aria-expanded="true"]{text-decoration:underline;text-underline-offset:6px}
+ .stage-controls .part-selector{display:flex;justify-content:center;gap:clamp(16px,5vw,70px);margin:0;padding:0}
+ .stage-controls .part-selector button{font-size:12px;min-height:44px;gap:8px;padding:4px 0;flex:none}
+ .has-workspace .instrument-rail{position:relative;inset:auto;margin:0;padding:4px 0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;min-height:48px}
+@@ -59,7 +63,6 @@
+ .inspector-bar h2{font-size:23px;line-height:1.2;letter-spacing:-.025em}
+ .inspector-bar button{min-width:44px;min-height:44px;font-size:12px}
+ #inspector-content{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scroll-padding:20px;padding:12px 20px 24px;background:var(--bg);font-size:14px;line-height:1.75;overflow-wrap:anywhere}
+-#inspector-content .view-reading{display:block}
+ #inspector-content :is(h1,h2){font-size:28px;line-height:1.18;margin-bottom:22px}
+ #inspector-content h3{font-size:22px;line-height:1.2;margin:14px 0}
+ #inspector-content p{margin-bottom:16px}
+@@ -96,6 +99,8 @@
+  .interior-shell:not([data-destination="laboratory"]) .scene-display{grid-template-rows:minmax(0,1fr)}
+  .has-workspace .scene-caption{font-size:9px;line-height:1.4}
+  .has-workspace .scene-caption span{display:none!important}
++ .view-reading .camera-controls{gap:0 18px}
++ .view-reading .camera-controls button{font-size:11px}
+  .stage-controls .part-selector{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  .stage-controls .part-selector button{font-size:11px;gap:0;justify-content:center;min-height:44px;flex-basis:auto}
+  .stage-controls .part-selector button>span{display:none}

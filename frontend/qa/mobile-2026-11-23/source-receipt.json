@@ -1,0 +1,135 @@
+{
+  "checkedAt": "2026-11-23T14:11:35.270401+00:00",
+  "package": "/private/tmp/cartan-production-20261123-ui013",
+  "branch": "ui/visual-laboratory",
+  "head": "dcc8d8e7b6af3df797eea32fc27dc5bba187eb5e",
+  "sourceMatches": [
+    {
+      "file": "adapter.mjs",
+      "sha256": "bd64a260009b7b453b00a6cf76e8f5ab43e39e1775da7fdaac3270ce7952cc89"
+    },
+    {
+      "file": "app.mjs",
+      "sha256": "69bb5e2abf66c3bd05b580c5a869a2cc4ed6e51a644ed7e4b340e3128e0df482"
+    },
+    {
+      "file": "contract-adapter.mjs",
+      "sha256": "3efec8a902592de163489726e84f6a560364644f55d8ea84ef41bf6c3f30084d"
+    },
+    {
+      "file": "focus-presentation.mjs",
+      "sha256": "3e36b95d1d3900d1b2c9ed09ddd6c4e57c8e40f0cdb66d0d9a162f46122f86a1"
+    },
+    {
+      "file": "hero-controller.mjs",
+      "sha256": "e6cead992a887c6a9afab0ee5bb20c6c5f0c32a63a7f12a8e0a7354e791e3022"
+    },
+    {
+      "file": "interior.css",
+      "sha256": "18da63c284c8a0e1293c4377d8e878e530d1c93aa5b79d6f31c293278326dc43"
+    },
+    {
+      "file": "routes.mjs",
+      "sha256": "b4122bbe745a64541bef9f12831fc1a1438a7c5d2a7d4072d3fdbcdc1b88631f"
+    },
+    {
+      "file": "scene-annotation.mjs",
+      "sha256": "03241ff5f1d363cdd6bbde9dffa95912c02c0a6e885f1636cf6ec19b4edd135e"
+    },
+    {
+      "file": "scene-geometry.mjs",
+      "sha256": "d53e6c61fc4f20ecd967cecf9fa332d738e6be46acbe0813befd290d790b1e98"
+    },
+    {
+      "file": "scene-picking.mjs",
+      "sha256": "d4fbdf0af9ded297004f8fe66d414ccb9172938165309367411c76a61ea5dd88"
+    },
+    {
+      "file": "spatial-scene.mjs",
+      "sha256": "a2e1fde70338cc3c66a5e058226087d990d4f7ce27fde181bd3a1f24733e8498"
+    },
+    {
+      "file": "style.css",
+      "sha256": "bacbc8986d023ff2ddfdb5ef510258bbd03d5f50277bdbe1a81175fd365cd80a"
+    },
+    {
+      "file": "theme.css",
+      "sha256": "4841794be68cfdae149ddf671179131ec9c15337f24f23fc363e35c6ef0c6ca0"
+    },
+    {
+      "file": "theme.mjs",
+      "sha256": "a922938ca497323ff0ad95435777acfc12564bb8f5b49b5c015221db80dae4f9"
+    },
+    {
+      "file": "webgl-scene.mjs",
+      "sha256": "7398e7e851ee48ff1e4c6e6da6dc5cbc783286c0c8c1a631adaf88b693939647"
+    },
+    {
+      "file": "workspace-shell.mjs",
+      "sha256": "75c6af3b241f03e4f2b112a92679d4a346643db9b85ea1793257b931b009278a"
+    },
+    {
+      "file": "workspace-state.mjs",
+      "sha256": "6dbec373d5cdd0a54af9f1377920bccdfc79a5c085435bfe1811120fea933149"
+    },
+    {
+      "file": "workspace.css",
+      "sha256": "98aa176d823d82d00ddfab36c5406400b09163c1d5b43f1a368f079514c46564"
+    }
+  ],
+  "bytesDelta": 15043,
+  "changedFiles": {
+    "comparison/index.html": {
+      "before": 45073,
+      "after": 46450
+    },
+    "evidence/index.html": {
+      "before": 45092,
+      "after": 46469
+    },
+    "index.html": {
+      "before": 45358,
+      "after": 46735
+    },
+    "interior.css": {
+      "before": 11629,
+      "after": 11628
+    },
+    "interruption/index.html": {
+      "before": 45190,
+      "after": 46567
+    },
+    "laboratory/index.html": {
+      "before": 45112,
+      "after": 46489
+    },
+    "research/index.html": {
+      "before": 44992,
+      "after": 46369
+    },
+    "scene-picking.mjs": {
+      "before": 0,
+      "after": 1289
+    },
+    "sources/index.html": {
+      "before": 45095,
+      "after": 46472
+    },
+    "spatial-scene.mjs": {
+      "before": 8569,
+      "after": 9979
+    },
+    "vision/index.html": {
+      "before": 45321,
+      "after": 46698
+    },
+    "workspace-shell.mjs": {
+      "before": 11899,
+      "after": 11926
+    },
+    "workspace.css": {
+      "before": 12988,
+      "after": 14290
+    }
+  }
+}

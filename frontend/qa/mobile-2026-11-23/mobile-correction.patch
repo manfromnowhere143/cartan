@@ -1,0 +1,227 @@
+--- ui012/index.html
++++ ui013/index.html
+@@ -71,7 +71,7 @@
+ <aside class="module-scene" id="module-scene" aria-label="Prepared module explanatory schematic">
+   <div class="scene-heading"><div><p class="eyebrow scene-kicker">CARTAN / SPATIAL LABORATORY</p><p class="scene-name">The prepared module</p></div><span class="scene-edition">STUDY 01</span></div>
+   <div class="scene-display"><div class="scene-viewport" id="spatial-viewport" data-focus-surface tabindex="-1" role="group" aria-label="Prepared module spatial schematic." aria-describedby="scene-function"><svg class="module-drawing" viewBox="0 0 960 720" width="960" height="720" role="img" aria-labelledby="module-drawing-title module-drawing-desc"><title id="module-drawing-title">Module, host and independent transfer support</title><desc id="module-drawing-desc">An original spatial relationship schematic in arbitrary drawing units. No qualified geometry or physical state is depicted.</desc><g stroke="#48515a" stroke-width=".55" stroke-linejoin="round"><polygon data-geometry="retention" points="526.6,363.7 530.0,366.6 542.7,374.4 539.3,371.4" fill="#5a5e61"/><polygon data-geometry="retention" points="554.4,371.2 557.1,368.8 545.4,372.0 542.7,374.4" fill="#5b5f62"/><polygon data-geometry="retention" points="539.3,371.4 542.7,374.4 545.4,372.0" fill="#5a5e61"/><polygon data-geometry="retention" points="541.2,360.4 540.2,362.9 539.8,376.2 540.8,373.6" fill="#626669"/><polygon data-geometry="retention" points="541.2,360.4 537.7,357.3 540.2,362.9" fill="#6f7477"/><polygon data-geometry="support" points="524.8,375.5 527.7,371.6 525.7,373.5" fill="#7c8185"/><polygon data-geometry="support" points="555.9,382.8 555.2,384.9 554.7,396.6 555.5,394.5" fill="#5f6366"/><polygon data-geometry="retention" points="539.3,371.4 545.4,168.4 531.2,164.1 526.6,363.7" fill="#757a7e"/><polygon data-geometry="retention" points="565.9,165.6 565.0,167.0 557.1,368.8 558.0,366.3" fill="#626669"/><polygon data-geometry="support" points="555.9,382.8 553.2,380.4 555.2,384.9" fill="#6c7175"/><polygon data-geometry="retention" points="545.4,372.0 557.1,368.8 565.0,167.0 552.1,168.7" fill="#63686b"/><polygon data-geometry="retention" points="539.3,371.4 545.4,372.0 552.1,168.7 545.4,168.4" fill="#73787b"/><polygon data-geometry="retention" points="273.5,426.6 537.7,357.3 524.9,349.8 264.5,416.1" fill="#868c90"/><polygon data-geometry="retention" points="537.1,378.6 539.8,376.2 277.5,448.4 276.1,450.7" fill="#5b5f62"/><polygon data-geometry="retention" points="549.4,163.0 562.3,161.3 547.9,157.2 535.2,158.9" fill="#868c90"/><polygon data-geometry="retention" points="277.5,448.4 539.8,376.2 540.2,362.9 275.8,433.3" fill="#63686b"/><polygon data-geometry="retention" points="545.4,168.4 549.4,163.0 535.2,158.9 531.2,164.1" fill="#8c9297"/><polygon data-geometry="retention" points="565.9,165.6 562.3,161.3 565.0,167.0" fill="#6f7477"/><polygon data-geometry="retention" points="273.5,426.6 275.8,433.3 540.2,362.9 537.7,357.3" fill="#80858a"/><polygon data-geometry="retention" points="549.4,163.0 552.1,168.7 565.0,167.0 562.3,161.3" fill="#80858a"/><polygon data-geometry="retention" points="547.2,164.9 546.1,166.3 545.6,182.4 546.7,180.9" fill="#626669"/><polygon data-geometry="retention" points="552.1,168.7 549.4,163.0 545.4,168.4" fill="#8e9498"/><polygon data-geometry="retention" points="547.2,164.9 543.4,160.6 546.1,166.3" fill="#6f7477"/><polygon data-geometry="isolation" points="471.6,265.3 471.0,266.0 471.2,331.7 471.8,330.8" fill="#5c6063"/><polygon data-geometry="support" points="296.9,452.3 553.2,380.4 542.0,373.5 288.8,442.9" fill="#848a8e"/><polygon data-geometry="support" points="552.5,398.5 554.7,396.6 300.1,470.9 298.9,472.7" fill="#595c5f"/><polygon data-geometry="support" points="300.1,470.9 554.7,396.6 555.2,384.9 298.8,457.7" fill="#616568"/><polygon data-geometry="support" points="296.9,452.3 298.8,457.7 555.2,384.9 553.2,380.4" fill="#7e8387"/><polygon data-geometry="isolation" points="470.3,332.8 471.2,331.7 366.3,356.3 365.5,357.4" fill="#56595c"/><polygon data-geometry="isolation" points="471.6,265.3 470.0,263.8 471.0,266.0" fill="#6a6e72"/><polygon data-geometry="support" points="524.5,387.1 527.3,389.4 731.2,521.6 728.5,519.2" fill="#585c5e"/><polygon data-geometry="isolation" points="366.3,356.3 471.2,331.7 471.0,266.0 362.3,286.9" fill="#5e6265"/><polygon data-geometry="support" points="734.2,499.8 747.8,494.2 539.8,368.3 527.7,371.6" fill="#848a8e"/><polygon data-geometry="support" points="728.5,519.2 730.4,505.0 524.8,375.5 524.5,387.1" fill="#73787b"/><polygon data-geometry="support" points="730.4,505.0 734.2,499.8 527.7,371.6 524.8,375.5" fill="#8a9094"/><polygon data-geometry="isolation" points="361.4,284.5 470.0,263.8 467.9,262.8 359.6,283.3" fill="#81878b"/><polygon data-geometry="isolation" points="363.7,356.1 365.5,357.4 366.3,356.3" fill="#55595b"/><polygon data-geometry="isolation" points="361.4,284.5 362.3,286.9 471.0,266.0 470.0,263.8" fill="#7b8084"/><polygon data-geometry="retention" points="270.7,447.6 269.0,432.5 260.1,421.9 261.8,436.7" fill="#757a7e"/><polygon data-geometry="retention" points="269.0,432.5 273.5,426.6 264.5,416.1 260.1,421.9" fill="#8c9297"/><polygon data-geometry="retention" points="270.7,447.6 276.1,450.7 277.5,448.4" fill="#5a5e61"/><polygon data-geometry="retention" points="269.4,447.5 268.1,449.8 272.6,444.0" fill="#606467"/><polygon data-geometry="retention" points="270.7,447.6 277.5,448.4 275.8,433.3 269.0,432.5" fill="#73787b"/><polygon data-geometry="isolation" points="363.7,356.1 359.7,286.7 357.9,285.5 362.0,354.7" fill="#707578"/><polygon data-geometry="isolation" points="363.7,356.1 366.3,356.3 362.3,286.9 359.7,286.7" fill="#6e7276"/><polygon data-geometry="retention" points="275.8,433.3 273.5,426.6 269.0,432.5" fill="#8e9498"/><polygon data-geometry="retention" points="268.1,449.8 269.4,447.5 252.6,452.1 251.4,454.4" fill="#5b5f62"/><polygon data-geometry="retention" points="249.1,199.2 543.4,160.6 529.3,156.5 239.6,193.3" fill="#868c90"/><polygon data-geometry="retention" points="245.8,451.2 251.4,454.4 252.6,452.1" fill="#5a5e61"/><polygon data-geometry="retention" points="542.7,186.3 545.6,182.4 253.6,225.0 252.3,229.3" fill="#5b5f62"/><polygon data-geometry="support" points="294.7,470.3 293.3,457.0 285.3,447.5 286.6,460.6" fill="#73787b"/><polygon data-geometry="isolation" points="359.7,286.7 361.4,284.5 359.6,283.3 357.9,285.5" fill="#878d91"/><polygon data-geometry="retention" points="253.6,225.0 545.6,182.4 546.1,166.3 251.6,206.1" fill="#63686b"/><polygon data-geometry="isolation" points="362.3,286.9 361.4,284.5 359.7,286.7" fill="#888e93"/><polygon data-geometry="support" points="293.3,457.0 296.9,452.3 288.8,442.9 285.3,447.5" fill="#8a9094"/><polygon data-geometry="retention" points="249.1,199.2 251.6,206.1 546.1,166.3 543.4,160.6" fill="#80858a"/><polygon data-geometry="support" points="294.7,470.3 298.9,472.7 300.1,470.9" fill="#585c5e"/><polygon data-geometry="support" points="294.7,470.3 300.1,470.9 298.8,457.7 293.3,457.0" fill="#707579"/><polygon data-geometry="support" points="298.8,457.7 296.9,452.3 293.3,457.0" fill="#8b9196"/><polygon data-geometry="retention" points="245.8,451.2 216.4,213.3 207.7,206.9 237.3,440.2" fill="#757a7e"/><polygon data-geometry="retention" points="247.0,209.1 243.2,211.1 269.4,447.5 272.6,444.0" fill="#626669"/><polygon data-geometry="retention" points="252.6,452.1 269.4,447.5 243.2,211.1 224.0,213.7" fill="#63686b"/><polygon data-geometry="retention" points="245.8,451.2 252.6,452.1 224.0,213.7 216.4,213.3" fill="#73787b"/><polygon data-geometry="retention" points="236.8,218.0 242.9,222.7 252.3,229.3 246.2,224.5" fill="#5a5e61"/><polygon data-geometry="retention" points="246.2,224.5 244.1,205.6 234.7,199.6 236.8,218.0" fill="#757a7e"/><polygon data-geometry="retention" points="244.1,205.6 249.1,199.2 239.6,193.3 234.7,199.6" fill="#8c9297"/><polygon data-geometry="retention" points="246.2,224.5 252.3,229.3 253.6,225.0" fill="#5a5e61"/><polygon data-geometry="retention" points="221.5,206.7 240.7,204.2 231.4,198.1 212.7,200.5" fill="#868c90"/><polygon data-geometry="retention" points="246.2,224.5 253.6,225.0 251.6,206.1 244.1,205.6" fill="#73787b"/><polygon data-geometry="support" points="750.4,496.7 747.8,494.2 750.7,500.1" fill="#6c7175"/><polygon data-geometry="support" points="728.5,519.2 731.2,521.6 735.1,520.0" fill="#585c5e"/><polygon data-geometry="retention" points="251.6,206.1 249.1,199.2 244.1,205.6" fill="#8e9498"/><polygon data-geometry="retention" points="216.4,213.3 221.5,206.7 212.7,200.5 207.7,206.9" fill="#8c9297"/><polygon data-geometry="support" points="735.1,520.0 748.7,514.2 750.7,500.1 737.1,505.8" fill="#616568"/><polygon data-geometry="retention" points="247.0,209.1 240.7,204.2 243.2,211.1" fill="#6f7477"/><polygon data-geometry="support" points="734.2,499.8 737.1,505.8 750.7,500.1 747.8,494.2" fill="#7e8387"/><polygon data-geometry="support" points="728.5,519.2 735.1,520.0 737.1,505.8 730.4,505.0" fill="#707579"/><polygon data-geometry="support" points="737.1,505.8 734.2,499.8 730.4,505.0" fill="#8b9196"/><polygon data-geometry="retention" points="221.5,206.7 224.0,213.7 243.2,211.1 240.7,204.2" fill="#80858a"/><polygon data-geometry="retention" points="224.0,213.7 221.5,206.7 216.4,213.3" fill="#8e9498"/><polygon data-geometry="support" points="298.5,437.1 294.3,434.6 455.5,614.5 460.3,616.9" fill="#6b6f73"/><polygon data-geometry="support" points="434.9,623.0 455.5,614.5 294.3,434.6 277.9,439.0" fill="#848a8e"/><polygon data-geometry="support" points="430.6,645.7 430.1,629.5 274.5,443.6 275.9,456.6" fill="#73787b"/><polygon data-geometry="module" class="selected" stroke="#101419" points="432.4,334.0 709.4,270.2 540.8,208.8 301.6,247.8" fill="#383a3c"/><polygon data-geometry="support" points="430.1,629.5 434.9,623.0 277.9,439.0 274.5,443.6" fill="#8a9094"/><polygon data-geometry="module" class="selected" stroke="#101419" points="440.3,316.6 684.2,262.8 537.6,209.0 323.1,244.0" fill="#383a3c"/><polygon data-geometry="module" class="selected" stroke="#101419" points="685.4,264.3 684.2,262.8 685.3,265.1" fill="#222425"/><polygon data-geometry="module" class="selected" stroke="#101419" points="718.7,282.1 709.4,270.2 719.0,289.0" fill="#222425"/><polygon data-geometry="module" class="selected" stroke="#101419" points="688.8,457.4 700.2,451.2 445.5,544.1 437.5,549.5" fill="#18191a"/><polygon data-geometry="module" class="selected" stroke="#101419" points="422.5,540.9 416.6,354.9 289.4,263.6 303.3,415.9" fill="#2b2d2f"/><polygon data-geometry="module" class="selected" stroke="#101419" points="714.5,301.6 713.2,299.9 714.6,302.6" fill="#222425"/><polygon data-geometry="module" class="selected" stroke="#101419" points="696.3,448.4 697.9,447.5 458.6,534.0 457.4,534.8" fill="#18191a"/><polygon data-geometry="module" class="selected" stroke="#101419" points="321.9,249.5 323.6,250.9 440.5,325.0 438.6,323.4" fill="#18191a"/><polygon data-geometry="module" class="selected" stroke="#101419" points="438.6,323.4 438.5,319.1 321.7,245.9 321.9,249.5" fill="#2b2d2f"/><polygon data-geometry="module" class="selected" stroke="#101419" points="438.5,319.1 440.3,316.6 323.1,244.0 321.7,245.9" fill="#3c3f41"/><polygon data-geometry="module" class="selected" stroke="#101419" points="416.6,354.9 432.4,334.0 301.6,247.8 289.4,263.6" fill="#3c3f41"/><polygon data-geometry="module" class="selected" stroke="#101419" points="445.5,544.1 700.2,451.2 719.0,289.0 441.9,357.3" fill="#1e1f20"/><polygon data-geometry="module" class="selected" stroke="#101419" points="458.6,534.0 697.9,447.5 714.6,302.6 456.6,368.6" fill="#1e1f20"/><polygon data-geometry="module" class="selected" stroke="#101419" points="683.5,270.1 685.0,268.9 441.5,323.7 440.5,325.0" fill="#18191a"/><polygon data-geometry="module" class="selected" stroke="#101419" points="441.5,323.7 685.0,268.9 685.3,265.1 441.4,319.3" fill="#1e1f20"/><polygon data-geometry="module" class="selected" stroke="#101419" points="440.3,316.6 441.4,319.3 685.3,265.1 684.2,262.8" fill="#323536"/><polygon data-geometry="module" class="selected" stroke="#101419" points="422.5,540.9 437.5,549.5 445.5,544.1" fill="#18191a"/><polygon data-geometry="module" class="selected" stroke="#101419" points="432.4,334.0 441.9,357.3 719.0,289.0 709.4,270.2" fill="#323536"/><polygon data-geometry="module" class="selected" stroke="#101419" points="455.3,365.3 713.2,299.9 709.7,298.5 452.4,363.3" fill="#383a3c"/><polygon data-geometry="module" class="selected" stroke="#101419" points="455.3,365.3 456.6,368.6 714.6,302.6 713.2,299.9" fill="#323536"/><polygon data-geometry="module" class="selected" stroke="#101419" points="455.3,533.6 457.4,534.8 458.6,534.0" fill="#18191a"/><polygon data-geometry="support" points="460.3,616.9 458.4,622.1 458.6,638.2 460.5,633.0" fill="#5f6366"/><polygon data-geometry="support" points="460.3,616.9 455.5,614.5 458.4,622.1" fill="#6c7175"/><polygon data-geometry="support" points="430.6,645.7 435.5,648.0 438.2,647.0" fill="#585c5e"/><polygon data-geometry="support" points="438.2,647.0 458.6,638.2 458.4,622.1 437.8,630.7" fill="#616568"/><polygon data-geometry="support" points="434.9,623.0 437.8,630.7 458.4,622.1 455.5,614.5" fill="#7e8387"/><polygon data-geometry="support" points="430.6,645.7 438.2,647.0 437.8,630.7 430.1,629.5" fill="#707579"/><polygon data-geometry="support" points="437.8,630.7 434.9,623.0 430.1,629.5" fill="#8b9196"/><polygon data-geometry="module" class="selected" stroke="#101419" points="455.3,533.6 453.0,368.3 450.2,366.3 452.7,531.0" fill="#2b2d2f"/><polygon data-geometry="module" class="selected" stroke="#101419" points="422.5,540.9 445.5,544.1 441.9,357.3 416.6,354.9" fill="#2a2b2d"/><polygon data-geometry="module" class="selected" stroke="#101419" points="455.3,533.6 458.6,534.0 456.6,368.6 453.0,368.3" fill="#2a2b2d"/><polygon data-geometry="module" class="selected" stroke="#101419" points="438.6,323.4 440.5,325.0 441.5,323.7" fill="#18191a"/><polygon data-geometry="module" class="selected" stroke="#101419" points="438.6,323.4 441.5,323.7 441.4,319.3 438.5,319.1" fill="#2a2b2d"/><polygon data-geometry="module" class="selected" stroke="#101419" points="441.4,319.3 440.3,316.6 438.5,319.1" fill="#424547"/><polygon data-geometry="module" class="selected" stroke="#101419" points="450.2,366.3 452.4,363.3 451.1,364.8" fill="#323436"/><polygon data-geometry="module" class="selected" stroke="#101419" points="453.0,368.3 455.3,365.3 452.4,363.3 450.2,366.3" fill="#3c3f41"/><polygon data-geometry="module" class="selected" stroke="#101419" points="456.6,368.6 455.3,365.3 453.0,368.3" fill="#424547"/><polygon data-geometry="module" class="selected" stroke="#101419" points="441.9,357.3 432.4,334.0 416.6,354.9" fill="#424547"/></g></svg><svg id="annotation-leader" aria-hidden="true" focusable="false" hidden><path fill="none"/><circle r="2"/></svg></div><button id="scene-annotation" type="button" aria-haspopup="dialog" hidden><span id="annotation-name"></span><span id="annotation-fact"></span><span class="annotation-instruction">Inspect this part</span></button></div><p class="scene-function" id="scene-function">Module envelope<span>A removable unit; its internal equipment is undefined.</span></p>
+-  <div class="camera-controls" role="group" aria-label="View the spatial schematic"><button data-camera="overview" aria-pressed="true">Perspective</button><button data-camera="interface" aria-pressed="false">Interface</button><button data-camera="profile" aria-pressed="false">Profile</button><button id="diagram-layout" aria-pressed="false">Separate relationships</button><button id="drawing-mode" aria-pressed="false">Drawing view</button></div><p class="scene-caption">Explanatory spatial schematic <span>Not to scale. Geometry and physical reachability unverified.</span></p>
++  <div class="camera-controls" role="group" aria-label="View the spatial schematic"><div class="camera-presets" role="group" aria-label="Camera presets"><button data-camera="overview" aria-pressed="true">Perspective</button><button data-camera="interface" aria-pressed="false">Interface</button><button data-camera="profile" aria-pressed="false">Profile</button></div><div class="diagram-controls" role="group" aria-label="Diagram presentation"><button id="diagram-layout" aria-pressed="false">Separate relationships</button><button id="drawing-mode" aria-pressed="false">Drawing view</button></div><div class="orbit-controls" role="group" aria-label="Rotate without dragging"><button type="button" disabled data-orbit="left" aria-label="Rotate left" title="Rotate left"><svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m10 3-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button type="button" disabled data-orbit="right" aria-label="Rotate right" title="Rotate right"><svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button type="button" disabled data-orbit="up" aria-label="Rotate up" title="Rotate up"><svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 10 5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button type="button" disabled data-orbit="down" aria-label="Rotate down" title="Rotate down"><svg class="icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button></div></div><p class="scene-caption">Explanatory spatial schematic <span>Not to scale. Geometry and physical reachability unverified.</span></p>
+   <nav class="part-selector" aria-label="Select a module function">
+     <button data-component="module" aria-pressed="true"><span>01</span> Module</button>
+     <button data-component="retention" aria-pressed="false"><span>02</span> Retention</button>
+--- ui012/workspace-shell.mjs
++++ ui013/workspace-shell.mjs
+@@ -1,7 +1,7 @@
+ import {workspaceURL} from './workspace-state.mjs';
+ 
+ const DESTINATIONS={
+- laboratory:['LABORATORY','The prepared module','Select a function. Select it again for details.','About the module'],
++ laboratory:['LABORATORY','The prepared module','Drag to rotate. Tap a part to inspect.','About the module'],
+  question:['RESEARCH','A command is not a physical fact.','Keep the observation separate from the state it may describe.','Read the question'],
+  interruption:['STATE INSPECTION','One report. An unresolved state.','The object stays unchanged; the report does not establish its condition.','Inspect the record'],
+  evidence:['EVIDENCE','Follow the exact source.','Verified bytes identify an example. They do not validate its physics.','Read the receipt'],
+@@ -123,7 +123,7 @@
+   setFacts(next,failed=false){facts=next;missing=failed;updateAnchor();},
+   sync(state){
+    const changed=current?.view!==state.view||current?.panel!==state.panel||current?.part!==state.part;
+-   current=state;shell.dataset.destination=state.view;
++   current=state;shell.dataset.destination=state.view;shell.dataset.panel=state.panel??'';
+    heading.hidden=state.view==='home';
+    const viewOpen=state.panel==='view';controls.hidden=state.view!=='laboratory'&&!viewOpen;
+    partSelector.hidden=state.view!=='laboratory'||viewOpen;viewReading.hidden=!viewOpen;
+--- ui012/workspace.css
++++ ui013/workspace.css
+@@ -14,6 +14,11 @@
+ .has-workspace .scene-heading{display:none}
+ .has-workspace .scene-display{position:relative;min-width:0;min-height:0;display:grid;grid-template-rows:minmax(0,1fr) 78px}
+ .has-workspace .scene-viewport{position:relative;inset:auto;min-height:0;height:auto;width:100%;margin:0;background:none;overflow:hidden}
++.has-workspace .scene-viewport{touch-action:auto}
++@supports(touch-action:pinch-zoom){
++ .has-workspace .module-scene[data-input="orbit"] .scene-viewport{touch-action:pinch-zoom;user-select:none;-webkit-user-select:none}
++}
++.module-scene[data-dragging="true"] .scene-viewport{cursor:grabbing}
+ .has-workspace .scene-viewport .module-drawing,.has-workspace .spatial-canvas{inset:0;margin:0;max-height:none;width:100%;height:100%}
+ .has-workspace .scene-function{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0;margin:0;white-space:nowrap}
+ .has-workspace .scene-caption{margin:0;padding:4px 0;font:10px/1.5 var(--mono);color:var(--ink)}
+@@ -22,6 +27,12 @@
+ .has-workspace .view-reading{min-width:0}
+ .view-reading .camera-controls{justify-content:center;padding:0;gap:0 clamp(16px,3vw,40px)}
+ .view-reading .camera-controls button{min-height:44px;font-size:12px;padding:4px 0}
++.camera-presets,.diagram-controls,.orbit-controls{display:flex;align-items:center;justify-content:center;gap:18px;min-width:0}
++.orbit-controls{gap:0}
++.view-reading .orbit-controls button{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
++.orbit-controls .icon{pointer-events:none}
++.has-workspace .interior-shell{bottom:max(8px,env(safe-area-inset-bottom,0px))}
++.has-workspace .interior-shell :is(button,a):active{text-decoration:underline;text-underline-offset:5px}
+ #workspace-view[aria-expanded="true"]{text-decoration:underline;text-underline-offset:6px}
+ .stage-controls .part-selector{display:flex;justify-content:center;gap:clamp(16px,5vw,70px);margin:0;padding:0}
+ .stage-controls .part-selector button{font-size:12px;min-height:44px;gap:8px;padding:4px 0;flex:none}
+@@ -89,6 +100,7 @@
+  .has-workspace .interior-shell{--shell-top:80px;padding:4px 16px 0;gap:6px}
+  .destination-heading{display:grid!important;grid-template-columns:minmax(0,1fr);gap:4px!important}
+  .has-workspace .destination-heading h2{font-size:20px;line-height:1.16}
++ .destination-heading .eyebrow{display:none}
+  #destination-orientation{font-size:11px;line-height:1.4;max-width:260px}
+  .destination-tools{gap:0 12px;flex:auto;justify-content:space-between;flex-wrap:nowrap}
+  .destination-tools button,.destination-tools a{font-size:11px;min-height:44px;max-width:90px}
+@@ -101,6 +113,12 @@
+  .has-workspace .scene-caption span{display:none!important}
+  .view-reading .camera-controls{gap:0 18px}
+  .view-reading .camera-controls button{font-size:11px}
++ .view-reading .camera-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
++ .camera-presets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
++ .diagram-controls{justify-content:space-evenly;gap:16px}
++ .orbit-controls{justify-content:center;gap:18px}
++ .interior-shell[data-panel="view"] .scene-display{grid-template-rows:minmax(0,1fr)}
++ .interior-shell[data-panel="view"] :is(#scene-annotation,#annotation-leader){display:none}
+  .stage-controls .part-selector{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+  .stage-controls .part-selector button{font-size:11px;gap:0;justify-content:center;min-height:44px;flex-basis:auto}
+  .stage-controls .part-selector button>span{display:none}
+--- ui012/interior.css
++++ ui013/interior.css
+@@ -130,7 +130,7 @@
+ .scene-heading{display:flex;justify-content:space-between;align-items:start;gap:20px;padding-inline:10px}
+ .scene-name{font-size:22px;letter-spacing:-.025em;margin-top:8px;color:var(--ink)}
+ .scene-edition{font:10px/1.8 var(--mono);color:var(--ink);letter-spacing:.13em}
+-.scene-viewport{position:relative;min-width:0;min-height:200px;overflow:hidden;touch-action:pan-y;cursor:auto;background:radial-gradient(ellipse at 48% 46%,#17212955,transparent 65%)}
++.scene-viewport{position:relative;min-width:0;min-height:200px;overflow:hidden;touch-action:auto;cursor:auto;background:radial-gradient(ellipse at 48% 46%,#17212955,transparent 65%)}
+ .module-scene:is([data-renderer="drawing"],[data-renderer="spatial"]) .scene-viewport{cursor:grab}
+ .module-scene:is([data-renderer="drawing"],[data-renderer="spatial"]) .scene-viewport:active{cursor:grabbing}
+ .scene-viewport:focus-visible,:root[data-focus-modality="keyboard"] .scene-viewport:focus{outline:2px solid var(--focus,#b7cbd7);outline-offset:-3px}
+--- ui012/spatial-scene.mjs
++++ ui013/spatial-scene.mjs
+@@ -1,5 +1,6 @@
+ import {placeAnnotation} from './scene-annotation.mjs';
+-import {sceneMesh,cameraFor,svgScene,hitPart,clamp} from './scene-geometry.mjs';
++import {sceneMesh,cameraFor,svgScene,clamp} from './scene-geometry.mjs';
++import {pickScenePart} from './scene-picking.mjs';
+ 
+ /** Owns only drawing and transient pointer preview. Committed state stays in URL.
+  * Fallback and GPU use the same mesh, camera, selection and hit-test geometry. */
+@@ -7,7 +8,8 @@
+   const d=root.ownerDocument,viewport=root.querySelector('#spatial-viewport'),svg=root.querySelector('.module-drawing');
+   viewport.tabIndex=0;
+   viewport.setAttribute('aria-describedby','scene-function');
+-  viewport.setAttribute('aria-label','Spatial schematic. Drag horizontally to orbit, or use the view buttons. Arrow keys rotate; Home resets.');
++  viewport.setAttribute('aria-label','Spatial schematic. Drag to rotate, tap a part to select it. View controls offer rotation without dragging. Arrow keys rotate; Home resets.');
++  root.dataset.input='orbit';
+   const canvas=d.createElement('canvas');canvas.className='spatial-canvas';canvas.hidden=true;
+   canvas.setAttribute('role','img');canvas.setAttribute('aria-label','Interactive spatial schematic of the module, host and support. Geometry is unverified. The adjacent controls provide every action.');
+   viewport.append(canvas);
+@@ -48,6 +50,7 @@
+   function cancel(){
+     revision++;if(raf)w.cancelAnimationFrame(raf);raf=0;
+     const abandoned=drag;drag=null;
++    delete root.dataset.dragging;
+     if(abandoned&&viewport.hasPointerCapture?.(abandoned.id))viewport.releasePointerCapture(abandoned.id);
+   }
+   async function enhance(){
+@@ -78,31 +81,53 @@
+     }
+     void enhance();
+   }
++  const rollback=()=>{cancel();camera=cameraFor(state);draw();};
++  const pick=e=>{
++    const rect=viewport.getBoundingClientRect(),{width,height}=size();
++    return pickScenePart(mesh,camera,width,height,e.clientX-rect.left,e.clientY-rect.top,e.pointerType==='touch'?12:0);
++  };
++  // A second finger may land outside the stage. Leave the entire gesture to
++  // native browser zoom; neither remaining contact can become an accidental tap.
++  on(d,'pointerdown',e=>{if(drag&&e.pointerType==='touch'&&e.pointerId!==drag.id)rollback();},{capture:true,passive:true});
+   on(viewport,'pointerdown',e=>{
+-    if(!active||e.button!==0)return;cancel();
+-    drag={id:e.pointerId,x:e.clientX,y:e.clientY,start:camera,moved:false};
++    if(!active||e.button!==0||e.isPrimary===false)return;cancel();
++    drag={id:e.pointerId,x:e.clientX,y:e.clientY,start:camera,moved:false,slop:e.pointerType==='touch'?8:4,part:pick(e)};
++    // Capture the persistent ancestor, not a polygon replaced by the next draw.
++    try{viewport.setPointerCapture?.(e.pointerId);}catch{/* Native controls remain available when capture is unavailable. */}
+   });
++  function move(e){
++    if(!drag||e.pointerId!==drag.id)return false;
++    const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
++    if(!drag.moved&&Math.hypot(dx,dy)<drag.slop)return false;
++    drag.moved=true;root.dataset.dragging='true';
++    camera={...drag.start,yaw:clamp(drag.start.yaw+dx*.35,-175,175),pitch:clamp(drag.start.pitch+dy*.2,-15,65)};
++    return true;
++  }
+   on(viewport,'pointermove',e=>{
+-    if(!drag||e.pointerId!==drag.id)return;
+-    const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+-    if(!drag.moved&&Math.abs(dy)>8&&Math.abs(dy)>Math.abs(dx)){drag=null;return;}
+-    if(!drag.moved&&Math.abs(dx)<5)return;
+-    if(!drag.moved){drag.moved=true;viewport.setPointerCapture?.(e.pointerId);}
+-    e.preventDefault();camera={...drag.start,yaw:clamp(drag.start.yaw+dx*.35,-175,175),pitch:clamp(drag.start.pitch+dy*.2,-15,65)};draw();
++    if(!move(e))return;
++    if(!raf)raf=w.requestAnimationFrame(()=>{raf=0;draw();});
+   });
+   on(viewport,'pointerup',e=>{
+     if(!drag||e.pointerId!==drag.id)return;
+-    const finished=drag;drag=null;
+-    if(viewport.hasPointerCapture?.(e.pointerId))viewport.releasePointerCapture(e.pointerId);
+-    if(finished.moved){commit({az:Math.round(camera.yaw),el:Math.round(camera.pitch)},{replace:true});return;}
+-    const rect=viewport.getBoundingClientRect(),{width,height}=size();
+-    const part=hitPart(mesh,camera,width,height,e.clientX-rect.left,e.clientY-rect.top);
+-    if(part){if(select)select(part);else commit({part,selected:true,view:'laboratory',panel:null});}
++    move(e);const finished=drag;cancel();
++    if(finished.moved){draw();commit({az:Math.round(camera.yaw),el:Math.round(camera.pitch)},{replace:true});return;}
++    const part=pick(e);
++    if(part&&part===finished.part){
++      // SVG descendants are not consistently focusable across input/browser
++      // combinations. Record the stable object as the inspector's return point.
++      viewport.focus({preventScroll:true});
++      if(select)select(part);else commit({part,selected:true,view:'laboratory',panel:null});
++    }
+   });
+-  on(viewport,'pointercancel',()=>{cancel();camera=cameraFor(state);draw();});
++  on(viewport,'pointercancel',e=>{if(drag?.id===e.pointerId)rollback();});
+   on(viewport,'lostpointercapture',e=>{
+-    if(drag?.id===e.pointerId){cancel();camera=cameraFor(state);draw();}
++    if(drag?.id===e.pointerId)rollback();
+   });
++  on(w,'blur',()=>{if(drag)rollback();});
++  for(const button of d.querySelectorAll('[data-orbit]')){button.disabled=false;on(button,'click',()=>{
++    if(!active)return;const c=cameraFor(state),direction=button.dataset.orbit;
++    commit({az:clamp(c.yaw+(direction==='left'?-15:direction==='right'?15:0),-175,175),el:clamp(c.pitch+(direction==='up'?-8:direction==='down'?8:0),-15,65)},{replace:true});
++  });}
+   on(viewport,'keydown',e=>{
+     if(!active||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home'].includes(e.key))return;
+     e.preventDefault();e.stopPropagation();
+@@ -119,6 +144,6 @@
+   if(typeof w.ResizeObserver==='function'){
+     const observer=new w.ResizeObserver(()=>{cancel();camera=cameraFor(state);draw();});observer.observe(viewport);removers.push(()=>observer.disconnect());
+   }else on(w,'resize',()=>{cancel();camera=cameraFor(state);draw();});
+-  return {update,suspend(){active=false;cancel();},dispose(){disposed=true;cancel();renderer?.dispose();renderer=null;removers.forEach(off=>off());canvas.remove();},
++  return {update,suspend(){active=false;cancel();},dispose(){disposed=true;cancel();delete root.dataset.input;renderer?.dispose();renderer=null;removers.forEach(off=>off());canvas.remove();},
+     diagnostics:()=>({draws,active,pendingFrame:Boolean(raf),renderer:renderer?'webgl2':'svg',triangles:mesh.reduce((n,f)=>n+f.points.length-2,0)})};
+ }
+--- ui012/scene-picking.mjs
++++ ui013/scene-picking.mjs
+@@ -0,0 +1,28 @@
++import {projectedFaces} from './scene-geometry.mjs';
++
++// Pick only painted, frontmost faces. The optional contact allowance changes
++// input precision, never the geometry or its physical/scientific meaning.
++export function pickScenePart(mesh,camera,width,height,x,y,radius=0){
++ if(width<=0||height<=0||x<0||y<0||x>width||y>height)return null;
++ const faces=projectedFaces(mesh,camera,width,height).reverse();
++ const at=(x,y)=>{
++  for(const face of faces){
++   const ps=face.projected;
++   for(let i=1;i<ps.length-1;i++){
++    const tri=[ps[0],ps[i],ps[i+1]],signs=tri.map((a,j)=>{const b=tri[(j+1)%3];return (b.x-a.x)*(y-a.y)-(b.y-a.y)*(x-a.x);});
++    if(signs.every(s=>s<=.001)||signs.every(s=>s>=-.001))return face.part;
++   }
++  }return null;
++ };
++ const exact=at(x,y);if(exact||radius<=0)return exact;
++ // Bounded radial samples query the same visible surface as an exact hit.
++ // Ambiguous equally close parts deliberately fall back to the named buttons.
++ for(let r=3;r<=Math.min(radius,12);r+=3){
++  const parts=new Set();
++  for(let i=0;i<16;i++){
++   const angle=i*Math.PI/8,px=x+Math.cos(angle)*r,py=y+Math.sin(angle)*r;
++   if(px>=0&&py>=0&&px<=width&&py<=height){const part=at(px,py);if(part)parts.add(part);}
++  }
++  if(parts.size)return parts.size===1?[...parts][0]:null;
++ }return null;
++}

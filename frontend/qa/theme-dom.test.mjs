@@ -18,7 +18,7 @@ test('saved dark is present across all eight direct URLs',async()=>{
   }
 });
 test('repeated toggling preserves selection, history, focus, reading position and scene identity',async()=>{
-  const f=await fixture({url:'/research/?part=isolation&camera=interface&layout=separated'}),scene=f.d.querySelector('#module-scene'),svg=scene.querySelector('svg'),panel=f.d.querySelector('.surface.active');
+  const f=await fixture({url:'/research/?part=isolation&camera=interface&layout=separated'}),scene=f.d.querySelector('#module-scene'),svg=scene.querySelector('svg'),panel=f.d.querySelector('#route-anchor');
   const href=f.w.location.href,length=f.w.history.length;panel.scrollTop=120;
   assert.equal(scene.querySelector('#spatial-viewport').getAttribute('aria-describedby'),'scene-function');
   assert.equal(f.d.querySelector('#scene-function').hasAttribute('aria-hidden'),false);
@@ -33,7 +33,7 @@ test('repeated toggling preserves selection, history, focus, reading position an
 });
 test('appearance stays independent of route navigation and native Back state',async()=>{
   const f=await fixture({url:'/laboratory/?part=retention'});f.click(button(f));
-  f.click(f.d.querySelector('#interface-open'));f.w.history.back();await wait();
+  f.click(f.d.querySelector('#scene-annotation'));f.click(f.d.querySelector('#interface-open'));f.w.history.back();await wait();
   assert.equal(theme(f),'dark');assert.equal(f.d.querySelector('#interface-detail').hidden,true);assert.equal(f.d.activeElement.id,'interface-open');await f.close();
 });
 test('theme changes preserve the approved media source, time and user pause',async()=>{

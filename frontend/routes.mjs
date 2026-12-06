@@ -10,10 +10,11 @@ export function linkedView(url){
 }
 export function graphFor(view){
  const p=SITE.pages[view],url=SITE.origin+p.path;
+ const image=view==='home'?{url:SITE.origin+'/assets/cartan/cartan-hero-opening-720p.webp',caption:'Opening frame of the supplied CARTAN concept film. Unverified hardware geometry.'}:view==='vision'?{url:SITE.origin+'/assets/scenes/assembly.png',caption:'Generated orbital-assembly concept. Geometry and operation are unvalidated.'}:null;
  return {'@context':'https://schema.org','@graph':[
  {'@type':'WebSite','@id':SITE.origin+'/#website',url:SITE.origin+'/',name:SITE.name,inLanguage:'en',description:SITE.pages.home.description,creator:{'@id':SITE.origin+'/#daniel'}},
  {'@type':'Person','@id':SITE.origin+'/#daniel',name:'Daniel Wahnich',url:'https://danielwahnich.dev/'},
- {'@type':'WebPage','@id':url+'#webpage',url,name:p.title,description:p.description,inLanguage:'en',isPartOf:{'@id':SITE.origin+'/#website'},author:{'@id':SITE.origin+'/#daniel'},about:{'@type':'Thing',name:'Spacecraft serviceability research'},primaryImageOfPage:{'@type':'ImageObject',url:SITE.origin+SITE.image,caption:SITE.imageAlt}}
+ {'@type':'WebPage','@id':url+'#webpage',url,name:p.title,description:p.description,inLanguage:'en',isPartOf:{'@id':SITE.origin+'/#website'},author:{'@id':SITE.origin+'/#daniel'},about:{'@type':'Thing',name:'Spacecraft serviceability research'},...(image?{primaryImageOfPage:{'@type':'ImageObject',...image}}:{})}
  ]};
 }
 export function updateMetadata(view){

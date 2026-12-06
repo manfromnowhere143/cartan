@@ -1,0 +1,26 @@
+{
+  "package": "/private/tmp/cartan-production-20261123",
+  "sourceHashes": {
+    "index.html": "b6a42a5c98f7bfdc26fb9496469985cf5220858820a4db26c887615ea37c3aad",
+    "app.mjs": "3bc85922dc8be4e85f7e71e76372fb9089c3bdda70b40d5029cc5c92ab7f504b",
+    "workspace-state.mjs": "1398701fdced4e28681c26227ee539056889b08039fdee24141d9f8fec70cf7b",
+    "spatial-scene.mjs": "42f93715d4594a808738ed48c0c5e65f6e31d8bdc7839ad0fa5dab1b24d552b5",
+    "scene-geometry.mjs": "d53e6c61fc4f20ecd967cecf9fa332d738e6be46acbe0813befd290d790b1e98",
+    "interior.css": "fd5aeae4735235143e94a8ec070d790b86e6f93968ca69da8b80823acb0f3501",
+    "theme.css": "4841794be68cfdae149ddf671179131ec9c15337f24f23fc363e35c6ef0c6ca0",
+    "style.css": "bacbc8986d023ff2ddfdb5ef510258bbd03d5f50277bdbe1a81175fd365cd80a",
+    "hero-controller.mjs": "e6cead992a887c6a9afab0ee5bb20c6c5f0c32a63a7f12a8e0a7354e791e3022",
+    "contract-adapter.mjs": "3efec8a902592de163489726e84f6a560364644f55d8ea84ef41bf6c3f30084d",
+    "routes.mjs": "b4122bbe745a64541bef9f12831fc1a1438a7c5d2a7d4072d3fdbcdc1b88631f",
+    "vendor/cartan/v1/fixture.json": "b231fa24f057ce647dbf282ed8233fc88d0bbbed579995213306edac30e65d44"
+  },
+  "setupSHA256": "f14595ffd2f9fb435094f780dbbb9b2625c6ad47eface83ce3d838f70a6d647b",
+  "browserCapture": {
+    "completed": false,
+    "errors": [
+      "Sky Computer Use native pipe startup failed",
+      "The browser access host is unavailable"
+    ]
+  },
+  "scope": "Current actual source/package baseline; not new browser or phone captures"
+}

@@ -1,0 +1,38 @@
+{
+  "baseline": "dcc8d8e7b6af3df797eea32fc27dc5bba187eb5e",
+  "branch": "ui/visual-laboratory",
+  "uncommitted": true,
+  "package": "/private/tmp/cartan-production-20261123",
+  "manifestSha256": "a54b2e5ab772fbf55bc3ead9406544e8c627672bdf8e4af258ee85f78732f180",
+  "implementationPatchSha256": "f98e1c78cf8300a4c11ae5ba532a8a97e4edc60648e7f1dc2417cbc8970da5c3",
+  "sourceHashes": {
+    "frontend/adapter.mjs": "bd64a260009b7b453b00a6cf76e8f5ab43e39e1775da7fdaac3270ce7952cc89",
+    "frontend/app.mjs": "3bc85922dc8be4e85f7e71e76372fb9089c3bdda70b40d5029cc5c92ab7f504b",
+    "frontend/contract-adapter.mjs": "3efec8a902592de163489726e84f6a560364644f55d8ea84ef41bf6c3f30084d",
+    "frontend/focus-presentation.mjs": "3e36b95d1d3900d1b2c9ed09ddd6c4e57c8e40f0cdb66d0d9a162f46122f86a1",
+    "frontend/hero-controller.mjs": "e6cead992a887c6a9afab0ee5bb20c6c5f0c32a63a7f12a8e0a7354e791e3022",
+    "frontend/index.html": "b6a42a5c98f7bfdc26fb9496469985cf5220858820a4db26c887615ea37c3aad",
+    "frontend/interior.css": "fd5aeae4735235143e94a8ec070d790b86e6f93968ca69da8b80823acb0f3501",
+    "frontend/routes.mjs": "b4122bbe745a64541bef9f12831fc1a1438a7c5d2a7d4072d3fdbcdc1b88631f",
+    "frontend/scene-geometry.mjs": "d53e6c61fc4f20ecd967cecf9fa332d738e6be46acbe0813befd290d790b1e98",
+    "frontend/seo.json": "4dda5927fc42e57709dda6fb02132b61b078b4fa5d1ccd703d28d2d1c7706d8e",
+    "frontend/spatial-scene.mjs": "42f93715d4594a808738ed48c0c5e65f6e31d8bdc7839ad0fa5dab1b24d552b5",
+    "frontend/style.css": "bacbc8986d023ff2ddfdb5ef510258bbd03d5f50277bdbe1a81175fd365cd80a",
+    "frontend/theme.css": "4841794be68cfdae149ddf671179131ec9c15337f24f23fc363e35c6ef0c6ca0",
+    "frontend/theme.mjs": "a922938ca497323ff0ad95435777acfc12564bb8f5b49b5c015221db80dae4f9",
+    "frontend/webgl-scene.mjs": "7398e7e851ee48ff1e4c6e6da6dc5cbc783286c0c8c1a631adaf88b693939647",
+    "frontend/workspace-state.mjs": "1398701fdced4e28681c26227ee539056889b08039fdee24141d9f8fec70cf7b"
+  },
+  "setupEnvironmentPreserved": true,
+  "releaseToolHashes": {
+    "frontend/release/verify_publication.py": "7312ba62706355a5b0ad6d71bc15c259c0c5f84d8ecf6f6f40804560e51a6d33",
+    "frontend/release/verify_package.py": "ae563cb7544535f5ce27d5358a8d629c43736973bf5c2446b6f4b5a34c88cd85",
+    "frontend/release/build_site.py": "f81891357e3022ba690257cc706e7ba1cd763d3c22ec62a89c3bbbaf745c4724",
+    "frontend/release/search_console.py": "8bf72d057c290242ee6d296404c8c8cfe2e9b6a01e6ba9e514b35305153191e3",
+    "frontend/release/verify_deployment.py": "cbacadd4b5c0302874aed95bf6ebc7695810d67611a452989d03d37b4e28a4b8"
+  },
+  "productionDeployment": "dpl_D3MPn2yBqaVwxfnfvxY4iduWgxQy",
+  "publicVerificationPassed": true,
+  "localPreview": "http://127.0.0.1:4182/",
+  "localPreviewSession": 53672
+}

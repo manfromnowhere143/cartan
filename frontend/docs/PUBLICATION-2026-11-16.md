@@ -1,5 +1,8 @@
 # CARTAN public release — 16 November 2026
 
+Current successor: [23 November production release and SEO audit](../qa/RELEASE-2026-11-23.md).
+The records below retain the earlier release history and its then-current status.
+
 ## Current pointer/media revision
 
 The pointer-focus fix and mobile/native-looping hero are live at the canonical
@@ -121,10 +124,3 @@ manual release, not recurring deployment or a new model session.
 Build and check instructions are in `frontend/README.md`. Retained receipts are
 under `frontend/qa/publication-2026-11-16/`. Architecture and current primary-source
 references are in `ADR-UI-003-publication-seo.md`.
-
-## Matched opening-frame release, 14:25 UTC
-
-Current public alias: `cartan-kh5l1bwtq-daniels-projects-ca65133a.vercel.app`.
-UI dcc8d8e / main merge 2104ed2. 156 candidate and 239 public checks passed;
-see ../qa/opening-frame-2026-11-16/. Prior alias rh1a4gali remains the rollback.
-Original media remains unchanged. Browser/device visual acceptance is pending.

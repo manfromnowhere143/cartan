@@ -41,6 +41,13 @@ def verify(package):
         return {'path':path,'status':status,'bytes':len(data),'checks':checks}
     with ThreadPoolExecutor(max_workers=3) as pool:
         rows=list(pool.map(file_check,[(k,v) for k,v in manifest['files'].items() if k!='404.html']))
+    for path in ['/laboratory/?camera=interface&layout=separated','/research/?part=isolation&camera=interface&layout=separated','/?utm_source=release-review','/evidence/?part=retention&from=interruption','/laboratory/?part=support&panel=view&camera=profile&layout=separated&render=drawing','/laboratory/?part=retention&panel=part']:
+        route=urllib.parse.urlsplit(path).path;status,headers,data=fetch(path)
+        rows.append({'path':path,'status':status,'checks':{
+            'state_query_served':status==200,
+            'canonical_ignores_presentation_query':('rel="canonical" href="'+ORIGIN+route+'"').encode() in data,
+            'exact_prerendered_view':data==(static/route.lstrip('/')/'index.html').read_bytes(),
+            'not_accidentally_noindexed':'noindex' not in headers.get('x-robots-tag','')}})
     for path in ['/not-a-cartan-page/','/.env.local','/qa/hero-review.html','/release-review.html','/docs/asset-registry.json','/qa/stability-review.html','/assets/vision.jpg','/assets/module.jpg']:
         status,headers,data=fetch(path)
         rows.append({'path':path,'status':status,'checks':{

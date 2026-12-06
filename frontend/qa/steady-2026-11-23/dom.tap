@@ -1,0 +1,304 @@
+TAP version 13
+# (node:36749) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: touch-open and touch-close preserve focus without pointer-outline eligibility
+ok 1 - touch-open and touch-close preserve focus without pointer-outline eligibility
+  ---
+  duration_ms: 157.633917
+  ...
+# Subtest: a typed zero-count touch click does not become keyboard focus
+ok 2 - a typed zero-count touch click does not become keyboard focus
+  ---
+  duration_ms: 98.029958
+  ...
+# Subtest: a webview zero-count MouseEvent after a completed touch stays pointer-originated
+ok 3 - a webview zero-count MouseEvent after a completed touch stays pointer-originated
+  ---
+  duration_ms: 85.602375
+  ...
+# Subtest: cancelled gestures do not mask a later assistive activation
+ok 4 - cancelled gestures do not mask a later assistive activation
+  ---
+  duration_ms: 94.863
+  ...
+# Subtest: keyboard and assistive opening retain visible-focus eligibility
+ok 5 - keyboard and assistive opening retain visible-focus eligibility
+  ---
+  duration_ms: 156.90075
+  ...
+# Subtest: Safari Option+Tab restores keyboard indication synchronously
+ok 6 - Safari Option+Tab restores keyboard indication synchronously
+  ---
+  duration_ms: 72.8805
+  ...
+# Subtest: pointer presentation covers routes, component/evidence controls and restored focus
+ok 7 - pointer presentation covers routes, component/evidence controls and restored focus
+  ---
+  duration_ms: 294.260125
+  ...
+# Subtest: native media controls and text inputs are not subject to pointer-outline suppression
+ok 8 - native media controls and text inputs are not subject to pointer-outline suppression
+  ---
+  duration_ms: 80.049167
+  ...
+# Subtest: real app selects mobile looping media and resumes temporary navigation suspension
+ok 9 - real app selects mobile looping media and resumes temporary navigation suspension
+  ---
+  duration_ms: 133.930125
+  ...
+# Subtest: real app respects reduced motion and Save-Data without attaching a source
+ok 10 - real app respects reduced motion and Save-Data without attaching a source
+  ---
+  duration_ms: 141.790292
+  ...
+# (node:37083) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: nested drawing and canvas clicks share the pointer-focus policy in both themes
+ok 11 - nested drawing and canvas clicks share the pointer-focus policy in both themes
+  ---
+  duration_ms: 419.923583
+  ...
+# Subtest: cancelled scene input and later assistive activation retain visible focus eligibility
+ok 12 - cancelled scene input and later assistive activation retain visible focus eligibility
+  ---
+  duration_ms: 121.55425
+  ...
+# Subtest: capture loss abandons the transient orbit; normal release commits once
+ok 13 - capture loss abandons the transient orbit; normal release commits once
+  ---
+  duration_ms: 142.6515
+  ...
+# Subtest: all custom tab stops declare a shared focus policy and native editing/media are excluded
+ok 14 - all custom tab stops declare a shared focus policy and native editing/media are excluded
+  ---
+  duration_ms: 114.111584
+  ...
+# (node:37085) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: complete lab / part / interface / interruption / evidence / return sequence
+ok 15 - complete lab / part / interface / interruption / evidence / return sequence
+  ---
+  duration_ms: 406.613917
+  ...
+# Subtest: Back and Forward restore selection, disclosure and focus
+ok 16 - Back and Forward restore selection, disclosure and focus
+  ---
+  duration_ms: 384.737
+  ...
+# Subtest: rapid object reselection and Escape are synchronous, without stale reveal
+ok 17 - rapid object reselection and Escape are synchronous, without stale reveal
+  ---
+  duration_ms: 1852.555167
+  ...
+# Subtest: direct URLs and legacy aliases reach the same state without creating history
+ok 18 - direct URLs and legacy aliases reach the same state without creating history
+  ---
+  duration_ms: 430.742375
+  ...
+# Subtest: corrupt or missing fixture never exposes invented candidate states
+ok 19 - corrupt or missing fixture never exposes invented candidate states
+  ---
+  duration_ms: 135.565416
+  ...
+# Subtest: late fixture arrival cannot change a newer route, part or focused control
+ok 20 - late fixture arrival cannot change a newer route, part or focused control
+  ---
+  duration_ms: 235.92175
+  ...
+# Subtest: reduced motion and data saving preserve the complete sequence without hero source
+ok 21 - reduced motion and data saving preserve the complete sequence without hero source
+  ---
+  duration_ms: 433.112
+  ...
+# Subtest: film Escape stays native and does not navigate the underlying workspace
+ok 22 - film Escape stays native and does not navigate the underlying workspace
+  ---
+  duration_ms: 100.036083
+  ...
+# Subtest: research, sources, comparisons and vision retain a meaningful exit and object identity
+ok 23 - research, sources, comparisons and vision retain a meaningful exit and object identity
+  ---
+  duration_ms: 286.365667
+  ...
+# (node:37086) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: hero loads no scene module; first interior import mounts one persistent fallback
+ok 24 - hero loads no scene module; first interior import mounts one persistent fallback
+  ---
+  duration_ms: 365.961709
+  ...
+# Subtest: notes, camera and fallback preferences survive deep links, Back and object-context reading
+ok 25 - notes, camera and fallback preferences survive deep links, Back and object-context reading
+  ---
+  duration_ms: 297.929333
+  ...
+# Subtest: missing optional scene module leaves static geometry, native selection and verified evidence
+ok 26 - missing optional scene module leaves static geometry, native selection and verified evidence
+  ---
+  duration_ms: 222.492375
+  ...
+# Subtest: GPU enhancement does no idle work and only the newest camera can finish
+ok 27 - GPU enhancement does no idle work and only the newest camera can finish
+  ---
+  duration_ms: 48.28025
+  ...
+# Subtest: late renderer import cannot allocate after route exit or disposal
+ok 28 - late renderer import cannot allocate after route exit or disposal
+  ---
+  duration_ms: 87.615
+  ...
+# Subtest: reduced motion retains spatial selection with zero animation frames
+ok 29 - reduced motion retains spatial selection with zero animation frames
+  ---
+  duration_ms: 45.421917
+  ...
+# Subtest: data-saving, forced colors, missing graphics and explicit drawing use the same mesh without loading GPU code
+ok 30 - data-saving, forced colors, missing graphics and explicit drawing use the same mesh without loading GPU code
+  ---
+  duration_ms: 181.08375
+  ...
+# Subtest: context loss falls back immediately and only context restoration can request a new renderer
+ok 31 - context loss falls back immediately and only context restoration can request a new renderer
+  ---
+  duration_ms: 123.123083
+  ...
+# Subtest: pointer orbit commits only viewing angles; vertical intent and cancelled input cannot select a part
+ok 32 - pointer orbit commits only viewing angles; vertical intent and cancelled input cannot select a part
+  ---
+  duration_ms: 17.264833
+  ...
+# Subtest: preference changes cancel a reveal and restore a complete readable drawing
+ok 33 - preference changes cancel a reveal and restore a complete readable drawing
+  ---
+  duration_ms: 48.842333
+  ...
+# Subtest: preferences, visibility and context restoration cannot revive a suspended scene
+ok 34 - preferences, visibility and context restoration cannot revive a suspended scene
+  ---
+  duration_ms: 79.583
+  ...
+# Subtest: unavailable graphics are attempted once, not reallocated on every selection
+ok 35 - unavailable graphics are attempted once, not reallocated on every selection
+  ---
+  duration_ms: 198.725
+  ...
+# (node:37087) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: direct laboratory entry normalizes inherited page scroll
+ok 36 - direct laboratory entry normalizes inherited page scroll
+  ---
+  duration_ms: 180.567834
+  ...
+# Subtest: opening to laboratory never scrolls to the article below the object
+ok 37 - opening to laboratory never scrolls to the article below the object
+  ---
+  duration_ms: 141.254792
+  ...
+# Subtest: Back cannot restore a legacy halfway-down interior document offset
+ok 38 - Back cannot restore a legacy halfway-down interior document offset
+  ---
+  duration_ms: 180.229667
+  ...
+# (node:37088) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: unavailable vision artwork leaves a readable anchor and a usable exit
+ok 39 - unavailable vision artwork leaves a readable anchor and a usable exit
+  ---
+  duration_ms: 267.923083
+  ...
+# Subtest: part → annotation → inspector → interface → evidence → Back keeps the stage
+ok 40 - part → annotation → inspector → interface → evidence → Back keeps the stage
+  ---
+  duration_ms: 577.309791
+  ...
+# Subtest: every destination has a shared shell, own anchor, reading, and focus return at modelled sizes
+ok 41 - every destination has a shared shell, own anchor, reading, and focus return at modelled sizes
+  ---
+  duration_ms: 6506.84575
+  ...
+# Subtest: direct panel links close in place without needing a previous history entry
+ok 42 - direct panel links close in place without needing a previous history entry
+  ---
+  duration_ms: 676.167917
+  ...
+# Subtest: view controls commit in place; closing preserves the chosen view and returns to its opener
+ok 43 - view controls commit in place; closing preserves the chosen view and returns to its opener
+  ---
+  duration_ms: 236.30975
+  ...
+# Subtest: Escape and immediate reselection converge after an asynchronous history dismissal
+ok 44 - Escape and immediate reselection converge after an asynchronous history dismissal
+  ---
+  duration_ms: 216.705542
+  ...
+# Subtest: unsupported native modal has inert background, keyboard containment, Escape and return
+ok 45 - unsupported native modal has inert background, keyboard containment, Escape and return
+  ---
+  duration_ms: 191.437791
+  ...
+# Subtest: missing optional rendering and reduced/forced/low-power policies retain the complete actions
+ok 46 - missing optional rendering and reduced/forced/low-power policies retain the complete actions
+  ---
+  duration_ms: 1262.885125
+  ...
+# (node:37101) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: default light exposes one native switch without starting scene or evidence loading
+ok 47 - default light exposes one native switch without starting scene or evidence loading
+  ---
+  duration_ms: 182.094875
+  ...
+# Subtest: saved dark is present across all eight direct URLs
+ok 48 - saved dark is present across all eight direct URLs
+  ---
+  duration_ms: 894.12125
+  ...
+# Subtest: repeated toggling preserves selection, history, focus, reading position and scene identity
+ok 49 - repeated toggling preserves selection, history, focus, reading position and scene identity
+  ---
+  duration_ms: 178.521
+  ...
+# Subtest: appearance stays independent of route navigation and native Back state
+ok 50 - appearance stays independent of route navigation and native Back state
+  ---
+  duration_ms: 199.686125
+  ...
+# Subtest: theme changes preserve the approved media source, time and user pause
+ok 51 - theme changes preserve the approved media source, time and user pause
+  ---
+  duration_ms: 103.18625
+  ...
+# Subtest: blocked storage preserves a working session choice and navigation
+ok 52 - blocked storage preserves a working session choice and navigation
+  ---
+  duration_ms: 155.992667
+  ...
+# Subtest: write-only storage failure cannot undo the current choice on page restoration
+ok 53 - write-only storage failure cannot undo the current choice on page restoration
+  ---
+  duration_ms: 98.324334
+  ...
+# Subtest: cross-tab storage sync accepts only the appearance key and explicit dark state
+ok 54 - cross-tab storage sync accepts only the appearance key and explicit dark state
+  ---
+  duration_ms: 121.217375
+  ...
+# Subtest: non-pointer activation retains focus eligibility and stable switch semantics
+ok 55 - non-pointer activation retains focus eligibility and stable switch semantics
+  ---
+  duration_ms: 96.810417
+  ...
+# Subtest: theme changes cannot revive a scene after returning to the opening
+ok 56 - theme changes cannot revive a scene after returning to the opening
+  ---
+  duration_ms: 208.2875
+  ...
+1..56
+# tests 56
+# suites 0
+# pass 56
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 22371.068792

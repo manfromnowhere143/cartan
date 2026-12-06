@@ -1,0 +1,12 @@
+{
+  "project": "cartan",
+  "projectId": "prj_yxSRyqClUe89HnLu7H2oQ39TPV5I",
+  "scope": "daniels-projects-ca65133a",
+  "deploymentId": "dpl_D3MPn2yBqaVwxfnfvxY4iduWgxQy",
+  "url": "https://cartan-n6ji354k1-daniels-projects-ca65133a.vercel.app",
+  "canonicalOrigin": "https://cartan.danielwahnich.dev",
+  "status": "Ready",
+  "target": "production",
+  "uploadedWith": "--prebuilt --prod --skip-domain",
+  "manifestSha256": "a54b2e5ab772fbf55bc3ead9406544e8c627672bdf8e4af258ee85f78732f180"
+}

@@ -1,0 +1,10 @@
+{
+  "cause": "A shell command continued after a relative-path preflight failed. An unlinked package was auto-linked by Vercel to a new project. Deployment was interrupted before any canonical-domain promotion.",
+  "temporaryProject": {
+    "projectId": "prj_a5UaFU2kzC1heZQfUdslNF8p1ZUz",
+    "orgId": "team_80lDFpm6mxGzNmtV8LYcXSmg",
+    "projectName": "cartan-production-20261123-ui013"
+  },
+  "deploymentUrl": "https://cartan-production-20261123-ui013-oqu8vcfaq.vercel.app",
+  "cleanup": "Removed temporary project and its deployments. Subsequent project inspection returned no project; canonical domain independently remains on UI 012."
+}

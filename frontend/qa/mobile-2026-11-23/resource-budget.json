@@ -1,0 +1,85 @@
+{
+  "comparison": "UI 012 production to UI 013 package",
+  "hardware": "Apple M1 Pro",
+  "memoryBytes": 17179869184,
+  "os": "macOS-14.4-arm64-arm-64bit-Mach-O",
+  "rawPackageBytesBefore": 29559765,
+  "rawPackageBytesAfter": 29574808,
+  "rawPackageDelta": 15043,
+  "changedFiles": {
+    "comparison/index.html": {
+      "before": 45073,
+      "after": 46450,
+      "delta": 1377
+    },
+    "evidence/index.html": {
+      "before": 45092,
+      "after": 46469,
+      "delta": 1377
+    },
+    "index.html": {
+      "before": 45358,
+      "after": 46735,
+      "delta": 1377
+    },
+    "interior.css": {
+      "before": 11629,
+      "after": 11628,
+      "delta": -1
+    },
+    "interruption/index.html": {
+      "before": 45190,
+      "after": 46567,
+      "delta": 1377
+    },
+    "laboratory/index.html": {
+      "before": 45112,
+      "after": 46489,
+      "delta": 1377
+    },
+    "research/index.html": {
+      "before": 44992,
+      "after": 46369,
+      "delta": 1377
+    },
+    "scene-picking.mjs": {
+      "before": 0,
+      "after": 1289,
+      "delta": 1289
+    },
+    "sources/index.html": {
+      "before": 45095,
+      "after": 46472,
+      "delta": 1377
+    },
+    "spatial-scene.mjs": {
+      "before": 8569,
+      "after": 9979,
+      "delta": 1410
+    },
+    "vision/index.html": {
+      "before": 45321,
+      "after": 46698,
+      "delta": 1377
+    },
+    "workspace-shell.mjs": {
+      "before": 11899,
+      "after": 11926,
+      "delta": 27
+    },
+    "workspace.css": {
+      "before": 12988,
+      "after": 14290,
+      "delta": 1302
+    }
+  },
+  "initialEntryChangedRawBytes": 2705,
+  "newSceneAssetOnHeroEntry": false,
+  "browserTransferredBytes": null,
+  "coldEntryTiming": null,
+  "interactionDelay": null,
+  "droppedFrames": null,
+  "longTasks": null,
+  "throttle": "Not run; native browser bridge unavailable",
+  "scope": "Package byte accounting and synthetic frame scheduling only; no device, field or browser performance claim"
+}

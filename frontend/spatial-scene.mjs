@@ -1,12 +1,15 @@
-import {sceneMesh,cameraFor,svgScene,hitPart,clamp} from './scene-geometry.mjs';
+import {placeAnnotation} from './scene-annotation.mjs';
+import {sceneMesh,cameraFor,svgScene,clamp} from './scene-geometry.mjs';
+import {pickScenePart} from './scene-picking.mjs';
 
 /** Owns only drawing and transient pointer preview. Committed state stays in URL.
  * Fallback and GPU use the same mesh, camera, selection and hit-test geometry. */
-export function mountSpatialScene({root,commit,window:w=window,loadRenderer=()=>import('./webgl-scene.mjs')}){
+export function mountSpatialScene({root,commit,select,window:w=window,loadRenderer=()=>import('./webgl-scene.mjs')}){
   const d=root.ownerDocument,viewport=root.querySelector('#spatial-viewport'),svg=root.querySelector('.module-drawing');
   viewport.tabIndex=0;
   viewport.setAttribute('aria-describedby','scene-function');
-  viewport.setAttribute('aria-label','Spatial schematic. Drag horizontally to orbit, or use the view buttons. Arrow keys rotate; Home resets.');
+  viewport.setAttribute('aria-label','Spatial schematic. Drag to rotate, tap a part to select it. View controls offer rotation without dragging. Arrow keys rotate; Home resets.');
+  root.dataset.input='orbit';
   const canvas=d.createElement('canvas');canvas.className='spatial-canvas';canvas.hidden=true;
   canvas.setAttribute('role','img');canvas.setAttribute('aria-label','Interactive spatial schematic of the module, host and support. Geometry is unverified. The adjacent controls provide every action.');
   viewport.append(canvas);
@@ -28,11 +31,26 @@ export function mountSpatialScene({root,commit,window:w=window,loadRenderer=()=>
       svg.setAttribute('viewBox',`0 0 ${width} ${height}`);
       svg.innerHTML='<title id="module-drawing-title">Module, host and independent transfer support</title><desc id="module-drawing-desc">A spatial relationship schematic in arbitrary drawing units. No qualified geometry, physical state or operation is depicted.</desc>'+svgScene(mesh,camera,width,height,state.part,theme);
     }
+    const label=d.querySelector('#scene-annotation'),leader=d.querySelector('#annotation-leader');
+    if(label&&leader){
+      const placement=state.view==='laboratory'&&state.selected?placeAnnotation(mesh,camera,width,height,state.part):{kind:'compact'};
+      label.dataset.placement=placement.kind;
+      label.style.removeProperty('left');label.style.removeProperty('top');
+      if(placement.kind==='leader'){
+        const {point,label:box,bend,end}=placement;
+        label.style.left=box.x+'px';label.style.top=box.y+'px';
+        leader.setAttribute('viewBox',`0 0 ${width} ${height}`);
+        leader.querySelector('path').setAttribute('d',`M${point.x} ${point.y} L${bend.x} ${bend.y} L${end.x} ${end.y}`);
+        leader.querySelector('circle').setAttribute('cx',point.x);leader.querySelector('circle').setAttribute('cy',point.y);
+        leader.removeAttribute('hidden');
+      }else leader.setAttribute('hidden','');
+    }
     root.dataset.draws=String(draws);
   }
   function cancel(){
     revision++;if(raf)w.cancelAnimationFrame(raf);raf=0;
     const abandoned=drag;drag=null;
+    delete root.dataset.dragging;
     if(abandoned&&viewport.hasPointerCapture?.(abandoned.id))viewport.releasePointerCapture(abandoned.id);
   }
   async function enhance(){
@@ -63,31 +81,53 @@ export function mountSpatialScene({root,commit,window:w=window,loadRenderer=()=>
     }
     void enhance();
   }
+  const rollback=()=>{cancel();camera=cameraFor(state);draw();};
+  const pick=e=>{
+    const rect=viewport.getBoundingClientRect(),{width,height}=size();
+    return pickScenePart(mesh,camera,width,height,e.clientX-rect.left,e.clientY-rect.top,e.pointerType==='touch'?12:0);
+  };
+  // A second finger may land outside the stage. Leave the entire gesture to
+  // native browser zoom; neither remaining contact can become an accidental tap.
+  on(d,'pointerdown',e=>{if(drag&&e.pointerType==='touch'&&e.pointerId!==drag.id)rollback();},{capture:true,passive:true});
   on(viewport,'pointerdown',e=>{
-    if(!active||e.button!==0)return;cancel();
-    drag={id:e.pointerId,x:e.clientX,y:e.clientY,start:camera,moved:false};
+    if(!active||e.button!==0||e.isPrimary===false)return;cancel();
+    drag={id:e.pointerId,x:e.clientX,y:e.clientY,start:camera,moved:false,slop:e.pointerType==='touch'?8:4,part:pick(e)};
+    // Capture the persistent ancestor, not a polygon replaced by the next draw.
+    try{viewport.setPointerCapture?.(e.pointerId);}catch{/* Native controls remain available when capture is unavailable. */}
   });
-  on(viewport,'pointermove',e=>{
-    if(!drag||e.pointerId!==drag.id)return;
+  function move(e){
+    if(!drag||e.pointerId!==drag.id)return false;
     const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
-    if(!drag.moved&&Math.abs(dy)>8&&Math.abs(dy)>Math.abs(dx)){drag=null;return;}
-    if(!drag.moved&&Math.abs(dx)<5)return;
-    if(!drag.moved){drag.moved=true;viewport.setPointerCapture?.(e.pointerId);}
-    e.preventDefault();camera={...drag.start,yaw:clamp(drag.start.yaw+dx*.35,-175,175),pitch:clamp(drag.start.pitch+dy*.2,-15,65)};draw();
+    if(!drag.moved&&Math.hypot(dx,dy)<drag.slop)return false;
+    drag.moved=true;root.dataset.dragging='true';
+    camera={...drag.start,yaw:clamp(drag.start.yaw+dx*.35,-175,175),pitch:clamp(drag.start.pitch+dy*.2,-15,65)};
+    return true;
+  }
+  on(viewport,'pointermove',e=>{
+    if(!move(e))return;
+    if(!raf)raf=w.requestAnimationFrame(()=>{raf=0;draw();});
   });
   on(viewport,'pointerup',e=>{
     if(!drag||e.pointerId!==drag.id)return;
-    const finished=drag;drag=null;
-    if(viewport.hasPointerCapture?.(e.pointerId))viewport.releasePointerCapture(e.pointerId);
-    if(finished.moved){commit({az:Math.round(camera.yaw),el:Math.round(camera.pitch)},{replace:true});return;}
-    const rect=viewport.getBoundingClientRect(),{width,height}=size();
-    const part=hitPart(mesh,camera,width,height,e.clientX-rect.left,e.clientY-rect.top);
-    if(part)commit({part,view:'laboratory',detail:null});
+    move(e);const finished=drag;cancel();
+    if(finished.moved){draw();commit({az:Math.round(camera.yaw),el:Math.round(camera.pitch)},{replace:true});return;}
+    const part=pick(e);
+    if(part&&part===finished.part){
+      // SVG descendants are not consistently focusable across input/browser
+      // combinations. Record the stable object as the inspector's return point.
+      viewport.focus({preventScroll:true});
+      if(select)select(part);else commit({part,selected:true,view:'laboratory',panel:null});
+    }
   });
-  on(viewport,'pointercancel',()=>{cancel();camera=cameraFor(state);draw();});
+  on(viewport,'pointercancel',e=>{if(drag?.id===e.pointerId)rollback();});
   on(viewport,'lostpointercapture',e=>{
-    if(drag?.id===e.pointerId){cancel();camera=cameraFor(state);draw();}
+    if(drag?.id===e.pointerId)rollback();
   });
+  on(w,'blur',()=>{if(drag)rollback();});
+  for(const button of d.querySelectorAll('[data-orbit]')){button.disabled=false;on(button,'click',()=>{
+    if(!active)return;const c=cameraFor(state),direction=button.dataset.orbit;
+    commit({az:clamp(c.yaw+(direction==='left'?-15:direction==='right'?15:0),-175,175),el:clamp(c.pitch+(direction==='up'?-8:direction==='down'?8:0),-15,65)},{replace:true});
+  });}
   on(viewport,'keydown',e=>{
     if(!active||!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home'].includes(e.key))return;
     e.preventDefault();e.stopPropagation();
@@ -104,6 +144,6 @@ export function mountSpatialScene({root,commit,window:w=window,loadRenderer=()=>
   if(typeof w.ResizeObserver==='function'){
     const observer=new w.ResizeObserver(()=>{cancel();camera=cameraFor(state);draw();});observer.observe(viewport);removers.push(()=>observer.disconnect());
   }else on(w,'resize',()=>{cancel();camera=cameraFor(state);draw();});
-  return {update,suspend(){active=false;cancel();},dispose(){disposed=true;cancel();renderer?.dispose();renderer=null;removers.forEach(off=>off());canvas.remove();},
+  return {update,suspend(){active=false;cancel();},dispose(){disposed=true;cancel();delete root.dataset.input;renderer?.dispose();renderer=null;removers.forEach(off=>off());canvas.remove();},
     diagnostics:()=>({draws,active,pendingFrame:Boolean(raf),renderer:renderer?'webgl2':'svg',triangles:mesh.reduce((n,f)=>n+f.points.length-2,0)})};
 }

@@ -30,15 +30,17 @@ test('hero loads no scene module; first interior import mounts one persistent fa
   click(f,'.primary');await wait();
   assert.deepEqual(f.imports,['./spatial-scene.mjs']);assert.equal(f.d.querySelectorAll('.spatial-canvas').length,1);
   assert.equal(f.d.querySelector('#module-scene').dataset.renderer,'drawing');
-  click(f,'[data-component="retention"]');click(f,'#interface-open');await wait();
-  assert.match(f.w.location.search,/camera=interface&layout=separated/);
-  assert.equal(f.d.querySelector('#diagram-layout').getAttribute('aria-pressed'),'true');
+  click(f,'[data-component="retention"]');click(f,'#scene-annotation');click(f,'#interface-open');await wait();
+  assert.match(f.w.location.search,/panel=interface/);
+  assert.equal(new URLSearchParams(f.w.location.search).has('camera'),false,'opening the inspector keeps the existing view');
+  assert.equal(f.d.querySelector('#diagram-layout').getAttribute('aria-pressed'),'false');
   assert.equal(f.d.querySelectorAll('.spatial-canvas').length,1);await f.close();
 });
 test('notes, camera and fallback preferences survive deep links, Back and object-context reading',async()=>{
   const f=await fixture({url:'/laboratory/?part=isolation&camera=profile&layout=separated&render=drawing'});
-  click(f,'#inspector-toggle');assert.equal(f.d.querySelector('.surface.active').hidden,true);assert.equal(f.d.activeElement.id,'inspector-toggle');
-  click(f,'#inspector-toggle');assert.equal(f.d.querySelector('.surface.active').hidden,false);
+  click(f,'#inspector-toggle');assert.equal(f.d.querySelector('#workspace-inspector').open,true);assert.equal(f.d.activeElement.id,'inspector-title');
+  click(f,'#inspector-close');await wait();assert.equal(f.d.querySelector('#workspace-inspector').open,false);
+  click(f,'#workspace-view');
   click(f,'[data-camera="interface"]');assert.equal(new URLSearchParams(f.w.location.search).get('camera'),'interface');
   f.w.history.back();await wait();assert.equal(new URLSearchParams(f.w.location.search).get('camera'),'profile');
   click(f,'.site-header nav a[href^="/research/"]');
@@ -50,7 +52,7 @@ test('missing optional scene module leaves static geometry, native selection and
   assert.equal(f.d.querySelector('#module-scene').dataset.renderer,'static');
   assert.equal(f.d.querySelector('#spatial-viewport').tabIndex,-1);
   assert.ok([...f.d.querySelectorAll('.camera-controls button')].every(b=>b.disabled));
-  click(f,'[data-component="retention"]');click(f,'#interface-open');click(f,'#inspect-transfer');await wait();
+  click(f,'[data-component="retention"]');click(f,'#scene-annotation');click(f,'#interface-open');click(f,'#inspect-transfer');await wait();
   assert.equal(f.d.querySelector('#possible-states').hidden,false);await f.close();
 });
 test('GPU enhancement does no idle work and only the newest camera can finish',async()=>{
@@ -91,12 +93,12 @@ test('context loss falls back immediately and only context restoration can reque
   r.scene.update({...base,camera:'profile'});await wait();assert.equal(r.metrics().allocations,1);
   canvas.dispatchEvent(new r.w.Event('webglcontextrestored'));await wait();assert.equal(r.metrics().allocations,2);assert.equal(r.root.dataset.renderer,'spatial');r.close();
 });
-test('pointer orbit commits only viewing angles; vertical intent and cancelled input cannot select a part',()=>{
+test('pointer orbit commits only viewing angles on either axis; cancelled input cannot select a part',()=>{
   const r=rig({gpu:false});r.scene.update(base);
-  r.event('pointerdown',100,100);r.event('pointermove',101,130);r.event('pointerup',101,130);assert.equal(r.commits.length,0);
+  r.event('pointerdown',100,100);r.event('pointermove',101,130);r.event('pointerup',101,130);assert.equal(r.commits.length,1);
   r.event('pointerdown',100,100);r.event('pointermove',150,108);r.event('pointerup',150,108);
   assert.deepEqual(Object.keys(r.commits[0].patch),['az','el']);assert.equal(r.commits[0].options.replace,true);
-  r.event('pointerdown',100,100);r.event('pointermove',150,108);r.event('pointercancel');r.event('pointerup',150,108);assert.equal(r.commits.length,1);
+  r.event('pointerdown',100,100);r.event('pointermove',150,108);r.event('pointercancel');r.event('pointerup',150,108);assert.equal(r.commits.length,2);
   r.viewport.dispatchEvent(new r.w.KeyboardEvent('keydown',{key:'Home',bubbles:true,cancelable:true}));
   assert.equal(r.commits.at(-1).patch.camera,'overview');r.close();
 });
