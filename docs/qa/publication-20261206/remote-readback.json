@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-12-06T08:53:58.625592+00:00",
+  "github_main": "be5243d43811166a21d9018cea6fe4788f588a2e",
+  "content_commit": "be5243d43811166a21d9018cea6fe4788f588a2e",
+  "public_files": [
+    {
+      "path": "README.md",
+      "sha256": "6fe8e3245edb09bbcfa83adb2240bc872ea03682f6d515378ebe35bd311dec93",
+      "matches": true
+    },
+    {
+      "path": "research/successor/rca1/result.json",
+      "sha256": "753c519c3568d5c6a876178a678073dcd582341dd427cc1469ff09690c6aff83",
+      "matches": true
+    },
+    {
+      "path": "research/decisions/ADR-007.md",
+      "sha256": "dd16164049d8471aec06b0cf39c6f506b3d8262d292e2a251e37185e94f472c6",
+      "matches": true
+    },
+    {
+      "path": "frontend/app.mjs",
+      "sha256": "88b9e4d8229409b5a2c61eae551ce746b9b4845f4e507ee8577b2928424db65e",
+      "matches": true
+    },
+    {
+      "path": "frontend/home-refinement.css",
+      "sha256": "12a1bed40863c6ca14915f111079f08287521ffd5bbe0a87a9a30093ea16d329",
+      "matches": true
+    },
+    {
+      "path": "docs/qa/readme-20261206/diagram-2.svg",
+      "sha256": "dd84d6097888c0232e73148e3da85c3382b12808a854d78dbeec21384e5e9265",
+      "matches": true
+    },
+    {
+      "path": "docs/qa/readme-20261206/diagram-4.svg",
+      "sha256": "dee9672edfc16756081d683f192af834ff5cd19979546964b6bae5c200c7c566",
+      "matches": true
+    }
+  ],
+  "production": {
+    "deployment": "dpl_CJfn7gzB66qGXzfB2f1dBiNoPncV",
+    "unchanged": true,
+    "app_sha256": "5615dea60cf87747b03f5e4c412610afd71c74248d07b38e8a4104c7cb9cacad",
+    "escape_fix_deployed": false,
+    "git_link": null,
+    "gitProviderOptions": {
+      "createDeployments": "disabled",
+      "disableRepositoryDispatchEvents": true
+    }
+  },
+  "remaining_local_edit": "config/environment.json (pre-existing setup pin; excluded)"
+}

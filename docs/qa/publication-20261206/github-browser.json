@@ -1,0 +1,25 @@
+{
+  "status": 200,
+  "current_position": true,
+  "latest_study": true,
+  "production_deferred": true,
+  "native_diagrams": [
+    {
+      "svg": true,
+      "error": false
+    },
+    {
+      "svg": true,
+      "error": false
+    },
+    {
+      "svg": true,
+      "error": false
+    },
+    {
+      "svg": true,
+      "error": false
+    }
+  ],
+  "scope": "Anonymous GitHub README in isolated Chrome; no website deployment."
+}

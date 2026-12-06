@@ -81,3 +81,16 @@ The pre-existing `config/environment.json` pin edit remains local and excluded.
 Setup owns its review. The UI lane remains dirty and unchanged; it must reconcile
 against integrated history before any later release. Do not deploy that older
 checkout on the assumption that it contains the recovered December refinement.
+
+## Verified GitHub publication
+
+Content commit `be5243d43811166a21d9018cea6fe4788f588a2e` is published on main.
+[Remote readback](remote-readback.json) confirms exact README, RCA-1 result, ADR,
+UI module/style and updated diagram bytes. Anonymous Chrome receives HTTP 200;
+all four native GitHub Mermaid frames contain SVG without a parser error.
+[Browser receipt](github-browser.json) and the actual README capture are retained.
+A following documentation commit records these receipts without changing source.
+
+Read-only post-push inspection confirms the same December 1 production deployment
+and exact public `app.mjs` hash. The Escape correction remains undeployed. Local
+main and research are synchronized with GitHub; setup's pending pin remains local.

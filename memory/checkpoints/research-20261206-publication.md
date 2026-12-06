@@ -39,3 +39,10 @@ a new observer merely because the current physical inputs are unavailable.
 Next UI action: Daniel can review the undeployed Escape correction and reconcile
 the owner lane from main before a separately requested release. Public GitHub
 and unchanged-production readback are recorded in the publication receipt.
+
+Publication verified: `be5243d43811166a21d9018cea6fe4788f588a2e` contains the
+reviewed content on GitHub main. A following receipt-only commit records exact
+remote hashes and successful rendering of all four GitHub Mermaid diagrams.
+Post-push Vercel inspection confirms the production deployment and public app
+bytes remain unchanged. Resolve current Git refs rather than treating the content
+commit as the later receipt commit.

@@ -17,3 +17,7 @@ rendering checks syntax and presentation; it does not validate the research.
 All four blocks render with Mermaid CLI 11.4.2 and Chrome. Updated diagrams 2
 and 4 were visually inspected for text, connectors and status distinctions. SVG
 titles/descriptions and file hashes are recorded in [verification](verification.json).
+
+After publication, anonymous GitHub Chrome inspection confirms all four native
+Mermaid frames render SVG without parser errors. See the
+[remote browser receipt](../publication-20261206/github-browser.json).
