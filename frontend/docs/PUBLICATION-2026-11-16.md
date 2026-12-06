@@ -1,5 +1,8 @@
 # CARTAN public release — 16 November 2026
 
+Current successor: [23 November production release and SEO audit](../qa/RELEASE-2026-11-23.md).
+The records below retain the earlier release history and its then-current status.
+
 ## Current pointer/media revision
 
 The pointer-focus fix and mobile/native-looping hero are live at the canonical

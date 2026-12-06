@@ -1,0 +1,32 @@
+{
+  "id": "dpl_8dezgqarduVj2TFKVwPio7hpbA3b",
+  "name": "cartan",
+  "url": "cartan-fbgzvkscc-daniels-projects-ca65133a.vercel.app",
+  "target": "production",
+  "readyState": "READY",
+  "createdAt": 1795442182629,
+  "builds": [
+    {
+      "id": "bld_z5n41go99",
+      "deploymentId": "dpl_8dezgqarduVj2TFKVwPio7hpbA3b",
+      "entrypoint": ".",
+      "readyState": "READY",
+      "readyStateAt": 1795442182579,
+      "createdAt": 1795442182579,
+      "createdIn": "sfo1",
+      "use": "@vercel/vc-build",
+      "config": {
+        "nodeVersion": "26.x",
+        "projectCreatedAt": 1794830311961,
+        "vercelConfig": {
+          "name": "cartan",
+          "version": 2
+        }
+      },
+      "middleware": [],
+      "output": [],
+      "fingerprint": null
+    }
+  ],
+  "contextName": "daniels-projects-ca65133a"
+}

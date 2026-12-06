@@ -1,5 +1,49 @@
 # CARTAN visual laboratory
 
+**Current production (UI 013): https://cartan.danielwahnich.dev/**.
+Mobile object input now supports both rotation axes, stable pointer capture,
+bounded visible-part touch targeting and native rotation buttons. Multi-touch
+cancels the preview so the browser can handle pinch zoom. View controls remain
+below the drawing. Opening/media, geometry and the evidence contract are preserved.
+[Release, incident recovery and limits](qa/RELEASE-MOBILE-2026-11-23.md): 127 automated
+tests, 617 package assertions, 208 staged and 326 public HTTP checks passed.
+Local preview http://127.0.0.1:4182/ serves the same release. Native phone/pinch,
+browser layout, AT and performance acceptance remain open. [Input decision](docs/ADR-UI-013-mobile-input.md).
+
+Earlier UI 012 fixed the View card occluding the object; its
+[release record](qa/RELEASE-STEADY-2026-11-23.md) and package remain available for rollback.
+
+Earlier UI 010 production, updated 23 November 2026 with
+the approved spatial laboratory, light/dark appearance and focus correction.
+Earlier [release and SEO audit](qa/RELEASE-2026-11-23.md): 96 automated tests,
+539 package assertions and 295 public HTTP checks passed. Browser/device acceptance
+and Google Search Console reauthentication remain open. No indexing claim.
+
+Earlier production baseline (23 November, UI 010): a white workspace by default, a
+saved light/dark switch, full-contrast text and clearer spatial selection. The
+scene now uses the shared pointer/keyboard focus policy, fixing its persistent
+pointer outline; interrupted camera drags cancel on capture loss. The cinematic
+opening retains its framing/media with white live text. Read
+[the current review](qa/REVIEW-FOCUS-SURFACES-2026-11-23.md),
+[UI 009](docs/ADR-UI-009-scene-focus.md) and
+[the appearance review](qa/REVIEW-THEME-2026-11-23.md). Browser/device acceptance is open.
+
+The interactive spatial module study
+anchors one workspace, with deliberate camera views, selectable relationships,
+an in-place reading surface, paused-transfer inspection and evidence. Optional
+WebGL2 and an SVG fallback use the same original, unverified schematic geometry.
+The approved opening and media remain byte-identical. This is now published;
+browser/GPU acceptance remains open. Read [the earlier spatial review](qa/REVIEW-SPATIAL-2026-11-23.md),
+[UI 007](docs/ADR-UI-007-spatial-instrument.md) and
+[state/provenance map](docs/spatial-instrument-map.md).
+
+The Git baseline remains `dcc8d8e`. Current local package:
+`/private/tmp/cartan-production-20261123-ui013`, served on 4182 while its
+owned process runs. The production baseline package is preserved at
+`/private/tmp/cartan-production-20261123`. Historical previews at other ports
+are not the current candidate. The retained UI 011 review identifies schematic renders
+separately from unavailable browser screenshots.
+
 Dependency-free HTML/CSS/JavaScript with a static publication package. For the
 existing source-level hero QA, from the UI worktree root:
 
@@ -48,8 +92,9 @@ working area. The 21.5s full film remains independent and paused on opening.
 No audio is added; Daniel selects any future soundtrack.
 
 Page and component changes apply immediately without opacity or transform
-animations. A consistent dark canvas and stable dark explorer artwork avoid
-large luminance changes. Custom line icons and restrained keyboard indicators
+animations. A consistent dark canvas and persistent original SVG explain component
+relationships without asserting validated geometry. The old explorer artwork
+is retained but no longer used in the interior. Custom line icons and restrained keyboard indicators
 replace glyph controls and the former filled focus state. Missing media retains text and navigation. This is a concept presentation,
 not one continuous validated mechanism. The engineering contract is unchanged.
 
@@ -81,13 +126,18 @@ any depicted hardware. No generation, soundtrack, analytics or backend is added.
 
 Current refinement: `docs/ADR-UI-004-stable-surface.md` and
 `qa/REVIEW-STABILITY-2026-11-16.md`. The local browser matrix is
-`http://127.0.0.1:4178/qa/stability-review.html` using the preview server above.
+`http://127.0.0.1:4178/qa/stability-review.html` using the preview server above
+(historical hero/stability coverage; use the interior harness for this candidate).
 No browser results are implied merely by providing this harness.
 
-Current focus/media policy: `docs/ADR-UI-005-pointer-focus-and-responsive-motion.md`
+Focus/media policy: `docs/ADR-UI-005-pointer-focus-and-responsive-motion.md`
 and `qa/REVIEW-FOCUS-MOTION-2026-11-16.md`. These supersede earlier mobile-still
 and single-play instructions per Daniel's current request. `focus-presentation.mjs`
 tracks actual pointer/keyboard/assistive activation without removing native focus.
+UI 009 extends that shared policy to custom non-editing surfaces. Every new custom
+tab stop must opt into `data-focus-surface` and retain keyboard indication; text
+entry/native media stay outside this contract. Run `focus-surfaces-dom.test.mjs`
+with the other four DOM suites for this candidate.
 The optional isolated-DOM checks use an existing jsdom installation, for example:
 
 ```sh

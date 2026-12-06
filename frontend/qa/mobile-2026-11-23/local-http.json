@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/laboratory/?panel=view",
+    "status": 200,
+    "sha256": "8a3c394bce8554bd9a701a6fbe9fc35e5f83b3c669be8c8f278680c6e1fbc548"
+  },
+  {
+    "path": "/spatial-scene.mjs",
+    "status": 200,
+    "sha256": "a2e1fde70338cc3c66a5e058226087d990d4f7ce27fde181bd3a1f24733e8498"
+  },
+  {
+    "path": "/scene-picking.mjs",
+    "status": 200,
+    "sha256": "d4fbdf0af9ded297004f8fe66d414ccb9172938165309367411c76a61ea5dd88"
+  },
+  {
+    "path": "/workspace.css",
+    "status": 200,
+    "sha256": "98aa176d823d82d00ddfab36c5406400b09163c1d5b43f1a368f079514c46564"
+  }
+]

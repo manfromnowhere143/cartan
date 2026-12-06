@@ -1,12 +1,18 @@
 import {SITE,pathFor,viewFromURL,linkedView,updateMetadata} from './routes.mjs';
+import {workspaceFromURL,workspaceURL,parentState,inspectionFacts} from './workspace-state.mjs';
 import {evidenceState} from './adapter.mjs';
 import {loadPinnedV1, formatV1, CONTRACT_COMMIT} from './contract-adapter.mjs';
 
 import {createHeroController,heroSourceFor} from './hero-controller.mjs';
 import {installFocusPresentation} from './focus-presentation.mjs';
+import {installTheme} from './theme.mjs';
+import {createWorkspaceShell} from './workspace-shell.mjs';
 
 // Capture actual input before native dialog autofocus or application focus moves.
 installFocusPresentation(document);
+installTheme();
+// The application owns entry restoration; native and application scrolling must not compete.
+history.scrollRestoration='manual';
 
 const $ = selector => document.querySelector(selector);
 const components = {
@@ -15,30 +21,98 @@ const components = {
   isolation: ['More than a power command', 'Source isolation, connection integrity and stored energy need separate definitions. An acknowledgement does not establish that a circuit is electrically safe.', 'Source isolation and residual energy', 'Voltage, current and energy limits not established'],
   support: ['An independent holding path', 'A transfer support is distinct from the host latch. A later physical fixture needs reviewed containment and independent observation of the holding state.', 'Module held during exchange', 'Support capacity and grasp geometry not established'],
 };
-for (const button of document.querySelectorAll('[data-component]')) {
-  button.addEventListener('click', () => {
-    const id = button.dataset.component, [title,description,definition,measurement] = components[id];
-    for (const other of document.querySelectorAll('[data-component]')) other.setAttribute('aria-pressed', String(other === button));
-    $('#component-id').textContent = `UI CONCEPT / ${id.toUpperCase()}`;
-    $('#component-title').textContent = title;
-    $('#component-description').textContent = description;
-    $('#component-definition').textContent = definition;
-    $('#component-measurement').textContent = measurement;
-  });
+function renderSelection(state) {
+  const [title,description,definition,measurement]=components[state.part];
+  for(const button of document.querySelectorAll('[data-component]')) {
+    button.id='part-'+button.dataset.component;
+    button.setAttribute('aria-pressed',String(state.selected&&button.dataset.component===state.part));
+  }
+  for(const group of document.querySelectorAll('[data-geometry]')) group.classList.toggle('selected',group.dataset.geometry===state.part);
+  $('#component-id').textContent='EXPLANATORY SCHEMATIC / '+state.part.toUpperCase();
+  $('#component-title').textContent=title;$('#component-description').textContent=description;
+  $('#component-definition').textContent=definition;$('#component-measurement').textContent=measurement;
+  $('#interface-detail').hidden=state.panel!=='interface';
+  $('#interface-open').hidden=state.panel==='interface';
+  $('#interface-description').textContent=state.part==='isolation'
+    ? 'This relationship diagram does not specify a circuit. Source isolation, connector state and residual energy need separate evidence. A voltage readback alone is not proof of isolation.'
+    : state.part==='support'
+    ? 'The independent transfer support and the host are distinct holding relationships. Neither its capacity nor the way it grasps the module is established by this diagram.'
+    : 'A report of capture does not establish a load-bearing attachment. Latch geometry, engagement depth and retention limits remain unknown.';
+  for(const [id,next] of [
+    ['interface-open',{...state,view:'laboratory',panel:'interface',selected:true}],
+    ['interface-close',{...state,view:'laboratory',panel:'part',selected:true}],
+    ['inspect-transfer',{...state,view:'interruption',panel:null}],
+    ['inspect-evidence',{...state,view:'evidence',panel:null,from:'interruption'}],
+    ['return-transfer',{...state,view:'interruption',panel:null}],
+  ])$('#'+id).href=workspaceURL(next);
+  for(const link of document.querySelectorAll('.instrument-rail a')){
+    const view=linkedView(new URL(link.href));
+    link.href=workspaceURL({...state,view,panel:null,from:view==='evidence'&&state.view==='interruption'?'interruption':null});
+    if(state.view===view)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');
+  }
+  const contextual=new Set(['interface-open','interface-close','inspect-transfer','inspect-evidence','return-transfer']);
+  for(const link of document.querySelectorAll('.site-header nav a,.route-reading a[href],.edition')){
+    if(contextual.has(link.id))continue;
+    const url=new URL(link.href);if(url.origin!==location.origin||url.hash)continue;
+    const view=linkedView(url);if(!view||view==='home')continue;
+    link.href=workspaceURL({...state,view,panel:null,
+      from:['evidence','comparison','sources'].includes(view)&&(state.view==='interruption'||state.from==='interruption')?'interruption':null});
+  }
+  for(const button of document.querySelectorAll('[data-camera]'))button.setAttribute('aria-pressed',String(state.az===undefined&&state.el===undefined&&button.dataset.camera===(state.camera??'overview')));
+  $('#diagram-layout').setAttribute('aria-pressed',String(state.layout==='separated'));
+  $('#diagram-layout').textContent='Separate relationships';
+  $('#drawing-mode').setAttribute('aria-pressed',String(state.render==='drawing'));
+  $('#drawing-mode').textContent='Drawing view';
+  $('#inspector-toggle').setAttribute('aria-controls','workspace-inspector');
+  const functionName={module:'Module envelope',retention:'Host retention',isolation:'Electrical boundary',support:'Transfer support'}[state.part];
+  const functionNote={module:'A removable unit; its internal equipment is undefined.',retention:'Attachment to the host; no latch design is established.',isolation:'Connection and isolation require separate evidence.',support:'A separate holding relationship during exchange.'}[state.part];
+  const note=document.createElement('span');note.textContent=functionNote;
+  $('#scene-function').replaceChildren(document.createTextNode(functionName),note);
+  $('#annotation-name').textContent=functionName;
+  $('#annotation-fact').textContent=functionNote;
+  $('#scene-annotation').hidden=!(state.view==='laboratory'&&state.selected);
+  if($('#scene-annotation').hidden)$('#annotation-leader').setAttribute('hidden','');
+  $('.scene-caption span').textContent=state.layout==='separated'?'Diagram separation, not a physical operation. Geometry unverified.':'Not to scale. Geometry and physical reachability unverified.';
+  const [recordTitle,recordDescription]=evidenceState(state.record);
+  for(const button of document.querySelectorAll('[data-evidence]')) {
+    button.id='record-'+button.dataset.evidence;
+    button.setAttribute('aria-pressed',String(button.dataset.evidence===state.record));
+  }
+  $('#evidence-kind').textContent=state.record==='inconclusive'?'PRESENTATION EXAMPLE / NOT A RESULT':state.record==='planned'?'PLAN / NO OUTCOME CLAIM':'NO RECORD LOADED';
+  $('#evidence-state').textContent=recordTitle;$('#evidence-description').textContent=recordDescription;
 }
-for (const button of document.querySelectorAll('[data-evidence]')) {
-  button.addEventListener('click', () => {
-    const mode = button.dataset.evidence, [title,description] = evidenceState(mode);
-    for (const other of document.querySelectorAll('[data-evidence]')) other.setAttribute('aria-pressed', String(other === button));
-    $('#evidence-kind').textContent = mode === 'inconclusive' ? 'PRESENTATION EXAMPLE / NOT A RESULT' : mode === 'planned' ? 'PLAN / NO OUTCOME CLAIM' : 'NO RECORD LOADED';
-    $('#evidence-state').textContent = title; $('#evidence-description').textContent = description;
-  });
+function selectPart(part){
+  if(currentState.view==='laboratory'&&currentState.selected&&currentState.part===part){openPanel('part');return;}
+  navigate({...currentState,view:'laboratory',part,selected:true,panel:null},{focus:false});
 }
+for(const button of document.querySelectorAll('[data-component]'))button.addEventListener('click',()=>selectPart(button.dataset.component));
+for(const button of document.querySelectorAll('[data-evidence]'))button.addEventListener('click',()=>{
+  navigate({...currentState,record:button.dataset.evidence},{focus:false});
+});
+for(const button of document.querySelectorAll('[data-camera]'))button.addEventListener('click',()=>navigate({...currentState,camera:button.dataset.camera,az:undefined,el:undefined},{focus:false}));
+$('#diagram-layout').addEventListener('click',()=>navigate({...currentState,layout:currentState.layout==='separated'?undefined:'separated'},{focus:false}));
+$('#drawing-mode').addEventListener('click',()=>navigate({...currentState,render:currentState.render==='drawing'?undefined:'drawing'},{focus:false}));
+$('#inspector-toggle').addEventListener('click',()=>openPanel('reading'));
 
+let fixtureRequest;
+function ensureFixture(){return fixtureRequest??=loadFixture();}
 async function loadFixture() {
   try {
-    const {bundle,run,truth,observation,command,belief}=await loadPinnedV1();
+    const projection=await loadPinnedV1();
+    const {bundle,run,truth,observation,command,belief}=projection;
+    const facts=inspectionFacts(projection);
+    workspace.setFacts(facts);
+    $('#observation-source').textContent=`Source: ${facts.source} / run ${run.id}. Sampled ${facts.sampled} s; received ${facts.received} s; epoch ${facts.epoch}. All times synthetic.`;
+    $('#candidate-list').replaceChildren(...facts.candidates.map((candidate,index)=>{
+      const item=document.createElement('div');item.className='candidate-state';
+      const label=document.createElement('p');label.className='eyebrow';label.textContent='POSSIBILITY '+(index+1);
+      const title=document.createElement('h3');title.textContent=candidate.host;
+      const note=document.createElement('p');note.textContent='Host retention in the authored fixture';
+      item.append(label,title,note);return item;
+    }));
+    $('#possible-states').hidden=false;
     $('#fixture-state').textContent = run.display_notice;
+    $('#receipt-verification').textContent='Exact fixture bytes verified in this browser. Synthetic fixture — not evidence.';
     $('#example-command').textContent = `${command.name} · illustrative, not executed`;
     $('#example-observation').textContent = `${observation.variable}: ${formatV1(observation.reading)} · ${observation.validity}`;
     $('#example-truth').textContent = `Host: ${truth.state.host} · author-assigned fixture truth`;
@@ -64,11 +138,16 @@ async function loadFixture() {
       term.textContent=name; detail.textContent=value; row.append(term,detail); $('#fixture-details').append(row);
     }
   } catch {
+    workspace.setFacts(null,true);
     $('#fixture-state').textContent = 'Engineering fixture unavailable, incompatible or changed. The static explanation remains a UI illustration; no record was loaded.';
-    $('#fixture-banner').textContent='UI ILLUSTRATION / CONTRACT UNAVAILABLE';
+    $('#fixture-banner').textContent='MISSING EVIDENCE / CONTRACT UNAVAILABLE';
+    $('#possible-states').hidden=true;
+    $('#example-observation').textContent='Unavailable';
+    $('#observation-source').textContent='Pinned bytes could not be verified. No candidate states are shown.';
+    $('#receipt-verification').textContent='Fixture unavailable or changed. Browser verification failed; no result is loaded.';
   }
 }
-void loadFixture();
+// The fixture is requested only when an inspection/evidence view is entered.
 
 const hero = $('#hero-video'), dialog = $('#film-dialog'), film = $('#film-video');
 const motionButton=$('#motion-toggle'), motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
@@ -142,78 +221,146 @@ for (const img of document.images) {
   if (img.complete && img.naturalWidth===0) handle();
 }
 
-// One document, one active surface. Native links remain meaningful without JS.
+// One document, one persistent scene, one URL-derived selection.
 const surfaces = new Map([...document.querySelectorAll('.surface')].map(node=>[node.dataset.view,node]));
 const routes = {
-  home:{label:'SPACE SYSTEMS RESEARCH',parent:'home',section:null},
-  question:{label:'RESEARCH / THE QUESTION',parent:'home',section:'question'},
-  laboratory:{label:'LABORATORY / COMPONENTS',parent:'home',section:'laboratory'},
-  interruption:{label:'LABORATORY / STATE INSPECTION',parent:'laboratory',section:'laboratory'},
-  evidence:{label:'RESEARCH / EVIDENCE',parent:'home',section:'evidence'},
-  comparison:{label:'RESEARCH / COMPARISON',parent:'evidence',section:'evidence'},
-  sources:{label:'RESEARCH / PRIMARY SOURCES',parent:'question',section:'question'},
-  vision:{label:'LONG-TERM CONCEPT',parent:'home',section:null},
+  home:{label:'SPACE SYSTEMS RESEARCH',section:null},
+  question:{label:'RESEARCH / THE QUESTION',section:'question'},
+  laboratory:{label:'LABORATORY / COMPONENTS',section:'laboratory'},
+  interruption:{label:'LABORATORY / STATE INSPECTION',section:'laboratory'},
+  evidence:{label:'RESEARCH / EVIDENCE',section:'evidence'},
+  comparison:{label:'RESEARCH / COMPARISON',section:'evidence'},
+  sources:{label:'RESEARCH / PRIMARY SOURCES',section:'question'},
+  vision:{label:'LONG-TERM CONCEPT',section:null},
 };
-let currentView='home';
-const hashFor=pathFor;
-
-function showView(view,{focus=true}={}) {
-  if (!routes[view]) view='home';
-  // Stop decoding before the outgoing view is hidden, not after animation.
-  activeHero=view==='home';
-  if(!activeHero) heroMedia.sync();
-  const update=()=>{
-    currentView=view;
-    document.documentElement.dataset.view=view;
-    for (const [name,node] of surfaces) {
-      const active=name===view;
-      node.classList.toggle('active',active);
-      node.hidden=!active;
-      node.inert=!active;
-    }
-    heroMedia.sync();
-    for (const link of document.querySelectorAll('.site-header nav a')) {
-      if (routes[view].section&&linkedView(new URL(link.href))===routes[view].section) link.setAttribute('aria-current','page');
-      else link.removeAttribute('aria-current');
-    }
-    const back=$('#view-back');
-    back.hidden=view==='home';
-    back.href=hashFor(routes[view].parent);
-    back.querySelector('.control-label').textContent=routes[view].parent==='home' ? 'Overview' : routes[view].parent==='laboratory' ? 'Laboratory' : routes[view].parent==='question' ? 'Research' : 'Evidence';
-    $('#view-context').textContent=routes[view].label;
-    const heading=surfaces.get(view).querySelector('h1,h2');
-    updateMetadata(view);
-    window.scrollTo({top:0,left:0,behavior:'instant'});
-    if (focus) {heading.tabIndex=-1;heading.focus({preventScroll:true});}
-  };
-  update();
+let currentState=workspaceFromURL(new URL(location.href));
+const workspace=createWorkspaceShell({closePanel,openPanel});
+let spatialScene=null,spatialLoad=null;
+function updateSpatial(animate=false){
+  if(['home','vision'].includes(currentState.view)){spatialScene?.suspend();return;}
+  if(spatialScene){spatialScene.update(currentState,{animate});return;}
+  const root=$('#module-scene');
+  if(!spatialLoad)spatialLoad=import('./spatial-scene.mjs').then(({mountSpatialScene})=>{
+    if(!root.isConnected)return;
+    spatialScene=mountSpatialScene({root,select:selectPart,commit:(patch,options={})=>navigate({...currentState,...patch},{focus:false,...options})});
+    spatialScene.update(currentState);
+  }).catch(()=>{
+    root.dataset.renderer='static';
+    for(const button of document.querySelectorAll('.camera-controls button'))button.disabled=true;
+    $('.camera-controls').hidden=true;
+    root.querySelector('#spatial-viewport').tabIndex=-1;
+    root.querySelector('#spatial-status').classList.remove('sr-only');
+    root.querySelector('#spatial-status').textContent='Static schematic. Spatial controls are unavailable; function selection and evidence remain available.';
+  });
 }
-function navigate(view) {
-  if (!routes[view]) return;
-  if (view!==currentView) history.pushState({cartanView:view},'',hashFor(view));
-  showView(view);
+window.addEventListener('pagehide',()=>spatialScene?.suspend());
+window.addEventListener('pageshow',()=>{updateSpatial();if(currentState.view!=='home')window.scrollTo({top:0,left:0,behavior:'instant'});});
+// Stable ids let history restore the actual control rather than a guessed heading.
+for(const [index,node] of [...document.querySelectorAll('a,button,summary')].entries())if(!node.id)node.id='control-'+index;
+
+function rememberEntry() {
+  history.replaceState({...history.state,cartanFocus:document.activeElement?.id,cartanScroll:currentState.view==='home'?window.scrollY:0,cartanReading:workspace.body.scrollTop},'',location.href);
+}
+let hasShown=false;
+function showState(state,{focus=true,focusTarget=null,restore=null}={}) {
+  const previous=currentState;currentState=state;
+  const view=state.view;activeHero=view==='home';
+  if(!activeHero)heroMedia.sync();
+  document.documentElement.dataset.view=view;
+  for(const [name,node] of surfaces) {
+    const active=name===view;
+    node.classList.toggle('active',active);node.hidden=!active;node.inert=!active;
+  }
+  $('.interior-shell').hidden=view==='home';
+  $('#module-scene').hidden=view==='home'||view==='vision';
+  renderSelection(state);
+  workspace.sync(state);
+  const heading=view==='home'?surfaces.get('home').querySelector('h1,h2'):workspace.activeFocus();
+  updateSpatial(previous.camera!==state.camera||previous.az!==state.az||previous.el!==state.el);
+  heroMedia.sync();
+  if(view==='interruption'||view==='evidence')void ensureFixture();
+  for(const link of document.querySelectorAll('.site-header nav a')) {
+    if(routes[view].section&&linkedView(new URL(link.href))===routes[view].section)link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  }
+  const parent=parentState(state),back=$('#view-back');
+  back.hidden=view==='home';back.href=workspaceURL(parent);
+  back.querySelector('.control-label').textContent=parent.view==='home'?'Overview':parent.view==='laboratory'?'Laboratory':parent.view==='interruption'?'Paused transfer':parent.view==='question'?'Research':'Evidence';
+  $('#view-context').textContent=routes[view].label;
+  updateMetadata(view);
+  const restoreNode=restore?.cartanFocus?document.getElementById(restore.cartanFocus):null;
+  const requested=focusTarget?document.getElementById(focusTarget):null;
+  const eligible=node=>node&&!node.closest('.interior-shell .surface')&&!node.closest('[hidden],[inert]')&&(!workspace.modal.open||workspace.modal.contains(node))&&!node.closest('dialog:not([open])');
+  if(focus||((workspace.modal.open||state.panel==='view')&&!hasShown)) {
+    const target=eligible(restoreNode)?restoreNode:eligible(requested)?requested:workspace.modal.open?workspace.title:heading;
+    if(/^H[1-6]$/.test(target.tagName))target.tabIndex=-1;
+    target.focus({preventScroll:true});
+  }
+  // Never reveal an interior destination by scrolling past its object. Reading
+  // scroll belongs only to the inspector; extreme-zoom document reflow is manual.
+  if(restore||previous.view!==view||!hasShown)window.scrollTo({top:view==='home'?(restore?.cartanScroll??0):0,left:0,behavior:'instant'});
+  if(restore)workspace.body.scrollTop=restore.cartanReading??0;
+  hasShown=true;
+}
+let pendingDismiss=false,queuedNavigation=null;
+function openPanel(panel){navigate({...currentState,panel});}
+function closePanel(){
+  if(!currentState.panel||pendingDismiss)return;
+  if(history.state?.cartanPanelParent){
+    rememberEntry();pendingDismiss={carry:Object.fromEntries(['camera','az','el','layout','render','record'].map(key=>[key,currentState[key]]))};history.back();
+  }
+  else navigate({...currentState,panel:null},{replace:true,focusTarget:currentState.panel==='part'||currentState.panel==='interface'?'part-'+currentState.part:currentState.panel==='view'?'workspace-view':'inspector-toggle'});
+}
+function navigate(next,options={}) {
+  if(!routes[next.view])return;
+  if(pendingDismiss){queuedNavigation={next,options};return;}
+  if(currentState.panel&&next.panel===currentState.panel&&next.view===currentState.view)options={...options,replace:true};
+  const url=workspaceURL(next);
+  if(url!==location.pathname+location.search||location.hash) {
+    const parent=location.pathname+location.search;rememberEntry();
+    if(options.replace)history.replaceState(history.state,'',url);
+    else history.pushState(next.panel&&next.view===currentState.view?{cartanPanelParent:parent}:{},'',url);
+  }
+  showState(workspaceFromURL(new URL(location.href)),options);
 }
 document.addEventListener('click',event=>{
-  if (event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return;
+  if(event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
   const link=event.target.closest('a[href]');
-  if (!link||link.target||link.hasAttribute('download')) return;
+  if(!link||link.target||link.hasAttribute('download'))return;
   const url=new URL(link.href);if(url.origin!==location.origin)return;
-  const view=linkedView(url);
-  if (!routes[view]) return;
+  const view=linkedView(url);if(!routes[view])return;
   event.preventDefault();
-  navigate(view);
+  const next=workspaceFromURL(url);
+  if(['comparison','sources'].includes(view)&&currentState.from==='interruption') {
+    next.from=currentState.from;next.part=currentState.part;
+  }
+  if(link.id==='interface-close'){closePanel();return;}
+  const returnTarget=link.id==='return-transfer'?'anchor-next':null;
+  navigate(next,{focusTarget:returnTarget});
 });
-window.addEventListener('popstate',()=>showView(viewFromURL(location)));
+window.addEventListener('popstate',()=>{
+  const closing=pendingDismiss;pendingDismiss=false;
+  const next=workspaceFromURL(new URL(location.href));
+  if(closing){Object.assign(next,closing.carry);history.replaceState(history.state,'',workspaceURL(next));}
+  showState(next,{restore:history.state??{}});
+  const queued=queuedNavigation;queuedNavigation=null;if(queued)navigate(queued.next,queued.options);
+});
 window.addEventListener('hashchange',()=>{
-  const view=viewFromURL(location);
-  if(location.hash==='#top'||Object.hasOwn(SITE.pages,location.hash.slice(1)))history.replaceState({cartanView:view},'',pathFor(view));
-  if (view!==currentView) showView(view);
+  if(location.hash!=='#top'&&!Object.hasOwn(SITE.pages,location.hash.slice(1)))return;
+  const state=workspaceFromURL(new URL(location.href));
+  history.replaceState({},'',workspaceURL(state));showState(state);
 });
 document.addEventListener('keydown',event=>{
-  if (event.key!=='Escape'||dialog.open||currentView==='home') return;
-  event.preventDefault();navigate(routes[currentView].parent);
+  if(event.defaultPrevented||event.key!=='Escape'||dialog.open||currentState.view==='home')return;
+  if(event.target.closest?.('input,textarea,select,[contenteditable="true"]'))return;
+  event.preventDefault();
+  if(currentState.panel){closePanel();return;}
+  const targets={interruption:'inspect-transfer',evidence:'inspect-evidence',comparison:'evidence-title',sources:'question-title'};
+  const focusTarget=currentState.selected&&currentState.view==='laboratory'?'part-'+currentState.part:targets[currentState.view]??null;
+  navigate(parentState(currentState),{focusTarget});
 });
+workspace.body.addEventListener('scroll',()=>{if(currentState.panel&&!pendingDismiss)rememberEntry();},{passive:true});
 document.documentElement.classList.add('has-router');
-const initialView=viewFromURL(location);
-if(location.hash==='#top'||Object.hasOwn(SITE.pages,location.hash.slice(1)))history.replaceState({cartanView:initialView},'',pathFor(initialView));
-showView(initialView,{focus:false});
+document.documentElement.classList.add('has-interaction','has-workspace');
+if(location.hash==='#top'||Object.hasOwn(SITE.pages,location.hash.slice(1)))history.replaceState({},'',workspaceURL(currentState));
+showState(currentState,{focus:false});

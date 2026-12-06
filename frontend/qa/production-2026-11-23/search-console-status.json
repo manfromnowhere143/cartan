@@ -1,0 +1,7 @@
+{
+  "checked": "2026-11-23",
+  "authenticated": false,
+  "response": "HTTP 400, invalid_rapt; existing Google owner session requires reauthentication",
+  "submitted": false,
+  "permissionsChanged": false
+}

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
-const css=read('style.css'),app=read('app.mjs'),html=read('index.html');
+const css=read('style.css')+read('interior.css')+read('theme.css')+read('workspace.css'),app=read('app.mjs'),html=read('index.html');
 // Parse nested CSS blocks so a hover rule outside a capability query fails.
 function rules(text,parents=[]){
   text=text.replace(/\/\*[\s\S]*?\*\//g,'');const out=[];let start=0;
@@ -16,9 +16,17 @@ function rules(text,parents=[]){
   }return out;
 }
 const parsed=rules(css);
+test('view adjustments stay in normal layout flow and cannot cover the schematic',()=>{
+  const controls=parsed.filter(r=>/\.view-reading|\.camera-controls|\.stage-controls/.test(r.selector));
+  assert.ok(controls.length);
+  for(const r of controls)assert.doesNotMatch(r.body,/position\s*:\s*(fixed|absolute)|transform\s*:|backdrop-filter/);
+  assert.match(html, /id="workspace-view"[^>]*aria-controls="view-reading"[^>]*aria-expanded="false"/);
+  assert.doesNotMatch(html, /id="workspace-view"[^>]*aria-haspopup="dialog"/);
+});
 test('route and component changes cannot blank, translate or animate a surface',()=>{
   assert.doesNotMatch(app,/\.animate\s*\(|startViewTransition|currentTransition/);
-  assert.doesNotMatch(css,/backdrop-filter|mix-blend-mode|data-view=laboratory/);
+  assert.doesNotMatch(css,/mix-blend-mode|data-view=laboratory/);
+  for(const r of parsed.filter(r=>/backdrop-filter\s*:[^;}]*blur/.test(r.body)))assert.match(r.selector,/#workspace-inspector$/,'only the small inspector frame can filter its backdrop');
   for(const r of parsed.filter(r=>/opacity\s*:/.test(r.body))) {
     assert.doesNotMatch(r.selector,/\.surface|\.study-art|\.site-header|:focus|:hover/);
   }
@@ -38,14 +46,17 @@ test('hover is restricted to fine pointers and never moves or fills controls',()
 });
 test('public controls use bounded decorative SVGs, with no glyph pictograms',()=>{
   assert.doesNotMatch(html+app,/[↗↻▷Ⅱ×←]/);
-  const icons=[...html.matchAll(/<svg\b[^>]*>/g)];assert.ok(icons.length>=20);
+  const icons=[...html.matchAll(/<svg\b[^>]*class="icon"[^>]*>/g)];assert.ok(icons.length>=10);
   for(const [tag] of icons){assert.match(tag,/aria-hidden="true"/);assert.match(tag,/focusable="false"/);assert.match(tag,/width="16" height="16"/);}
   assert.match(html,/class="control-label">Play motion/);
   assert.match(app,/motionButton\.setAttribute\('aria-label',label\)/);
 });
-test('explorer and horizon avoid the rejected imagery without removing concept labels',()=>{
-  const explorer=html.match(/<div class="study-art">([\s\S]*?)<\/div>/)[1];
-  assert.match(explorer,/cartan-hero-poster\.jpg/);assert.doesNotMatch(explorer,/module\.jpg|loading="lazy"/);
+test('explorer is an explicitly explanatory schematic; concept film is not geometry',()=>{
+  const explorer=html.match(/<aside class="module-scene"([\s\S]*?)<\/aside>/)[1];
+  assert.match(explorer,/Explanatory spatial schematic/);assert.match(explorer,/Geometry and physical reachability unverified/);
+  assert.doesNotMatch(explorer,/<img|<video|<canvas/);
+  const drawings=[...html.matchAll(/<svg\b[^>]*role="img"[^>]*>/g)];assert.equal(drawings.length,2);
+  for(const [tag] of drawings)assert.match(tag,/aria-labelledby=/);
   assert.match(html,/assets\/scenes\/assembly\.png/);assert.doesNotMatch(html,/assets\/vision\.jpg/);
   assert.match(html,/GENERATED ASSEMBLY CONCEPT \/ UNVALIDATED/);
 });
@@ -56,6 +67,10 @@ test('only actual pointer-marked focus suppresses an outline, with forced colors
   assert.ok(suppress[0].parents.includes('@media(forced-colors:none)'));
   assert.match(read('focus-presentation.mjs'),/pointerdown/);assert.doesNotMatch(read('focus-presentation.mjs'),/\.blur\s*\(/);
   assert.match(app,/installFocusPresentation\(document\)/);
+  assert.match(html,/id="spatial-viewport" data-focus-surface/,'the custom scene participates in the shared policy');
+  const sceneFocus=parsed.find(r=>r.selector.includes('.scene-viewport:focus-visible'));
+  assert.match(sceneFocus.selector,/:root\[data-focus-modality="keyboard"\] \.scene-viewport:focus/);
+  assert.match(sceneFocus.body,/outline:2px solid var\(--focus/);
 });
 test('mobile cinema cannot be hidden by a width rule or crop the supplied action',()=>{
   for(const r of parsed.filter(r=>r.selector.includes('video')&&r.body.includes('display:none'))){

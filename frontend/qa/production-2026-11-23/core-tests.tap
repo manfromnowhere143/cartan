@@ -1,0 +1,265 @@
+TAP version 13
+# Subtest: fixture survives without evidence promotion
+ok 1 - fixture survives without evidence promotion
+  ---
+  duration_ms: 0.811792
+  ...
+# Subtest: unknown, absence, null, zero and false remain distinct
+ok 2 - unknown, absence, null, zero and false remain distinct
+  ---
+  duration_ms: 0.118833
+  ...
+# Subtest: fabricated outcomes and incomplete provenance are rejected
+ok 3 - fabricated outcomes and incomplete provenance are rejected
+  ---
+  duration_ms: 0.116291
+  ...
+# Subtest: missing and inconclusive views cannot imply success
+ok 4 - missing and inconclusive views cannot imply success
+  ---
+  duration_ms: 0.13925
+  ...
+# Subtest: canonical fixture preserves four series and source IDs
+ok 5 - canonical fixture preserves four series and source IDs
+  ---
+  duration_ms: 1.087542
+  ...
+# Subtest: canonical absent tags retain units and zero/false
+ok 6 - canonical absent tags retain units and zero/false
+  ---
+  duration_ms: 0.618625
+  ...
+# Subtest: immutable fixture bytes are checked before consumption
+ok 7 - immutable fixture bytes are checked before consumption
+  ---
+  duration_ms: 4.154917
+  ...
+# Subtest: unsupported evidence, missing references and inconsistent belief fail closed
+ok 8 - unsupported evidence, missing references and inconsistent belief fail closed
+  ---
+  duration_ms: 0.340375
+  ...
+# Subtest: reduced motion, Save-Data and 2G never attach background media
+ok 9 - reduced motion, Save-Data and 2G never attach background media
+  ---
+  duration_ms: 0.964125
+  ...
+# Subtest: mobile, portrait and landscape windows remain eligible for inline playback
+ok 10 - mobile, portrait and landscape windows remain eligible for inline playback
+  ---
+  duration_ms: 0.340042
+  ...
+# Subtest: poster remains visible until a decoded video frame, with one pending callback
+ok 11 - poster remains visible until a decoded video frame, with one pending callback
+  ---
+  duration_ms: 3.337209
+  ...
+# Subtest: late decoded frames cannot reveal video after pause, route exit or reduced motion
+ok 12 - late decoded frames cannot reveal video after pause, route exit or reduced motion
+  ---
+  duration_ms: 0.566958
+  ...
+# Subtest: desktop and mobile loop forward without unloading or flashing the poster
+ok 13 - desktop and mobile loop forward without unloading or flashing the poster
+  ---
+  duration_ms: 0.568834
+  ...
+# Subtest: rendition selection stays fixed during a cycle and selects small media for 3G
+ok 14 - rendition selection stays fixed during a cycle and selects small media for 3G
+  ---
+  duration_ms: 0.328916
+  ...
+# Subtest: explicit pause survives visibility, viewport updates and film close without resetting time
+ok 15 - explicit pause survives visibility, viewport updates and film close without resetting time
+  ---
+  duration_ms: 0.4395
+  ...
+# Subtest: temporary visibility, view and dialog suspension resumes without losing position
+ok 16 - temporary visibility, view and dialog suspension resumes without losing position
+  ---
+  duration_ms: 0.488166
+  ...
+# Subtest: pending play cannot override Pause or eligibility loss
+ok 17 - pending play cannot override Pause or eligibility loss
+  ---
+  duration_ms: 0.404
+  ...
+# Subtest: autoplay rejection unloads source, exposes poster and does not retry itself
+ok 18 - autoplay rejection unloads source, exposes poster and does not retry itself
+  ---
+  duration_ms: 0.510042
+  ...
+# Subtest: media failure remains blocked; preference exclusions unload and allow later resumption
+ok 19 - media failure remains blocked; preference exclusions unload and allow later resumption
+  ---
+  duration_ms: 0.613958
+  ...
+# Subtest: hidden initial route defers video until the hero is entered
+ok 20 - hidden initial route defers video until the hero is entered
+  ---
+  duration_ms: 0.159792
+  ...
+# Subtest: queued native pause from suspension cannot cancel a resumed play
+ok 21 - queued native pause from suspension cannot cancel a resumed play
+  ---
+  duration_ms: 1.26325
+  ...
+# Subtest: manual Pause wins over a pending loop or page suspension
+ok 22 - manual Pause wins over a pending loop or page suspension
+  ---
+  duration_ms: 0.453291
+  ...
+# Subtest: disposal cancels queued frames and prevents any further playback
+ok 23 - disposal cancels queued frames and prevents any further playback
+  ---
+  duration_ms: 0.389583
+  ...
+# Subtest: route and component changes cannot blank, translate or animate a surface
+ok 24 - route and component changes cannot blank, translate or animate a surface
+  ---
+  duration_ms: 0.970584
+  ...
+# Subtest: keyboard focus stays visible without a white fill, shadow or geometry change
+ok 25 - keyboard focus stays visible without a white fill, shadow or geometry change
+  ---
+  duration_ms: 0.754917
+  ...
+# Subtest: hover is restricted to fine pointers and never moves or fills controls
+ok 26 - hover is restricted to fine pointers and never moves or fills controls
+  ---
+  duration_ms: 0.251708
+  ...
+# Subtest: public controls use bounded decorative SVGs, with no glyph pictograms
+ok 27 - public controls use bounded decorative SVGs, with no glyph pictograms
+  ---
+  duration_ms: 0.314167
+  ...
+# Subtest: explorer is an explicitly explanatory schematic; concept film is not geometry
+ok 28 - explorer is an explicitly explanatory schematic; concept film is not geometry
+  ---
+  duration_ms: 0.249917
+  ...
+# Subtest: only actual pointer-marked focus suppresses an outline, with forced colors preserved
+ok 29 - only actual pointer-marked focus suppresses an outline, with forced colors preserved
+  ---
+  duration_ms: 0.925584
+  ...
+# Subtest: mobile cinema cannot be hidden by a width rule or crop the supplied action
+ok 30 - mobile cinema cannot be hidden by a width rule or crop the supplied action
+  ---
+  duration_ms: 0.303708
+  ...
+# Subtest: every public route has a stable identity independent of query tracking
+ok 31 - every public route has a stable identity independent of query tracking
+  ---
+  duration_ms: 0.900458
+  ...
+# Subtest: legacy deep links remain meaningful
+ok 32 - legacy deep links remain meaningful
+  ---
+  duration_ms: 0.152792
+  ...
+# Subtest: skip links and unknown destinations are not intercepted
+ok 33 - skip links and unknown destinations are not intercepted
+  ---
+  duration_ms: 0.10775
+  ...
+# Subtest: structured primary images describe visible concepts, not hidden hero images on research pages
+ok 34 - structured primary images describe visible concepts, not hidden hero images on research pages
+  ---
+  duration_ms: 0.3125
+  ...
+# Subtest: both diagram layouts have finite outward geometry within the resource bound
+ok 35 - both diagram layouts have finite outward geometry within the resource bound
+  ---
+  duration_ms: 7.016792
+  ...
+# Subtest: all preset and orbit extremes retain the whole object at narrow and wide aspect ratios
+ok 36 - all preset and orbit extremes retain the whole object at narrow and wide aspect ratios
+  ---
+  duration_ms: 42.786416
+  ...
+# Subtest: picking reaches every relationship in the separated interface view and misses empty space
+ok 37 - picking reaches every relationship in the separated interface view and misses empty space
+  ---
+  duration_ms: 1801.605708
+  ...
+# Subtest: static no-JS drawing is exactly the same versioned mesh and default camera
+ok 38 - static no-JS drawing is exactly the same versioned mesh and default camera
+  ---
+  duration_ms: 2.667167
+  ...
+# Subtest: selection changes only light and outline, never mesh positions or authored scientific states
+ok 39 - selection changes only light and outline, never mesh positions or authored scientific states
+  ---
+  duration_ms: 5.303333
+  ...
+# Subtest: light is the explicit default; only an explicit dark value is accepted
+ok 40 - light is the explicit default; only an explicit dark value is accepted
+  ---
+  duration_ms: 0.833333
+  ...
+# Subtest: prepaint bootstrap resolves saved and blocked storage without querying OS preference
+ok 41 - prepaint bootstrap resolves saved and blocked storage without querying OS preference
+  ---
+  duration_ms: 1.372375
+  ...
+# Subtest: author text colors are semantic foregrounds, never literal muted gray
+ok 42 - author text colors are semantic foregrounds, never literal muted gray
+  ---
+  duration_ms: 0.538625
+  ...
+# Subtest: light and dark projections change materials, not coordinates or scientific state
+ok 43 - light and dark projections change materials, not coordinates or scientific state
+  ---
+  duration_ms: 7.64675
+  ...
+# Subtest: context absence and partial allocation failure preserve a clean fallback
+ok 44 - context absence and partial allocation failure preserve a clean fallback
+  ---
+  duration_ms: 1.358834
+  ...
+# Subtest: mesh upload is reused, pixels stay bounded and resources are disposed exactly once
+ok 45 - mesh upload is reused, pixels stay bounded and resources are disposed exactly once
+  ---
+  duration_ms: 7.940542
+  ...
+# Subtest: appearance changes update the palette uniform without a second geometry upload
+ok 46 - appearance changes update the palette uniform without a second geometry upload
+  ---
+  duration_ms: 2.548167
+  ...
+# Subtest: every selection round-trips without hidden state, including evidence context
+ok 47 - every selection round-trips without hidden state, including evidence context
+  ---
+  duration_ms: 3.791042
+  ...
+# Subtest: unknown query states cannot become a selected part or evidence category
+ok 48 - unknown query states cannot become a selected part or evidence category
+  ---
+  duration_ms: 0.397708
+  ...
+# Subtest: Escape follows interface, part and containing view while preserving the object
+ok 49 - Escape follows interface, part and containing view while preserving the object
+  ---
+  duration_ms: 0.226209
+  ...
+# Subtest: comparison is exactly the pinned candidates, without derived geometry or probability
+ok 50 - comparison is exactly the pinned candidates, without derived geometry or probability
+  ---
+  duration_ms: 1.082667
+  ...
+# Subtest: camera, orbit, diagram layout and reading surface round-trip without changing research selection
+ok 51 - camera, orbit, diagram layout and reading surface round-trip without changing research selection
+  ---
+  duration_ms: 0.237625
+  ...
+1..51
+# tests 51
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2318.513583

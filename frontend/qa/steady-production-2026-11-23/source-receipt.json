@@ -1,0 +1,81 @@
+{
+  "checkedAt": "2026-11-23T13:48:03.294605+00:00",
+  "package": "/private/tmp/cartan-production-20261123-ui012",
+  "branch": "ui/visual-laboratory",
+  "head": "dcc8d8e7b6af3df797eea32fc27dc5bba187eb5e",
+  "authority": "Daniel explicitly approved this reviewed local candidate for production in the current turn",
+  "sourceMatches": [
+    {
+      "file": "adapter.mjs",
+      "sha256": "bd64a260009b7b453b00a6cf76e8f5ab43e39e1775da7fdaac3270ce7952cc89"
+    },
+    {
+      "file": "app.mjs",
+      "sha256": "69bb5e2abf66c3bd05b580c5a869a2cc4ed6e51a644ed7e4b340e3128e0df482"
+    },
+    {
+      "file": "contract-adapter.mjs",
+      "sha256": "3efec8a902592de163489726e84f6a560364644f55d8ea84ef41bf6c3f30084d"
+    },
+    {
+      "file": "focus-presentation.mjs",
+      "sha256": "3e36b95d1d3900d1b2c9ed09ddd6c4e57c8e40f0cdb66d0d9a162f46122f86a1"
+    },
+    {
+      "file": "hero-controller.mjs",
+      "sha256": "e6cead992a887c6a9afab0ee5bb20c6c5f0c32a63a7f12a8e0a7354e791e3022"
+    },
+    {
+      "file": "interior.css",
+      "sha256": "f81dc27c162afad1ecda89a48a307286bb9d5964337dff7700df6f5f1d01d588"
+    },
+    {
+      "file": "routes.mjs",
+      "sha256": "b4122bbe745a64541bef9f12831fc1a1438a7c5d2a7d4072d3fdbcdc1b88631f"
+    },
+    {
+      "file": "scene-annotation.mjs",
+      "sha256": "03241ff5f1d363cdd6bbde9dffa95912c02c0a6e885f1636cf6ec19b4edd135e"
+    },
+    {
+      "file": "scene-geometry.mjs",
+      "sha256": "d53e6c61fc4f20ecd967cecf9fa332d738e6be46acbe0813befd290d790b1e98"
+    },
+    {
+      "file": "spatial-scene.mjs",
+      "sha256": "8a262e29983360277089da2c9af68295b8071c92102d2743d1ea2186aaf9d586"
+    },
+    {
+      "file": "style.css",
+      "sha256": "bacbc8986d023ff2ddfdb5ef510258bbd03d5f50277bdbe1a81175fd365cd80a"
+    },
+    {
+      "file": "theme.css",
+      "sha256": "4841794be68cfdae149ddf671179131ec9c15337f24f23fc363e35c6ef0c6ca0"
+    },
+    {
+      "file": "theme.mjs",
+      "sha256": "a922938ca497323ff0ad95435777acfc12564bb8f5b49b5c015221db80dae4f9"
+    },
+    {
+      "file": "webgl-scene.mjs",
+      "sha256": "7398e7e851ee48ff1e4c6e6da6dc5cbc783286c0c8c1a631adaf88b693939647"
+    },
+    {
+      "file": "workspace-shell.mjs",
+      "sha256": "0d1b9345b9c6d8b3e7a8ee9dfba7050d24e8019bb6a90acb197bae83e80594cb"
+    },
+    {
+      "file": "workspace-state.mjs",
+      "sha256": "6dbec373d5cdd0a54af9f1377920bccdfc79a5c085435bfe1811120fea933149"
+    },
+    {
+      "file": "workspace.css",
+      "sha256": "e113925550ca716eaeda3230c85e2eb478b896590d5953edef20274bf53c3019"
+    }
+  ],
+  "setupSHA256": "f14595ffd2f9fb435094f780dbbb9b2625c6ad47eface83ce3d838f70a6d647b",
+  "priorDeployment": "dpl_D3MPn2yBqaVwxfnfvxY4iduWgxQy",
+  "scope": "Exact reviewed package, existing CARTAN project and domain only; no source push, DNS or engine changes",
+  "correction": "UI 012: user screenshot showed camera modal occluding object; View now uses the normal controls row"
+}

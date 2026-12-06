@@ -1,0 +1,8 @@
+{
+  "verifiedBy": "vercel inspect canonical domain before release",
+  "domain": "cartan.danielwahnich.dev",
+  "deploymentId": "dpl_3FeVnW7Nw8KNbgZ82uKVgB8mNTAX",
+  "url": "https://cartan-kh5l1bwtq-daniels-projects-ca65133a.vercel.app",
+  "target": "production",
+  "status": "Ready"
+}

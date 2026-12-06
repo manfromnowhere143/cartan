@@ -1,0 +1,138 @@
+[
+  {
+    "name": "404.html",
+    "unchanged": true
+  },
+  {
+    "name": "adapter.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "assets/cartan/CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4",
+    "unchanged": true
+  },
+  {
+    "name": "assets/cartan/cartan-hero-desktop-720p.mp4",
+    "unchanged": true
+  },
+  {
+    "name": "assets/cartan/cartan-hero-mobile-540p.mp4",
+    "unchanged": true
+  },
+  {
+    "name": "assets/cartan/cartan-hero-opening-540p.webp",
+    "unchanged": true
+  },
+  {
+    "name": "assets/cartan/cartan-hero-opening-720p.webp",
+    "unchanged": true
+  },
+  {
+    "name": "assets/cartan/cartan-hero-poster-mobile.jpg",
+    "unchanged": true
+  },
+  {
+    "name": "assets/cartan/cartan-hero-poster.jpg",
+    "unchanged": true
+  },
+  {
+    "name": "assets/cartan-logo.png",
+    "unchanged": true
+  },
+  {
+    "name": "assets/icons/favicon.svg",
+    "unchanged": true
+  },
+  {
+    "name": "assets/scenes/assembly.png",
+    "unchanged": true
+  },
+  {
+    "name": "contract-adapter.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "focus-presentation.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "hero-controller.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "interior.css",
+    "unchanged": true
+  },
+  {
+    "name": "llms.txt",
+    "unchanged": true
+  },
+  {
+    "name": "robots.txt",
+    "unchanged": true
+  },
+  {
+    "name": "routes.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "scene-annotation.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "scene-geometry.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "site.webmanifest",
+    "unchanged": true
+  },
+  {
+    "name": "sitemap.xml",
+    "unchanged": true
+  },
+  {
+    "name": "spatial-scene.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "style.css",
+    "unchanged": true
+  },
+  {
+    "name": "theme.css",
+    "unchanged": true
+  },
+  {
+    "name": "theme.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "vendor/cartan/v1/fixture.json",
+    "unchanged": true
+  },
+  {
+    "name": "webgl-scene.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "workspace-state.mjs",
+    "unchanged": true
+  },
+  {
+    "name": "opening DOM",
+    "unchanged": true
+  },
+  {
+    "name": "film dialog",
+    "unchanged": true
+  },
+  {
+    "name": "media integration",
+    "unchanged": true
+  },
+  {
+    "name": "setup pending file",
+    "unchanged": true
+  }
+]

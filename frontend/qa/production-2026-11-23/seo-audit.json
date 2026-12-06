@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-11-23T11:01:51.460213+00:00",
+  "canonicalOrigin": "https://cartan.danielwahnich.dev",
+  "filesAudited": [
+    "frontend/seo.json",
+    "frontend/routes.mjs",
+    "frontend/index.html",
+    "frontend/release/build_site.py",
+    "frontend/release/verify_package.py",
+    "frontend/release/verify_publication.py",
+    "frontend/release/verify_deployment.py",
+    "frontend/release/search_console.py",
+    "generated robots.txt",
+    "generated sitemap.xml",
+    "generated llms.txt",
+    "generated site.webmanifest",
+    "generated eight HTML views",
+    "generated 404.html",
+    "generated Vercel routing and response headers",
+    "favicon and social poster"
+  ],
+  "decisions": {
+    "canonicalRoutes": 8,
+    "selectionQueries": "canonicalize to their actual base route",
+    "primaryImages": "only actual visible home opening frame and vision assembly concept",
+    "socialImage": "existing concept poster, accurate alt label",
+    "structuredData": "WebSite, Person and WebPage; no unsupported Product, Review, measured-result or qualification markup",
+    "lastmod": "omitted; no build-time freshness",
+    "robots": "canonical pages and render resources allowed; private files excluded, alternate hosts/fixture/error responses noindex",
+    "llms": "retained as factual optional guide, not an SEO mechanism",
+    "searchConsole": "existing owner refresh HTTP 400 invalid_rapt; no submission or indexing claim"
+  },
+  "checks": {
+    "coreTests": 51,
+    "domTests": 45,
+    "packageAssertions": 539,
+    "negativeControlsRejected": 16,
+    "packageBytes": 29522040,
+    "otherApprovedPackageFilesUnchanged": 29
+  },
+  "limits": [
+    "Actual browser bridge unavailable on fresh inventory",
+    "No new native Safari/Chromium/phone/VoiceOver acceptance",
+    "No Core Web Vitals or field performance measurement",
+    "No search indexing or ranking guarantee"
+  ],
+  "sources": [
+    "https://developers.google.com/search/docs/appearance/ai-features",
+    "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+    "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+    "https://vercel.com/docs/cli/deploy",
+    "https://vercel.com/docs/cli/alias"
+  ]
+}

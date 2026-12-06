@@ -1,0 +1,22 @@
+{
+  "project": "cartan",
+  "projectId": "prj_yxSRyqClUe89HnLu7H2oQ39TPV5I",
+  "scope": "daniels-projects-ca65133a",
+  "deploymentId": "dpl_D3MPn2yBqaVwxfnfvxY4iduWgxQy",
+  "url": "https://cartan-n6ji354k1-daniels-projects-ca65133a.vercel.app",
+  "canonicalOrigin": "https://cartan.danielwahnich.dev",
+  "status": "Ready, promoted and publicly verified",
+  "target": "production",
+  "uploadedWith": "--prebuilt --prod --skip-domain",
+  "manifestSha256": "a54b2e5ab772fbf55bc3ead9406544e8c627672bdf8e4af258ee85f78732f180",
+  "canonical_url": "https://cartan.danielwahnich.dev/",
+  "promotion": "vercel promote; exact deployment; canonical domain read back through vercel inspect",
+  "previous_deployment": "https://cartan-kh5l1bwtq-daniels-projects-ca65133a.vercel.app",
+  "checked_at": "2026-11-23T11:05:00.715144+00:00",
+  "candidate_checks": 189,
+  "public_checks": 295,
+  "public_verification": "Unauthenticated HTTPS; normal certificate validation; all release file hashes match",
+  "browser_device_acceptance": false,
+  "dns_changed": false,
+  "new_project_created": false
+}
