@@ -94,3 +94,9 @@ A following documentation commit records these receipts without changing source.
 Read-only post-push inspection confirms the same December 1 production deployment
 and exact public `app.mjs` hash. The Escape correction remains undeployed. Local
 main and research are synchronized with GitHub; setup's pending pin remains local.
+
+GitHub About now describes the successor research direction and links to the
+existing live laboratory. [Metadata readback](repository-metadata.json) confirms
+the description, homepage, public visibility and main default branch. The README
+capture is positioned at its stable introduction. The owned local preview server
+was stopped after review; no pre-existing process was stopped.
