@@ -1,0 +1,157 @@
+{
+  "behavioral_equivalence_examples": [
+    {
+      "J": "1",
+      "a": "2",
+      "disturbed_alpha_at_command_1_D_1": "1",
+      "disturbed_alpha_at_least_3_over_2": false,
+      "k": "2",
+      "motion_alpha_2_at_command_cap_1": true,
+      "torque_at_most_3": true,
+      "torque_for_alpha_2": "2"
+    },
+    {
+      "J": "2",
+      "a": "2",
+      "disturbed_alpha_at_command_1_D_1": "3/2",
+      "disturbed_alpha_at_least_3_over_2": true,
+      "k": "4",
+      "motion_alpha_2_at_command_cap_1": true,
+      "torque_at_most_3": false,
+      "torque_for_alpha_2": "4"
+    }
+  ],
+  "calculator_sha256": "75f0bc22a2f30d9b788154e47a569767c4a69fd5aa2fadf7221f95c820291cf7",
+  "cases": [
+    {
+      "decision": "supported",
+      "feasible": {
+        "kind": "bounded",
+        "lower": "1",
+        "upper": "1"
+      },
+      "id": "exact_reference",
+      "symmetric_drift_upper_target": "0"
+    },
+    {
+      "decision": "supported",
+      "feasible": {
+        "kind": "bounded",
+        "lower": "9801/10300",
+        "upper": "10201/9700"
+      },
+      "id": "finite_stable_gain",
+      "symmetric_drift_upper_target": "469/21780"
+    },
+    {
+      "decision": "supported",
+      "feasible": {
+        "kind": "bounded",
+        "lower": "3267/3568",
+        "upper": "10201/9304"
+      },
+      "id": "finite_two_percent_gain",
+      "symmetric_drift_upper_target": "469/21780"
+    },
+    {
+      "decision": "unresolved",
+      "feasible": {
+        "kind": "bounded",
+        "lower": "3267/3770",
+        "upper": "10201/8710"
+      },
+      "id": "finite_five_percent_gain",
+      "symmetric_drift_upper_target": "469/21780"
+    },
+    {
+      "decision": "contradicted",
+      "feasible": {
+        "kind": "bounded",
+        "lower": "9801/10300",
+        "upper": "10201/9700"
+      },
+      "id": "above_illustrative_limit",
+      "symmetric_drift_upper_target": "-1471/17820"
+    },
+    {
+      "decision": "unresolved",
+      "feasible": {
+        "kind": "bounded",
+        "lower": "1",
+        "upper": "2"
+      },
+      "id": "same_data_gain_confounded",
+      "symmetric_drift_upper_target": "1/22"
+    },
+    {
+      "decision": "unresolved",
+      "feasible": {
+        "kind": "unbounded_above",
+        "lower": "1",
+        "upper": null
+      },
+      "id": "zero_denominator_boundary",
+      "symmetric_drift_upper_target": "1/4"
+    },
+    {
+      "decision": "unresolved",
+      "feasible": {
+        "kind": "unbounded_above",
+        "lower": "99/2",
+        "upper": null
+      },
+      "id": "nearly_equal_response",
+      "symmetric_drift_upper_target": "-301/9900"
+    },
+    {
+      "decision": "invalid",
+      "feasible": {
+        "kind": "inconsistent",
+        "lower": null,
+        "upper": null
+      },
+      "id": "inconsistent_positive_change",
+      "symmetric_drift_upper_target": null
+    },
+    {
+      "decision": "unresolved",
+      "feasible": {
+        "kind": "missing_gain_relation",
+        "lower": null,
+        "upper": null
+      },
+      "id": "unknown_gain_relation",
+      "symmetric_drift_upper_target": "1/22"
+    },
+    {
+      "decision": "invalid",
+      "feasible": {
+        "kind": "invalid_input",
+        "lower": null,
+        "upper": null
+      },
+      "id": "zero_reference_increment_outside_scope",
+      "reason": "require 0 < lower <= upper",
+      "symmetric_drift_upper_target": null
+    },
+    {
+      "decision": "invalid",
+      "feasible": {
+        "kind": "invalid_input",
+        "lower": null,
+        "upper": null
+      },
+      "id": "reversed_bounds_invalid",
+      "reason": "require 0 < lower <= upper",
+      "symmetric_drift_upper_target": null
+    }
+  ],
+  "evidence_class": "constructed_analytical_examples",
+  "gain_ratio_after_three_changes_at_2_percent_per_change": [
+    "117649/125000",
+    "132651/125000"
+  ],
+  "input_sha256": "eb8c812a54d99e8cd00d833cc7db5b24037deb143b4a9181ba1f5074b96558ba",
+  "scope": "Exact conditional algebra; no physical benchmark or algorithmic advantage.",
+  "study": "RCA-1"
+}

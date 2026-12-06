@@ -1,0 +1,1968 @@
+{
+  "eocd": {
+    "entries": 217,
+    "directory_bytes": 27619,
+    "directory_offset": 957177567
+  },
+  "members": [
+    {
+      "path": "matlab_without_code/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 0
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 82
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 173
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 273
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 381
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_pp1.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "f7ff799f",
+      "compressed_bytes": 282255,
+      "uncompressed_bytes": 1069980,
+      "local_header_offset": 494
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_pp1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "65a70b0b",
+      "compressed_bytes": 163287,
+      "uncompressed_bytes": 436913,
+      "local_header_offset": 282887
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_pp2.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "882774e5",
+      "compressed_bytes": 273274,
+      "uncompressed_bytes": 1034160,
+      "local_header_offset": 446316
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_pp2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "b83e7a3c",
+      "compressed_bytes": 158778,
+      "uncompressed_bytes": 422393,
+      "local_header_offset": 719728
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_pp3.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "85362716",
+      "compressed_bytes": 284331,
+      "uncompressed_bytes": 1094071,
+      "local_header_offset": 878648
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_pp3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "d7c0bfbb",
+      "compressed_bytes": 164315,
+      "uncompressed_bytes": 446804,
+      "local_header_offset": 1163117
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_push1.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "26d85c51",
+      "compressed_bytes": 240683,
+      "uncompressed_bytes": 890954,
+      "local_header_offset": 1327574
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_push1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "449ccdf5",
+      "compressed_bytes": 141400,
+      "uncompressed_bytes": 364387,
+      "local_header_offset": 1568397
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_push2.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8bbe5de3",
+      "compressed_bytes": 263339,
+      "uncompressed_bytes": 986408,
+      "local_header_offset": 1709941
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_push2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "00f39286",
+      "compressed_bytes": 154047,
+      "uncompressed_bytes": 403041,
+      "local_header_offset": 1973420
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_push3.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "5d1bd314",
+      "compressed_bytes": 329934,
+      "uncompressed_bytes": 1239625,
+      "local_header_offset": 2127611
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/9_push3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "dfe0beef",
+      "compressed_bytes": 192122,
+      "uncompressed_bytes": 504703,
+      "local_header_offset": 2457685
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_pp1.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "362110e7",
+      "compressed_bytes": 206017,
+      "uncompressed_bytes": 759399,
+      "local_header_offset": 2649951
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_pp1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "fe58096c",
+      "compressed_bytes": 120961,
+      "uncompressed_bytes": 311003,
+      "local_header_offset": 2856108
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_pp2.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "cc1eab43",
+      "compressed_bytes": 268148,
+      "uncompressed_bytes": 998457,
+      "local_header_offset": 2977213
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_pp2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "dc3e7444",
+      "compressed_bytes": 157030,
+      "uncompressed_bytes": 407990,
+      "local_header_offset": 3245501
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_pp3.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "7be983fb",
+      "compressed_bytes": 293798,
+      "uncompressed_bytes": 1093912,
+      "local_header_offset": 3402675
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_pp3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8da2bb29",
+      "compressed_bytes": 171683,
+      "uncompressed_bytes": 446645,
+      "local_header_offset": 3696613
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_push1.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "b1ef103a",
+      "compressed_bytes": 269838,
+      "uncompressed_bytes": 998318,
+      "local_header_offset": 3868440
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_push1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8617f9c6",
+      "compressed_bytes": 157655,
+      "uncompressed_bytes": 407851,
+      "local_header_offset": 4138420
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_push2.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "97494456",
+      "compressed_bytes": 239678,
+      "uncompressed_bytes": 890857,
+      "local_header_offset": 4296221
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_push2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "d2672157",
+      "compressed_bytes": 141115,
+      "uncompressed_bytes": 364290,
+      "local_header_offset": 4536041
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_push3.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8bfb1ab8",
+      "compressed_bytes": 285075,
+      "uncompressed_bytes": 1058098,
+      "local_header_offset": 4677302
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/lcb_push3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "48bede91",
+      "compressed_bytes": 167478,
+      "uncompressed_bytes": 432131,
+      "local_header_offset": 4962519
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/MR 4.2.lnk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "0169da80",
+      "compressed_bytes": 637,
+      "uncompressed_bytes": 1885,
+      "local_header_offset": 5130143
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/noraxon.mr.4.0.124.exe",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "b42cf2c2",
+      "compressed_bytes": 375756007,
+      "uncompressed_bytes": 376240856,
+      "local_header_offset": 5130919
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/noraxon.mr.4.2.22.exe",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "e02292b3",
+      "compressed_bytes": 376691696,
+      "uncompressed_bytes": 377173472,
+      "local_header_offset": 380887077
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_pp1.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "9be9dda6",
+      "compressed_bytes": 356209,
+      "uncompressed_bytes": 1327340,
+      "local_header_offset": 757578923
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_pp1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "f77eb568",
+      "compressed_bytes": 208256,
+      "uncompressed_bytes": 538441,
+      "local_header_offset": 757935271
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_pp2.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "2cc2fb2c",
+      "compressed_bytes": 395999,
+      "uncompressed_bytes": 1490240,
+      "local_header_offset": 758143670
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_pp2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a1e7cd04",
+      "compressed_bytes": 231063,
+      "uncompressed_bytes": 601318,
+      "local_header_offset": 758539808
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_pp3.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "ccaf378b",
+      "compressed_bytes": 267106,
+      "uncompressed_bytes": 998513,
+      "local_header_offset": 758771014
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_pp3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "01eed286",
+      "compressed_bytes": 155499,
+      "uncompressed_bytes": 408046,
+      "local_header_offset": 759038259
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_push1.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "7bfdfeac",
+      "compressed_bytes": 375699,
+      "uncompressed_bytes": 1402318,
+      "local_header_offset": 759193901
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_push1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a472a762",
+      "compressed_bytes": 219498,
+      "uncompressed_bytes": 567296,
+      "local_header_offset": 759569741
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_push2.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "c1a82126",
+      "compressed_bytes": 292013,
+      "uncompressed_bytes": 1093926,
+      "local_header_offset": 759789384
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_push2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "77d0a3f8",
+      "compressed_bytes": 170240,
+      "uncompressed_bytes": 446659,
+      "local_header_offset": 760081538
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_push3.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "57b8f308",
+      "compressed_bytes": 299699,
+      "uncompressed_bytes": 1129425,
+      "local_header_offset": 760251923
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub1/xt_push3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "1f9d9a1a",
+      "compressed_bytes": 174600,
+      "uncompressed_bytes": 460858,
+      "local_header_offset": 760551763
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 760726508
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_pp1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "c0d35ecf",
+      "compressed_bytes": 263753,
+      "uncompressed_bytes": 698033,
+      "local_header_offset": 760726621
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_pp1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "55d70b7b",
+      "compressed_bytes": 450831,
+      "uncompressed_bytes": 1740955,
+      "local_header_offset": 760990516
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_pp2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "426e7f55",
+      "compressed_bytes": 198678,
+      "uncompressed_bytes": 523800,
+      "local_header_offset": 761441489
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_pp2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "72dcc5ce",
+      "compressed_bytes": 339968,
+      "uncompressed_bytes": 1289599,
+      "local_header_offset": 761640309
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_pp3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "b9f2d747",
+      "compressed_bytes": 202422,
+      "uncompressed_bytes": 538407,
+      "local_header_offset": 761980419
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_pp3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "2b6a82a6",
+      "compressed_bytes": 347421,
+      "uncompressed_bytes": 1327306,
+      "local_header_offset": 762182983
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_push1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "1bb02175",
+      "compressed_bytes": 225759,
+      "uncompressed_bytes": 596532,
+      "local_header_offset": 762530546
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_push1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "2db1f205",
+      "compressed_bytes": 386063,
+      "uncompressed_bytes": 1477754,
+      "local_header_offset": 762756449
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_push2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "4714adf2",
+      "compressed_bytes": 451427,
+      "uncompressed_bytes": 1192327,
+      "local_header_offset": 763142656
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_push2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "9b340d52",
+      "compressed_bytes": 775616,
+      "uncompressed_bytes": 3020726,
+      "local_header_offset": 763594227
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_push3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "57a67c95",
+      "compressed_bytes": 195295,
+      "uncompressed_bytes": 518831,
+      "local_header_offset": 764369987
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/9_push3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "ab7ac8c8",
+      "compressed_bytes": 335004,
+      "uncompressed_bytes": 1276930,
+      "local_header_offset": 764565426
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_pp1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "69899b10",
+      "compressed_bytes": 247325,
+      "uncompressed_bytes": 664459,
+      "local_header_offset": 764900574
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_pp1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "77dd66ff",
+      "compressed_bytes": 427062,
+      "uncompressed_bytes": 1653558,
+      "local_header_offset": 765148043
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_pp2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a377bfa9",
+      "compressed_bytes": 174555,
+      "uncompressed_bytes": 470608,
+      "local_header_offset": 765575249
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_pp2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "ddda2d37",
+      "compressed_bytes": 302009,
+      "uncompressed_bytes": 1153304,
+      "local_header_offset": 765749948
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_pp3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "ad336e5f",
+      "compressed_bytes": 161758,
+      "uncompressed_bytes": 432033,
+      "local_header_offset": 766052101
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_pp3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8f70caac",
+      "compressed_bytes": 278806,
+      "uncompressed_bytes": 1057929,
+      "local_header_offset": 766214003
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_push1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "3ba0e642",
+      "compressed_bytes": 215009,
+      "uncompressed_bytes": 582011,
+      "local_header_offset": 766492953
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_push1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "fbe96419",
+      "compressed_bytes": 371389,
+      "uncompressed_bytes": 1440210,
+      "local_header_offset": 766708108
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_push2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "06f08e5e",
+      "compressed_bytes": 198512,
+      "uncompressed_bytes": 547968,
+      "local_header_offset": 767079643
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_push2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "2dc4327e",
+      "compressed_bytes": 345654,
+      "uncompressed_bytes": 1352267,
+      "local_header_offset": 767278301
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_push3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "4f3a1d76",
+      "compressed_bytes": 193655,
+      "uncompressed_bytes": 524027,
+      "local_header_offset": 767624101
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/lcb_push3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "f4efcaa1",
+      "compressed_bytes": 335321,
+      "uncompressed_bytes": 1289826,
+      "local_header_offset": 767817902
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_pp1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "c81700bf",
+      "compressed_bytes": 212151,
+      "uncompressed_bytes": 582041,
+      "local_header_offset": 768153369
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_pp1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "21a7469c",
+      "compressed_bytes": 368587,
+      "uncompressed_bytes": 1440240,
+      "local_header_offset": 768365663
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_pp2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "e672c4b5",
+      "compressed_bytes": 190366,
+      "uncompressed_bytes": 528690,
+      "local_header_offset": 768734393
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_pp2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "b3063e4a",
+      "compressed_bytes": 333303,
+      "uncompressed_bytes": 1302189,
+      "local_header_offset": 768924902
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_pp3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "bbb61f22",
+      "compressed_bytes": 218437,
+      "uncompressed_bytes": 596516,
+      "local_header_offset": 769258348
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_pp3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "dd5eb573",
+      "compressed_bytes": 378557,
+      "uncompressed_bytes": 1477815,
+      "local_header_offset": 769476928
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_push1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "c6fbf9c4",
+      "compressed_bytes": 187232,
+      "uncompressed_bytes": 514224,
+      "local_header_offset": 769855628
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_push1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "4de50317",
+      "compressed_bytes": 326810,
+      "uncompressed_bytes": 1264623,
+      "local_header_offset": 770043005
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_push2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "fcbd6405",
+      "compressed_bytes": 183063,
+      "uncompressed_bytes": 499611,
+      "local_header_offset": 770369960
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_push2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "b6678518",
+      "compressed_bytes": 317675,
+      "uncompressed_bytes": 1226910,
+      "local_header_offset": 770553168
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_push3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "3f9d3abb",
+      "compressed_bytes": 158823,
+      "uncompressed_bytes": 432105,
+      "local_header_offset": 770870988
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub2/xt_push3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "7f63a5b9",
+      "compressed_bytes": 275088,
+      "uncompressed_bytes": 1058072,
+      "local_header_offset": 771029956
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 771305189
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_pp1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "701cf832",
+      "compressed_bytes": 217399,
+      "uncompressed_bytes": 586687,
+      "local_header_offset": 771305302
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_pp1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "3a9a6ee7",
+      "compressed_bytes": 375946,
+      "uncompressed_bytes": 1452509,
+      "local_header_offset": 771522843
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_pp2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "65fbb732",
+      "compressed_bytes": 191900,
+      "uncompressed_bytes": 514278,
+      "local_header_offset": 771898931
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_pp2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "adf2fab1",
+      "compressed_bytes": 331149,
+      "uncompressed_bytes": 1264600,
+      "local_header_offset": 772090973
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_pp3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "deb48ea3",
+      "compressed_bytes": 198138,
+      "uncompressed_bytes": 533382,
+      "local_header_offset": 772422264
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_pp3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "d11bacda",
+      "compressed_bytes": 342396,
+      "uncompressed_bytes": 1314581,
+      "local_header_offset": 772620544
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_push1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "75fcfcdd",
+      "compressed_bytes": 184634,
+      "uncompressed_bytes": 494870,
+      "local_header_offset": 772963082
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_push1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "bffb2d81",
+      "compressed_bytes": 318241,
+      "uncompressed_bytes": 1214469,
+      "local_header_offset": 773147860
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_push2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "d47d6d9a",
+      "compressed_bytes": 185787,
+      "uncompressed_bytes": 499711,
+      "local_header_offset": 773466245
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_push2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "1da40597",
+      "compressed_bytes": 320331,
+      "uncompressed_bytes": 1227010,
+      "local_header_offset": 773652176
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_push3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "e8b3789e",
+      "compressed_bytes": 178293,
+      "uncompressed_bytes": 480399,
+      "local_header_offset": 773972651
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/9_push3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "ba759da8",
+      "compressed_bytes": 307807,
+      "uncompressed_bytes": 1177366,
+      "local_header_offset": 774151088
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_pp1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "17941188",
+      "compressed_bytes": 242501,
+      "uncompressed_bytes": 649677,
+      "local_header_offset": 774459039
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_pp1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "c57953d1",
+      "compressed_bytes": 417419,
+      "uncompressed_bytes": 1615676,
+      "local_header_offset": 774701684
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_pp2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "736d3b49",
+      "compressed_bytes": 215363,
+      "uncompressed_bytes": 577110,
+      "local_header_offset": 775119247
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_pp2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "f2d8a93d",
+      "compressed_bytes": 370590,
+      "uncompressed_bytes": 1427609,
+      "local_header_offset": 775334754
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_pp3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "5013b1f1",
+      "compressed_bytes": 251514,
+      "uncompressed_bytes": 673909,
+      "local_header_offset": 775705488
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_pp3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "f1d356b6",
+      "compressed_bytes": 432760,
+      "uncompressed_bytes": 1678408,
+      "local_header_offset": 775957146
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_push1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "38def8eb",
+      "compressed_bytes": 342514,
+      "uncompressed_bytes": 911565,
+      "local_header_offset": 776390050
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_push1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "09ce4069",
+      "compressed_bytes": 588001,
+      "uncompressed_bytes": 2293364,
+      "local_header_offset": 776732710
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_push2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "0ff94bbd",
+      "compressed_bytes": 211115,
+      "uncompressed_bytes": 567554,
+      "local_header_offset": 777320857
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_push2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "6d350771",
+      "compressed_bytes": 363694,
+      "uncompressed_bytes": 1402653,
+      "local_header_offset": 777532118
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_push3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "27524ea2",
+      "compressed_bytes": 273184,
+      "uncompressed_bytes": 737008,
+      "local_header_offset": 777895958
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/lcb_push3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "9a8396da",
+      "compressed_bytes": 472157,
+      "uncompressed_bytes": 1841607,
+      "local_header_offset": 778169288
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_pp1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "b6b4159e",
+      "compressed_bytes": 222921,
+      "uncompressed_bytes": 591701,
+      "local_header_offset": 778641591
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_pp1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "2bf33e2d",
+      "compressed_bytes": 382242,
+      "uncompressed_bytes": 1465300,
+      "local_header_offset": 778864655
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_pp2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "e0effc5e",
+      "compressed_bytes": 219974,
+      "uncompressed_bytes": 586711,
+      "local_header_offset": 779247040
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_pp2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "10e1521c",
+      "compressed_bytes": 377898,
+      "uncompressed_bytes": 1452610,
+      "local_header_offset": 779467157
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_pp3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "0262fba8",
+      "compressed_bytes": 228113,
+      "uncompressed_bytes": 620739,
+      "local_header_offset": 779845198
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_pp3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8f9965bf",
+      "compressed_bytes": 395915,
+      "uncompressed_bytes": 1540538,
+      "local_header_offset": 780073454
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_push1_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "86da79ba",
+      "compressed_bytes": 201515,
+      "uncompressed_bytes": 538180,
+      "local_header_offset": 780469512
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_push1_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "0c178461",
+      "compressed_bytes": 346814,
+      "uncompressed_bytes": 1327002,
+      "local_header_offset": 780671172
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_push2_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "797144e1",
+      "compressed_bytes": 203796,
+      "uncompressed_bytes": 547991,
+      "local_header_offset": 781018131
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_push2_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "62153946",
+      "compressed_bytes": 351377,
+      "uncompressed_bytes": 1352290,
+      "local_header_offset": 781222072
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_push3_emg.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "e749f007",
+      "compressed_bytes": 180060,
+      "uncompressed_bytes": 480269,
+      "local_header_offset": 781573594
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/emg_data/emg_exp/sub3/xt_push3_emg.slk",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "0b0395a3",
+      "compressed_bytes": 309288,
+      "uncompressed_bytes": 1177236,
+      "local_header_offset": 781753799
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 782063232
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 782063331
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 782063438
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/9_pp1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a4741863",
+      "compressed_bytes": 970688,
+      "uncompressed_bytes": 2249413,
+      "local_header_offset": 782063550
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/9_pp2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "7a93f1b2",
+      "compressed_bytes": 933843,
+      "uncompressed_bytes": 2163312,
+      "local_header_offset": 783034375
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/9_pp3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "5b56ff25",
+      "compressed_bytes": 995121,
+      "uncompressed_bytes": 2312677,
+      "local_header_offset": 783968355
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/9_push1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8c812791",
+      "compressed_bytes": 968615,
+      "uncompressed_bytes": 2238056,
+      "local_header_offset": 784963613
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/9_push2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8e5a42e8",
+      "compressed_bytes": 1369478,
+      "uncompressed_bytes": 3193899,
+      "local_header_offset": 785932367
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/9_push3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "53a2d7e9",
+      "compressed_bytes": 1133798,
+      "uncompressed_bytes": 2638297,
+      "local_header_offset": 787301984
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/lcb_pp1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "94e7db76",
+      "compressed_bytes": 832083,
+      "uncompressed_bytes": 1918120,
+      "local_header_offset": 788435921
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/lcb_pp2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "1a0b0f0d",
+      "compressed_bytes": 1136675,
+      "uncompressed_bytes": 2641592,
+      "local_header_offset": 789268143
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/lcb_pp3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "9f34d54b",
+      "compressed_bytes": 982373,
+      "uncompressed_bytes": 2269642,
+      "local_header_offset": 790404957
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/lcb_push1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "98a78f93",
+      "compressed_bytes": 1389805,
+      "uncompressed_bytes": 3252537,
+      "local_header_offset": 791387469
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/lcb_push2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "cb9e7918",
+      "compressed_bytes": 1197063,
+      "uncompressed_bytes": 2797124,
+      "local_header_offset": 792777415
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/lcb_push3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "37488ea8",
+      "compressed_bytes": 1051812,
+      "uncompressed_bytes": 2447245,
+      "local_header_offset": 793974619
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/xt_pp1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8645d696",
+      "compressed_bytes": 1257115,
+      "uncompressed_bytes": 2932140,
+      "local_header_offset": 795026572
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/xt_pp2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a2e07014",
+      "compressed_bytes": 1218237,
+      "uncompressed_bytes": 2833579,
+      "local_header_offset": 796283825
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/xt_pp3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "671f0d4d",
+      "compressed_bytes": 974939,
+      "uncompressed_bytes": 2261470,
+      "local_header_offset": 797502200
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/xt_push1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "7edc7c76",
+      "compressed_bytes": 1180844,
+      "uncompressed_bytes": 2744359,
+      "local_header_offset": 798477277
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/xt_push2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "f353df66",
+      "compressed_bytes": 1059943,
+      "uncompressed_bytes": 2471012,
+      "local_header_offset": 799658261
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub1/xt_push3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "97c2b59d",
+      "compressed_bytes": 1036394,
+      "uncompressed_bytes": 2413800,
+      "local_header_offset": 800718344
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 801754878
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/9_pp1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "49942e48",
+      "compressed_bytes": 1142811,
+      "uncompressed_bytes": 2652068,
+      "local_header_offset": 801754990
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/9_pp2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "1d435673",
+      "compressed_bytes": 1254691,
+      "uncompressed_bytes": 2926857,
+      "local_header_offset": 802897938
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/9_pp3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "80513969",
+      "compressed_bytes": 1225141,
+      "uncompressed_bytes": 2848864,
+      "local_header_offset": 804152766
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/9_push1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8915d390",
+      "compressed_bytes": 1508407,
+      "uncompressed_bytes": 3521592,
+      "local_header_offset": 805378044
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/9_push2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8fc035ed",
+      "compressed_bytes": 1901544,
+      "uncompressed_bytes": 4446814,
+      "local_header_offset": 806886590
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/9_push3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "47f7a01a",
+      "compressed_bytes": 1504832,
+      "uncompressed_bytes": 3528171,
+      "local_header_offset": 808788273
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/lcb_pp1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a107fd21",
+      "compressed_bytes": 1571678,
+      "uncompressed_bytes": 3683427,
+      "local_header_offset": 810293244
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/lcb_pp2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a7c3fd35",
+      "compressed_bytes": 1019174,
+      "uncompressed_bytes": 2366488,
+      "local_header_offset": 811865061
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/lcb_pp3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "b76b6c29",
+      "compressed_bytes": 1403169,
+      "uncompressed_bytes": 3285235,
+      "local_header_offset": 812884374
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/lcb_push1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a0fe339d",
+      "compressed_bytes": 1120345,
+      "uncompressed_bytes": 2612571,
+      "local_header_offset": 814287682
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/lcb_push2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "4af05c2e",
+      "compressed_bytes": 1608186,
+      "uncompressed_bytes": 3773869,
+      "local_header_offset": 815408168
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/lcb_push3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "d84de332",
+      "compressed_bytes": 1335463,
+      "uncompressed_bytes": 3135421,
+      "local_header_offset": 817016495
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/xt_pp1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "52901f1b",
+      "compressed_bytes": 1022715,
+      "uncompressed_bytes": 2377543,
+      "local_header_offset": 818352099
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/xt_pp2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "cedc1736",
+      "compressed_bytes": 1417133,
+      "uncompressed_bytes": 3307734,
+      "local_header_offset": 819374952
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/xt_pp3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "9e30a854",
+      "compressed_bytes": 1181994,
+      "uncompressed_bytes": 2748264,
+      "local_header_offset": 820792223
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/xt_push1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "2b4d982b",
+      "compressed_bytes": 1159063,
+      "uncompressed_bytes": 2708176,
+      "local_header_offset": 821974355
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/xt_push2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a5a46c28",
+      "compressed_bytes": 1420964,
+      "uncompressed_bytes": 3333988,
+      "local_header_offset": 823133558
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub2/xt_push3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a46ceeac",
+      "compressed_bytes": 920326,
+      "uncompressed_bytes": 2141366,
+      "local_header_offset": 824554662
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/",
+      "flags": 0,
+      "compression": 0,
+      "crc32": "00000000",
+      "compressed_bytes": 0,
+      "uncompressed_bytes": 0,
+      "local_header_offset": 825475128
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/9_pp1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "9d04f62e",
+      "compressed_bytes": 1252012,
+      "uncompressed_bytes": 2931117,
+      "local_header_offset": 825475240
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/9_pp2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "51632c88",
+      "compressed_bytes": 1248546,
+      "uncompressed_bytes": 2926260,
+      "local_header_offset": 826727389
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/9_pp3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "6c0e8f10",
+      "compressed_bytes": 1156733,
+      "uncompressed_bytes": 2703792,
+      "local_header_offset": 827976072
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/9_push1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "9b002fe4",
+      "compressed_bytes": 1083691,
+      "uncompressed_bytes": 2527091,
+      "local_header_offset": 829132942
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/9_push2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "16b52a96",
+      "compressed_bytes": 1179685,
+      "uncompressed_bytes": 2757868,
+      "local_header_offset": 830216772
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/9_push3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "d656b3bd",
+      "compressed_bytes": 1211143,
+      "uncompressed_bytes": 2835081,
+      "local_header_offset": 831396596
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/lcb_pp1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "84e61b69",
+      "compressed_bytes": 1248209,
+      "uncompressed_bytes": 2937113,
+      "local_header_offset": 832607878
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/lcb_pp2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "b14e8249",
+      "compressed_bytes": 1326229,
+      "uncompressed_bytes": 3130186,
+      "local_header_offset": 833856226
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/lcb_pp3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "59ed6f2d",
+      "compressed_bytes": 1345153,
+      "uncompressed_bytes": 3170223,
+      "local_header_offset": 835182594
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/lcb_push1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "7e673623",
+      "compressed_bytes": 1323638,
+      "uncompressed_bytes": 3123553,
+      "local_header_offset": 836527886
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/lcb_push2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "dcd2b236",
+      "compressed_bytes": 1169268,
+      "uncompressed_bytes": 2750966,
+      "local_header_offset": 837851665
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/lcb_push3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "42d32687",
+      "compressed_bytes": 1095141,
+      "uncompressed_bytes": 2561502,
+      "local_header_offset": 839021074
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/xt_pp1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "66080102",
+      "compressed_bytes": 1284589,
+      "uncompressed_bytes": 3001462,
+      "local_header_offset": 840116356
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/xt_pp2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "20803ca5",
+      "compressed_bytes": 1426704,
+      "uncompressed_bytes": 3339803,
+      "local_header_offset": 841401083
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/xt_pp3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "49f45c6f",
+      "compressed_bytes": 1299631,
+      "uncompressed_bytes": 3029567,
+      "local_header_offset": 842827925
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/xt_push1.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a6256c3b",
+      "compressed_bytes": 1184533,
+      "uncompressed_bytes": 2773047,
+      "local_header_offset": 844127694
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/xt_push2.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "0c60ea60",
+      "compressed_bytes": 1254757,
+      "uncompressed_bytes": 2934530,
+      "local_header_offset": 845312367
+    },
+    {
+      "path": "matlab_without_code/EMG_TEST/ft_data/emg_exp/sub3/xt_push3.csv",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "80874c68",
+      "compressed_bytes": 1159970,
+      "uncompressed_bytes": 2711121,
+      "local_header_offset": 846567264
+    },
+    {
+      "path": "matlab_without_code/FIG5.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "0a5daf43",
+      "compressed_bytes": 5926442,
+      "uncompressed_bytes": 17146529,
+      "local_header_offset": 847727374
+    },
+    {
+      "path": "matlab_without_code/S_FIG1_force_only.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "f9b742d0",
+      "compressed_bytes": 318406,
+      "uncompressed_bytes": 1069491,
+      "local_header_offset": 853653922
+    },
+    {
+      "path": "matlab_without_code/S_FIG1_wiggling.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "80608e79",
+      "compressed_bytes": 319100,
+      "uncompressed_bytes": 1088446,
+      "local_header_offset": 853972447
+    },
+    {
+      "path": "matlab_without_code/S_FIG4.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "3f1b29ed",
+      "compressed_bytes": 4170940,
+      "uncompressed_bytes": 11643866,
+      "local_header_offset": 854291664
+    },
+    {
+      "path": "matlab_without_code/S_FIG5.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "4886a76a",
+      "compressed_bytes": 4065881,
+      "uncompressed_bytes": 12377927,
+      "local_header_offset": 858462712
+    },
+    {
+      "path": "matlab_without_code/S_FIG6.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "3cc21aac",
+      "compressed_bytes": 6607290,
+      "uncompressed_bytes": 18595265,
+      "local_header_offset": 862528701
+    },
+    {
+      "path": "matlab_without_code/S_FIG7a_05.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "27bdebf7",
+      "compressed_bytes": 5969913,
+      "uncompressed_bytes": 27104820,
+      "local_header_offset": 869136099
+    },
+    {
+      "path": "matlab_without_code/S_FIG7a_15.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "bde326e0",
+      "compressed_bytes": 1799773,
+      "uncompressed_bytes": 7571698,
+      "local_header_offset": 875106124
+    },
+    {
+      "path": "matlab_without_code/S_FIG7a_20.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "c40ee563",
+      "compressed_bytes": 1909138,
+      "uncompressed_bytes": 7810504,
+      "local_header_offset": 876906009
+    },
+    {
+      "path": "matlab_without_code/S_FIG7b_05.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "60051c33",
+      "compressed_bytes": 233768,
+      "uncompressed_bytes": 866316,
+      "local_header_offset": 878815259
+    },
+    {
+      "path": "matlab_without_code/S_FIG7b_100.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "5a4953a6",
+      "compressed_bytes": 3365329,
+      "uncompressed_bytes": 14131198,
+      "local_header_offset": 879049139
+    },
+    {
+      "path": "matlab_without_code/S_FIG7b_50.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "9fad65f7",
+      "compressed_bytes": 2042693,
+      "uncompressed_bytes": 8605847,
+      "local_header_offset": 882414581
+    },
+    {
+      "path": "matlab_without_code/S_FIG8b_01.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a0bc99f9",
+      "compressed_bytes": 3471969,
+      "uncompressed_bytes": 13368514,
+      "local_header_offset": 884457386
+    },
+    {
+      "path": "matlab_without_code/S_FIG8b_02.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "6f1d5312",
+      "compressed_bytes": 3505585,
+      "uncompressed_bytes": 13536236,
+      "local_header_offset": 887929467
+    },
+    {
+      "path": "matlab_without_code/S_FIG8b_03.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "349c14d3",
+      "compressed_bytes": 3454705,
+      "uncompressed_bytes": 13246843,
+      "local_header_offset": 891435164
+    },
+    {
+      "path": "matlab_without_code/S_FIG8b_04.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "e89d3d97",
+      "compressed_bytes": 3269494,
+      "uncompressed_bytes": 11923363,
+      "local_header_offset": 894889981
+    },
+    {
+      "path": "matlab_without_code/S_FIG8b_05.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "900d4dc3",
+      "compressed_bytes": 3325387,
+      "uncompressed_bytes": 11892726,
+      "local_header_offset": 898159587
+    },
+    {
+      "path": "matlab_without_code/S_FIG8b_06.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "8d305876",
+      "compressed_bytes": 3384464,
+      "uncompressed_bytes": 12736191,
+      "local_header_offset": 901485086
+    },
+    {
+      "path": "matlab_without_code/S_FIG8b_07.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "765385aa",
+      "compressed_bytes": 3246856,
+      "uncompressed_bytes": 12061681,
+      "local_header_offset": 904869662
+    },
+    {
+      "path": "matlab_without_code/S_FIG8b_08.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "ed9ece7f",
+      "compressed_bytes": 3364620,
+      "uncompressed_bytes": 12648872,
+      "local_header_offset": 908116630
+    },
+    {
+      "path": "matlab_without_code/S_FIG8b_09.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "92fddf4d",
+      "compressed_bytes": 3364638,
+      "uncompressed_bytes": 12423098,
+      "local_header_offset": 911481362
+    },
+    {
+      "path": "matlab_without_code/S_FIG8b_10.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "2ad8be5e",
+      "compressed_bytes": 3375851,
+      "uncompressed_bytes": 12585553,
+      "local_header_offset": 914846112
+    },
+    {
+      "path": "matlab_without_code/S_FIG8c_01.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "984346a7",
+      "compressed_bytes": 1849321,
+      "uncompressed_bytes": 6975934,
+      "local_header_offset": 918222075
+    },
+    {
+      "path": "matlab_without_code/S_FIG8c_02.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "e87c86be",
+      "compressed_bytes": 1902354,
+      "uncompressed_bytes": 8376819,
+      "local_header_offset": 920071508
+    },
+    {
+      "path": "matlab_without_code/S_FIG8c_03.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "6c98e0ea",
+      "compressed_bytes": 1895747,
+      "uncompressed_bytes": 7189099,
+      "local_header_offset": 921973974
+    },
+    {
+      "path": "matlab_without_code/S_FIG8c_04.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "4e6b5775",
+      "compressed_bytes": 1874412,
+      "uncompressed_bytes": 7465698,
+      "local_header_offset": 923869833
+    },
+    {
+      "path": "matlab_without_code/S_FIG8c_05.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "49249c0c",
+      "compressed_bytes": 1917665,
+      "uncompressed_bytes": 6971657,
+      "local_header_offset": 925744357
+    },
+    {
+      "path": "matlab_without_code/S_FIG8c_06.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "ce517c51",
+      "compressed_bytes": 1911420,
+      "uncompressed_bytes": 7854637,
+      "local_header_offset": 927662134
+    },
+    {
+      "path": "matlab_without_code/S_FIG8c_07.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "5acb0981",
+      "compressed_bytes": 1910627,
+      "uncompressed_bytes": 7945469,
+      "local_header_offset": 929573666
+    },
+    {
+      "path": "matlab_without_code/S_FIG8c_08.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "3fc1518a",
+      "compressed_bytes": 1950364,
+      "uncompressed_bytes": 6883892,
+      "local_header_offset": 931484405
+    },
+    {
+      "path": "matlab_without_code/S_FIG8d_01.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "2aa499ec",
+      "compressed_bytes": 2446185,
+      "uncompressed_bytes": 10592056,
+      "local_header_offset": 933434881
+    },
+    {
+      "path": "matlab_without_code/S_FIG8d_02.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "38b9ac17",
+      "compressed_bytes": 2511347,
+      "uncompressed_bytes": 10633237,
+      "local_header_offset": 935881178
+    },
+    {
+      "path": "matlab_without_code/S_FIG8d_03.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "4e3ba351",
+      "compressed_bytes": 2376921,
+      "uncompressed_bytes": 10065763,
+      "local_header_offset": 938392637
+    },
+    {
+      "path": "matlab_without_code/S_FIG8d_04.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "75ae95fe",
+      "compressed_bytes": 2366752,
+      "uncompressed_bytes": 10022367,
+      "local_header_offset": 940769670
+    },
+    {
+      "path": "matlab_without_code/S_FIG8d_05.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "95e49a2b",
+      "compressed_bytes": 2359038,
+      "uncompressed_bytes": 10000139,
+      "local_header_offset": 943136534
+    },
+    {
+      "path": "matlab_without_code/S_FIG8d_06.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "e3b30d79",
+      "compressed_bytes": 2318711,
+      "uncompressed_bytes": 9959379,
+      "local_header_offset": 945495684
+    },
+    {
+      "path": "matlab_without_code/S_FIG8d_07.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "a85c8700",
+      "compressed_bytes": 2296784,
+      "uncompressed_bytes": 9970584,
+      "local_header_offset": 947814507
+    },
+    {
+      "path": "matlab_without_code/S_FIG8d_08.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "5838472e",
+      "compressed_bytes": 2341227,
+      "uncompressed_bytes": 9958863,
+      "local_header_offset": 950111403
+    },
+    {
+      "path": "matlab_without_code/S_FIG8d_09.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "aa0de90c",
+      "compressed_bytes": 2360931,
+      "uncompressed_bytes": 10050230,
+      "local_header_offset": 952452742
+    },
+    {
+      "path": "matlab_without_code/S_FIG8d_10.txt",
+      "flags": 8,
+      "compression": 8,
+      "crc32": "7c556b1e",
+      "compressed_bytes": 2363670,
+      "uncompressed_bytes": 10045389,
+      "local_header_offset": 954813785
+    }
+  ],
+  "source_url": "https://ndownloader.figshare.com/files/64134163",
+  "dataset_doi": "10.6084/m9.figshare.32133736.v1",
+  "scope": "Directory metadata only. Only three named text members were retrieved; other member contents remain uninspected.",
+  "retrieved_tail_range": "bytes=957139651-957205207",
+  "tail_sha256": "448aa05b8c0548e685827671f88c779a34fd59adabe04aea71fa7ea914017f84",
+  "independent_check": "All 217 names, sizes, compressed sizes and CRC32 values matched Python zipfile.infolist on the same suffix."
+}

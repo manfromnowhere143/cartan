@@ -1,0 +1,120 @@
+{
+  "study": "RCA-1",
+  "utc": "2026-12-06T08:27:12.748624+00:00",
+  "evidence_class": "software_checks_of_constructed_analytical_examples",
+  "python": "3.14.2",
+  "starting_head": "4dacd8be69ce7ad1a9abba0ee1af8926f4fbaaa9",
+  "tests": {
+    "count": 12,
+    "exit": 0,
+    "wall_seconds": 0.07300466694869101,
+    "log": "test_drift_target_is_a_sharp_conditional_boundary (test_reference.ReferenceChecks.test_drift_target_is_a_sharp_conditional_boundary) ... ok\ntest_empty_set_is_not_vacuous_success (test_reference.ReferenceChecks.test_empty_set_is_not_vacuous_success) ... ok\ntest_exact_reference_and_boundary_decision (test_reference.ReferenceChecks.test_exact_reference_and_boundary_decision) ... ok\ntest_fixture_cannot_be_relabeled_as_physical (test_reference.ReferenceChecks.test_fixture_cannot_be_relabeled_as_physical) ... ok\ntest_forward_relation_agrees_for_every_supported_case (test_reference.ReferenceChecks.test_forward_relation_agrees_for_every_supported_case) ... ok\ntest_gain_drift_confounds_same_observations (test_reference.ReferenceChecks.test_gain_drift_confounds_same_observations) ... ok\ntest_general_coefficient_scaling_preserves_normalized_dynamics (test_reference.ReferenceChecks.test_general_coefficient_scaling_preserves_normalized_dynamics) ... ok\ntest_invalid_numeric_input_rejected (test_reference.ReferenceChecks.test_invalid_numeric_input_rejected) ... ok\ntest_missing_relation_and_zero_are_distinct (test_reference.ReferenceChecks.test_missing_relation_and_zero_are_distinct) ... ok\ntest_motion_equivalence_does_not_imply_load_equivalence (test_reference.ReferenceChecks.test_motion_equivalence_does_not_imply_load_equivalence) ... ok\ntest_singular_case_has_no_finite_upper_bound (test_reference.ReferenceChecks.test_singular_case_has_no_finite_upper_bound) ... ok\ntest_systematic_drift_accumulates (test_reference.ReferenceChecks.test_systematic_drift_accumulates) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.007s\n\nOK\n"
+  },
+  "calculator_runs": [
+    {
+      "run": 1,
+      "exit": 0,
+      "wall_seconds": 0.05444858386181295,
+      "max_rss_bytes": 21856256,
+      "sha256": "753c519c3568d5c6a876178a678073dcd582341dd427cc1469ff09690c6aff83"
+    },
+    {
+      "run": 2,
+      "exit": 0,
+      "wall_seconds": 0.04928854200989008,
+      "max_rss_bytes": 21544960,
+      "sha256": "753c519c3568d5c6a876178a678073dcd582341dd427cc1469ff09690c6aff83"
+    }
+  ],
+  "byte_identical_replays": true,
+  "configured_resource_bounds": {
+    "worker_count": 1,
+    "calculation_timeout_seconds": 30,
+    "target_max_rss_bytes": 268435456,
+    "manifest_max_bytes": 1048576,
+    "manifest_max_cases": 128
+  },
+  "source_retrieval": {
+    "retained_response_bytes": 9560145,
+    "discarded_oversize_sample_bytes": 16777217,
+    "successful_source_files_hashed": 9,
+    "redirect_query_parameters_not_retained": true,
+    "hosted_web_transfer_bytes": null
+  },
+  "artifact_sha256": {
+    "research/successor/rca1/reference.py": "75f0bc22a2f30d9b788154e47a569767c4a69fd5aa2fadf7221f95c820291cf7",
+    "research/successor/rca1/test_reference.py": "1c96a4f8d917a3b2bed99209b519020c899264ba6fbf34c68903854f8bce2f2b",
+    "research/successor/rca1/cases.json": "eb8c812a54d99e8cd00d833cc7db5b24037deb143b4a9181ba1f5074b96558ba",
+    "research/successor/rca1/result.json": "753c519c3568d5c6a876178a678073dcd582341dd427cc1469ff09690c6aff83",
+    "research/successor/rca1/MATH.md": "0b39469b6d4429c7b95d6c3025082889ff62b395ed722d12ebb0f5edbff0e88f",
+    "research/successor/rca1/PACKET.md": "b352477b158892b6500af728840ac5c97ef69c113fa01f5070e590a70f4c82e0",
+    "research/successor/rca1/sources.json": "89423e5be7fad343e8457d3241d352bfeda6ef2d93cb9f9743dbfd91ea85c263"
+  },
+  "limitations": [
+    "No physical measurements, customer acceptance, four-arm comparison or flight validation.",
+    "No independent mathematical peer review; forward and inverse formulations were checked by this same research session.",
+    "Constructed examples and test assertions are not reliability trials or statistical evidence of advantage."
+  ],
+  "final_documentation_and_preservation_check": {
+    "utc": "2026-12-06T08:28:34.777511+00:00",
+    "status": "PASS",
+    "preexisting_files_checked": 556,
+    "preexisting_files_unchanged": 551,
+    "intentional_modified_documents": [
+      "docs/SESSION_HANDOFF.md",
+      "memory/INDEX.md",
+      "research/README.md",
+      "research/ROADMAP.md",
+      "research/successor/first-study.md"
+    ],
+    "new_files": [
+      "memory/checkpoints/research-20261206-rca1-decision-information.md",
+      "research/decisions/ADR-007.md",
+      "research/successor/rca1/MATH.md",
+      "research/successor/rca1/PACKET.md",
+      "research/successor/rca1/README.md",
+      "research/successor/rca1/cases.json",
+      "research/successor/rca1/reference.py",
+      "research/successor/rca1/result.json",
+      "research/successor/rca1/sources.json",
+      "research/successor/rca1/test_reference.py",
+      "research/successor/rca1/verification.json"
+    ],
+    "preexisting_config_environment_preserved": true,
+    "existing_backend_evidence_v1_frontend_setup_preserved": true,
+    "local_markdown_targets_checked": 108,
+    "markdown_scope": [
+      "docs/SESSION_HANDOFF.md",
+      "memory/INDEX.md",
+      "memory/checkpoints/research-20261206-rca1-decision-information.md",
+      "research/README.md",
+      "research/ROADMAP.md",
+      "research/decisions/ADR-007.md",
+      "research/successor/first-study.md",
+      "research/successor/rca1/MATH.md",
+      "research/successor/rca1/PACKET.md",
+      "research/successor/rca1/README.md"
+    ],
+    "limits": "Local target existence and balanced fenced blocks; no browser render or formal Markdown/Mermaid parser validation.",
+    "new_json_files_parsed": [
+      "research/successor/rca1/cases.json",
+      "research/successor/rca1/result.json",
+      "research/successor/rca1/sources.json",
+      "research/successor/rca1/verification.json"
+    ],
+    "git_diff_check": "PASS",
+    "document_sha256": {
+      "docs/SESSION_HANDOFF.md": "5e6ebb3c0226e45311b21249da3494a15eaf16c91de42d26e5306e45b091676c",
+      "memory/INDEX.md": "a1a1f519d3be0cb4378f7eb5a1a97a4ac834d62048ffb682889e6da07eb043da",
+      "memory/checkpoints/research-20261206-rca1-decision-information.md": "075fa972ae8cfe41b66700fe646d6d6330b09b1fd43ac7bcf84324897b11e9e5",
+      "research/README.md": "726393868809ada29e81d38c6823d41a22cbd2aab906aa90215c0fc6447a6bbd",
+      "research/ROADMAP.md": "6f14cf6f83c53535a0d712fd23e7b56366070ea43c91a1965ba46143fa974e3b",
+      "research/decisions/ADR-007.md": "dd16164049d8471aec06b0cf39c6f506b3d8262d292e2a251e37185e94f472c6",
+      "research/successor/first-study.md": "e3a9178cb413a0fad2f01583c2b6d98933fce2b65101293e950bc7ce6b024a13",
+      "research/successor/rca1/MATH.md": "0b39469b6d4429c7b95d6c3025082889ff62b395ed722d12ebb0f5edbff0e88f",
+      "research/successor/rca1/PACKET.md": "b352477b158892b6500af728840ac5c97ef69c113fa01f5070e590a70f4c82e0",
+      "research/successor/rca1/README.md": "cd9092ac6868299a963b4fd1e65b53a60f01b7e9d4f81fdc4afb7ba4a4db576a"
+    },
+    "scratch_bytes_at_check": 11920456
+  }
+}

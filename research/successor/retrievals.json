@@ -1,0 +1,70 @@
+{
+  "record": "CARTAN successor primary-source byte receipts",
+  "review_date": "2026-12-06",
+  "scope": "Public source files retained in scratch only. Hashes establish downloaded byte identity, not scientific validity, independent review, or complete reading. Read scopes and access gaps are in sources-2026-12-06.md. Hosted web response bytes are not measured.",
+  "retrievals": [
+    {
+      "name": "gr1-v2",
+      "url": "https://arxiv.org/pdf/2610.37534v2",
+      "utc": "2026-12-06T07:41:41.634437+00:00",
+      "bytes": 1455684,
+      "sha256": "bd1049631d932b4b1fb9763d77a5bbc05b79879b2d695e22acf5024d7c452486",
+      "http_status": 200,
+      "elapsed_seconds": 1.548
+    },
+    {
+      "name": "codesign-v1",
+      "url": "https://arxiv.org/pdf/2604.21894v1",
+      "utc": "2026-12-06T07:41:43.183007+00:00",
+      "bytes": 2620169,
+      "sha256": "3061d1fc909f960b68beeb75f866c7b34d988b84c48e4752632ea6067b3e3fae",
+      "http_status": 200,
+      "elapsed_seconds": 1.186
+    },
+    {
+      "name": "nasa7002-bc1",
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B/1/NASA-STD-7002B-w-Change-1.pdf",
+      "utc": "2026-12-06T07:41:44.369228+00:00",
+      "bytes": 576208,
+      "sha256": "2f72cbccb7478a397955a181d88c083772a15ca45a0b7edcd7beb07b1b219624",
+      "http_status": 200,
+      "elapsed_seconds": 1.487
+    },
+    {
+      "name": "nasa7009-b",
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B/1/NASA-STD-7009B-Final-3-5-2024.pdf",
+      "utc": "2026-12-06T07:43:20.020491+00:00",
+      "http_status": 200,
+      "bytes": 1417365,
+      "sha256": "7b95a2065325dc3035c35ce110557d817555d3f22210ce5f6ce0bb2fb4ccd8b4",
+      "format": "pdf"
+    },
+    {
+      "name": "armadas-2026",
+      "url": "https://ntrs.nasa.gov/api/citations/20250010156/downloads/ASCE_295.pdf",
+      "utc": "2026-12-06T07:43:21.631185+00:00",
+      "http_status": 200,
+      "bytes": 594319,
+      "sha256": "1e4913f54667bdfe367e6c47acab8eb2d03cc03a45774bf596987baa9b5018da",
+      "format": "pdf"
+    },
+    {
+      "name": "distributed-actuation-2026",
+      "url": "https://ntrs.nasa.gov/api/citations/20260003381/downloads/LSU_Symposium_Final.pdf",
+      "utc": "2026-12-06T07:43:25.217649+00:00",
+      "http_status": 200,
+      "bytes": 196554,
+      "sha256": "69e03ce8dc60991f5f0135d7c3af4a8f1fddffa44d8f8baaedeaa03a4e24ab0d",
+      "format": "pdf"
+    },
+    {
+      "name": "reswarm-v2",
+      "url": "https://arxiv.org/html/2301.01319v2",
+      "utc": "2026-12-06T07:43:27.566780+00:00",
+      "http_status": 200,
+      "bytes": 514919,
+      "sha256": "0a7cd99384634124dda420e86e5b888c6a458a709dfc4f6b5fab93337e2b8375",
+      "format": "html"
+    }
+  ]
+}

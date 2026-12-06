@@ -1,5 +1,63 @@
 # CARTAN session handoff
 
+## Current research continuation: RCA-1, 6 December 2026
+
+Resume at the [RCA-1 checkpoint](../memory/checkpoints/research-20261206-rca1-decision-information.md).
+Daniel authorized autonomous continuation after the successor review. Research
+completed [ADR-007](../research/decisions/ADR-007.md), a source-bound public
+Astrobee reference packet and an isolated [analytical calculation](../research/successor/rca1/README.md).
+Twelve tests pass and two runs produce identical JSON. The result qualifies the
+earlier calibration gate: identify the information required by the decision;
+absolute inertia is not necessary for every command-to-motion requirement.
+Known physical loads/disturbances and cross-change calibration remain distinct.
+
+No physical data or four-arm result is admitted. The next evidence is one accepted
+change dossier and its current requirements, reference metrology and ordinary
+workflow. Existing backend, evidence, UI, v1 and setup/configuration bytes remain
+preserved. New executable work is confined to `research/successor/rca1/` and has
+no network or hardware interface. All changes remain local and uncommitted.
+Canonical setup records and Daniel's full-access/YOLO instruction still control.
+
+## Earlier successor review: 6 December 2026
+
+Start at the [successor-review checkpoint](../memory/checkpoints/research-20261206-successor-review.md).
+Research remains on `research/architecture`, starting from
+`4dacd8be69ce7ad1a9abba0ee1af8926f4fbaaa9`. Daniel requested a rigorous assessment
+of a successor vision for spacecraft that acquire capabilities after launch.
+[ADR-006](../research/decisions/ADR-006.md) recommends physical/evidence co-design,
+with a [primary-source audit](../research/successor/sources-2026-12-06.md) and
+[proposed repeated-change study](../research/successor/first-study.md). These are
+research proposals; no hardware program, product advantage or flight claim is accepted.
+
+The next deliverable is one revision-specific requirements-and-error-budget packet:
+a real civilian change decision, independent reference information, identifiable
+dynamics, a competent conventional workflow and predeclared useful-effect criteria.
+The four-arm single-axis experiment is a candidate early test, not a demonstrated
+scalable architecture. Actual requirements, calibration and study authorization
+are missing. No new estimator or connector implementation has begun.
+
+Retention stays parked. The [D2 admission card](../research/admissions/REA1-D2-2026-12-06.md)
+completes the previously requested archive review: complete ZIP directory and
+three selected members inspected; NOT ADMITTED for retention, with missing
+semantics/reference/limits and uncorroborated dataset licence. Physical advancement
+remains BLOCKED ON PHYSICAL EVIDENCE. Preserve SYN-RC-1, all earlier null findings,
+existing evidence and frozen v1. Do not repeat bulk retrieval to fill semantic gaps.
+
+Only research documentation and continuity records changed. The pre-existing
+`config/environment.json` edit is preserved; setup, UI and runtime files are
+untouched. No commit, push, deployment, outreach, purchase, actuation, new model
+session or launch/configuration change occurred. Locally cached `origin/main`
+is not a fresh remote verification.
+
+For **current setup/launch behavior**, read the canonical files at
+`/Users/danielwahnich/workspace/cartan/docs/SESSION_HANDOFF.md` and
+`/Users/danielwahnich/workspace/cartan/docs/SESSION-OPERATIONS.md`.
+Daniel's full-access/YOLO choice remains controlling. The retained November
+compatibility observations below are historical, not a new setup validation or
+an instruction for research to alter launch configuration.
+
+## Preserved integration record: 23 November 2026
+
 23 November 2026. Current integration record; the
 [16 November handoff](SESSION_HANDOFF-2026-11-16.md) preserves earlier findings,
 release receipts and setup history. This file supersedes its current-state prose,

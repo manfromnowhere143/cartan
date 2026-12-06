@@ -5,6 +5,13 @@ Stage 1 of [the first study](first-study.md) concrete for mechanical retention
 with external support present. It neither starts a physical experiment nor
 selects an installed interface. The frozen case remains SYN-RC-1.
 
+**6 December successor:** the [D2 admission card](../admissions/REA1-D2-2026-12-06.md)
+now records the inspected archive directory and three selected members. It remains
+NOT ADMITTED. Its versioned API responses do not corroborate the earlier licence
+label below; reuse permission is UNKNOWN. Historical access/read-scope statements
+below describe 23 November. [ADR-006](../decisions/ADR-006.md) sets the proposed
+successor research priority while leaving this retention gate unchanged.
+
 **Next milestone:** admit one revision-specific record that can settle whether
 retention ambiguity changes a useful recovery decision, or retain a negative
 result. A new planner is not the next deliverable. The immediate physical-research

@@ -1,8 +1,17 @@
 # CARTAN memory
 
-Resume here: [engine handoff](checkpoints/research-20261123-engine-handoff.md)
-records Daniel's accepted next step, the first deliverable, missing input,
-stop/advance conditions and current repository/sibling boundaries.
+Resume here: [RCA-1 decision information](checkpoints/research-20261206-rca1-decision-information.md)
+records the public-reference packet, exact analytical calculation, calibration
+gate refinement, passed checks and missing physical admission evidence.
+
+Earlier: [6 December successor review](checkpoints/research-20261206-successor-review.md)
+records the completed archive admission review, rigorous assessment of Daniel's
+successor proposal, source corrections, proposed four-arm study and exact next
+requirements/calibration gate. No physical experiment or advantage is established.
+
+Earlier accepted direction: [engine handoff](checkpoints/research-20261123-engine-handoff.md)
+preserves the retention milestone and repository boundaries. Its archive-review
+deliverable is now completed; retention remains parked pending applicable evidence.
 
 Latest engine direction: [evidence that changes an outcome](checkpoints/research-20261123-engine-direction.md)
 records the next milestone, current primary-method checks and the unchanged REA-1

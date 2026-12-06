@@ -1,5 +1,40 @@
 # CARTAN research priorities
 
+## Analytical continuation: 6 December 2026
+
+[RCA-1](successor/rca1/README.md) now supplies the public-reference packet and
+bounded calculation proposed by [ADR-007](decisions/ADR-007.md). Astrobee is a
+documented reference, not an admitted unit or customer. The analysis makes
+calibration decision-specific: behavioral requirements may not need absolute
+inertia; absolute-load and disturbance requirements may. Conventional algebra
+is sufficient for the declared examples. The physical four-arm study is unexecuted.
+
+The next physical input is one accepted change dossier with current revisions,
+requirement owner, actual conventional workflow, complete logs, reference metrology
+and measured across-change calibration bounds. Do not repeat this toy calculation
+as evidence of commercial value or physical progress. G0/G1 admission remains open.
+
+## Current successor assessment: 6 December 2026
+
+[ADR-006](decisions/ADR-006.md) recommends physical architecture and evidence
+co-design for repeated spacecraft changes. The next desk deliverable is one
+revision-specific requirements-and-error-budget packet, with independent reference
+information and a competent conventional comparison. [RCA-0](successor/first-study.md)
+is proposed and unexecuted; a single-axis study would test metrology and a bounded
+decision before any scaling or flight claim. No hardware program is accepted here.
+
+The [source audit](successor/sources-2026-12-06.md) qualifies the proposal's prior-art,
+mathematical and flight-opportunity claims. Platform ownership remains a long-term
+option. Evidence gates replace calendar commitments. No new observer, connector,
+controller or complete spacecraft implementation is started.
+
+Retention stays parked. The [completed D2 admission card](admissions/REA1-D2-2026-12-06.md)
+retains **BLOCKED ON PHYSICAL EVIDENCE**. The following November priorities remain
+the conditional retention plan if applicable evidence arrives; they are not an
+instruction to repeat the completed archive review or resume a planner now.
+
+## Preserved retention plan: 23 November 2026
+
 Updated 23 November 2026. The destination remains maintainable, upgradeable
 spacecraft. The latest [synthetic retention result](decisions/RETENTION-2026-11-23.md)
 finds ordinary recovery sufficient. [REA-1](experiments/retention-evidence-admission.md)

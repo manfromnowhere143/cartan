@@ -1,0 +1,20 @@
+{
+  "schema": "rca1-illustration-v1",
+  "evidence_class": "constructed_analytical_examples",
+  "units": "normalized_illustrative_units_not_hardware_parameters",
+  "purpose": "Boundary examples selected to check algebra and decision distinctions; not a sampled population, hardware specification or performance benchmark.",
+  "cases": [
+    {"id":"exact_reference", "a0":["2","2"], "a1":["1","1"], "delta":["1","1"], "gain_ratio":["1","1"], "inertia_cap":"1"},
+    {"id":"finite_stable_gain", "a0":["1.98","2.02"], "a1":["0.99","1.01"], "delta":["0.99","1.01"], "gain_ratio":["1","1"], "inertia_cap":"1.1"},
+    {"id":"finite_two_percent_gain", "a0":["1.98","2.02"], "a1":["0.99","1.01"], "delta":["0.99","1.01"], "gain_ratio":["0.98","1.02"], "inertia_cap":"1.1"},
+    {"id":"finite_five_percent_gain", "a0":["1.98","2.02"], "a1":["0.99","1.01"], "delta":["0.99","1.01"], "gain_ratio":["0.95","1.05"], "inertia_cap":"1.1"},
+    {"id":"above_illustrative_limit", "a0":["1.98","2.02"], "a1":["0.99","1.01"], "delta":["0.99","1.01"], "gain_ratio":["1","1"], "inertia_cap":"0.9"},
+    {"id":"same_data_gain_confounded", "a0":["2","2"], "a1":["1","1"], "delta":["1","1"], "gain_ratio":["0.75","1"], "inertia_cap":"1.1"},
+    {"id":"zero_denominator_boundary", "a0":["2","2"], "a1":["1","1"], "delta":["1","1"], "gain_ratio":["0.5","1"], "inertia_cap":"2"},
+    {"id":"nearly_equal_response", "a0":["0.99","1.01"], "a1":["0.99","1.01"], "delta":["1","1"], "gain_ratio":["1","1"], "inertia_cap":"100"},
+    {"id":"inconsistent_positive_change", "a0":["1","1"], "a1":["2","2"], "delta":["1","1"], "gain_ratio":["1","1"], "inertia_cap":"2"},
+    {"id":"unknown_gain_relation", "a0":["2","2"], "a1":["1","1"], "delta":["1","1"], "gain_ratio":null, "inertia_cap":"1.1"},
+    {"id":"zero_reference_increment_outside_scope", "a0":["2","2"], "a1":["1","1"], "delta":["0","0"], "gain_ratio":["1","1"], "inertia_cap":"1.1"},
+    {"id":"reversed_bounds_invalid", "a0":["2.02","1.98"], "a1":["0.99","1.01"], "delta":["0.99","1.01"], "gain_ratio":["1","1"], "inertia_cap":"1.1"}
+  ]
+}

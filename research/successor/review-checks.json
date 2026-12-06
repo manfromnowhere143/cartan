@@ -1,0 +1,130 @@
+{
+  "record": "CARTAN documentation review and preservation checks",
+  "utc": "2026-12-06T07:52:00.943436+00:00",
+  "starting_head": "4dacd8be69ce7ad1a9abba0ee1af8926f4fbaaa9",
+  "status": "PASS",
+  "scope": "Documentation, retrieved byte identity and illustrative arithmetic only. No scientific comparison, code test suite, physical test, formal theorem verification or new setup validation.",
+  "tracked_files_at_start": 547,
+  "tracked_files_unchanged_from_start": 542,
+  "intentional_tracked_document_changes": [
+    "docs/SESSION_HANDOFF.md",
+    "memory/INDEX.md",
+    "research/README.md",
+    "research/ROADMAP.md",
+    "research/experiments/retention-evidence-admission.md"
+  ],
+  "preexisting_config_environment_preserved": true,
+  "unexpected_tracked_changes": [],
+  "packet_files": [
+    {
+      "file": "00-LOCAL-READING-LIST.md",
+      "matches": true
+    },
+    {
+      "file": "READ-FIRST-AUDIT-2026-11-16.md",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-00-Environment-Setup-Prompt.txt",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Monday-Research-Handoff-v3-2026-11-15.md",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Evidence-Prior-Art-Ledger-v1-2026-11-15.md",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Gemini-Source-Audit-2026-11-15.md",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Codex-Handoff-v2-2026-11-15.md",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Research-Appendix-2026-11-15.pdf",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Visual-Deck-2026-11-15.pdf",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Visual-Laboratory-Codex-Mission-2026-11-15.md",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-01-Backend-Research-Prompt.txt",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-02-Frontend-Visual-Laboratory-Prompt.txt",
+      "matches": true
+    }
+  ],
+  "local_markdown_targets_checked": 102,
+  "markdown_scope": [
+    "docs/SESSION_HANDOFF.md",
+    "memory/INDEX.md",
+    "memory/checkpoints/research-20261206-successor-review.md",
+    "research/README.md",
+    "research/ROADMAP.md",
+    "research/admissions/REA1-D2-2026-12-06.md",
+    "research/decisions/ADR-006.md",
+    "research/experiments/retention-evidence-admission.md",
+    "research/successor/first-study.md",
+    "research/successor/sources-2026-12-06.md"
+  ],
+  "markdown_check_limit": "Local target existence and balanced fenced blocks; no browser rendering, external-link uptime test or Mermaid parser validation.",
+  "new_json_files_parsed": [
+    "research/admissions/REA1-D2-2026-12-06-inventory.json",
+    "research/admissions/REA1-D2-2026-12-06-receipt.json",
+    "research/successor/retrievals.json",
+    "research/successor/review-checks.json"
+  ],
+  "admission_inventory_hash_matches": true,
+  "admission_inventory_entries": 217,
+  "selected_member_hashes": [
+    {
+      "member": "matlab_without_code/FIG5.txt",
+      "matches": true
+    },
+    {
+      "member": "matlab_without_code/S_FIG1_force_only.txt",
+      "matches": true
+    },
+    {
+      "member": "matlab_without_code/S_FIG1_wiggling.txt",
+      "matches": true
+    }
+  ],
+  "successor_source_files_hashed": 7,
+  "successor_source_response_bytes": 7375218,
+  "scratch_bytes_at_check": 29807706,
+  "illustrative_arithmetic": {
+    "payload_inertia_kg_m2": 0.0225,
+    "payload_inertia_ratio": 9,
+    "angular_acceleration_rad_s2": 0.4444444444444444,
+    "bernoulli_zero_event_upper95": {
+      "59": 0.049507609888227,
+      "299": 0.009969146792899286
+    },
+    "scope": "Arithmetic illustrations, not observed data, rig parameters or reliability evidence."
+  },
+  "git_diff_check": "PASS",
+  "reviewed_document_sha256": {
+    "docs/SESSION_HANDOFF.md": "833a7026f3e646494456aa670e95f2270b44c99c207e885df9c86a3474b1f9ce",
+    "memory/INDEX.md": "9c7e7a59a62fc50107e81a64e215d57913f426f04558f606ac4eea3b6c8aeac7",
+    "memory/checkpoints/research-20261206-successor-review.md": "6cd3865d573762eb38e4afaa1dece9641ace497246175c112bbe9594c44f1f86",
+    "research/README.md": "8d746bea9337cc002572ad8b650ba3b3d4229aaedefbb30fcfb9fb72cdd932c1",
+    "research/ROADMAP.md": "ad864bb99bd5b4c924732af703d2501e038f78954ba7b8b74716ddb31cbb57c3",
+    "research/admissions/REA1-D2-2026-12-06.md": "7ba25a2f6667e831086b0985682c8885de3096655fb6fdcb47e542869ec03223",
+    "research/decisions/ADR-006.md": "f1b27dfc3a0035b0de6e531a58a79724ef9fd5d2862167e6e5138b0aa4b2f9a1",
+    "research/experiments/retention-evidence-admission.md": "ea23e92981f74862311bb31d53be1afee55eb027c1c0b528c1b212a118afa594",
+    "research/successor/first-study.md": "353ac74a9db6b36ba37fc238506c9f4790318cb4e7ac92d4f87c9b3d3e1a29f9",
+    "research/successor/sources-2026-12-06.md": "fff958749206f2fdf34543aacbbc4b0763392de3d8cbf8510f2e6c7c3cb37723"
+  }
+}

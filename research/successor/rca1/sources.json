@@ -1,0 +1,107 @@
+{
+  "record": "RCA-1 public reference source-byte receipts",
+  "access_date": "2026-12-06",
+  "scope": "Read scopes and applicability are in PACKET.md. Public files retained only in scratch; no external code executed. Redirect query parameters omitted. Failed oversized guide response was discarded.",
+  "retrievals": [
+    {
+      "file": "astrobee-guide-2017.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/20170011683/downloads/20170011683.pdf",
+      "retrieved_utc": "2026-12-06T08:19:00.843078+00:00",
+      "error": "response limit",
+      "sampled_response_bytes_discarded": 16777217
+    },
+    {
+      "file": "astrobee-interface-2018.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/20190002595/downloads/20190002595.pdf",
+      "retrieved_utc": "2026-12-06T08:19:05.217737+00:00",
+      "status": 200,
+      "bytes": 5947344,
+      "sha256": "341e8d821601a05a1ed55918b8f884c4bf889f9e32a23b1f1f51cc3293b5c326",
+      "text_extract_exit": 0,
+      "text_extract_stderr": "",
+      "final_url_without_query": "https://sti-public.s3.us-gov-west-1.amazonaws.com/20190002595/20190002595.pdf"
+    },
+    {
+      "file": "astrobee-drawing-2019.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/20190034039/downloads/20190034039.pdf",
+      "retrieved_utc": "2026-12-06T08:19:08.593132+00:00",
+      "status": 200,
+      "bytes": 826191,
+      "sha256": "a9e373cd45e51a96d5493d2b501b38e2895845041787a885f1cc14c4d17473dc",
+      "text_extract_exit": 0,
+      "text_extract_stderr": "",
+      "final_url_without_query": "https://sti-public.s3.us-gov-west-1.amazonaws.com/20190034039/20190034039.pdf"
+    },
+    {
+      "file": "astrobee-review-2026.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/20260001396/downloads/astrobee_IEEE_TFR_2026_compressed.pdf",
+      "retrieved_utc": "2026-12-06T08:19:11.396969+00:00",
+      "status": 200,
+      "bytes": 1854947,
+      "sha256": "e11b7d37b3bdae10d1ad2121b53798273989b9f34ee77d7ed5f34a8082fdf9f6",
+      "text_extract_exit": 0,
+      "text_extract_stderr": "",
+      "final_url_without_query": "https://sti-public.s3.us-gov-west-1.amazonaws.com/20260001396/astrobee_IEEE_TFR_2026_compressed.pdf"
+    },
+    {
+      "file": "astrobee-master.json",
+      "url": "https://api.github.com/repos/nasa/astrobee/commits/master",
+      "retrieved_utc": "2026-12-06T08:19:14.436106+00:00",
+      "status": 200,
+      "bytes": 7506,
+      "sha256": "b5bdd658bc254d814af0bad03bcd4f0f172e4d782176ecc6a7b084a036e60e3d",
+      "final_url_without_query": "https://api.github.com/repos/nasa/astrobee/commits/master"
+    },
+    {
+      "file": "astrobee-tree.json",
+      "url": "https://api.github.com/repos/nasa/astrobee/git/trees/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c?recursive=1",
+      "retrieved_utc": "2026-12-06T08:19:46.516257+00:00",
+      "status": 200,
+      "bytes": 844068,
+      "sha256": "11f9109c8d9640b9a1f8089ef3e912100c6ecfd6daa539546044144c3ba6a5b5"
+    },
+    {
+      "file": "code-astrobee__config__mobility__choreographer.config",
+      "url": "https://raw.githubusercontent.com/nasa/astrobee/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/astrobee/config/mobility/choreographer.config",
+      "commit": "bf43a42d5f89bf0679e51ab25e7a9b7800313e9c",
+      "retrieved_utc": "2026-12-06T08:20:00.718620+00:00",
+      "status": 200,
+      "bytes": 12076,
+      "sha256": "f8c67e4eb359e16589c63ebaec78c83f873896a2ee3dfb6ad6e50e145273bac8"
+    },
+    {
+      "file": "code-astrobee__config__worlds__iss.config",
+      "url": "https://raw.githubusercontent.com/nasa/astrobee/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/astrobee/config/worlds/iss.config",
+      "commit": "bf43a42d5f89bf0679e51ab25e7a9b7800313e9c",
+      "retrieved_utc": "2026-12-06T08:20:01.100538+00:00",
+      "status": 200,
+      "bytes": 10548,
+      "sha256": "62282660544a128e78f456f3e280bf4707771b73787b4bb0d59368a389345f08"
+    },
+    {
+      "file": "code-communications__ff_msgs__srv__SetInertia.srv",
+      "url": "https://raw.githubusercontent.com/nasa/astrobee/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/communications/ff_msgs/srv/SetInertia.srv",
+      "commit": "bf43a42d5f89bf0679e51ab25e7a9b7800313e9c",
+      "retrieved_utc": "2026-12-06T08:20:01.488870+00:00",
+      "status": 200,
+      "bytes": 952,
+      "sha256": "7d9a49a506e38ec7e3da9830e070807904890dd3db7a1809045d90651f3ab7b3"
+    },
+    {
+      "file": "code-mobility__choreographer__src__choreographer_nodelet.cc",
+      "url": "https://raw.githubusercontent.com/nasa/astrobee/bf43a42d5f89bf0679e51ab25e7a9b7800313e9c/mobility/choreographer/src/choreographer_nodelet.cc",
+      "commit": "bf43a42d5f89bf0679e51ab25e7a9b7800313e9c",
+      "retrieved_utc": "2026-12-06T08:20:01.967592+00:00",
+      "status": 200,
+      "bytes": 56513,
+      "sha256": "ebd8c251891a8ccdb78b46caf46251d5ed2fbf315401e54cfd956168e3965649"
+    }
+  ],
+  "hosted_only_source": {
+    "url": "https://www.bipm.org/documents/20126/2071204/JCGM_100_2008_E.pdf",
+    "version": "JCGM 100:2008 corrected 2010",
+    "scope": "Sections 5.1.2-5.1.6 and 5.2.1 via hosted text",
+    "sha256": null,
+    "sha256_status": "not_locally_retrieved"
+  }
+}

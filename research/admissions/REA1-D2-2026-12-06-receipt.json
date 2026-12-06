@@ -1,0 +1,265 @@
+{
+  "record_id": "REA1-D2-20261206",
+  "owner": "research",
+  "branch": "research/architecture",
+  "starting_head": "4dacd8be69ce7ad1a9abba0ee1af8926f4fbaaa9",
+  "created_utc": "2026-12-06T07:38:18.588472+00:00",
+  "status": "NOT ADMITTED for interrupted supported-capture retention; BLOCKED ON PHYSICAL EVIDENCE",
+  "evidence_class": "Manual source and archive admission review; not a dataset replay or physical result",
+  "candidate": {
+    "title": "Force-Moment Mechanics of Wiggling in Connector Insertion",
+    "doi": "10.6084/m9.figshare.32133736.v1",
+    "version": 1,
+    "published_date": "2026-04-30T10:17:07Z",
+    "file": {
+      "id": 64134163,
+      "name": "dataset.zip",
+      "size": 957205208,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/64134163",
+      "supplied_md5": "42fe8892c8b4498ef3703f027dc9d39f",
+      "computed_md5": "42fe8892c8b4498ef3703f027dc9d39f",
+      "mimetype": "application/zip"
+    },
+    "license_as_returned": {
+      "value": null,
+      "name": null,
+      "url": null
+    },
+    "full_archive_sha256": "UNKNOWN; complete archive not retrieved",
+    "full_archive_md5_independently_verified": false
+  },
+  "paper": {
+    "doi": "10.1038/s41467-026-74643-3",
+    "pmcid": "PMC13447849",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13447849/",
+    "publication_date": "2026-06-25",
+    "publisher_indexed_version_of_record": "2026-08-07",
+    "access_date_utc": "2026-12-06",
+    "read_scope": [
+      "Introduction",
+      "Results: two-leg model, equations 1-4 and nine-case discussion",
+      "Results: two-pin connector experiment and figure captions 4-5",
+      "Discussion: constraints and model limitations",
+      "Methods: overall design, displacement measurement, static-friction estimation",
+      "Data availability and license notice"
+    ],
+    "raw_article_sha256": "UNKNOWN; scientific text read through hosted web, direct HTML retrieval returned a challenge",
+    "supplement_status": "NOT INSPECTED; PMC links returned a browser challenge and publisher-CDN attempt failed DNS",
+    "movies_status": "NOT RETRIEVED"
+  },
+  "retrievals": [
+    {
+      "source_url": "https://api.figshare.com/v2/articles/32133736/versions/1",
+      "access_date_utc": "2026-12-06",
+      "http_status": 200,
+      "bytes": 2340,
+      "sha256": "943346f8524d421eb81daefeb96f8e5d6014cf4f688843297a36630fed564ed9"
+    },
+    {
+      "source_url": "https://api.figshare.com/v2/articles/32133736",
+      "utc": "2026-12-06T07:36:09.918992+00:00",
+      "requested_headers": {},
+      "status": 200,
+      "content_type": "application/json",
+      "content_range": null,
+      "content_length": "2338",
+      "file": "figshare-current.json",
+      "bytes": 2338,
+      "sha256": "8c6e9e32c76863f85ab4bd6806cd0847ba03dfc4e17a2d8c2dd5bbec285c1fe3",
+      "elapsed_s": 0.365
+    },
+    {
+      "source_url": "https://ndownloader.figshare.com/files/64134163",
+      "utc": "2026-12-06T07:36:10.284113+00:00",
+      "requested_headers": {
+        "Range": "bytes=957139651-957205207"
+      },
+      "status": 206,
+      "content_type": "application/zip",
+      "content_range": "bytes 957139651-957205207/957205208",
+      "content_length": "65557",
+      "file": "archive-tail.bin",
+      "bytes": 65557,
+      "sha256": "448aa05b8c0548e685827671f88c779a34fd59adabe04aea71fa7ea914017f84",
+      "elapsed_s": 0.597
+    },
+    {
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13447849/",
+      "utc": "2026-12-06T07:36:10.880849+00:00",
+      "requested_headers": {},
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "content_range": null,
+      "content_length": null,
+      "file": "pmc-full.html",
+      "bytes": 21474,
+      "sha256": "74fae5d5591a04de2b3d35dc8ad79342a5ce968ab6502d9daf9783b0195c6c01",
+      "elapsed_s": 0.244,
+      "content_disposition": "reCAPTCHA challenge HTML; not the scientific article. Main text was read through the hosted web tool."
+    },
+    {
+      "source_url": "https://figshare.com/articles/dataset/Force-Moment_Mechanics_of_Wiggling_in_Connector_Insertion/32133736/1",
+      "utc": "2026-12-06T07:37:41.782291+00:00",
+      "status": 202,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content_type": "text/html; charset=UTF-8"
+    },
+    {
+      "source_url": "https://static-content.springer-cdn.com/esm/art%3A10.1038%2Fs41467-026-74643-3/MediaObjects/41467_2026_74643_MOESM1_ESM.pdf",
+      "utc": "2026-12-06T07:37:10.248478+00:00",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "elapsed_s": 0.147
+    }
+  ],
+  "member_retrievals": [
+    {
+      "source_url": "https://ndownloader.figshare.com/files/64134163",
+      "member": "matlab_without_code/FIG5.txt",
+      "utc": "2026-12-06T07:36:58.705820+00:00",
+      "range": "bytes=847727374-853654839",
+      "http_status": 206,
+      "response_bytes": 5927466,
+      "response_sha256": "4daf4e07e43f6aa686795f283dbea327c07add65474644de384d9ca30ef061de",
+      "member_bytes": 17146529,
+      "member_sha256": "f471539ebfd4668e5a9d3382a0c5df86b783fe06d8e5a896e55a9c994d5db42f",
+      "crc32_matches": true,
+      "elapsed_s": 0.92
+    },
+    {
+      "source_url": "https://ndownloader.figshare.com/files/64134163",
+      "member": "matlab_without_code/S_FIG1_force_only.txt",
+      "utc": "2026-12-06T07:36:59.364240+00:00",
+      "range": "bytes=853653922-853973351",
+      "http_status": 206,
+      "response_bytes": 319430,
+      "response_sha256": "b050e4afe2a3b2cec194e2ff37b3be786e4b165e4e60a2f5d7a1cf1684195724",
+      "member_bytes": 1069491,
+      "member_sha256": "31a91a9ae2f22edc4d6e9f167fbb30873f0400e06ecd808089c0a603fcb3e0b7",
+      "crc32_matches": true,
+      "elapsed_s": 0.629
+    },
+    {
+      "source_url": "https://ndownloader.figshare.com/files/64134163",
+      "member": "matlab_without_code/S_FIG1_wiggling.txt",
+      "utc": "2026-12-06T07:36:59.980580+00:00",
+      "range": "bytes=853972447-854292570",
+      "http_status": 206,
+      "response_bytes": 320124,
+      "response_sha256": "61807ad8a44482bb187c173c540020be8c090e19badd742f9e11722c5e087e63",
+      "member_bytes": 1088446,
+      "member_sha256": "a9e34bc99332964661931cf235e19aa0bb96585ca7d85d37f0ecd76e70b8f6d3",
+      "crc32_matches": true,
+      "elapsed_s": 0.609
+    }
+  ],
+  "member_structure": [
+    {
+      "member": "FIG5.txt",
+      "data_rows": 85970,
+      "column_counts": [
+        13
+      ],
+      "blank_rows": 0,
+      "nonnumeric_rows": 0,
+      "nonfinite_cells": 0,
+      "header_present": false,
+      "first_column_first": "0",
+      "first_column_last": "85.969",
+      "first_column_min_delta": "0.001",
+      "first_column_max_delta": "0.001",
+      "first_column_nonincreasing_steps": 0,
+      "units": "UNKNOWN; no file header or inspected column dictionary",
+      "interpretation": "Structural inventory only; first column not admitted as calibrated clock."
+    },
+    {
+      "member": "S_FIG1_force_only.txt",
+      "data_rows": 24000,
+      "column_counts": [
+        5
+      ],
+      "blank_rows": 0,
+      "nonnumeric_rows": 0,
+      "nonfinite_cells": 0,
+      "header_present": false,
+      "first_column_first": "0.000752203",
+      "first_column_last": "24.1918",
+      "first_column_min_delta": "0.0000",
+      "first_column_max_delta": "0.0066",
+      "first_column_nonincreasing_steps": 3,
+      "units": "UNKNOWN; no file header or inspected column dictionary",
+      "interpretation": "Structural inventory only; first column not admitted as calibrated clock."
+    },
+    {
+      "member": "S_FIG1_wiggling.txt",
+      "data_rows": 25065,
+      "column_counts": [
+        5
+      ],
+      "blank_rows": 0,
+      "nonnumeric_rows": 0,
+      "nonfinite_cells": 0,
+      "header_present": false,
+      "first_column_first": "0",
+      "first_column_last": "25.2829",
+      "first_column_min_delta": "0.0000",
+      "first_column_max_delta": "0.0063",
+      "first_column_nonincreasing_steps": 3,
+      "units": "UNKNOWN; no file header or inspected column dictionary",
+      "interpretation": "Structural inventory only; first column not admitted as calibrated clock."
+    }
+  ],
+  "directory_summary": {
+    "entries": 217,
+    "files": 205,
+    "directories": 12,
+    "file_extension_counts": {
+      ".slk": 54,
+      ".csv": 108,
+      ".lnk": 1,
+      ".exe": 2,
+      ".txt": 40
+    },
+    "total_uncompressed_bytes_as_listed": 1422769188,
+    "no_matching_documentation_names": {
+      "case_insensitive_substrings": [
+        "readme",
+        "license",
+        "manual",
+        "calib",
+        "schema",
+        "doc"
+      ],
+      "scope": "Member names only; does not establish absence of documentation inside uninspected members."
+    }
+  },
+  "inventory_file": "REA1-D2-2026-12-06-inventory.json",
+  "inventory_sha256": "dea95d5ef1621a6fcea573606725a43b26c939a933df2a8a1ea46fe65129256e",
+  "physical_claims_admitted": [],
+  "scratch_directory": "/private/tmp/cartan-rea1-20261206-i7nghuri",
+  "resource_bounds": {
+    "workers": 1,
+    "http_timeout_seconds": 25,
+    "maximum_selected_response_bytes": 8388608,
+    "maximum_member_uncompressed_bytes": 33554432,
+    "planned_local_network_body_budget_bytes": 20971520,
+    "planned_scratch_bytes": 104857600,
+    "note": "No bulk ZIP, executables, human EMG records, movies, package installation or model session. Hosted web retrieval bytes are not metered here."
+  },
+  "local_successful_response_bytes": 6658729,
+  "checks": [
+    "12 packet files matched recorded SHA-256 and size",
+    "ZIP end record and complete central directory parsed within the 65,557-byte suffix",
+    "Independent Python zipfile catalogue agrees on 217 entries",
+    "Selected local headers, decompressed sizes and CRC32 match the directory",
+    "All rows of three selected members checked for numeric shape and first-column increments"
+  ],
+  "limitations": [
+    "Only three of 205 regular files read; no universal archive-content absence claim",
+    "No independent full archive MD5 or SHA-256",
+    "No verified column dictionary or timing/error semantics",
+    "No independent retention-capacity reference, revision-specific restart/interlock dossier or owner-backed limits",
+    "No replay, comparative inference, replication, hardware work or product implementation"
+  ]
+}

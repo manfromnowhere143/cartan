@@ -1,9 +1,21 @@
 # CARTAN research
 
-Current decision, 23 November 2026: ordinary retry and supported abort suffice
-in the frozen synthetic retention case. Physical decision relevance remains
-unresolved. The next input is a revision-specific record with independent
-retention evidence, the complete ordinary history and owner-backed limits.
+Latest continuation: [RCA-1](successor/rca1/README.md), 6 December 2026, completes
+a public-reference requirements packet and exact conditional calculations. It
+distinguishes behavioral decisions from absolute-load decisions and quantifies
+how assumed calibration drift can affect evidence reuse. Twelve software tests
+pass; all examples are constructed. No physical gate or algorithmic advantage
+is established. [ADR-007](decisions/ADR-007.md) records the implementation boundary.
+
+Current review, 6 December 2026: [ADR-006](decisions/ADR-006.md) recommends a
+bounded successor investigating physical architecture and evidence for repeated
+hardware changes. The [source audit](successor/sources-2026-12-06.md) and
+[proposed study](successor/first-study.md) precede implementation. This is a
+research recommendation, not an accepted hardware program or demonstrated advantage.
+
+Interrupted retention remains parked: ordinary retry and supported abort suffice
+in SYN-RC-1. The completed [archive admission review](admissions/REA1-D2-2026-12-06.md)
+does not admit a physical retention record. Its physical-evidence gate remains open.
 
 ## Start with the current question
 
@@ -13,6 +25,10 @@ retention evidence, the complete ordinary history and owner-backed limits.
    methods, public archive triage, required records and falsification rules.
 3. [Research priorities](ROADMAP.md): what the evidence permits next.
 4. [Session handoff](../docs/SESSION_HANDOFF.md): integrated state and lane ownership.
+
+The four links above preserve the retention question. For the current successor
+assessment, begin with ADR-006 and its linked sources/protocol. Earlier results
+below have not been revised to support the broader ambition.
 
 ## Completed studies
 
