@@ -48,7 +48,7 @@ def verify(package):
             'canonical_ignores_presentation_query':('rel="canonical" href="'+ORIGIN+route+'"').encode() in data,
             'exact_prerendered_view':data==(static/route.lstrip('/')/'index.html').read_bytes(),
             'not_accidentally_noindexed':'noindex' not in headers.get('x-robots-tag','')}})
-    for path in ['/not-a-cartan-page/','/.env.local','/qa/hero-review.html','/release-review.html','/docs/asset-registry.json','/qa/stability-review.html','/assets/vision.jpg','/assets/module.jpg']:
+    for path in ['/not-a-cartan-page/','/.env.local','/qa/hero-review.html','/release-review.html','/docs/asset-registry.json','/qa/stability-review.html','/assets/vision.jpg','/assets/module.jpg','/assets/cartan/CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4']:
         status,headers,data=fetch(path)
         rows.append({'path':path,'status':status,'checks':{
             'real_404':status==404,'noindex':'noindex' in headers.get('x-robots-tag',''),
@@ -60,8 +60,8 @@ def verify(package):
             rows.append({'path':path,'status':status,'checks':{'canonical_redirect':status==308 and headers.get('location')==route}})
     status,headers,_=fetch('/',origin='http://cartan.danielwahnich.dev')
     rows.append({'path':'http://cartan.danielwahnich.dev/','status':status,'checks':{'redirect_to_https':status in [301,308] and headers.get('location')==ORIGIN+'/'}})
-    for name in ['cartan-hero-desktop-720p.mp4','cartan-hero-mobile-540p.mp4','CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4']:
-        path='/assets/cartan/'+name;status,headers,data=fetch(path,'bytes=0-1023')
+    for name in sorted(name for name in manifest['files'] if name.endswith('.mp4')):
+        path='/'+name;status,headers,data=fetch(path,'bytes=0-1023')
         rows.append({'path':path,'range':'bytes=0-1023','status':status,'checks':{
             'partial_content':status==206,'content_range':headers.get('content-range','').startswith('bytes 0-1023/'),
             'original_range_bytes':data==(static/path.lstrip('/')).read_bytes()[:1024]}})
