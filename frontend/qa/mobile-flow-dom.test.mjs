@@ -63,6 +63,6 @@ test('all interior destinations offer native touch actions and nonmodal rotation
    assert.equal(q(f,'#module-scene'),scene);assert.equal(f.w.scrollY,0);
   }
   tap(f,'.instrument-rail a[href="/"]');assert.equal(f.w.location.pathname,'/');
-  tap(f,'.primary');await wait();assert.equal(f.w.location.pathname,'/laboratory/');assert.equal(f.w.scrollY,0);
+  tap(f,'.home-nav a[href="/laboratory/"]');await wait();assert.equal(f.w.location.pathname,'/laboratory/');assert.equal(f.w.scrollY,0);
  }finally{await f.close();}
 });

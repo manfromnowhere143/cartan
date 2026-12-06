@@ -27,7 +27,7 @@ function rig({reduced=false,forced=false,saveData=false,gpu=true,late=false,unav
 }
 test('hero loads no scene module; first interior import mounts one persistent fallback',async()=>{
   const f=await fixture();assert.deepEqual(f.imports,[]);
-  click(f,'.primary');await wait();
+  click(f,'.home-nav a[href="/laboratory/"]');await wait();
   assert.deepEqual(f.imports,['./spatial-scene.mjs']);assert.equal(f.d.querySelectorAll('.spatial-canvas').length,1);
   assert.equal(f.d.querySelector('#module-scene').dataset.renderer,'drawing');
   click(f,'[data-component="retention"]');click(f,'#scene-annotation');click(f,'#interface-open');await wait();

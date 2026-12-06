@@ -23,7 +23,7 @@ test('part → annotation → inspector → interface → evidence → Back keep
  const f=await fixture({url:'/laboratory/?camera=profile&layout=separated&render=drawing'});
  try{
   const scene=q(f,'#module-scene'),viewport=q(f,'#spatial-viewport');
-  click(f,'#part-isolation');assert.equal(q(f,'#scene-annotation').hidden,false);assert.match(q(f,'#annotation-fact').textContent,/separate evidence/);
+  click(f,'#part-isolation');assert.equal(q(f,'#scene-annotation').hidden,false);assert.match(q(f,'#annotation-fact').textContent,/separate checks/);
   assert.equal(q(f,'#workspace-inspector').open,false);assert.equal(params(f).get('camera'),'profile');
   click(f,'#part-isolation');assert.equal(params(f).get('panel'),'part');assert.equal(q(f,'#workspace-inspector').open,true);
   assert.equal(f.d.activeElement.id,'inspector-title');assert.ok(q(f,'#inspector-content').contains(q(f,'#part-reading')));

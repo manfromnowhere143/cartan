@@ -336,7 +336,7 @@ window.addEventListener('hashchange',()=>{
   history.replaceState({},'',workspaceURL(state));showState(state);
 });
 document.addEventListener('keydown',event=>{
-  if(event.defaultPrevented||event.key!=='Escape'||dialog.open||currentState.view==='home')return;
+  if(event.defaultPrevented||event.key!=='Escape'||currentState.view==='home')return;
   if(event.target.closest?.('input,textarea,select,[contenteditable="true"]'))return;
   event.preventDefault();
   if(currentState.panel){closePanel();return;}

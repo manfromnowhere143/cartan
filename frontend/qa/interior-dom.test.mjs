@@ -8,7 +8,7 @@ const click=(f,s)=>f.click(f.d.querySelector(s));
 test('complete lab / part / interface / interruption / evidence / return sequence',async()=>{
   const f=await fixture();const scene=f.d.querySelector('#module-scene');
   assert.equal(f.requests.length,0,'no fixture request on hero entry');
-  click(f,'.primary');click(f,'[data-component="retention"]');
+  click(f,'.home-nav a[href="/laboratory/"]');click(f,'[data-component="retention"]');
   assert.equal(f.w.location.search,'?part=retention');assert.equal(f.requests.length,0);
   click(f,'#scene-annotation');assert.equal(f.d.querySelector('#workspace-inspector').open,true);
   click(f,'#interface-open');assert.equal(f.d.querySelector('#interface-detail').hidden,false);
@@ -26,7 +26,7 @@ test('complete lab / part / interface / interruption / evidence / return sequenc
   await f.close();
 });
 test('Back and Forward restore selection, disclosure and focus',async()=>{
-  const f=await fixture({width:1440});click(f,'.primary');click(f,'[data-component="retention"]');
+  const f=await fixture({width:1440});click(f,'.home-nav a[href="/laboratory/"]');click(f,'[data-component="retention"]');
   click(f,'#scene-annotation');click(f,'#interface-open');click(f,'#inspect-transfer');await wait();
   f.w.history.back();await wait();
   assert.equal(state(f),'laboratory');assert.equal(f.d.querySelector('#interface-detail').hidden,false);
@@ -72,14 +72,22 @@ test('late fixture arrival cannot change a newer route, part or focused control'
 });
 test('reduced motion and data saving preserve the complete sequence without hero source',async()=>{
   for(const prefs of [{reduced:true},{saveData:true}]){
-    const f=await fixture(prefs);click(f,'.primary');click(f,'[data-component="retention"]');click(f,'#scene-annotation');click(f,'#interface-open');click(f,'#inspect-transfer');await wait();
+    const f=await fixture(prefs);click(f,'.home-nav a[href="/laboratory/"]');click(f,'[data-component="retention"]');click(f,'#scene-annotation');click(f,'#interface-open');click(f,'#inspect-transfer');await wait();
     assert.equal(f.d.querySelector('#possible-states').hidden,false);assert.equal(f.d.querySelector('#hero-video').hasAttribute('src'),false);await f.close();
   }
 });
-test('film Escape stays native and does not navigate the underlying workspace',async()=>{
-  const f=await fixture();click(f,'.film-open');f.d.dispatchEvent(new f.w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
-  assert.equal(state(f),'home');assert.equal(f.d.querySelector('#film-dialog').open,true,'jsdom does not implement native Escape; application leaves it alone');
-  click(f,'#film-close');assert.equal(f.d.activeElement.className,'film-open');await f.close();
+test('home controls retain names and artwork failure preserves the brand fallback',async()=>{
+  const f=await fixture();
+  try {
+    const motion=f.d.querySelector('#motion-toggle');
+    assert.equal(motion.getAttribute('aria-label'),'Pause background motion');
+    click(f,'#motion-toggle');assert.equal(motion.getAttribute('aria-label'),'Play background motion');
+    f.d.querySelector('.home-brand-image').dispatchEvent(new f.w.Event('error'));
+    assert.equal(f.d.querySelector('.home-brand-art').hidden,true);
+    assert.equal(f.d.querySelector('.home-brand-fallback').hidden,false);
+    f.d.dispatchEvent(new f.w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
+    assert.equal(state(f),'home');
+  } finally {await f.close();}
 });
 test('research, sources, comparisons and vision retain a meaningful exit and object identity',async()=>{
   const f=await fixture({width:1440}),scene=f.d.querySelector('#module-scene');

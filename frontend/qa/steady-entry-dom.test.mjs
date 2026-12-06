@@ -9,7 +9,7 @@ test('direct laboratory entry normalizes inherited page scroll',async()=>{
 });
 test('opening to laboratory never scrolls to the article below the object',async()=>{
  const f=await fixture();
- try{f.click(f.d.querySelector('.primary'));assert.equal(f.w.scrollY,0);assert.equal(f.scrolls.filter(s=>s.kind==='into').length,0);}finally{await f.close();}
+ try{f.click(f.d.querySelector('.home-nav a[href="/laboratory/"]'));assert.equal(f.w.scrollY,0);assert.equal(f.scrolls.filter(s=>s.kind==='into').length,0);}finally{await f.close();}
 });
 test('Back cannot restore a legacy halfway-down interior document offset',async()=>{
  const f=await fixture({url:'/laboratory/'});

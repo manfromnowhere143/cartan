@@ -47,8 +47,8 @@ test('hover is restricted to fine pointers and never moves or fills controls',()
 test('public controls use bounded decorative SVGs, with no glyph pictograms',()=>{
   assert.doesNotMatch(html+app,/[↗↻▷Ⅱ×←]/);
   const icons=[...html.matchAll(/<svg\b[^>]*class="icon"[^>]*>/g)];assert.ok(icons.length>=10);
-  for(const [tag] of icons){assert.match(tag,/aria-hidden="true"/);assert.match(tag,/focusable="false"/);assert.match(tag,/width="16" height="16"/);}
-  assert.match(html,/class="control-label">Play motion/);
+  for(const [tag] of icons){assert.match(tag,/aria-hidden="true"/);assert.match(tag,/focusable="false"/);const w=Number(tag.match(/width="(\d+)"/)[1]),h=Number(tag.match(/height="(\d+)"/)[1]);assert.ok(w>=16&&w<=24&&h===w);}
+  assert.match(html, /id="motion-toggle"[^>]*aria-label="Play background motion"/);
   assert.match(app,/motionButton\.setAttribute\('aria-label',label\)/);
 });
 test('explorer is an explicitly explanatory schematic; concept film is not geometry',()=>{

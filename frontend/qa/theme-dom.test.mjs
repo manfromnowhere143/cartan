@@ -44,7 +44,7 @@ test('theme changes preserve the approved media source, time and user pause',asy
 });
 test('blocked storage preserves a working session choice and navigation',async()=>{
   const f=await fixture({storageBlocked:true});assert.equal(theme(f),'light');f.click(button(f));assert.equal(theme(f),'dark');
-  f.w.dispatchEvent(new f.w.Event('pageshow'));assert.equal(theme(f),'dark');f.click(f.d.querySelector('.primary'));await wait();
+  f.w.dispatchEvent(new f.w.Event('pageshow'));assert.equal(theme(f),'dark');f.click(f.d.querySelector('.home-nav a[href="/laboratory/"]'));await wait();
   assert.equal(f.d.querySelector('.surface.active').dataset.view,'laboratory');assert.equal(theme(f),'dark');await f.close();
 });
 test('write-only storage failure cannot undo the current choice on page restoration',async()=>{
@@ -69,5 +69,5 @@ test('theme changes cannot revive a scene after returning to the opening',async(
   const f=await fixture({url:'/laboratory/'}),scene=f.d.querySelector('#module-scene');
   f.click(f.d.querySelector('.brand'));const draws=scene.dataset.draws;
   f.click(button(f));await wait();assert.equal(scene.dataset.draws,draws);assert.equal(scene.hidden,true);
-  f.click(f.d.querySelector('.primary'));await wait();assert.equal(scene.hidden,false);assert.equal(theme(f),'dark');await f.close();
+  f.click(f.d.querySelector('.home-nav a[href="/laboratory/"]'));await wait();assert.equal(scene.hidden,false);assert.equal(theme(f),'dark');await f.close();
 });

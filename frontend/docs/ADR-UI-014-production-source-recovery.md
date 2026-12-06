@@ -38,3 +38,13 @@ No deployment, promotion, hosting configuration change or UI redesign is part of
 this decision. Read-only inspection found no Vercel Git link, Git deployments
 disabled, and no GitHub Actions workflows or repository webhooks. Verify the
 production deployment identity again after GitHub publication.
+
+## Bounded correction after exact recovery
+
+Regression checks found that the deployed Escape handler still accesses the
+removed film dialog variable. This raises `ReferenceError` and prevents normal
+workspace/panel return. Preserve the recovered source in its own commit, then
+remove that obsolete guard. Existing Escape, rapid reselection and View tests
+exercise the failure and correction. This is a repository-only fix, deliberately
+absent from production. The live refinement's changed explanatory wording also
+requires one updated text assertion; no evidence content is changed.
