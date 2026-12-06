@@ -1,0 +1,107 @@
+/* Spatial stage. The light field and inspection guides describe the illustration,
+   not an environment, trajectory, qualified CAD or measurement. */
+html[data-view="laboratory"] .scene-heading{padding-inline:2px;margin-block-end:14px;align-items:end}
+html[data-view="laboratory"] .scene-heading .scene-name{font-size:clamp(24px,3vw,39px);letter-spacing:-.055em;line-height:1.05}
+html[data-view="laboratory"] .scene-edition{padding:3px 9px;border:1px solid color-mix(in srgb,var(--edge),transparent 55%);border-radius:20px;white-space:nowrap;font-size:9px}
+html[data-view="laboratory"] .scene-viewport{
+  --stage-ink:#20374b;--stage-line:#7692a54d;--stage-paper:#eef3f8;--stage-marker:#00647b;
+  isolation:isolate;border:1px solid var(--stage-line);border-radius:20px;margin-inline:0;
+  background:
+    radial-gradient(ellipse at 50% 15%,#fff 0%,#eef4fa00 53%),
+    radial-gradient(ellipse at 52% 57%,#f7fbfd 0%,#dce7f0 72%,#c9d8e4 100%);
+}
+html[data-view="laboratory"][data-theme="dark"] .scene-viewport{
+  --stage-ink:#e4f2ff;--stage-line:#7ba4c74f;--stage-paper:#0e171f;--stage-marker:#90dafa;
+  background:
+    radial-gradient(ellipse at 44% 8%,#3b5268 0%,#13233144 35%,transparent 62%),
+    radial-gradient(ellipse at 50% 49%,#223343 0%,#101921 64%,#0b1219 100%);
+}
+html[data-view="laboratory"] .scene-viewport::before,
+html[data-view="laboratory"] .scene-viewport::after{content:"";pointer-events:none;position:absolute}
+html[data-view="laboratory"] .scene-viewport::before{
+  width:76%;height:49%;left:12%;bottom:0;z-index:-1;
+  transform:perspective(300px) rotateX(50deg);
+  background:repeating-radial-gradient(ellipse at center,transparent 0 27px,var(--stage-line) 28px,transparent 29px);
+  mask-image:radial-gradient(ellipse,#000 4%,#0008 49%,transparent 72%);
+}
+html[data-view="laboratory"] .scene-viewport::after{
+  z-index:1;inset:12px;
+  background:linear-gradient(var(--stage-line),var(--stage-line)) left top/15px 1px,
+    linear-gradient(var(--stage-line),var(--stage-line)) left top/1px 15px,
+    linear-gradient(var(--stage-line),var(--stage-line)) right top/15px 1px,
+    linear-gradient(var(--stage-line),var(--stage-line)) right top/1px 15px,
+    linear-gradient(var(--stage-line),var(--stage-line)) left bottom/15px 1px,
+    linear-gradient(var(--stage-line),var(--stage-line)) left bottom/1px 15px,
+    linear-gradient(var(--stage-line),var(--stage-line)) right bottom/15px 1px,
+    linear-gradient(var(--stage-line),var(--stage-line)) right bottom/1px 15px;
+  background-repeat:no-repeat;
+}
+.scene-stage-index,.scene-orbit-hint{display:none}
+html[data-view="laboratory"] .scene-stage-index,
+html[data-view="laboratory"] .scene-orbit-hint{
+  position:absolute;z-index:2;pointer-events:none;color:var(--ink);
+  font:9px/1.4 var(--mono);letter-spacing:.1em;white-space:nowrap
+}
+html[data-view="laboratory"] .scene-stage-index{display:block;top:20px;left:22px}
+html[data-view="laboratory"] .scene-stage-index span{font-weight:bold}
+html[data-view="laboratory"].has-interaction .module-scene:is([data-renderer="drawing"],[data-renderer="spatial"]) .scene-orbit-hint{display:block;right:22px;bottom:19px}
+html[data-view="laboratory"] .camera-controls{padding:10px 0 0;gap:5px;flex-wrap:wrap}
+html[data-view="laboratory"] .camera-controls button{
+  padding:5px 10px;border:1px solid color-mix(in srgb,var(--edge),transparent 72%);
+  border-radius:100px;min-height:44px;text-decoration:none;font-size:11px;
+}
+html[data-view="laboratory"] .camera-controls button[aria-pressed="true"]{
+  border-color:var(--edge);background:color-mix(in srgb,var(--ink),transparent 93%);
+}
+@media (hover:hover) and (pointer:fine){html[data-view="laboratory"] .camera-controls button:hover{border-color:var(--edge)}}
+html[data-view="laboratory"] .scene-function{margin:11px 2px 4px}
+html[data-view="laboratory"] .module-scene>.scene-caption{margin-top:8px;padding:0 2px}
+html[data-view="laboratory"] .module-scene>.part-selector{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:5px;padding:4px 0
+}
+html[data-view="laboratory"]:not(.has-interaction) .module-scene>.part-selector{display:none}
+html[data-view="laboratory"] .part-selector button{
+  justify-content:flex-start;gap:8px;border-top:1px solid color-mix(in srgb,var(--edge),transparent 63%);
+  padding:5px 0;font-size:12px;white-space:nowrap
+}
+html[data-view="laboratory"] .part-selector button[aria-pressed="true"]{border-top-color:var(--ink);text-decoration:none}
+html[data-view="laboratory"] .part-selector button>span{font-weight:bold}
+html[data-view="laboratory"] .module-scene>.scene-source{padding-inline:2px}
+html[data-view="laboratory"] .laboratory .section-index{margin-bottom:12px}
+html[data-view="laboratory"] .laboratory .interior-intro{margin-top:13px}
+@media(max-width:450px){
+  html[data-view="laboratory"] .scene-viewport{border-radius:14px}
+  html[data-view="laboratory"] .module-scene>.part-selector{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(forced-colors:active){
+  html[data-view="laboratory"] .scene-viewport{background:Canvas;border-color:CanvasText;--stage-ink:CanvasText;--stage-marker:Highlight;--stage-paper:Canvas}
+  html[data-view="laboratory"] .scene-viewport::before,html[data-view="laboratory"] .scene-viewport::after{display:none}
+}
+
+/* The deployed shell moves the controls out of the scene at runtime. */
+html[data-view="laboratory"].has-workspace .scene-viewport{border-radius:18px;background:
+  radial-gradient(ellipse at 44% 11%,#fff 2%,#f6faff00 65%),
+  radial-gradient(ellipse at 54% 58%,#f3f8f9,#d7e5ee 76%,#bfcfdc 120%)}
+html[data-view="laboratory"][data-theme="dark"].has-workspace .scene-viewport{background:
+  radial-gradient(ellipse at 36% 10%,#4d657c,#192a3c00 67%),
+  radial-gradient(ellipse at 54% 58%,#263c4d,#0b131c 83%)}
+html[data-view="laboratory"] .stage-controls .part-selector button[aria-pressed="true"]{
+  background:color-mix(in srgb,var(--focus),var(--bg) 94%);box-shadow:inset 0 -1px 0 var(--focus)
+}
+@media(max-height:480px){html[data-view="laboratory"] .scene-orbit-hint{display:none!important}}
+@media(forced-colors:active){
+  html[data-view="laboratory"].has-workspace .scene-viewport,
+  html[data-view="laboratory"][data-theme="dark"].has-workspace .scene-viewport{background:Canvas}
+}
+
+#stage-layout[hidden]{display:none}
+#stage-layout:not([hidden]){
+  min-height:44px;padding:0 13px;border-radius:24px;white-space:nowrap;
+  border:1px solid color-mix(in srgb,var(--ink),transparent 80%);
+  background:linear-gradient(180deg,color-mix(in srgb,var(--ink),transparent 96%),transparent);
+}
+#stage-layout[aria-pressed="true"]{border-color:var(--focus);background:color-mix(in srgb,var(--focus),var(--bg) 88%)}
+@media(max-width:550px){
+  #stage-layout:not([hidden]){width:44px;justify-content:center;padding:0}
+  #stage-layout span{display:none}
+}

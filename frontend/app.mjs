@@ -16,10 +16,10 @@ history.scrollRestoration='manual';
 
 const $ = selector => document.querySelector(selector);
 const components = {
-  module: ['A replaceable unit', 'A prepared power or electronics cartridge is the candidate study object. Its function is provisional; its geometry is not an engineering specification.', 'Prepared removable cartridge', 'Mass and dimensions not established'],
-  retention: ['A load-bearing attachment', 'A latch report and actual retention are different things. The study must define what constitutes a secure hold and how an independent reference can observe it.', 'Host retention, including partial capture', 'Load limits and reference sensing not established'],
-  isolation: ['More than a power command', 'Source isolation, connection integrity and stored energy need separate definitions. An acknowledgement does not establish that a circuit is electrically safe.', 'Source isolation and residual energy', 'Voltage, current and energy limits not established'],
-  support: ['An independent holding path', 'A transfer support is distinct from the host latch. A later physical fixture needs reviewed containment and independent observation of the holding state.', 'Module held during exchange', 'Support capacity and grasp geometry not established'],
+  module: ['A replaceable unit', 'The study uses a removable cartridge. It can be held by the spacecraft latch or by separate transfer support. The shapes are illustrative.', 'Prepared removable cartridge', 'Mass and dimensions not established'],
+  retention: ['A load-bearing attachment', 'A latch can report capture without securely holding the module. The study asks what independent measurement could tell those cases apart.', 'Host retention, including partial capture', 'Load limits and reference sensing not established'],
+  isolation: ['More than a power command', 'A power-off command cannot show whether the connector is isolated or whether energy remains stored. Each needs its own evidence.', 'Source isolation and residual energy', 'Voltage, current and energy limits not established'],
+  support: ['An independent holding path', 'Transfer support can hold the module separately from the spacecraft latch. A physical test would need to measure that hold independently.', 'Module held during exchange', 'Support capacity and grasp geometry not established'],
 };
 function renderSelection(state) {
   const [title,description,definition,measurement]=components[state.part];
@@ -60,12 +60,14 @@ function renderSelection(state) {
   }
   for(const button of document.querySelectorAll('[data-camera]'))button.setAttribute('aria-pressed',String(state.az===undefined&&state.el===undefined&&button.dataset.camera===(state.camera??'overview')));
   $('#diagram-layout').setAttribute('aria-pressed',String(state.layout==='separated'));
+  $('#stage-layout').hidden=state.view!=='laboratory';
+  $('#stage-layout').setAttribute('aria-pressed',String(state.layout==='separated'));
   $('#diagram-layout').textContent='Separate relationships';
   $('#drawing-mode').setAttribute('aria-pressed',String(state.render==='drawing'));
   $('#drawing-mode').textContent='Drawing view';
   $('#inspector-toggle').setAttribute('aria-controls','workspace-inspector');
   const functionName={module:'Module envelope',retention:'Host retention',isolation:'Electrical boundary',support:'Transfer support'}[state.part];
-  const functionNote={module:'A removable unit; its internal equipment is undefined.',retention:'Attachment to the host; no latch design is established.',isolation:'Connection and isolation require separate evidence.',support:'A separate holding relationship during exchange.'}[state.part];
+  const functionNote={module:'The removable unit. Its internal design is open.',retention:'What holds the module to the spacecraft. Latch design is open.',isolation:'Power connection and electrical isolation need separate checks.',support:'An independent way to hold the module during exchange.'}[state.part];
   const note=document.createElement('span');note.textContent=functionNote;
   $('#scene-function').replaceChildren(document.createTextNode(functionName),note);
   $('#annotation-name').textContent=functionName;
@@ -90,7 +92,7 @@ for(const button of document.querySelectorAll('[data-evidence]'))button.addEvent
   navigate({...currentState,record:button.dataset.evidence},{focus:false});
 });
 for(const button of document.querySelectorAll('[data-camera]'))button.addEventListener('click',()=>navigate({...currentState,camera:button.dataset.camera,az:undefined,el:undefined},{focus:false}));
-$('#diagram-layout').addEventListener('click',()=>navigate({...currentState,layout:currentState.layout==='separated'?undefined:'separated'},{focus:false}));
+for (const id of ['diagram-layout','stage-layout']) $('#'+id).addEventListener('click',()=>navigate({...currentState,layout:currentState.layout==='separated'?undefined:'separated'},{focus:false}));
 $('#drawing-mode').addEventListener('click',()=>navigate({...currentState,render:currentState.render==='drawing'?undefined:'drawing'},{focus:false}));
 $('#inspector-toggle').addEventListener('click',()=>openPanel('reading'));
 
@@ -149,18 +151,18 @@ async function loadFixture() {
 }
 // The fixture is requested only when an inspection/evidence view is entered.
 
-const hero = $('#hero-video'), dialog = $('#film-dialog'), film = $('#film-video');
+const hero = $('#hero-video');
 const motionButton=$('#motion-toggle'), motionPreference=matchMedia('(prefers-reduced-motion: reduce)');
 const connection=navigator.connection;
 const heroSection=$('.hero'), heroStatus=$('#hero-status');
-let inView=false, activeHero=viewFromURL(location)==='home', filmTrigger=null;
+let inView=false, activeHero=viewFromURL(location)==='home';
 const heroMedia=createHeroController({
   video:hero,
   source:heroSourceFor,
   policy:()=>({
     width:innerWidth,effectiveType:connection?.effectiveType,
     reducedMotion:motionPreference.matches,saveData:Boolean(connection?.saveData),
-    visible:!document.hidden,inView:inView&&activeHero,filmOpen:dialog.open,
+    visible:!document.hidden,inView:inView&&activeHero,
     autoplayDenied:typeof navigator.getAutoplayPolicy==='function'&&navigator.getAutoplayPolicy(hero)==='disallowed',
   }),
   render:({phase,reason,hasFrame})=>{
@@ -170,9 +172,9 @@ const heroMedia=createHeroController({
     motionButton.hidden=staticView;
     const playing=phase==='playing'||phase==='loading';
     const label=playing ? 'Pause background motion' : phase==='ended' ? 'Replay background motion' : 'Play background motion';
-    motionButton.querySelector('.control-label').textContent=playing ? 'Pause motion' : phase==='ended' ? 'Replay motion' : 'Play motion';
     motionButton.querySelector('path').setAttribute('d',playing ? 'M8 5v14M16 5v14' : phase==='ended' ? 'M5 9a8 8 0 1 1-1 7M5 3v6h6' : 'm8 5 11 7-11 7Z');
     motionButton.setAttribute('aria-label',label);
+    motionButton.title=label;
     heroStatus.textContent=staticView ? 'Static concept image.' : phase==='ended' ? 'Background motion paused at the end.' : phase==='blocked' ? 'Background motion unavailable. Concept still shown.' : phase==='paused' ? 'Background motion paused.' : '';
     if(reason==='reduced-motion') document.getAnimations().forEach(animation=>animation.cancel());
   },
@@ -188,32 +190,15 @@ if('IntersectionObserver' in window) {
     heroMedia.sync();
   },{threshold:[0,0.1]}).observe($('.hero-picture'));
 } else {inView=true;}
-document.addEventListener('visibilitychange',()=>{
-  heroMedia.sync();
-  if(document.hidden) film.pause();
-});
-window.addEventListener('pagehide',()=>{heroMedia.suspend();film.pause();});
+document.addEventListener('visibilitychange',()=>heroMedia.sync());
+window.addEventListener('pagehide',()=>heroMedia.suspend());
 window.addEventListener('pageshow',()=>heroMedia.sync());
 
-const filmSource='/assets/cartan/CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4';
-for(const button of document.querySelectorAll('.film-open')) {
-  button.hidden=false;
-  button.addEventListener('click',()=>{
-    filmTrigger=button;
-    if(typeof dialog.showModal!=='function') {location.href=filmSource;return;}
-    dialog.showModal();heroMedia.sync();$('#film-close').focus({preventScroll:true});
-    film.muted=true;film.autoplay=false;film.src=filmSource;
-    $('#film-status').textContent='Paused. Use Play to watch the silent concept film.';
-  });
-}
-$('#film-close').addEventListener('click',()=>dialog.close());
-dialog.addEventListener('close',()=>{film.pause();film.removeAttribute('src');film.load();filmTrigger?.focus({preventScroll:true});heroMedia.sync();});
-film.addEventListener('play',()=>{$('#film-status').textContent='';});
-film.addEventListener('error',()=>{if(film.hasAttribute('src')) $('#film-status').textContent='Film unavailable. The poster and visual description remain available.';});
 for (const img of document.images) {
   const handle=()=>{
     img.hidden=true;
     if (img.id==='hero-poster') $('#hero-caption').firstChild.textContent='Concept artwork pending · static composition ';
+    else if (img.classList.contains('home-brand-image')) {img.parentElement.hidden=true;$('.home-brand-fallback').hidden=false;}
     else if (img.closest('.brand')) $('.brand-fallback').hidden=false;
     else if (img.closest('.study-art')) $('.study-art p').textContent='Concept artwork unavailable. The component descriptions remain available.';
   };

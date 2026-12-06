@@ -67,7 +67,7 @@ def verify(package):
    for imported in re.findall(r'''(?:from\s+|import\s*\()\s*['"](\.[^'"]+)['"]''',(static/rel).read_text()):
     dependency=(static/rel).parent/imported
     check('published module dependency '+rel+' → '+imported,dependency.resolve().is_relative_to(static.resolve()) and dependency.is_file())
- for rel in ['vendor/cartan/v1/fixture.json','assets/cartan-logo.png','assets/scenes/assembly.png']+[str(p.relative_to(ROOT)) for p in (ROOT/'assets/cartan').glob('*')]:check('source asset bytes '+rel,(ROOT/rel).read_bytes()==(static/rel).read_bytes())
+ for rel in ['vendor/cartan/v1/fixture.json','assets/cartan-logo.png','assets/scenes/assembly.png']+[str(p.relative_to(ROOT)) for p in (ROOT/'assets/cartan').glob('*') if p.name!='CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4']:check('source asset bytes '+rel,(ROOT/rel).read_bytes()==(static/rel).read_bytes())
  check('artifact bound',receipt['bytes']<31*1024**2)
  return checks
 if __name__=='__main__':

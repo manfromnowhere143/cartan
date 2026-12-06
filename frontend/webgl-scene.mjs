@@ -5,16 +5,40 @@ precision highp float;
 layout(location=0) in vec3 position; layout(location=1) in vec3 normal;
 layout(location=2) in float tone; layout(location=3) in float part;
 uniform vec2 angles; uniform float cameraDistance; uniform float aspect; uniform vec3 target;
-out vec3 n; out float material; flat out float group;
+out vec3 n; out vec3 eye; out float material; flat out float group;
 vec3 turn(vec3 p){float cy=cos(angles.x),sy=sin(angles.x),ct=cos(angles.y),st=sin(angles.y);float x=cy*p.x-sy*p.z,z=sy*p.x+cy*p.z;return vec3(x,ct*p.y-st*z,st*p.y+ct*z);}
-void main(){vec3 p=turn(position-target);float d=cameraDistance-p.z;n=turn(normal);material=tone;group=part;gl_Position=vec4(p.x*2.46/aspect,p.y*2.46,1.004008*d-.2004008,d);}`;
+void main(){vec3 p=turn(position-target);float d=cameraDistance-p.z;n=turn(normal);eye=vec3(-p.x,-p.y,d);material=tone;group=part;gl_Position=vec4(p.x*2.46/aspect,p.y*2.46,1.004008*d-.2004008,d);}`;
 const FRAG=`#version 300 es
 precision highp float;
-in vec3 n; in float material; flat in float group; uniform float selected; uniform bool lightTheme; out vec4 color;
-void main(){vec3 N=normalize(n),L=normalize(vec3(-.5,.85,1.));float diffuse=max(dot(N,L),0.);float rim=max(dot(N,normalize(vec3(1.,.2,-.4))),0.);float spec=pow(max(dot(N,normalize(L+vec3(0.,0.,1.))),0.),55.);float v;
-if(abs(group-selected)<.1){v=lightTheme?.10+.16*diffuse+.06*spec:.72+.18*diffuse+.08*spec;}
-else{v=lightTheme?.33+.22*diffuse+material*.10+.04*rim+.04*spec:material*(.55+.75*diffuse)+.08*rim+.15*spec;}
-v=clamp(v,.06,.98);color=vec4(vec3(v*.93,v*.97,v),1.);}`;
+in vec3 n; in vec3 eye; in float material; flat in float group;
+uniform float selected; uniform bool lightTheme; out vec4 color;
+float direct(vec3 N,vec3 V,vec3 L,float roughness){
+  vec3 H=normalize(V+L);
+  float nh=max(dot(N,H),0.);
+  return pow(nh,mix(145.,16.,roughness))*max(dot(N,L),0.);
+}
+void main(){
+  vec3 N=normalize(n),V=normalize(eye);
+  vec3 key=normalize(vec3(-.72,.94,.71)),fill=normalize(vec3(.82,.20,.68)),back=normalize(vec3(.44,.63,-.79));
+  float k=max(dot(N,key),0.), f=max(dot(N,fill),0.), b=max(dot(N,back),0.);
+  float fresnel=pow(1.-clamp(dot(N,V),0.,1.),3.);
+  bool isSelected=abs(group-selected)<.1;
+  vec3 alloy=lightTheme?vec3(.67,.72,.76):vec3(.36,.43,.50);
+  // Colour separates drawn relationships, not materials specified for flight.
+  if(group>1.5 && group<2.5)alloy=lightTheme?vec3(.47,.65,.73):vec3(.20,.41,.53);
+  float finish=clamp((material-.20)*2.7,0.,1.);
+  float roughness=mix(.64,.30,finish);
+  vec3 lighting=vec3(.16)+k*vec3(.79,.75,.68)+f*vec3(.19,.28,.36)+b*vec3(.18,.24,.31);
+  vec3 surface=alloy*(.63+.37*finish)*lighting;
+  surface+=direct(N,V,key,roughness)*vec3(.80,.87,.95)*.40;
+  surface+=direct(N,V,fill,.65)*vec3(.20,.39,.52)*.30;
+  surface+=fresnel*(.035+.13*b)*vec3(.59,.80,1.);
+  if(isSelected){
+    surface+=vec3(.055,.125,.16)*(.45+.55*k);
+    surface+=vec3(.18,.36,.45)*fresnel*(.60+.40*b);
+  }
+  color=vec4(clamp(surface,.028,.98),1.);
+}`;
 export function createGLScene(canvas){
   const gl=canvas.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'low-power',preserveDrawingBuffer:false});
   if(!gl)return null;

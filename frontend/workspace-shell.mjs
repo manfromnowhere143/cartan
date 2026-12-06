@@ -1,7 +1,7 @@
 import {workspaceURL} from './workspace-state.mjs';
 
 const DESTINATIONS={
- laboratory:['LABORATORY','The prepared module','Drag to rotate. Tap a part to inspect.','About the module'],
+ laboratory:['LABORATORY','How a spacecraft changes a module','Rotate the model, inspect a part, or separate the interfaces.','About the study'],
  question:['RESEARCH','A command is not a physical fact.','Keep the observation separate from the state it may describe.','Read the question'],
  interruption:['STATE INSPECTION','One report. An unresolved state.','The object stays unchanged; the report does not establish its condition.','Inspect the record'],
  evidence:['EVIDENCE','Follow the exact source.','Verified bytes identify an example. They do not validate its physics.','Read the receipt'],
