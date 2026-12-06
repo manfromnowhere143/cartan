@@ -2,9 +2,9 @@ import {workspaceURL} from './workspace-state.mjs';
 
 const DESTINATIONS={
  laboratory:['LABORATORY','How a spacecraft changes a module','Rotate the model, inspect a part, or separate the interfaces.','About the study'],
- question:['RESEARCH','A command is not a physical fact.','Keep the observation separate from the state it may describe.','Read the question'],
+ question:['RESEARCH','What must be known after a change?','Repeated reconfiguration, physical architecture and evidence.','Read the question'],
  interruption:['STATE INSPECTION','One report. An unresolved state.','The object stays unchanged; the report does not establish its condition.','Inspect the record'],
- evidence:['EVIDENCE','Follow the exact source.','Verified bytes identify an example. They do not validate its physics.','Read the receipt'],
+ evidence:['EVIDENCE','Information before instrumentation.','RCA-1 is a conditional analytical study. The viewer remains illustrative.','Read the evidence'],
  comparison:['COMPARISONS','The simpler solution belongs in the test.','Compare competent recovery, operator assistance and simpler hardware.','Read the protocol'],
  sources:['SOURCES','Start with the work already done.','Published methods inform the question; they are not CARTAN results.','Read all sources'],
  vision:['VISION','Spacecraft that can change.','Maintenance, upgrades and reconfiguration—earned one tested step at a time.','Read the vision'],
@@ -12,6 +12,9 @@ const DESTINATIONS={
 
 /** One stage and one reading DOM. The URL owner supplies all persistent state. */
 export function createWorkspaceShell({document:d=document,window:w=window,closePanel,openPanel}){
+ const oldHeading=d.querySelector('#destination-title'),primary=d.createElement('h1');
+ for(const attribute of oldHeading.attributes)primary.setAttribute(attribute.name,attribute.value);
+ primary.textContent=oldHeading.textContent;oldHeading.replaceWith(primary);
  const $=s=>d.querySelector(s),shell=$('.interior-shell'),modal=$('#workspace-inspector'),body=$('#inspector-content');
  const title=$('#inspector-title'),heading=$('#destination-heading'),anchor=$('#route-anchor');
  const reading=new Map(),slots=new Map(),outside=new Map();
@@ -44,8 +47,9 @@ export function createWorkspaceShell({document:d=document,window:w=window,closeP
   restore(visionImage);content.replaceChildren();next.hidden=false;
   const to=(view,extra={})=>workspaceURL({...current,view,panel:null,...extra});
   if(view==='question'){
-   kind.textContent='THE DISTINCTION';name.textContent='Observation ≠ physical state';
-   content.append(el('p','A latch acknowledgement is a report. Qualified retention and electrical isolation need independent evidence.'));
+   kind.textContent='CURRENT RESEARCH';name.textContent='Design the architecture and its evidence together.';
+   content.append(el('p','RCA-1 asks which information a requirement needs after a change. Absolute inertia is not always necessary for motion decisions; physical-load decisions can require scale. The illustrated module remains a separate concept.'));
+   content.append(link('RCA-1 results and limitations','https://github.com/manfromnowhere143/cartan/blob/b4b2b71897eb3b2ae059ae9a62cabb0020807bef/research/successor/rca1/README.md'));
    next.textContent='Inspect the paused transfer';next.href=to('interruption');
   }else if(view==='interruption'){
    kind.textContent=missing?'MISSING EVIDENCE':'SYNTHETIC FIXTURE / NOT EVIDENCE';

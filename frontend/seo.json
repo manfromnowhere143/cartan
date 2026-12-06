@@ -6,13 +6,13 @@
   "pages": {
     "home": {
       "path": "/",
-      "title": "CARTAN — Spacecraft serviceability research",
-      "description": "CARTAN investigates interrupted spacecraft module exchange, uncertain retention and electrical isolation. Explore the research question, concepts and evidence boundaries."
+      "title": "CARTAN | Spacecraft that can change",
+      "description": "Research into repeated spacecraft reconfiguration, physical architecture and the evidence needed to assess each change. Explore CARTAN’s conditional RCA-1 study."
     },
     "question": {
       "path": "/research/",
-      "title": "The research question — CARTAN",
-      "description": "What is safe to do when a spacecraft module exchange is interrupted? CARTAN separates physical state, observation, command and inferred belief."
+      "title": "Repeated reconfiguration and evidence | CARTAN research",
+      "description": "CARTAN studies physical architecture and evidence together: what must be known to assess repeated spacecraft changes, and which information a requirement actually needs."
     },
     "laboratory": {
       "path": "/laboratory/",
@@ -27,7 +27,7 @@
     "evidence": {
       "path": "/evidence/",
       "title": "Evidence and explicit unknowns — CARTAN",
-      "description": "Understand what CARTAN’s public interface does and does not establish. Missing records, planned work and inconclusive examples remain distinct from evidence."
+      "description": "CARTAN’s RCA-1 analytical results, their assumptions and limitations, alongside the separate synthetic module-exchange viewer. No physical or flight qualification is claimed."
     },
     "comparison": {
       "path": "/comparison/",
