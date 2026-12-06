@@ -1,0 +1,853 @@
+TAP version 13
+# (node:83257) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: record is lazy and uses the same verified request as the evidence view
+not ok 1 - record is lazy and uses the same verified request as the evidence view
+  ---
+  duration_ms: 155.582334
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:6:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:8:5)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: Escape closes the receipt without navigating the laboratory
+not ok 2 - Escape closes the receipt without navigating the laboratory
+  ---
+  duration_ms: 92.632875
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:18:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    open (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:5:24)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:19:112)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: late verification cannot reopen a dismissed record or expose states
+not ok 3 - late verification cannot reopen a dismissed record or expose states
+  ---
+  duration_ms: 82.816875
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:23:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    open (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:5:24)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:24:70)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: a corrupt fixture presents unavailable, with no visible possibilities
+not ok 4 - a corrupt fixture presents unavailable, with no visible possibilities
+  ---
+  duration_ms: 84.645917
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:28:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    open (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:5:24)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:29:72)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: rapid reopening owns the latest context and tolerates queued native close
+not ok 5 - rapid reopening owns the latest context and tolerates queued native close
+  ---
+  duration_ms: 78.722542
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:33:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    open (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:5:24)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:34:60)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: history navigation dismisses the modal instead of stranding an inert page
+not ok 6 - history navigation dismisses the modal instead of stranding an inert page
+  ---
+  duration_ms: 75.190875
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:40:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:41:54
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:41:108)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: Tab wraps the visible controls in both directions
+not ok 7 - Tab wraps the visible controls in both directions
+  ---
+  duration_ms: 74.045667
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:44:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    open (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:5:24)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:45:60)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: Escape while the lazy code loads cancels the opening intent
+not ok 8 - Escape while the lazy code loads cancels the opening intent
+  ---
+  duration_ms: 70.773583
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:49:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/aperture-dom.test.mjs:51:5)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# (node:83258) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: touch-open and touch-close preserve focus without pointer-outline eligibility
+not ok 9 - touch-open and touch-close preserve focus without pointer-outline eligibility
+  ---
+  duration_ms: 157.971959
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:6:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:8:3)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: a typed zero-count touch click does not become keyboard focus
+not ok 10 - a typed zero-count touch click does not become keyboard focus
+  ---
+  duration_ms: 90.511583
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:13:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:14:29)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: a webview zero-count MouseEvent after a completed touch stays pointer-originated
+not ok 11 - a webview zero-count MouseEvent after a completed touch stays pointer-originated
+  ---
+  duration_ms: 79.803417
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:17:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:18:29)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: cancelled gestures do not mask a later assistive activation
+not ok 12 - cancelled gestures do not mask a later assistive activation
+  ---
+  duration_ms: 85.389708
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:24:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:26:8)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: keyboard and assistive opening retain visible-focus eligibility
+not ok 13 - keyboard and assistive opening retain visible-focus eligibility
+  ---
+  duration_ms: 74.981125
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:29:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:32:10)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: Safari Option+Tab restores keyboard indication synchronously
+not ok 14 - Safari Option+Tab restores keyboard indication synchronously
+  ---
+  duration_ms: 73.68
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:38:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:39:41)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: pointer presentation covers routes, component/evidence controls and restored focus
+not ok 15 - pointer presentation covers routes, component/evidence controls and restored focus
+  ---
+  duration_ms: 70.617084
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:43:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:45:3)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: native media controls and text inputs are not subject to pointer-outline suppression
+not ok 16 - native media controls and text inputs are not subject to pointer-outline suppression
+  ---
+  duration_ms: 74.831417
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:54:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:57:66)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: real app selects mobile looping media and resumes temporary navigation suspension
+not ok 17 - real app selects mobile looping media and resumes temporary navigation suspension
+  ---
+  duration_ms: 76.357291
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:60:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/focus-dom.test.mjs:63:19)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: real app respects reduced motion and Save-Data without attaching a source
+ok 18 - real app respects reduced motion and Save-Data without attaching a source
+  ---
+  duration_ms: 143.268375
+  ...
+# (node:83259) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: nested drawing and canvas clicks share the pointer-focus policy in both themes
+ok 19 - nested drawing and canvas clicks share the pointer-focus policy in both themes
+  ---
+  duration_ms: 438.877042
+  ...
+# Subtest: cancelled scene input and later assistive activation retain visible focus eligibility
+ok 20 - cancelled scene input and later assistive activation retain visible focus eligibility
+  ---
+  duration_ms: 123.989791
+  ...
+# Subtest: capture loss abandons the transient orbit; normal release commits once
+ok 21 - capture loss abandons the transient orbit; normal release commits once
+  ---
+  duration_ms: 145.918833
+  ...
+# Subtest: all custom tab stops declare a shared focus policy and native editing/media are excluded
+ok 22 - all custom tab stops declare a shared focus policy and native editing/media are excluded
+  ---
+  duration_ms: 118.83125
+  ...
+# (node:83260) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: complete lab / part / interface / interruption / evidence / return sequence
+not ok 23 - complete lab / part / interface / interruption / evidence / return sequence
+  ---
+  duration_ms: 159.003625
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:8:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:7:22)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:11:3)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: Back and Forward restore selection, disclosure and focus
+not ok 24 - Back and Forward restore selection, disclosure and focus
+  ---
+  duration_ms: 91.558042
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:28:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:7:22)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:29:39)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Error: Uncaught [ReferenceError: dialog is not defined]
+#     at reportException (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/helpers/runtime-script-errors.js:66:24)
+#     at innerInvokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:353:9)
+#     at invokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:286:3)
+#     at DocumentImpl._dispatch (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:233:9)
+#     at DocumentImpl.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:104:17)
+#     at Document.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventTarget.js:241:34)
+#     at TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:46:7)
+#     at async Test.run (node:internal/test_runner/test:797:9)
+#     at async Test.processPendingSubtests (node:internal/test_runner/test:526:7) ReferenceError: dialog is not defined
+#     at Document.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/app.mjs:339:52)
+#     at Document.callTheUserObjectsOperation (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventListener.js:26:30)
+#     at innerInvokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:350:25)
+#     at invokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:286:3)
+#     at DocumentImpl._dispatch (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:233:9)
+#     at DocumentImpl.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:104:17)
+#     at Document.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventTarget.js:241:34)
+#     at TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:46:7)
+#     at async Test.run (node:internal/test_runner/test:797:9)
+#     at async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+# Subtest: rapid object reselection and Escape are synchronous, without stale reveal
+not ok 25 - rapid object reselection and Escape are synchronous, without stale reveal
+  ---
+  duration_ms: 1906.106584
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:39:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:47:61)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: direct URLs and legacy aliases reach the same state without creating history
+ok 26 - direct URLs and legacy aliases reach the same state without creating history
+  ---
+  duration_ms: 457.219334
+  ...
+# Subtest: corrupt or missing fixture never exposes invented candidate states
+ok 27 - corrupt or missing fixture never exposes invented candidate states
+  ---
+  duration_ms: 143.210792
+  ...
+# Subtest: late fixture arrival cannot change a newer route, part or focused control
+ok 28 - late fixture arrival cannot change a newer route, part or focused control
+  ---
+  duration_ms: 243.77825
+  ...
+# Subtest: reduced motion and data saving preserve the complete sequence without hero source
+not ok 29 - reduced motion and data saving preserve the complete sequence without hero source
+  ---
+  duration_ms: 75.161167
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:73:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:7:22)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:75:34)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: film Escape stays native and does not navigate the underlying workspace
+not ok 30 - film Escape stays native and does not navigate the underlying workspace
+  ---
+  duration_ms: 85.5445
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:79:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:7:22)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom.test.mjs:80:27)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: research, sources, comparisons and vision retain a meaningful exit and object identity
+ok 31 - research, sources, comparisons and vision retain a meaningful exit and object identity
+  ---
+  duration_ms: 303.344917
+  ...
+# (node:83262) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: touch selection → annotation → interface → interrupted state → evidence → return preserves the scene
+ok 32 - touch selection → annotation → interface → interrupted state → evidence → return preserves the scene
+  ---
+  duration_ms: 2354.279917
+  ...
+# Subtest: all interior destinations offer native touch actions and nonmodal rotation with return
+not ok 33 - all interior destinations offer native touch actions and nonmodal rotation with return
+  ---
+  duration_ms: 1839.990416
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/mobile-flow-dom.test.mjs:46:1'
+  failureType: 'testCodeFailure'
+  error: '.primary'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: ~
+  operator: '=='
+  stack: |-
+    q (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/mobile-flow-dom.test.mjs:8:56)
+    tap (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/mobile-flow-dom.test.mjs:9:26)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/mobile-flow-dom.test.mjs:66:3)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: a vertical touch drag rotates the object at narrow scene sizes
+ok 34 - a vertical touch drag rotates the object at narrow scene sizes
+  ---
+  duration_ms: 109.742584
+  ...
+# Subtest: the persistent viewport owns capture before SVG children are redrawn
+ok 35 - the persistent viewport owns capture before SVG children are redrawn
+  ---
+  duration_ms: 17.968583
+  ...
+# Subtest: a second contact on or outside the object yields to browser zoom without a commit
+ok 36 - a second contact on or outside the object yields to browser zoom without a commit
+  ---
+  duration_ms: 38.321125
+  ...
+# Subtest: many pointer samples produce one preview frame and one final view commit
+ok 37 - many pointer samples produce one preview frame and one final view commit
+  ---
+  duration_ms: 20.434042
+  ...
+# Subtest: a displaced release without intermediate move events cannot select geometry
+ok 38 - a displaced release without intermediate move events cannot select geometry
+  ---
+  duration_ms: 264.232625
+  ...
+# Subtest: touch policy preserves native pinch zoom and only applies to the enhanced scene
+ok 39 - touch policy preserves native pinch zoom and only applies to the enhanced scene
+  ---
+  duration_ms: 0.656959
+  ...
+# Subtest: cancellation, capture loss, resize and route exit cannot commit or leave a pending drag
+ok 40 - cancellation, capture loss, resize and route exit cannot commit or leave a pending drag
+  ---
+  duration_ms: 75.901791
+  ...
+# Subtest: a small finger tremor remains one tap, with no camera change or idle frame
+ok 41 - a small finger tremor remains one tap, with no camera change or idle frame
+  ---
+  duration_ms: 12.908166
+  ...
+# (node:83275) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: hero loads no scene module; first interior import mounts one persistent fallback
+not ok 42 - hero loads no scene module; first interior import mounts one persistent fallback
+  ---
+  duration_ms: 158.620292
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/spatial-dom.test.mjs:28:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/spatial-dom.test.mjs:9:22)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/spatial-dom.test.mjs:30:3)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: notes, camera and fallback preferences survive deep links, Back and object-context reading
+ok 43 - notes, camera and fallback preferences survive deep links, Back and object-context reading
+  ---
+  duration_ms: 310.338042
+  ...
+# Subtest: missing optional scene module leaves static geometry, native selection and verified evidence
+ok 44 - missing optional scene module leaves static geometry, native selection and verified evidence
+  ---
+  duration_ms: 232.997083
+  ...
+# Subtest: GPU enhancement does no idle work and only the newest camera can finish
+ok 45 - GPU enhancement does no idle work and only the newest camera can finish
+  ---
+  duration_ms: 49.670209
+  ...
+# Subtest: late renderer import cannot allocate after route exit or disposal
+ok 46 - late renderer import cannot allocate after route exit or disposal
+  ---
+  duration_ms: 88.433125
+  ...
+# Subtest: reduced motion retains spatial selection with zero animation frames
+ok 47 - reduced motion retains spatial selection with zero animation frames
+  ---
+  duration_ms: 49.1935
+  ...
+# Subtest: data-saving, forced colors, missing graphics and explicit drawing use the same mesh without loading GPU code
+ok 48 - data-saving, forced colors, missing graphics and explicit drawing use the same mesh without loading GPU code
+  ---
+  duration_ms: 179.412459
+  ...
+# Subtest: context loss falls back immediately and only context restoration can request a new renderer
+ok 49 - context loss falls back immediately and only context restoration can request a new renderer
+  ---
+  duration_ms: 124.967834
+  ...
+# Subtest: pointer orbit commits only viewing angles on either axis; cancelled input cannot select a part
+ok 50 - pointer orbit commits only viewing angles on either axis; cancelled input cannot select a part
+  ---
+  duration_ms: 18.94125
+  ...
+# Subtest: preference changes cancel a reveal and restore a complete readable drawing
+ok 51 - preference changes cancel a reveal and restore a complete readable drawing
+  ---
+  duration_ms: 47.350459
+  ...
+# Subtest: preferences, visibility and context restoration cannot revive a suspended scene
+ok 52 - preferences, visibility and context restoration cannot revive a suspended scene
+  ---
+  duration_ms: 79.662792
+  ...
+# Subtest: unavailable graphics are attempted once, not reallocated on every selection
+ok 53 - unavailable graphics are attempted once, not reallocated on every selection
+  ---
+  duration_ms: 198.728041
+  ...
+# (node:83277) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: direct laboratory entry normalizes inherited page scroll
+ok 54 - direct laboratory entry normalizes inherited page scroll
+  ---
+  duration_ms: 188.988709
+  ...
+# Subtest: opening to laboratory never scrolls to the article below the object
+not ok 55 - opening to laboratory never scrolls to the article below the object
+  ---
+  duration_ms: 119.285083
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-entry-dom.test.mjs:10:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-entry-dom.test.mjs:12:8)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: Back cannot restore a legacy halfway-down interior document offset
+ok 56 - Back cannot restore a legacy halfway-down interior document offset
+  ---
+  duration_ms: 181.267667
+  ...
+# (node:83278) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: unavailable vision artwork leaves a readable anchor and a usable exit
+ok 57 - unavailable vision artwork leaves a readable anchor and a usable exit
+  ---
+  duration_ms: 275.903083
+  ...
+# Subtest: part → annotation → inspector → interface → evidence → Back keeps the stage
+not ok 58 - part → annotation → inspector → interface → evidence → Back keeps the stage
+  ---
+  duration_ms: 166.283083
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-workspace-dom.test.mjs:22:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /separate evidence/. Input:
+    
+    'Power connection and electrical isolation need separate checks.'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: 'Power connection and electrical isolation need separate checks.'
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-workspace-dom.test.mjs:26:89)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: every destination has a shared shell, own anchor, reading, and focus return at modelled sizes
+ok 59 - every destination has a shared shell, own anchor, reading, and focus return at modelled sizes
+  ---
+  duration_ms: 6621.510625
+  ...
+# Error: Uncaught [ReferenceError: dialog is not defined]
+#     at reportException (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/helpers/runtime-script-errors.js:66:24)
+#     at innerInvokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:353:9)
+#     at invokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:286:3)
+#     at DocumentImpl._dispatch (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:233:9)
+#     at DocumentImpl.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:104:17)
+#     at Document.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventTarget.js:241:34)
+#     at TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-workspace-dom.test.mjs:74:8)
+#     at async Test.run (node:internal/test_runner/test:797:9)
+#     at async Test.processPendingSubtests (node:internal/test_runner/test:526:7) ReferenceError: dialog is not defined
+#     at Document.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/app.mjs:339:52)
+#     at Document.callTheUserObjectsOperation (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventListener.js:26:30)
+#     at innerInvokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:350:25)
+#     at invokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:286:3)
+#     at DocumentImpl._dispatch (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:233:9)
+#     at DocumentImpl.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:104:17)
+#     at Document.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventTarget.js:241:34)
+#     at TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-workspace-dom.test.mjs:74:8)
+#     at async Test.run (node:internal/test_runner/test:797:9)
+#     at async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+# Subtest: direct panel links close in place without needing a previous history entry
+not ok 60 - direct panel links close in place without needing a previous history entry
+  ---
+  duration_ms: 144.597792
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-workspace-dom.test.mjs:69:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    true !== false
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: false
+  actual: true
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-workspace-dom.test.mjs:75:11)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: view controls commit in place; closing preserves the chosen view and returns to its opener
+ok 61 - view controls commit in place; closing preserves the chosen view and returns to its opener
+  ---
+  duration_ms: 243.556333
+  ...
+# Error: Uncaught [ReferenceError: dialog is not defined]
+#     at reportException (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/helpers/runtime-script-errors.js:66:24)
+#     at innerInvokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:353:9)
+#     at invokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:286:3)
+#     at DocumentImpl._dispatch (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:233:9)
+#     at DocumentImpl.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:104:17)
+#     at Document.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventTarget.js:241:34)
+#     at TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-workspace-dom.test.mjs:105:7)
+#     at async Test.run (node:internal/test_runner/test:797:9)
+#     at async Test.processPendingSubtests (node:internal/test_runner/test:526:7) ReferenceError: dialog is not defined
+#     at Document.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/app.mjs:339:52)
+#     at Document.callTheUserObjectsOperation (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventListener.js:26:30)
+#     at innerInvokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:350:25)
+#     at invokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:286:3)
+#     at DocumentImpl._dispatch (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:233:9)
+#     at DocumentImpl.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:104:17)
+#     at Document.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventTarget.js:241:34)
+#     at TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-workspace-dom.test.mjs:105:7)
+#     at async Test.run (node:internal/test_runner/test:797:9)
+#     at async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+# Subtest: Escape and immediate reselection converge after an asynchronous history dismissal
+not ok 62 - Escape and immediate reselection converge after an asynchronous history dismissal
+  ---
+  duration_ms: 205.664375
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-workspace-dom.test.mjs:95:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+    
+    + 'support'
+    - null
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: ~
+  actual: 'support'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/steady-workspace-dom.test.mjs:106:10)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: unsupported native modal has inert background, keyboard containment, Escape and return
+ok 63 - unsupported native modal has inert background, keyboard containment, Escape and return
+  ---
+  duration_ms: 194.253958
+  ...
+# Subtest: missing optional rendering and reduced/forced/low-power policies retain the complete actions
+ok 64 - missing optional rendering and reduced/forced/low-power policies retain the complete actions
+  ---
+  duration_ms: 1298.938334
+  ...
+# (node:84586) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: default light exposes one native switch without starting scene or evidence loading
+ok 65 - default light exposes one native switch without starting scene or evidence loading
+  ---
+  duration_ms: 188.0055
+  ...
+# Subtest: saved dark is present across all eight direct URLs
+ok 66 - saved dark is present across all eight direct URLs
+  ---
+  duration_ms: 878.794333
+  ...
+# Subtest: repeated toggling preserves selection, history, focus, reading position and scene identity
+ok 67 - repeated toggling preserves selection, history, focus, reading position and scene identity
+  ---
+  duration_ms: 181.345291
+  ...
+# Subtest: appearance stays independent of route navigation and native Back state
+ok 68 - appearance stays independent of route navigation and native Back state
+  ---
+  duration_ms: 200.340125
+  ...
+# Subtest: theme changes preserve the approved media source, time and user pause
+ok 69 - theme changes preserve the approved media source, time and user pause
+  ---
+  duration_ms: 99.708958
+  ...
+# Subtest: blocked storage preserves a working session choice and navigation
+not ok 70 - blocked storage preserves a working session choice and navigation
+  ---
+  duration_ms: 71.232292
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/theme-dom.test.mjs:45:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/theme-dom.test.mjs:47:80)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: write-only storage failure cannot undo the current choice on page restoration
+ok 71 - write-only storage failure cannot undo the current choice on page restoration
+  ---
+  duration_ms: 99.183209
+  ...
+# Subtest: cross-tab storage sync accepts only the appearance key and explicit dark state
+ok 72 - cross-tab storage sync accepts only the appearance key and explicit dark state
+  ---
+  duration_ms: 122.482125
+  ...
+# Subtest: non-pointer activation retains focus eligibility and stable switch semantics
+ok 73 - non-pointer activation retains focus eligibility and stable switch semantics
+  ---
+  duration_ms: 99.818166
+  ...
+# Subtest: theme changes cannot revive a scene after returning to the opening
+not ok 74 - theme changes cannot revive a scene after returning to the opening
+  ---
+  duration_ms: 125.892125
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/theme-dom.test.mjs:68:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of null (reading 'dispatchEvent')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.click (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/interior-dom-fixture.mjs:67:12)
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/theme-dom.test.mjs:72:5)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# (node:84589) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the exact reported View URL keeps the object outside any modal
+ok 75 - the exact reported View URL keeps the object outside any modal
+  ---
+  duration_ms: 190.4145
+  ...
+# Subtest: View adjusts the persistent object, Done preserves it, and Forward reopens only the strip
+ok 76 - View adjusts the persistent object, Done preserves it, and Forward reopens only the strip
+  ---
+  duration_ms: 342.925542
+  ...
+# Error: Uncaught [ReferenceError: dialog is not defined]
+#     at reportException (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/helpers/runtime-script-errors.js:66:24)
+#     at innerInvokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:353:9)
+#     at invokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:286:3)
+#     at HTMLButtonElementImpl._dispatch (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:233:9)
+#     at HTMLButtonElementImpl.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:104:17)
+#     at HTMLButtonElement.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventTarget.js:241:34)
+#     at TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/view-controls-dom.test.mjs:39:63)
+#     at async Test.run (node:internal/test_runner/test:797:9)
+#     at async Test.processPendingSubtests (node:internal/test_runner/test:526:7) ReferenceError: dialog is not defined
+#     at Document.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/app.mjs:339:52)
+#     at Document.callTheUserObjectsOperation (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventListener.js:26:30)
+#     at innerInvokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:350:25)
+#     at invokeEventListeners (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:286:3)
+#     at HTMLButtonElementImpl._dispatch (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:233:9)
+#     at HTMLButtonElementImpl.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/events/EventTarget-impl.js:104:17)
+#     at HTMLButtonElement.dispatchEvent (/private/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publication-20261206-3lx9i1b4/qa-tools/node_modules/jsdom/lib/jsdom/living/generated/EventTarget.js:241:34)
+#     at TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/view-controls-dom.test.mjs:39:63)
+#     at async Test.run (node:internal/test_runner/test:797:9)
+#     at async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+# Subtest: View works across narrow, short, reduced-motion and missing-native-dialog configurations
+not ok 77 - View works across narrow, short, reduced-motion and missing-native-dialog configurations
+  ---
+  duration_ms: 186.479958
+  location: '/Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/view-controls-dom.test.mjs:33:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///Users/danielwahnich/workspace/cartan-worktrees/research/frontend/qa/view-controls-dom.test.mjs:40:11)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: returning from part reading restores the View strip without a delayed modal-close reversal
+ok 78 - returning from part reading restores the View strip without a delayed modal-close reversal
+  ---
+  duration_ms: 216.669084
+  ...
+1..78
+# tests 78
+# suites 0
+# pass 47
+# fail 31
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 27266.619708

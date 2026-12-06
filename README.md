@@ -1,40 +1,56 @@
 # CARTAN
 
-CARTAN is a research program for robotic spacecraft maintenance. Its first
-investigation asks what a servicing system can establish about a prepared module
-after an exchange is interrupted, and what evidence is needed before it moves again.
+**A longer life for spacecraft.**
 
-The long-term aim is spacecraft and orbital infrastructure that can be repaired,
-upgraded and reconfigured. The research begins with interrupted exchange of a prepared module. The current
-case isolates mechanical retention with external support present. Electrical
-isolation remains a separate research question; neither retention nor an
-acknowledgement authorizes disconnection.
+CARTAN investigates how spacecraft can be repaired, upgraded and expanded after
+launch. The engineering question is how to make a physical change—and establish
+what that change permits—without repeating the entire vehicle's development.
 
-This repository contains research specifications, executable models and retained
-software studies. It does not yet establish physical recovery performance or
-flight capability. The current results support a careful observation model and
-show where simpler methods already give the same answer.
+The current direction is to study physical interfaces and the evidence needed to
+assess successive hardware changes together. An interface may be valuable because
+it constrains a consequential uncertainty, makes that uncertainty measurable, or
+reduces the work required to establish a valid operating envelope. Conventional
+calibration, better sensing and simpler hardware are first-class alternatives.
+
+This repository contains research specifications, executable analytical models,
+retained software studies and a visual laboratory. It establishes no physical
+prototype, measured comparative advantage, customer demand or flight capability.
+Persistent, physically upgradeable spacecraft remain the long-term objective.
 
 [Research record](research/README.md) ·
-[Latest decision](research/decisions/RETENTION-2026-11-23.md) ·
-[Evidence admission](research/experiments/retention-evidence-admission.md) ·
+[Successor decision](research/decisions/ADR-006.md) ·
+[Latest study](research/successor/rca1/README.md) ·
+[Visual laboratory](https://cartan.danielwahnich.dev/) ·
 [Continue the work](docs/SESSION_HANDOFF.md)
 
-## Current position — 23 November 2026
+## Current position — 6 December 2026
 
-The newest offline case constructs two feasible histories with the same ordinary
-observations and opposite retention states. An independent checker confirms the
-pair. It also confirms that ordinary retry completes capture in both branches;
-a supported park completes abort. **The baseline is sufficient in this synthetic
-case.** Ambiguity alone does not establish a useful role for a new observer.
+The successor program is **physical architecture and evidence co-design for
+repeated hardware changes**. The [source audit](research/successor/sources-2026-12-06.md)
+checks that direction against existing spacecraft upgrades, modular interfaces,
+reconfiguration, control and qualification methods. Modularity and compositional
+reasoning alone are not novelty claims. The proposed advantage must survive a
+comparison with competent existing engineering.
 
-Physical decision relevance remains unresolved. The next milestone is one
-revision-specific archival record with independent retention evidence, complete
-operator history, applicable restart/interlock behavior and owner-backed limits.
-The [REA-1 protocol](research/experiments/retention-evidence-admission.md) defines
-what that record must establish and how ordinary recovery can refute the proposed
-gap. The existing models are independently checkable software studies, not a
-physical prototype or flight-qualified control system.
+| Work | Result | Consequence |
+|---|---|---|
+| Interrupted retention, SYN-RC-1 | Ordinary retry and supported park suffice in the constructed case. | Freeze the result; park a new retention observer. |
+| Archival evidence admission, REA-1 D2 | Archive inventory and three numerical members inspected; required retention semantics, independent reference and limits remain missing. | No physical retention evidence admitted. |
+| Decision information, RCA-1 | Command-to-motion behavior can be sufficient for some decisions; physical loads can require absolute scale. Across-change actuation uncertainty controls whether scale is identifiable. | Select the decision and calibration evidence before selecting an estimator. |
+| Physical comparison, RCA-0 | Four-arm, repeated-change experiment specified. | Proposal only; an accepted change dossier and actual measurements are still needed. |
+| Visual laboratory | Completed UI lane work merged; the December 1 deployed design recovered and reproduced locally. | Source reconciled; Escape correction awaits release. No production deployment in this update. |
+
+[RCA-1](research/successor/rca1/README.md) adds twelve constructed analytical cases
+and twelve tests, including more than 900 exact checks against the forward
+equations. The conventional calculation already gives sharp bounds under its
+assumptions. This is a useful constraint on what to build next, not evidence of
+an algorithmic advantage or a measured hardware benefit.
+
+The next physical milestone is **one accepted civilian hardware-change dossier**:
+current revision, decision requirements, ordinary workflow, independent reference
+measurements and justified calibration across the change. The public Astrobee
+reference supplies architectural context, not an owner-approved test article or
+flight access. See the [requirements packet](research/successor/rca1/PACKET.md).
 
 ## The interrupted exchange
 
@@ -113,13 +129,15 @@ Missing, unknown, unmeasured and null values remain distinct from known zero or
 false. Each study records its assumptions and keeps the attempted cases, including
 contradictions and failures.
 
-Five offline research paths currently address separate questions. The abstract exchange model
+Six offline research paths address separate questions. The abstract exchange model
 exercises guarded transitions and separate truth scoring. The certificate module
 examines bounded report errors, set intersections and a scalar electrical envelope.
 The interface evaluator checks declared actions over possible logical worlds.
 The observation module calculates conditional voltage bounds and source
 connectivity. The retention fixture constructs complete histories and checks
-bounded recovery with a distinct enumerator. They remain separate studies; there
+bounded recovery with a distinct enumerator. RCA-1 checks decision-specific
+identifiability and exact inertia bounds under declared calibration assumptions.
+They remain separate studies; there
 is no combined runtime recovery controller or actuator connection.
 
 ```mermaid
@@ -146,12 +164,14 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: Five offline research paths and a separate presentation contract
-    accDescr: Sources and frozen assumptions feed separate exchange, certificate, interface, observation and retention studies. Independent checks support scoped results. The visual laboratory consumes only frozen synthetic contract v1; newer study adapters are not implemented.
+    accTitle: Six offline research paths and a separate presentation contract
+    accDescr: Sources and declared assumptions feed six separate offline studies, including the RCA-1 successor calculation. Checks support scoped findings and evidence gates. The visual laboratory consumes only frozen synthetic contract v1; successor research has no runtime adapter.
     A["Sources · assumptions · frozen inputs"]
     A --> B["Exchange / certificates / interface<br/>Guarded state · report errors · logical worlds"]
     A --> O["Observation model<br/>Voltage inversion · source connectivity"]
     A --> R["Retention case / SYN-RC-1<br/>Complete histories · bounded recovery"]
+    A --> S["Successor / RCA-1<br/>Decision information · calibration bounds"]
+    S --> E
     B --> E["Scoped results and retained records<br/>Truth scoring · conventional references · hashes"]
     O --> E
     R --> K["Distinct checker<br/>Independent trace enumeration"]
@@ -163,12 +183,12 @@ flowchart TB
     classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
-    class A,B,O,R,V model;
+    class A,B,O,R,S,V model;
     class K,E,D evidence;
     class U model;
 ```
 
-[Full-size diagram](docs/qa/readme-20261123/diagram-2.svg) · [PNG](docs/qa/readme-20261123/diagram-2.png)
+[Full-size diagram](docs/qa/readme-20261206/diagram-2.svg) · [PNG](docs/qa/readme-20261206/diagram-2.png)
 
 The interface evaluator returns admissible when every remaining world satisfies
 an action's declared predicate, refuted when none does, and unresolved when both
@@ -196,8 +216,8 @@ by the software.
 
 The first four studies were completed on 16 November 2026 and rechecked on
 23 November. The retention case and evidence-admission review followed on
-23 November. These are disclosed software checks, not physical trials or
-reliability samples.
+23 November; archive admission and RCA-1 followed on 6 December. These are
+disclosed software checks and source reviews, not physical trials or reliability samples.
 
 The [abstract exchange study](research/results.md) retained 15 scenarios and 27
 toy sensitivity points. Its separate scorer detected five deliberately hazardous
@@ -285,27 +305,40 @@ establishes repeatability of the recorded computation, not independent scientifi
 replication. Recovery time, safety benefit, mass, power and economic advantage
 remain unmeasured. Hardware and flight validation are separate obligations.
 
-## The next evidence gate
+## The successor study and its evidence gate
 
-Review an existing archival packet for one identified interface revision against
-[REA-1](research/experiments/retention-evidence-admission.md). Establish whether a
-reachable, decision-relevant ambiguity survives ordinary sensing, interlocks and
-recovery. Acquisition time, reset epoch, persistent bias and causal ordering must
-hold jointly across the entire history. Marginal overlap or a shared display label
-is insufficient. Missing documentation remains an access gap, not a hardware defect.
+[ADR-006](research/decisions/ADR-006.md) preserves the completed retention work
+and establishes a successor question: can physical architecture make repeated
+capability changes easier to assess at a worthwhile lifecycle cost? A spacecraft
+platform is a long-term option, not the first development commitment. Existing
+interfaces must be evaluated before a proprietary connector is justified.
 
-A qualified physical study would require independent reference instrumentation,
-containment and owner-approved limits. None is authorized by this repository.
-A dangerous baseline event is not required. If the existing procedure already
-meets the task, retain that result and narrow the added inference work.
+The [four-arm study proposal](research/successor/first-study.md), RCA-0, separates
+hardware effects from verification effects:
 
-A surviving gap would justify the [recovery comparison](research/experiments/first-study.md).
-B0 is an engineered interlocked state machine with bounded rereading, retries and
-recovery. B1 is a trained operator using the reviewed procedure. B2 adds an
-independent measurement or passive change. C is explicit possible-state recovery.
-N retains support and holds or abandons the task within the agreed limits.
-Algorithm comparisons receive the same information. Hardware changes carry their
-full integration and lifecycle burden.
+| Mounting architecture | Conventional verification | Candidate verification |
+|---|---|---|
+| Conventional | A: baseline | B: verification contribution |
+| Designed for verification | C: hardware contribution | D: combined system |
+
+The initial candidate is a contained single-axis ground rig with equal-mass
+modules of different mass distribution. Repeated changes, calibration drift,
+independent truth measurements and full integration burden matter more than one
+successful swap. Algorithms receive the same information; conventional procedures
+may win. No arm has been physically run and no interaction benefit is established.
+
+[RCA-1's derivation](research/successor/rca1/MATH.md) narrows the required evidence.
+For the simple rotational model, the command response identifies a gain-to-inertia
+ratio. Absolute inertia need not be recovered for every motion requirement. A
+physical-load or absolute-disturbance requirement may need information that ratio
+cannot supply. A known inertia increment can identify scale only when the
+actuation relationship across the change is sufficiently constrained.
+
+The conventional feasible-set calculation is already sharp for its declared
+uncertainty model. Missing calibration stays unresolved; a singular inverse can
+remain unbounded; inconsistent evidence cannot authorize a decision. The numerical
+drift threshold in the study is a constructed example, not measured hardware
+repeatability or an accepted spacecraft requirement.
 
 ```mermaid
 ---
@@ -331,41 +364,35 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: Progress from reproducible software to an admissible physical question
-    accDescr: Completed software and source reviews lead to REA-1 evidence admission. Missing unit records currently block physical conclusions. Ordinary recovery is tested before a new model. A baseline-sufficient result is retained. A surviving useful gap could justify a reviewed finite abstraction and later physical validation; mission qualification remains separate.
-    S["Completed software studies<br/>Checks and null results"] --> R["REA-1 completed<br/>Admission protocol"]
-    R --> E["Missing physical record<br/>Independent reference + history<br/>Revision + procedure + limits"]
-    E -. "Record admitted" .-> Q{"Ordinary recovery<br/>meets the task?"}
-    Q -->|Yes| N["Retain the negative result<br/>Use the sufficient baseline"]
-    Q -->|Useful gap verified| A["Conditional next step<br/>Finite model + fair comparison"]
-    A -. "Separate physical authority" .-> P["Later evidence gates<br/>Ground validation → qualification"]
+    accTitle: Completed research, the proposed comparison and the missing physical evidence
+    accDescr: Frozen retention results and completed archive review remain distinct from the successor program. The source review and RCA-1 analysis inform a change dossier. Missing owner requirements and calibration block a physical four-arm comparison. A simpler baseline or no benefit remains a valid result. Flight qualification is a separate later gate.
+    R["Retention / frozen<br/>Baseline sufficient in SYN-RC-1"] --> A["REA-1 D2 / reviewed<br/>No retention record admitted"]
+    S["Successor / completed desk research<br/>Source audit + RCA-1 analysis"] --> G["Missing physical dossier<br/>Requirement · ordinary workflow<br/>Reference measurements · calibration"]
+    G -. "Admission and study review" .-> F["Proposed four-arm comparison<br/>Hardware × verification<br/>Repeated changes; lifecycle burden"]
+    F --> B["Retain the measured outcome<br/>Useful benefit · baseline sufficient<br/>Null · unresolved · refuted"]
+    B -. "Separate later gates" .-> Q["Representative ground validation<br/>Environmental testing → flight qualification"]
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
     classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
-    class S,R,N evidence;
-    class E,Q open;
-    class A,P future;
+    class R,A,S evidence;
+    class G open;
+    class F,B,Q future;
 ```
 
-[Full-size diagram](docs/qa/readme-20261123/diagram-4.svg) · [PNG](docs/qa/readme-20261123/diagram-4.png)
+[Full-size diagram](docs/qa/readme-20261206/diagram-4.svg) · [PNG](docs/qa/readme-20261206/diagram-4.png)
 
-Safety outcomes, verified recovery, safe aborts, unresolved cases, interventions,
-elapsed time and system burden are measured separately. An abort remains in the
-completion denominator. Active diagnostics require their own resulting trajectories;
-one controller's observations cannot stand in for another controller's actions.
+The retention track can reopen if a record meets
+[REA-1](research/experiments/retention-evidence-admission.md). Its
+[D2 admission card](research/admissions/REA1-D2-2026-12-06.md) records exactly what
+was inspected and why it was not admitted. Missing documentation is an evidence
+gap, not a demonstrated hardware defect. Existing retry, safe abort, extra sensing
+and passive interlocks remain competent alternatives.
 
-The [physical validation plan](research/block-4/specification.md) separates
-calibration from validation conditions and includes acquisition timing, shared
-causes, drift and the measurement's operating domain. Current unit documentation,
-qualified physical relationships and owner-backed limits remain missing.
-The [recovery source review](research/block-4/source-followup.md) identifies
-existing interruption, counterpart-release and interoperability studies. Those
-capabilities belong in the baseline; CARTAN has not established a novelty claim.
-The [newer-method and archive review](research/experiments/retention-evidence-admission.md)
-records relevant belief-space control and observation-aware verification methods,
-their assumptions and the limits of the public datasets inspected. The
-[roadmap](research/ROADMAP.md) identifies the evidence needed to proceed.
+The [roadmap](research/ROADMAP.md) separates desk research, physical admission,
+ground validation and later qualification. No physical action follows from a
+successful software check. Recovery, safety, mass, power, engineering effort and
+economic benefit remain unmeasured.
 
 ## Reproduction
 
@@ -378,6 +405,10 @@ python3 -B backend/retention_case/enumerate_case.py > "$run_dir/retention.json"
 python3 -B backend/retention_case/check_case.py "$run_dir/retention.json"
 python3 -B backend/retention_case/enumerate_case.py > "$run_dir/retention-replay.json"
 cmp "$run_dir/retention.json" "$run_dir/retention-replay.json"
+python3 -B -m unittest discover -s research/successor/rca1 -p 'test_*.py' -v
+python3 -B research/successor/rca1/reference.py \
+  research/successor/rca1/cases.json > "$run_dir/rca1.json"
+cmp research/successor/rca1/result.json "$run_dir/rca1.json"
 python3 -B -m unittest discover -s backend/observation_model -v
 ```
 
@@ -401,30 +432,42 @@ exhaustive coverage or institutional endorsement.
 
 Architecture decisions [001](research/decisions/ADR-001.md),
 [002](research/decisions/ADR-002.md), [003](research/decisions/ADR-003.md) and
-[004](research/decisions/ADR-004.md) precede their implementation blocks.
+[004](research/decisions/ADR-004.md) precede the original implementation blocks.
+[006](research/decisions/ADR-006.md) establishes the successor direction;
+[007](research/decisions/ADR-007.md) bounds the RCA-1 calculation before its implementation.
 [Retained evidence](research/evidence/) includes full cases, witnesses,
 input/output hashes and execution receipts. Memory helps locate those records;
 it is not independent evidence.
 
-The [visual laboratory](frontend/README.md) consumes the [frozen v1 contract](contracts/cartan/v1/README.md).
-Its imagery illustrates a concept and its canonical fixture is synthetic. Newer
-analytical studies require a reviewed adapter. The integrated
-[spatial instrument](frontend/docs/ADR-UI-007-spatial-instrument.md) keeps the
-prepared module, selected relationship and evidence context in one workspace.
-Optional WebGL2 and a drawing fallback share the same unverified geometry.
-The [evidence aperture](frontend/docs/ADR-UI-010-evidence-aperture.md) opens a
-verified synthetic report into its timing, authored possibilities and exact source
-identity. The white-default workspace and saved dark appearance retain the same
-selection and camera. Its [review](frontend/qa/REVIEW-APERTURE-2026-11-23.md)
-records 52 core tests, 53 DOM tests, 493 package assertions and actual Chrome
-interaction/rendering checks. The [earlier integration review](docs/qa/integration-20261123/REVIEW.md)
-preserves the preceding candidate's results.
-Device, accessibility and performance acceptance remain open; repository
-integration does not deploy the site. Research and UI use separate
-worktrees, and setup owns launch configuration. The [handoff](docs/SESSION_HANDOFF.md)
-and [coordination record](docs/COORDINATION.md) identify current ownership and
-continuation rules. The [current diagram review](docs/qa/readme-20261123/REVIEW.md) retains
-accessible Mermaid sources and rendered copies for readers whose Markdown viewer does not support Mermaid.
+## Visual laboratory
+
+The [live laboratory](https://cartan.danielwahnich.dev/) presents the concept,
+prepared-module relationships and a visibly synthetic evidence record. The
+[frontend](frontend/README.md) consumes [frozen contract v1](contracts/cartan/v1/README.md),
+pinned at `2a4083a`. New research outputs have no presentation or control adapter.
+Geometry, images, rendering materials and fixture states are illustrations.
+
+The integrated workspace includes light/dark appearance, persistent spatial
+context, contextual inspection, non-modal view controls, two-axis touch rotation,
+keyboard alternatives and an SVG fallback. The December 1 production refinement
+adds the current opening, laboratory presentation and an exposed exploded-view
+control. [UI 014](frontend/docs/ADR-UI-014-production-source-recovery.md) records
+its source recovery; [the integration review](docs/qa/publication-20261206/REVIEW.md)
+records fresh tests and exact public-file comparisons. Original authoring provenance
+for that refinement remains unavailable; recovered bytes are identified as such.
+
+A stale film-dialog reference in the Escape handler is corrected in the repository;
+that fix remains undeployed. This repository update does not deploy the site. Native phone/pinch, assistive
+technology and representative performance acceptance remain open. Earlier
+[spatial](frontend/docs/ADR-UI-007-spatial-instrument.md),
+[aperture](frontend/qa/REVIEW-APERTURE-2026-11-23.md) and
+[mobile](frontend/qa/RELEASE-MOBILE-2026-11-23.md) decisions and QA are retained
+as dated records, not fresh acceptance of the current design.
+
+Research and UI use separate worktrees; setup owns launch configuration. The
+[handoff](docs/SESSION_HANDOFF.md) and [coordination record](docs/COORDINATION.md)
+identify current ownership. The [diagram review](docs/qa/readme-20261206/REVIEW.md)
+provides accessible Mermaid sources and rendered SVG/PNG copies.
 
 ## Local operation
 
@@ -434,9 +477,10 @@ resume and continuity behavior. Daniel selected full access / YOLO on 16 Novembe
 client snapshots do not describe that effective mode. Setup retains ownership of
 launchers, MCP and global configuration.
 
-**Current launch gate:** installed Codex 0.171.0 differs from setup's pinned
-0.169.0. The version guard is retained. Setup must review compatibility before
-a new Codex launch can be called ready; see the [handoff](docs/SESSION_HANDOFF.md).
+Launch compatibility is owned by setup. The November version mismatch is a
+dated observation, not a fresh check of the installed client. Read the canonical
+setup handoff and operating guide named in the [lane handoff](docs/SESSION_HANDOFF.md)
+for current launch status; this research/publication update changes no launcher or pin.
 
 ```sh
 cartancodes --check            # local preflight; starts no model

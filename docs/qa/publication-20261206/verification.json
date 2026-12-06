@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-06T08:51:41.438828+00:00",
+  "research_and_owned_configuration_preservation": {
+    "files": 133,
+    "unchanged": true
+  },
+  "siblings": {
+    "ui-start.json": {
+      "files": 484,
+      "unchanged": true
+    },
+    "setup-start.json": {
+      "files": 24,
+      "unchanged": true
+    }
+  },
+  "setup_edit_excluded": {
+    "path": "config/environment.json",
+    "sha256": "5e712a970d91adf352d43f52227c2ebb40a891abc3af47ef247323160d37c3d7"
+  },
+  "production_recovery_commit": "1b70e392e907a736b6743c750471b0763e901fcb",
+  "final_public_file_delta_from_recovered_production": [
+    "app.mjs"
+  ],
+  "final_package": {
+    "files": 43,
+    "bytes": 10096478,
+    "assertions": 633
+  },
+  "tests": {
+    "core": {
+      "passed": 59,
+      "failed": 0
+    },
+    "dom": {
+      "distinct_tests": 70,
+      "full_run_passed": 69,
+      "full_run_failed": 1,
+      "remaining_failure": "stale text assertion, corrected from separate evidence to separate checks",
+      "corrected_suite_passed": 8,
+      "corrected_suite_failed": 0
+    },
+    "rca1": {
+      "passed": 12,
+      "retained_result_sha256": "753c519c3568d5c6a876178a678073dcd582341dd427cc1469ff09690c6aff83",
+      "matches_retained_result": true
+    },
+    "retention_controls": 7,
+    "contract_negative_controls_rejected": 16,
+    "browser_checks": 23
+  },
+  "scope": "Repository integration and software validation. No production publication or physical validation."
+}

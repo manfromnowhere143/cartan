@@ -1,0 +1,138 @@
+[
+  {
+    "path": "llms.txt",
+    "matches": true
+  },
+  {
+    "path": "home-refinement.css",
+    "matches": true
+  },
+  {
+    "path": "theme.css",
+    "matches": true
+  },
+  {
+    "path": "index.html",
+    "matches": true
+  },
+  {
+    "path": "routes.mjs",
+    "matches": true
+  },
+  {
+    "path": "adapter.mjs",
+    "matches": true
+  },
+  {
+    "path": "contract-adapter.mjs",
+    "matches": true
+  },
+  {
+    "path": "interior.css",
+    "matches": true
+  },
+  {
+    "path": "scene-picking.mjs",
+    "matches": true
+  },
+  {
+    "path": "workspace-state.mjs",
+    "matches": true
+  },
+  {
+    "path": "lab-refinement.css",
+    "matches": true
+  },
+  {
+    "path": "404.html",
+    "matches": true
+  },
+  {
+    "path": "focus-presentation.mjs",
+    "matches": true
+  },
+  {
+    "path": "hero-controller.mjs",
+    "matches": true
+  },
+  {
+    "path": "site.webmanifest",
+    "matches": true
+  },
+  {
+    "path": "scene-annotation.mjs",
+    "matches": true
+  },
+  {
+    "path": "webgl-scene.mjs",
+    "matches": true
+  },
+  {
+    "path": "style.css",
+    "matches": true
+  },
+  {
+    "path": "app.mjs",
+    "matches": true
+  },
+  {
+    "path": "sitemap.xml",
+    "matches": true
+  },
+  {
+    "path": "theme.mjs",
+    "matches": true
+  },
+  {
+    "path": "robots.txt",
+    "matches": true
+  },
+  {
+    "path": "workspace.css",
+    "matches": true
+  },
+  {
+    "path": "workspace-shell.mjs",
+    "matches": true
+  },
+  {
+    "path": "spatial-scene.mjs",
+    "matches": true
+  },
+  {
+    "path": "scene-geometry.mjs",
+    "matches": true
+  },
+  {
+    "path": "research/index.html",
+    "matches": true
+  },
+  {
+    "path": "evidence/index.html",
+    "matches": true
+  },
+  {
+    "path": "laboratory/index.html",
+    "matches": true
+  },
+  {
+    "path": "interruption/index.html",
+    "matches": true
+  },
+  {
+    "path": "vision/index.html",
+    "matches": true
+  },
+  {
+    "path": "sources/index.html",
+    "matches": true
+  },
+  {
+    "path": "comparison/index.html",
+    "matches": true
+  },
+  {
+    "path": "vendor/cartan/v1/fixture.json",
+    "matches": true
+  }
+]

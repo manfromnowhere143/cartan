@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-12-06T08:43:33.149783+00:00",
+  "scope": "Read-only public source modules; no media or functional acceptance",
+  "base": "https://cartan.danielwahnich.dev",
+  "files": [
+    {
+      "path": "app.mjs",
+      "status": 200,
+      "sha256": "5615dea60cf87747b03f5e4c412610afd71c74248d07b38e8a4104c7cb9cacad",
+      "ui_sha256": "69bb5e2abf66c3bd05b580c5a869a2cc4ed6e51a644ed7e4b340e3128e0df482",
+      "matches_ui": false
+    },
+    {
+      "path": "routes.mjs",
+      "status": 200,
+      "sha256": "b4122bbe745a64541bef9f12831fc1a1438a7c5d2a7d4072d3fdbcdc1b88631f",
+      "ui_sha256": "b4122bbe745a64541bef9f12831fc1a1438a7c5d2a7d4072d3fdbcdc1b88631f",
+      "matches_ui": true
+    },
+    {
+      "path": "workspace-shell.mjs",
+      "status": 200,
+      "sha256": "5b6c55aac1726403f69bbdc8e1531eae1af1041b0afd40596f6bf02aaeb4dbfc",
+      "ui_sha256": "75c6af3b241f03e4f2b112a92679d4a346643db9b85ea1793257b931b009278a",
+      "matches_ui": false
+    },
+    {
+      "path": "workspace-state.mjs",
+      "status": 200,
+      "sha256": "6dbec373d5cdd0a54af9f1377920bccdfc79a5c085435bfe1811120fea933149",
+      "ui_sha256": "6dbec373d5cdd0a54af9f1377920bccdfc79a5c085435bfe1811120fea933149",
+      "matches_ui": true
+    },
+    {
+      "path": "spatial-scene.mjs",
+      "status": 200,
+      "sha256": "a2e1fde70338cc3c66a5e058226087d990d4f7ce27fde181bd3a1f24733e8498",
+      "ui_sha256": "a2e1fde70338cc3c66a5e058226087d990d4f7ce27fde181bd3a1f24733e8498",
+      "matches_ui": true
+    },
+    {
+      "path": "scene-picking.mjs",
+      "status": 200,
+      "sha256": "d4fbdf0af9ded297004f8fe66d414ccb9172938165309367411c76a61ea5dd88",
+      "ui_sha256": "d4fbdf0af9ded297004f8fe66d414ccb9172938165309367411c76a61ea5dd88",
+      "matches_ui": true
+    },
+    {
+      "path": "scene-annotation.mjs",
+      "status": 200,
+      "sha256": "03241ff5f1d363cdd6bbde9dffa95912c02c0a6e885f1636cf6ec19b4edd135e",
+      "ui_sha256": "03241ff5f1d363cdd6bbde9dffa95912c02c0a6e885f1636cf6ec19b4edd135e",
+      "matches_ui": true
+    },
+    {
+      "path": "workspace.css",
+      "status": 200,
+      "sha256": "98aa176d823d82d00ddfab36c5406400b09163c1d5b43f1a368f079514c46564",
+      "ui_sha256": "98aa176d823d82d00ddfab36c5406400b09163c1d5b43f1a368f079514c46564",
+      "matches_ui": true
+    },
+    {
+      "path": "interior.css",
+      "status": 200,
+      "sha256": "18da63c284c8a0e1293c4377d8e878e530d1c93aa5b79d6f31c293278326dc43",
+      "ui_sha256": "18da63c284c8a0e1293c4377d8e878e530d1c93aa5b79d6f31c293278326dc43",
+      "matches_ui": true
+    },
+    {
+      "path": "style.css",
+      "status": 200,
+      "sha256": "bacbc8986d023ff2ddfdb5ef510258bbd03d5f50277bdbe1a81175fd365cd80a",
+      "ui_sha256": "bacbc8986d023ff2ddfdb5ef510258bbd03d5f50277bdbe1a81175fd365cd80a",
+      "matches_ui": true
+    }
+  ]
+}

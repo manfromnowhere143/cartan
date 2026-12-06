@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-06T08:43:19.191537+00:00",
+  "method": "GET",
+  "project": "cartan",
+  "id": "prj_yxSRyqClUe89HnLu7H2oQ39TPV5I",
+  "link": null,
+  "production_deployment": {
+    "id": "dpl_CJfn7gzB66qGXzfB2f1dBiNoPncV",
+    "url": "cartan-pu869he6v-daniels-projects-ca65133a.vercel.app",
+    "createdAt": 1796137119515,
+    "source": null
+  },
+  "gitProviderOptions": {
+    "createDeployments": "disabled",
+    "disableRepositoryDispatchEvents": true
+  }
+}

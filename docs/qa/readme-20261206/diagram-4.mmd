@@ -1,0 +1,37 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Completed research, the proposed comparison and the missing physical evidence
+    accDescr: Frozen retention results and completed archive review remain distinct from the successor program. The source review and RCA-1 analysis inform a change dossier. Missing owner requirements and calibration block a physical four-arm comparison. A simpler baseline or no benefit remains a valid result. Flight qualification is a separate later gate.
+    R["Retention / frozen<br/>Baseline sufficient in SYN-RC-1"] --> A["REA-1 D2 / reviewed<br/>No retention record admitted"]
+    S["Successor / completed desk research<br/>Source audit + RCA-1 analysis"] --> G["Missing physical dossier<br/>Requirement · ordinary workflow<br/>Reference measurements · calibration"]
+    G -. "Admission and study review" .-> F["Proposed four-arm comparison<br/>Hardware × verification<br/>Repeated changes; lifecycle burden"]
+    F --> B["Retain the measured outcome<br/>Useful benefit · baseline sufficient<br/>Null · unresolved · refuted"]
+    B -. "Separate later gates" .-> Q["Representative ground validation<br/>Environmental testing → flight qualification"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class R,A,S evidence;
+    class G open;
+    class F,B,Q future;

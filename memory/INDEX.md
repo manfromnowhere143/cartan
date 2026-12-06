@@ -1,6 +1,12 @@
 # CARTAN memory
 
-Resume here: [RCA-1 decision information](checkpoints/research-20261206-rca1-decision-information.md)
+Resume here: [6 December publication and source recovery](checkpoints/research-20261206-publication.md)
+records GitHub/main synchronization, research preservation, README diagrams,
+UI owner merge, recovered production source and an undeployed Escape fix.
+Production publication is explicitly deferred to Daniel. Setup's pending pin
+edit remains outside the integrated publication.
+
+Earlier research: [RCA-1 decision information](checkpoints/research-20261206-rca1-decision-information.md)
 records the public-reference packet, exact analytical calculation, calibration
 gate refinement, passed checks and missing physical admission evidence.
 
@@ -17,7 +23,7 @@ Latest engine direction: [evidence that changes an outcome](checkpoints/research
 records the next milestone, current primary-method checks and the unchanged REA-1
 physical-evidence gate. No new engine implementation or comparative result.
 
-Latest UI: [evidence aperture](checkpoints/ui-20261123-evidence-aperture.md) records
+Earlier UI: [evidence aperture](checkpoints/ui-20261123-evidence-aperture.md) records
 the distinct record reveal, completed light/dark integration, real browser fixes,
 source-bound checks and local review link. It preserves the research conclusions.
 

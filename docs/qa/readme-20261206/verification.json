@@ -1,0 +1,49 @@
+{
+  "renderer": "Mermaid CLI 11.4.2",
+  "browser": "Google Chrome",
+  "render_width": 1200,
+  "png_scale": 2,
+  "visual_inspection": "Updated diagrams 2 and 4 inspected; text, arrow paths and status distinction readable. Diagrams 1 and 3 retain identical scientific sources and linked prior exports.",
+  "diagrams": [
+    {
+      "diagram": 1,
+      "source_sha256": "6bd131becf33c39b1880dec08da6ac7581a849dee01891ccb2fff3cb5dbf6cde",
+      "svg_sha256": "49db3197dda1b2fc390625bcc2ea5fd700253b292c8bc0f25c32195d9ff95af7",
+      "png_sha256": "fa999a47d628b91467497d75a71e018ff8b8b343f1f175e2a2141da619b22ed9",
+      "viewBox": "0 0 925.65625 560",
+      "has_accessible_title": true,
+      "has_accessible_description": true,
+      "source_unchanged_from_previous_readme": true
+    },
+    {
+      "diagram": 2,
+      "source_sha256": "0038a500d1986bcd2cdb6474865edc3d9f1256773eb6bf05a6282d98a1d1d9d5",
+      "svg_sha256": "dd84d6097888c0232e73148e3da85c3382b12808a854d78dbeec21384e5e9265",
+      "png_sha256": "3e0f398bb0157a0953cc980b5ba08743165a62f00ef7e455c8fb0153f83f59cc",
+      "viewBox": "0 0 1086 858",
+      "has_accessible_title": true,
+      "has_accessible_description": true,
+      "source_unchanged_from_previous_readme": false
+    },
+    {
+      "diagram": 3,
+      "source_sha256": "a94189d2cff2369366cf6d913ceb38119f67fa6262d5a05bf2f27e2c6398bf25",
+      "svg_sha256": "4ce18bacdf045d91490307cff71a4d6f9e26286f05a3ab36f14525e435874a77",
+      "png_sha256": "5249067ed24841f1844d9403bbdcf5aa5a281a0cfeb15cbb91361363a6693e60",
+      "viewBox": "0 0 498.9375 608",
+      "has_accessible_title": true,
+      "has_accessible_description": true,
+      "source_unchanged_from_previous_readme": true
+    },
+    {
+      "diagram": 4,
+      "source_sha256": "f5190b1713e85299181832d11d7557d8ec5a17e80ed7bc3715c658769daa0029",
+      "svg_sha256": "dee9672edfc16756081d683f192af834ff5cd19979546964b6bae5c200c7c566",
+      "png_sha256": "a0be5b0a130107c2a37eb6998f6ca208902ca9858566a366f7e28da4699c9b5c",
+      "viewBox": "0 0 538 872",
+      "has_accessible_title": true,
+      "has_accessible_description": true,
+      "source_unchanged_from_previous_readme": false
+    }
+  ]
+}

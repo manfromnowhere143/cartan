@@ -1,0 +1,99 @@
+{
+  "browser": "Chrome/158.0.8127.108",
+  "checks": [
+    {
+      "name": "home controls 1440",
+      "pass": true
+    },
+    {
+      "name": "exposed exploded control 1440",
+      "pass": true
+    },
+    {
+      "name": "Escape closes View 1440",
+      "pass": true
+    },
+    {
+      "name": "Escape closes inspector 1440",
+      "pass": true
+    },
+    {
+      "name": "viewport does not overflow 1440",
+      "pass": true
+    },
+    {
+      "name": "dark appearance 1440",
+      "pass": true
+    },
+    {
+      "name": "home controls 390",
+      "pass": true
+    },
+    {
+      "name": "exposed exploded control 390",
+      "pass": true
+    },
+    {
+      "name": "Escape closes View 390",
+      "pass": true
+    },
+    {
+      "name": "Escape closes inspector 390",
+      "pass": true
+    },
+    {
+      "name": "viewport does not overflow 390",
+      "pass": true
+    },
+    {
+      "name": "dark appearance 390",
+      "pass": true
+    },
+    {
+      "name": "direct route /research/",
+      "pass": true
+    },
+    {
+      "name": "direct route /interruption/",
+      "pass": true
+    },
+    {
+      "name": "verified synthetic possibilities",
+      "pass": true
+    },
+    {
+      "name": "direct route /evidence/",
+      "pass": true
+    },
+    {
+      "name": "direct route /comparison/",
+      "pass": true
+    },
+    {
+      "name": "direct route /sources/",
+      "pass": true
+    },
+    {
+      "name": "direct route /vision/",
+      "pass": true
+    },
+    {
+      "name": "no horizontal overflow 320",
+      "pass": true
+    },
+    {
+      "name": "no horizontal overflow 844",
+      "pass": true
+    },
+    {
+      "name": "no-JavaScript research content",
+      "pass": true
+    },
+    {
+      "name": "no uncaught browser exceptions",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "scope": "Local recovered package plus undeployed Escape fix, served with package CSP. Actual headless Chrome at four viewport sizes; not physical handset, AT or performance acceptance."
+}

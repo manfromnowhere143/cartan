@@ -1,0 +1,52 @@
+TAP version 13
+# (node:87361) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: unavailable vision artwork leaves a readable anchor and a usable exit
+ok 1 - unavailable vision artwork leaves a readable anchor and a usable exit
+  ---
+  duration_ms: 270.881459
+  ...
+# Subtest: part → annotation → inspector → interface → evidence → Back keeps the stage
+ok 2 - part → annotation → inspector → interface → evidence → Back keeps the stage
+  ---
+  duration_ms: 588.740542
+  ...
+# Subtest: every destination has a shared shell, own anchor, reading, and focus return at modelled sizes
+ok 3 - every destination has a shared shell, own anchor, reading, and focus return at modelled sizes
+  ---
+  duration_ms: 6586.351042
+  ...
+# Subtest: direct panel links close in place without needing a previous history entry
+ok 4 - direct panel links close in place without needing a previous history entry
+  ---
+  duration_ms: 683.061459
+  ...
+# Subtest: view controls commit in place; closing preserves the chosen view and returns to its opener
+ok 5 - view controls commit in place; closing preserves the chosen view and returns to its opener
+  ---
+  duration_ms: 245.788084
+  ...
+# Subtest: Escape and immediate reselection converge after an asynchronous history dismissal
+ok 6 - Escape and immediate reselection converge after an asynchronous history dismissal
+  ---
+  duration_ms: 234.343208
+  ...
+# Subtest: unsupported native modal has inert background, keyboard containment, Escape and return
+ok 7 - unsupported native modal has inert background, keyboard containment, Escape and return
+  ---
+  duration_ms: 198.77925
+  ...
+# Subtest: missing optional rendering and reduced/forced/low-power policies retain the complete actions
+ok 8 - missing optional rendering and reduced/forced/low-power policies retain the complete actions
+  ---
+  duration_ms: 1285.478417
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10433.12225

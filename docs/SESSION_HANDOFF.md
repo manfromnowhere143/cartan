@@ -1,6 +1,35 @@
 # CARTAN session handoff
 
-## Current research continuation: RCA-1, 6 December 2026
+## Current integration — 6 December 2026
+
+Daniel authorized GitHub/main publication of completed research, README/diagram
+updates and UI source reconciliation. He explicitly prohibited production UI
+publication and will release later. Start at the
+[publication checkpoint](../memory/checkpoints/research-20261206-publication.md)
+and [review](qa/publication-20261206/REVIEW.md) for exact commits, checks and remote
+readback. Earlier statements below about uncommitted work are dated history.
+
+Research: successor decisions ADR-006/007, REA-1 D2 admission review and RCA-1
+are retained. RCA-1 is conditional analysis, not a physical experiment. Retention
+remains parked; the next physical gate is one accepted change dossier with actual
+requirements, ordinary workflow, reference metrology and across-change calibration.
+No new connector, controller, hardware or outreach is implied.
+
+UI: owner snapshot `bfd3c5c` was merged as `b37915b` without modifying that lane.
+A newer December 1 production design was recovered as `1b70e39`; its public bytes
+were reproduced. An obsolete film-dialog reference in Escape was then corrected
+for later release. Production stays on its existing deployment. Read
+[UI 014](../frontend/docs/ADR-UI-014-production-source-recovery.md) before deploying
+or treating the older UI owner's dirty checkout as the latest integrated source.
+
+The pre-existing `config/environment.json` pin edit remains local, preserved and
+excluded from publication because setup retains ownership. Canonical setup records
+at `/Users/danielwahnich/workspace/cartan/docs/SESSION_HANDOFF.md` and
+`/Users/danielwahnich/workspace/cartan/docs/SESSION-OPERATIONS.md` govern launch
+behavior. Daniel's full-access/YOLO instruction still controls. No launcher,
+MCP, global shell setting or model session was changed or started.
+
+## Earlier research continuation: RCA-1, 6 December 2026
 
 Resume at the [RCA-1 checkpoint](../memory/checkpoints/research-20261206-rca1-decision-information.md).
 Daniel authorized autonomous continuation after the successor review. Research
