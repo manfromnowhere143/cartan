@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-12-06T08:53:09.719492+00:00",
+  "base": "4dacd8be69ce7ad1a9abba0ee1af8926f4fbaaa9",
+  "reviewed_head": "7793e6fb240e4bf276a16b2f675222059e001edd",
+  "new_reachable_blob_bytes": 5952522,
+  "utf8_blobs_scanned": 185,
+  "binary_blobs_excluded_from_text_scan": 19,
+  "credential_patterns": [
+    "private_key",
+    "github_token",
+    "openai_key",
+    "aws_access_key"
+  ],
+  "credential_findings": [],
+  "new_commit_count": 6,
+  "identity": "Daniel Wahnich <cogitoergosum143@gmail.com>; author and committer inspected for every new commit including merge",
+  "model_attribution_trailers": false,
+  "broken_changed_markdown_file_links": [],
+  "limitation": "Pattern scan is bounded; not a guarantee that arbitrary secrets or document claims are absent."
+}
