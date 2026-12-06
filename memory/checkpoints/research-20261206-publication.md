@@ -19,8 +19,8 @@ reference to the removed film dialog. That fix remains deliberately undeployed.
 See [UI 014](../../frontend/docs/ADR-UI-014-production-source-recovery.md) and
 the [integration review](../../docs/qa/publication-20261206/REVIEW.md).
 
-Checks: 59 core tests; 70 distinct DOM tests verified across the corrected full
-run and targeted rerun; 633 package assertions; 23 local Chrome checks; twelve
+Checks: 59 core tests; 70 DOM tests pass in the final complete
+run; 633 package assertions; 23 local Chrome checks; twelve
 RCA-1 tests, seven retention controls, sixteen contract negative controls. README
 diagrams 2 and 4 updated, 1 and 3 preserved; all four rendered. No physical, AT,
 native handset or flight acceptance follows. Exact receipts and failure history

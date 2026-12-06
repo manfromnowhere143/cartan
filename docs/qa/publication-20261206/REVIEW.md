@@ -40,7 +40,7 @@ covers research preservation, source recovery and one undeployed correction.
 | Retention | Fresh enumeration passes the distinct checker and all seven controls. |
 | Frozen contract | Valid; 16 negative controls rejected. |
 | Frontend core | 59 tests pass. |
-| Current DOM behavior | 70 distinct tests verified: 69 passed in the full corrected run; one stale copy assertion was corrected and its eight-test suite rerun successfully. |
+| Current DOM behavior | 70 tests pass in the final complete run. The earlier copy-assertion failure and targeted eight-test rerun are also retained. |
 | Final static package | 43 files, 10,096,478 bytes; 633 assertions pass. |
 | Local Chrome | 23 grouped checks pass at 1440, 390, 320 and 844 widths, including direct routes, Escape, exploded view, theme, synthetic inspection and no-JavaScript content. No uncaught exceptions. |
 | Preservation | 133 research/contract/configuration files unchanged from task start; 484 UI-owner files and 24 setup-owner files unchanged. |

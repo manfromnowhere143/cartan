@@ -34,11 +34,14 @@
     },
     "dom": {
       "distinct_tests": 70,
-      "full_run_passed": 69,
-      "full_run_failed": 1,
-      "remaining_failure": "stale text assertion, corrected from separate evidence to separate checks",
       "corrected_suite_passed": 8,
-      "corrected_suite_failed": 0
+      "corrected_suite_failed": 0,
+      "earlier_full_run_passed": 69,
+      "earlier_full_run_failed": 1,
+      "resolved_failure": "stale text assertion, corrected from separate evidence to separate checks",
+      "final_full_run_passed": 70,
+      "final_full_run_failed": 0,
+      "final_run_checked_at": "2026-12-06T08:57:05.593021+00:00"
     },
     "rca1": {
       "passed": 12,
