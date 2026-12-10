@@ -147,7 +147,7 @@ def trade_svg(rows):
          '<rect width="100%" height="100%" fill="white"/>',
          '<g font-family="Arial,sans-serif" fill="#122c3a">',
          '<text x="48" y="36" font-size="25" font-weight="bold">Sharing must earn its deployment and renewal hardware</text>',
-         '<text x="48" y="62" font-size="16">100 W · 10 K · four compact local brackets · 100 mm thermal shunt · no measurements</text>']
+         '<text x="48" y="62" font-size="16">25 µm PGS reference · 100 W · 10 K · four compact local bypasses · no measurements</text>']
     fit = (HOT-COLD-Q*SHORT/(1600*0.15*0.01))/Q
     fit_x, _ = xy(fit, 0)
     s += [f'<rect x="{fit_x}" y="{y0}" width="{x0+w-fit_x}" height="{h}" fill="#f5e5dd"/>',
