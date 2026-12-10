@@ -1,0 +1,14 @@
+{
+  "time_utc": "2026-12-10T13:17:19.007384+00:00",
+  "command": "python3 research/foundations/renewal-boundaries/check.py",
+  "exit_code": 0,
+  "python": "3.14.2",
+  "platform": "macOS-14.4-arm64-arm-64bit-Mach-O",
+  "elapsed_seconds": 0.04020737501559779,
+  "peak_child_rss_bytes": 15122432,
+  "within_30_second_256_MiB_bound": true,
+  "checker_sha256": "899e2d04f0887c8cf3852a11a120043bdedcdeebb2809f3be6fe6004594fd0ec",
+  "results_sha256": "f538c777a7d6467df2ba075fbb236953e3c4ed68c8b66c47cc11dbd762bb60ef",
+  "stderr": "",
+  "classification": "verification of finite mathematical witnesses only"
+}

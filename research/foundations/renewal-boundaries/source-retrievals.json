@@ -1,0 +1,207 @@
+{
+  "access_date": "2026-12-10",
+  "cutoff": "2026-12-10",
+  "scope": "Read scopes and limitations are in SOURCES.md; retrieval does not imply verification.",
+  "pdf_attempts": [
+    {
+      "name": "raf-2023",
+      "url": "https://arxiv.org/pdf/2303.01809v1",
+      "accessed_utc": "2026-12-10T13:10:47.826660+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/2303.01809v1",
+      "bytes": 243146,
+      "sha256": "d410d746811e5c96313d46eb74bd8605d79a9dbb58811cbeef86d0fbb25f09b7",
+      "text_exit_code": 0,
+      "text_bytes": 15769
+    },
+    {
+      "name": "raf-dynamics-2012",
+      "url": "https://arxiv.org/pdf/1206.1017",
+      "accessed_utc": "2026-12-10T13:10:48.447513+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/1206.1017",
+      "bytes": 555279,
+      "sha256": "6944c0f67e776883710620bb33f637200103544fbbe64d50d9fca0822edf9fd7",
+      "text_exit_code": 0,
+      "text_bytes": 54591
+    },
+    {
+      "name": "raf-bridge-2026",
+      "url": "https://arxiv.org/pdf/2605.25523v1",
+      "accessed_utc": "2026-12-10T13:10:49.057145+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/2605.25523v1",
+      "bytes": 398461,
+      "sha256": "3d9d07544ed4ed28dc928be45eb6d8027ac2b7c746140bc75a48865323419518",
+      "text_exit_code": 0,
+      "text_bytes": 102995
+    },
+    {
+      "name": "raf-minimality-2026",
+      "url": "https://arxiv.org/pdf/2609.23602v1",
+      "accessed_utc": "2026-12-10T13:10:49.610405+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/2609.23602v1",
+      "bytes": 1792618,
+      "sha256": "31cae86cfbd1efeea807c3c4ca1eca79dc396b3127740bc0501092015c23a340",
+      "text_exit_code": 0,
+      "text_bytes": 105656
+    },
+    {
+      "name": "raf-heterogeneity-2026",
+      "url": "https://arxiv.org/pdf/2611.06033v1",
+      "accessed_utc": "2026-12-10T13:10:51.450156+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/2611.06033v1",
+      "bytes": 1592621,
+      "sha256": "c9b8d8dadacd7ea72075a1f96d00a4b40acfef6f8da09c95e7a4615837929c11",
+      "text_exit_code": 0,
+      "text_bytes": 107074
+    },
+    {
+      "name": "nasa-closure-1982",
+      "url": "https://ntrs.nasa.gov/api/citations/19830007081/downloads/19830007081.pdf",
+      "accessed_utc": "2026-12-10T13:10:52.443416+00:00",
+      "status": 200,
+      "resolved_url": "https://sti-public.s3.us-gov-west-1.amazonaws.com/19830007081/19830007081.pdf",
+      "bytes": 11427645,
+      "sha256": "777ff86da2faa0db5b42d9c7f51070b4b4ca1a1c9cf4a00a013a54fe291f390e",
+      "text_exit_code": 0,
+      "text_bytes": 1207947
+    },
+    {
+      "name": "metzger-bootstrapping",
+      "url": "https://sciences.ucf.edu/class/wp-content/uploads/sites/23/2017/04/Bootstrapping-Space-Industry.pdf",
+      "accessed_utc": "2026-12-10T13:10:57.130703+00:00",
+      "status": 200,
+      "resolved_url": "https://sciences.ucf.edu/class/wp-content/uploads/sites/23/2017/04/Bootstrapping-Space-Industry.pdf",
+      "bytes": 2087824,
+      "sha256": "5d560975233712861817c9e1b6456164097885cf68ad38aab2281ae357af2cf1",
+      "text_exit_code": 0,
+      "text_bytes": 185277
+    },
+    {
+      "name": "thermo-cycles-2025",
+      "url": "https://perso.ens-lyon.fr/denis.kuperberg/papers/autocata.pdf",
+      "accessed_utc": "2026-12-10T13:10:58.201983+00:00",
+      "status": 200,
+      "resolved_url": "https://perso.ens-lyon.fr/denis.kuperberg/papers/autocata.pdf",
+      "bytes": 640678,
+      "sha256": "fea37dff4ffea51303279f1d2952e227d6593b9dfdc7a9da8954ca3beb34c93e",
+      "text_exit_code": 0,
+      "text_bytes": 106947
+    },
+    {
+      "name": "energy-games",
+      "url": "https://lsv.ens-paris-saclay.fr/~doyen/papers/Generalized_Mean-payoff_Energy_Games.pdf",
+      "accessed_utc": "2026-12-10T13:10:59.091247+00:00",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "name": "pinwheel-2026",
+      "url": "https://arxiv.org/pdf/2606.27104v2",
+      "accessed_utc": "2026-12-10T13:12:25.585403+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/2606.27104v2",
+      "bytes": 420763,
+      "sha256": "885cef68957f3a823592112f6e6e3e513f5d5d354a99401579c8297dd55ee767",
+      "text_exit_code": 0,
+      "text_bytes": 36584
+    },
+    {
+      "name": "pinwheel-real-2026",
+      "url": "https://arxiv.org/pdf/2611.10624v1",
+      "accessed_utc": "2026-12-10T13:12:26.165276+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/2611.10624v1",
+      "bytes": 780219,
+      "sha256": "aa401cd9460043101732c9d9ea09581e9ed6b8ec1086c29459c75fc708bd3165",
+      "text_exit_code": 0,
+      "text_bytes": 51028
+    },
+    {
+      "name": "energy-games-arxiv",
+      "url": "https://arxiv.org/pdf/1007.1669v4",
+      "accessed_utc": "2026-12-10T13:12:26.763453+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/1007.1669v4",
+      "bytes": 178173,
+      "sha256": "5c3f4f021715548ae6484f821c01d970f78e98feead50fe4c39a138125f718bf",
+      "text_exit_code": 0,
+      "text_bytes": 45391
+    },
+    {
+      "name": "thermo-space-2026",
+      "url": "https://arxiv.org/pdf/2407.11498v4",
+      "accessed_utc": "2026-12-10T13:12:27.240264+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/2407.11498v4",
+      "bytes": 2396445,
+      "sha256": "a349cc239673b53c8a2d25b3f2916819f792f3820061fa05e197e81b91e9abf2",
+      "text_exit_code": 0,
+      "text_bytes": 125885
+    },
+    {
+      "name": "hybrid-viability-2002",
+      "url": "https://people.eecs.berkeley.edu/~sastry/pubs/PDFs%20of%20Pubs2000-2005/Pdfs%20of%20Misc.Others/Aubin/Aubin%2CLygerosImpulseDifferential2002.pdf",
+      "accessed_utc": "2026-12-10T13:16:19.918758+00:00",
+      "status": 200,
+      "resolved_url": "https://people.eecs.berkeley.edu/~sastry/pubs/PDFs%20of%20Pubs2000-2005/Pdfs%20of%20Misc.Others/Aubin/Aubin%2CLygerosImpulseDifferential2002.pdf",
+      "bytes": 580884,
+      "sha256": "d609b0db32a3e3390380b6de08ce475e263a481f1e70b866bdbb3c0a21720056",
+      "text_exit_code": 0
+    },
+    {
+      "name": "petri-murata-1989",
+      "url": "https://www.dsc.ufcg.edu.br/~abrantes/CursosAnteriores/MVSRP/murata89.pdf",
+      "accessed_utc": "2026-12-10T13:16:22.980539+00:00",
+      "status": 200,
+      "resolved_url": "https://www.dsc.ufcg.edu.br/~abrantes/CursosAnteriores/MVSRP/murata89.pdf",
+      "bytes": 3052489,
+      "sha256": "3c4a5106a739cb4c6eb9a4b278f7144998ede004f672979d04c6af735411be13",
+      "text_exit_code": 0
+    },
+    {
+      "name": "repairable-lindqvist-2006",
+      "url": "https://arxiv.org/pdf/0708.0362v1",
+      "accessed_utc": "2026-12-10T13:19:19.979313+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/0708.0362v1",
+      "bytes": 438276,
+      "sha256": "8acc52861cb036666ac550a08abefca6b4078a7052d97d89849406d5377cd7a7",
+      "text_exit_code": 0
+    },
+    {
+      "name": "floatform-2026",
+      "url": "https://marvelmind.com/pics/2026_nature_comms_robot_boats.pdf",
+      "accessed_utc": "2026-12-10T13:22:22.499073+00:00",
+      "status": 200,
+      "resolved_url": "https://marvelmind.com/pics/2026_nature_comms_robot_boats.pdf",
+      "bytes": 2268520,
+      "sha256": "3ee0c9c26d647a9bd00516f87ed3eff6ad7181c3cf39de539133757289a1bc14",
+      "text_exit_code": 0
+    }
+  ],
+  "direct_successful_pdf_bytes": 28854041,
+  "pdf_storage": "Local scratch only; original URLs and hashes retained here; no PDFs republished.",
+  "scratch_path": "/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-foundations-20261210-y4isubj8",
+  "web_body_reads": [
+    {
+      "url": "https://www.nasa.gov/technology/robotic-refueling-mission-3-update-april-12-2019/",
+      "status": "read report body",
+      "date": "2019-04-12"
+    },
+    {
+      "url": "https://www.nasa.gov/missions/station/nasas-refueling-mission-completes-second-set-of-robotic-tool-operations-in-space/",
+      "status": "read report body",
+      "date": "2020-10-23"
+    }
+  ],
+  "access_notes": [
+    "PMC6408349 and PMC9491600 presented access challenges; not bypassed.",
+    "Web reader failed for Murata PDF; direct PDF obtained and page 12 visually read.",
+    "Web reader failed for FloatForm article; published-paper copy retrieved from cited mirror.",
+    "Nature electronics-free disassembly paper remains discovery only.",
+    "Hosted-search transfers are not measured by the direct-download byte total."
+  ]
+}
