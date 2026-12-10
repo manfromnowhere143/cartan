@@ -1,0 +1,52 @@
+{
+  "checked_utc": "2026-12-10T11:36:03.668243+00:00",
+  "content_commit": "2574a633551eb48db589c3b0536ebcbebd3c0905",
+  "remote_main": "2574a633551eb48db589c3b0536ebcbebd3c0905",
+  "tree_blob_count": 851,
+  "entire_tree_matches": true,
+  "raw_files": [
+    {
+      "path": "README.md",
+      "bytes": 47049,
+      "sha256": "2fb2b526077bbaa451e3a632a6a95654ef52f48f04ada661369d2ad36e705851",
+      "match": true
+    },
+    {
+      "path": "research/decisions/ADR-012.md",
+      "bytes": 6091,
+      "sha256": "348c4d2925c21559c9ee7c8c947fc75a76cb6e0d15038fa29970acb41d930600",
+      "match": true
+    },
+    {
+      "path": "research/successor/generations/physical-envelope.md",
+      "bytes": 13176,
+      "sha256": "ba2f24f55e19dbf64b77bbbc3d88f9ce0676a6aa2c69c654205ad203b8647e57",
+      "match": true
+    },
+    {
+      "path": "research/successor/generations/lifecycle-envelope.md",
+      "bytes": 8568,
+      "sha256": "97a8db27a7f36284001c8632e1cb6601aab2b5c5fe5c49aed2b4752ae3cbbcb0",
+      "match": true
+    },
+    {
+      "path": "research/successor/generations/measurement-budget.md",
+      "bytes": 9840,
+      "sha256": "7d9898ee96d80463512bf4afe03af46dcfa792ef8985b50ece78c937928a9250",
+      "match": true
+    },
+    {
+      "path": "research/successor/generations/demonstrator.md",
+      "bytes": 13663,
+      "sha256": "98481ed0ce5a7f662d2c094c3ae6866a719bf2c4e8efd791c6bbbadb9cc35f02",
+      "match": true
+    },
+    {
+      "path": "research/successor/generations/sources.md",
+      "bytes": 8034,
+      "sha256": "ae4017bce44d2cdfef836838b9955dc24f264d1dd8fc9e210fedf184d92328f3",
+      "match": true
+    }
+  ],
+  "scope": "GitHub main content and selected raw bytes; no site deployment"
+}

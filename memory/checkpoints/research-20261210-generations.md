@@ -67,3 +67,26 @@ or host-selection approval question is pending.
 
 Publication is pending at this checkpoint's creation. Append actual verification
 and remote readback after delivery.
+
+## Publication readback
+
+Published content commit: `2574a633551eb48db589c3b0536ebcbebd3c0905` on GitHub main.
+The effective CLI account was `manfromnowhere143`; author and committer retain
+Daniel's configured identity with no generated/model trailers. Main was advanced
+without rewriting history or touching another worktree. Setup's existing environment
+change remains pending and excluded.
+
+The [remote receipt](../../docs/qa/generations-20261210/publication-readback.json)
+matches all 851 blobs in the published content tree and independently fetched raw
+bytes for README, ADR-012, the four deliverables and source ledger. Anonymous Chrome
+checks all eight native Mermaid frames, each with title/description and no parser
+error; [the browser receipt](../../docs/qa/generations-20261210/github-browser.json)
+retains the immutable content URL. Both changed diagrams and the current README
+were visually inspected. The first screenshot landed on the repository listing;
+it was replaced with a verified README viewport capture.
+
+[Local verification](../../docs/qa/generations-20261210/verification.json) checks
+834 entry files, the five intentional navigation changes, 287 local links and
+six preserved diagram sources. No old executable research was altered or rerun;
+no physical/model validation follows from these publication checks. A receipt-only
+follow-up commit records this delivery. No site deployment was performed.

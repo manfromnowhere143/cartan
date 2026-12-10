@@ -51,3 +51,14 @@ rerun merely to create a test count for a documentation phase.
 
 Publication readback will be appended after the authorized remote write. No new
 website deployment is part of this change.
+
+## Remote readback
+
+GitHub main published `2574a633551eb48db589c3b0536ebcbebd3c0905`. The complete
+851-blob tree matches, and seven selected raw documents match byte-for-byte.
+[The receipt](publication-readback.json) records hashes and scope. Anonymous Chrome
+loaded all eight native Mermaid frames with accessible title/description and no
+parser errors; [the browser record](github-browser.json) identifies the immutable
+content URL. The retained README screenshot was visually inspected after correcting
+its viewport from the repository listing to the actual README. These checks cover
+GitHub presentation and delivery, not spacecraft performance or the production site.
