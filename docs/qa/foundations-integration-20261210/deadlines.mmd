@@ -1,0 +1,36 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Equal renewable fractions can have opposite renewal feasibility
+    accDescr: Mathematical witnesses assume one exclusive servicing resource, unit-duration operations and adequate external supplies. All three capabilities are locally renewable. Periods 2, 3 and 12 have no sustained schedule: any interior third action X forces A on both sides, leaving no B in that three-slot window. Periods 2, 4 and 6 admit the repeating schedule A B A C. Both have nominal load 11/12. This is an application of established scheduling theory, not physical validation.
+    H["Same local renewable fraction: 1<br/>Same nominal workload: 11/12<br/>One shared servicing resource"]
+    H --> I["Deadlines: 2, 3, 12 slots<br/>No sustained renewal schedule"]
+    H --> J["Deadlines: 2, 4, 6 slots<br/>A B A C can repeat"]
+    I --> P["An interior third action X forces<br/>A · X · A<br/>B misses its three-slot window"]
+    J --> Q["Actual repeat gaps<br/>A: 2 · B: 4 · C: 4<br/>Each deadline is met"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef valid fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef refuted fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    class H model;
+    class I,P refuted;
+    class J,Q valid;

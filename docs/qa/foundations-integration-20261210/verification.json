@@ -1,0 +1,76 @@
+{
+  "base_main": "38829c3cc3be38479f0c3ac86dabab25871bb352",
+  "foundations_source": "692df8712d3239f8a463db3eabccdac5fa835188",
+  "checker_replay": {
+    "exit_code": 0,
+    "elapsed_seconds": 0.038552791986148804,
+    "peak_child_rss_bytes": 15155200,
+    "retained_results_identical": true,
+    "result_sha256": "f538c777a7d6467df2ba075fbb236953e3c4ed68c8b66c47cc11dbd762bb60ef"
+  },
+  "readme_diagrams": {
+    "before": 8,
+    "after": 9,
+    "unchanged_sources": 6,
+    "new_or_updated": [
+      {
+        "name": "deadlines",
+        "accessible_title": "Equal renewable fractions can have opposite renewal feasibility",
+        "accessible_description_present": true,
+        "png_width": 500,
+        "png_height": 492,
+        "source_sha256": "febefe5b3dcbaa58a681fdb0f14f928ab74a100e7ed4a9993fb6be544b4a14bb",
+        "svg_sha256": "6c381f2e3dd25e01cabd2fe006bd839d11dc41392abb37351d6a92e2acfc848e",
+        "png_sha256": "1cfe17e6e686785a2681e2b2a11148c0b187e1ea39f5988c0a646c7cabc2c321"
+      },
+      {
+        "name": "foundations",
+        "accessible_title": "Physical obligations determine the candidate architecture",
+        "accessible_description_present": true,
+        "png_width": 812,
+        "png_height": 930,
+        "source_sha256": "16504a5cc90678a292fe55ee1cf79fcdcfeaf2d87981342d6c2d5be189f55595",
+        "svg_sha256": "bdcc982d4bfd6a41b020be7a31fbd1cc154c458685407a54fa0ffa3966b3862e",
+        "png_sha256": "b303ac41e8b293011733290f4a87008a19dd1e392e9e12e962f9c11586577965"
+      },
+      {
+        "name": "progression",
+        "accessible_title": "Research constraints converge on a physical renewal comparison",
+        "accessible_description_present": true,
+        "png_width": 538,
+        "png_height": 2012,
+        "source_sha256": "a89d27d34a1ecfd8af7de11b6868f479a9b5c42dc11a1f9051b61e7773924fe5",
+        "svg_sha256": "48e03d99e4f7b9ada23510e0ef37b4543dcb05d3a626ae396fb236344af79803",
+        "png_sha256": "f0422ef3452152a1b8b132980e2ec4d658349a709a68b38970232ee699dd5604"
+      }
+    ]
+  },
+  "preservation": {
+    "base_files_unchanged": 909,
+    "changed_existing_paths": [
+      "AGENTS.md",
+      "README.md",
+      "docs/COORDINATION.md",
+      "docs/SESSION_HANDOFF.md",
+      "memory/INDEX.md",
+      "research/README.md",
+      "research/ROADMAP.md"
+    ],
+    "missing_existing_paths": [],
+    "original_research_paths_unchanged": [
+      "memory/checkpoints/foundations-20261210T1309-initialization.md",
+      "memory/checkpoints/foundations-20261210T1325-renewal-boundaries.md",
+      "research/foundations/renewal-boundaries/DECISION.md",
+      "research/foundations/renewal-boundaries/RESULT.md",
+      "research/foundations/renewal-boundaries/SOURCES.md",
+      "research/foundations/renewal-boundaries/check.py",
+      "research/foundations/renewal-boundaries/results.json",
+      "research/foundations/renewal-boundaries/source-retrievals.json",
+      "research/foundations/renewal-boundaries/verification.json"
+    ],
+    "original_research_exception": "README integration pointer only"
+  },
+  "local_links_resolved": 343,
+  "whitespace_checks": "pass",
+  "scope": "Mathematical replay, presentation and preservation only; no physical validation or new product build."
+}

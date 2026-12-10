@@ -1,4 +1,4 @@
-# CARTAN ownership and two-session protocol
+# CARTAN ownership and coordination
 
 Multiple terminal sessions are allowed, including the same lane. The launcher
 does not enforce one-session-per-worktree. Coordinate disjoint file ownership or
@@ -14,14 +14,25 @@ interrupt it, or edit its checkout.
 |---|---|---|
 | Launchers, installation, MCP, security defaults, setup verification | Setup | `~/workspace/cartan`, branch `setup/environment` |
 | Research, assumptions, methods, claims, backend/model, evidence, scientific tests | Research session | `~/workspace/cartan-worktrees/research`, branch `research/architecture` |
+| Independent foundational mathematics and physical science | Foundations session, authorized 10 December 2026 | `~/workspace/cartan-worktrees/foundations`, branch `research/foundations` |
 | UI, content presentation, scenes, interaction, frontend tests and QA | UI session | `~/workspace/cartan-worktrees/ui`, branch `ui/visual-laboratory` |
 | `contracts/cartan/v1/` and canonical fixture | Research session | Research branch; publish a commit and hash manifest before consumption |
 | Root manifests, root lockfiles, shared routing/configuration | Research session as integration owner after setup handoff | Changes proposed in the owning branch; one writer |
 
-Both lanes began at the same environment commit. They share Git objects, not
+The original research/UI lanes began at the same environment commit; foundations
+records its later source commit in its initialization checkpoint. Lanes share Git objects, not
 working files. Do not reset, stash, clean, checkout or install dependencies in
 another lane. Worktree separation prevents accidental shared-file edits; it is
 not a security boundary against a process with broad OS access.
+
+Daniel's 10 December publication clarification authorizes completed research
+integration to `main`, including README and diagram updates, unless explicitly
+held local or a concrete reason for a local candidate is recorded. Integration
+uses one isolated candidate based on current published `main`; it does not move
+another active worktree or import its uncommitted files. Check for a new remote
+head immediately before a normal push and reconcile it if necessary. Each lane's
+scientific conclusions retain their stated scope. An integration does not silently
+replace the other lane's research question, shared contracts or setup ownership.
 
 The research session must specify Component, Claim, Scenario, Run and Asset
 contracts after reading the sources. Setup deliberately supplies no scientific

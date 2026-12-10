@@ -1,6 +1,15 @@
 # CARTAN memory
 
-Resume here: [10 December support/reference decision](checkpoints/research-20261210-support-reference.md).
+Latest integration: [10 December independent foundations publication](checkpoints/foundations-20261210-integration.md).
+The [result](../research/foundations/renewal-boundaries/RESULT.md) rejects a universal
+renewable-fraction classifier using a known deadline obstruction. Equal nominal
+load does not establish an executable renewal schedule. Proof, exact checks,
+primary-method scopes and a proposed physical discriminator are retained.
+Daniel authorized `main`, README and diagram integration; the earlier local-only
+status is superseded for publication. No new theorem, hardware result or site
+deployment is claimed. Foundations and architecture remain independent lanes.
+
+Architecture continuation: [10 December support/reference decision](checkpoints/research-20261210-support-reference.md).
 Read [ADR-014](../research/decisions/ADR-014.md) and the
 [updated strict brief](../docs/ADR-014-HANDOFF.md). Exact counterexamples constrain
 physical/reference overlap for usable service. No hardware winner or originality

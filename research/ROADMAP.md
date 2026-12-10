@@ -1,5 +1,21 @@
 # CARTAN research priorities
 
+## Executable renewal under competing deadlines: 10 December 2026
+
+The independent [foundations result](foundations/renewal-boundaries/RESULT.md)
+rejects renewable fraction and nominal workload as complete classifiers. A
+single-resource maintenance network can lack a slot for renewing its support even
+when each capability is locally renewable and individual minimum rates leave a
+nominal remainder. Existing scheduling/viability theory supplies the mathematics;
+the unresolved contribution is a sound physical operation model and useful design.
+
+Next bound complete operation durations, service reserves, access, support wear,
+observation and external availability. Determine whether temporary independent
+support or a changed service reserve enables a recurring schedule. Compare this
+with ADR-014's support/reference alternatives rather than selecting a permanent
+core, a distributed layout or a universal planner in advance. The proposed bench
+comparison remains unexecuted; numerical witness periods are not hardware values.
+
 ## Joint physical support and useful reference transfer: 10 December 2026
 
 [ADR-014](decisions/ADR-014.md) selects a discriminator, not a hardware winner.

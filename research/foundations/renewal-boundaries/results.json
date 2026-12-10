@@ -1,0 +1,186 @@
+{
+  "classification": "exact finite mathematical verification; no empirical evidence",
+  "convention": "completion at deadline allowed; fresh ages at t=0; idle permitted",
+  "cases": [
+    {
+      "name": "deadline_obstruction",
+      "periods": [
+        2,
+        3,
+        12
+      ],
+      "lanes": 1,
+      "density": "11/12",
+      "states": 72,
+      "viable_states": 0,
+      "elimination_rounds": 14,
+      "initially_fresh_viable": false,
+      "independent_cycle_agreement_all_states": true,
+      "longest_fresh_safe_prefix_slots": 13,
+      "longest_fresh_safe_prefix": [
+        "C",
+        "A",
+        "B",
+        "A",
+        "A",
+        "B",
+        "A",
+        "A",
+        "B",
+        "A",
+        "B",
+        "A",
+        "C"
+      ]
+    },
+    {
+      "name": "equal_density_feasible",
+      "periods": [
+        2,
+        4,
+        6
+      ],
+      "lanes": 1,
+      "density": "11/12",
+      "states": 48,
+      "viable_states": 31,
+      "elimination_rounds": 3,
+      "initially_fresh_viable": true,
+      "independent_cycle_agreement_all_states": true,
+      "prefix": [
+        "-",
+        "A",
+        "A",
+        "B"
+      ],
+      "cycle": [
+        "A",
+        "C",
+        "A",
+        "B",
+        "A",
+        "B"
+      ],
+      "cycle_independently_window_checked": true
+    },
+    {
+      "name": "only_existing_services",
+      "periods": [
+        2,
+        3
+      ],
+      "lanes": 1,
+      "density": "5/6",
+      "states": 6,
+      "viable_states": 5,
+      "elimination_rounds": 1,
+      "initially_fresh_viable": true,
+      "independent_cycle_agreement_all_states": true,
+      "prefix": [
+        "-",
+        "A"
+      ],
+      "cycle": [
+        "B",
+        "A",
+        "A"
+      ],
+      "cycle_independently_window_checked": true
+    },
+    {
+      "name": "relax_B_deadline",
+      "periods": [
+        2,
+        4,
+        12
+      ],
+      "lanes": 1,
+      "density": "5/6",
+      "states": 96,
+      "viable_states": 73,
+      "elimination_rounds": 3,
+      "initially_fresh_viable": true,
+      "independent_cycle_agreement_all_states": true,
+      "prefix": [
+        "-",
+        "A",
+        "A",
+        "B",
+        "A",
+        "-",
+        "A",
+        "B",
+        "A",
+        "B"
+      ],
+      "cycle": [
+        "A",
+        "C",
+        "A",
+        "B",
+        "A",
+        "-",
+        "A",
+        "B",
+        "A",
+        "-",
+        "A",
+        "B"
+      ],
+      "cycle_independently_window_checked": true
+    },
+    {
+      "name": "independent_second_resource",
+      "periods": [
+        2,
+        3,
+        12
+      ],
+      "lanes": 2,
+      "density": "11/12",
+      "states": 72,
+      "viable_states": 71,
+      "elimination_rounds": 1,
+      "initially_fresh_viable": true,
+      "independent_cycle_agreement_all_states": true,
+      "prefix": [
+        "-",
+        "A",
+        "B",
+        "A",
+        "-",
+        "AB",
+        "-",
+        "A",
+        "B",
+        "A",
+        "A"
+      ],
+      "cycle": [
+        "BC",
+        "A",
+        "-",
+        "AB",
+        "-",
+        "A",
+        "B",
+        "A",
+        "-",
+        "AB",
+        "-",
+        "A"
+      ],
+      "cycle_independently_window_checked": true
+    }
+  ],
+  "local_three_slot_obstruction": {
+    "candidate_words": 9,
+    "admissible": 0
+  },
+  "explicit_circular_window_controls": 4,
+  "limitations": [
+    "No physical primitives, hazards, uncertainty or measured parameters.",
+    "Finite instances do not prove the all-M theorem; its proof is analytical.",
+    "The published uniform 5/6 theorem is not computationally reproduced."
+  ]
+}

@@ -17,6 +17,16 @@ comparative advantage, physical safety or flight qualification.
   common directory. The authorized GitHub publication target is
   `https://github.com/manfromnowhere143/cartan.git`; verify the actual remote and
   branch before network writes. See `docs/PUBLICATION-2026-11-16.md`.
+- Daniel authorized the independent foundations lane on 10 December 2026:
+  `../cartan-worktrees/foundations`, branch `research/foundations`, sharing the
+  same Git common directory. Preserve the architecture lane's independent work.
+- Publication clarification, 10 December 2026: completed authorized research is
+  to be integrated into public `main`, with source-bound README and diagram
+  updates, unless Daniel explicitly requests a local hold or the session records
+  a concrete reason to retain a candidate locally. Use an isolated integration
+  candidate, preserve concurrent published work, verify the normal push and
+  retain a publication checkpoint. This does not authorize website deployment,
+  physical operations or unrelated external messages.
 - Daniel's 16 November 2026 request explicitly authorizes this environment setup
   from the existing portfolio-rooted setup session. This narrow exception does
   not authorize portfolio edits or sibling-project bootstrap.

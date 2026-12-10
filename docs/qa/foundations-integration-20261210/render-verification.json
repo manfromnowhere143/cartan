@@ -1,0 +1,87 @@
+{
+  "renderer": "Mermaid CLI 11.4.2; installed Node 20.18.3; installed Chrome",
+  "command_template": "node mermaid-cli/src/cli.js -i SOURCE -o OUTPUT -p SCRATCH_CONFIG -w 1600 -b white -s 1.5",
+  "runs": [
+    {
+      "diagram": "deadlines",
+      "format": "svg",
+      "exit_code": 0,
+      "elapsed_seconds": 1.7083302920218557,
+      "stdout": "Generating single mermaid chart",
+      "stderr": "",
+      "sha256": "6c381f2e3dd25e01cabd2fe006bd839d11dc41392abb37351d6a92e2acfc848e",
+      "layout_pass": 1
+    },
+    {
+      "diagram": "deadlines",
+      "format": "png",
+      "exit_code": 0,
+      "elapsed_seconds": 1.538734125031624,
+      "stdout": "Generating single mermaid chart",
+      "stderr": "",
+      "sha256": "1cfe17e6e686785a2681e2b2a11148c0b187e1ea39f5988c0a646c7cabc2c321",
+      "layout_pass": 1
+    },
+    {
+      "diagram": "foundations",
+      "format": "svg",
+      "exit_code": 0,
+      "elapsed_seconds": 1.5402221660478972,
+      "stdout": "Generating single mermaid chart",
+      "stderr": "",
+      "sha256": "d715c4ac707ff9eded7c11f789d60b00ff685211998af05cd1bd8b5f0faf7526",
+      "layout_pass": 1
+    },
+    {
+      "diagram": "foundations",
+      "format": "png",
+      "exit_code": 0,
+      "elapsed_seconds": 1.5796586250071414,
+      "stdout": "Generating single mermaid chart",
+      "stderr": "",
+      "sha256": "9dea6f847a1ade34f25e7db653c0c8e0d5748b892fdaa66be1c504433fee38ef",
+      "layout_pass": 1
+    },
+    {
+      "diagram": "progression",
+      "format": "svg",
+      "exit_code": 0,
+      "elapsed_seconds": 1.4881086660316214,
+      "stdout": "Generating single mermaid chart",
+      "stderr": "",
+      "sha256": "48e03d99e4f7b9ada23510e0ef37b4543dcb05d3a626ae396fb236344af79803",
+      "layout_pass": 1
+    },
+    {
+      "diagram": "progression",
+      "format": "png",
+      "exit_code": 0,
+      "elapsed_seconds": 1.5883030000259168,
+      "stdout": "Generating single mermaid chart",
+      "stderr": "",
+      "sha256": "f0422ef3452152a1b8b132980e2ec4d658349a709a68b38970232ee699dd5604",
+      "layout_pass": 1
+    },
+    {
+      "diagram": "foundations",
+      "format": "svg",
+      "layout_pass": 2,
+      "exit_code": 0,
+      "elapsed_seconds": 1.6727345410035923,
+      "stdout": "Generating single mermaid chart",
+      "stderr": "",
+      "sha256": "bdcc982d4bfd6a41b020be7a31fbd1cc154c458685407a54fa0ffa3966b3862e"
+    },
+    {
+      "diagram": "foundations",
+      "format": "png",
+      "layout_pass": 2,
+      "exit_code": 0,
+      "elapsed_seconds": 1.5928025409812108,
+      "stdout": "Generating single mermaid chart",
+      "stderr": "",
+      "sha256": "b303ac41e8b293011733290f4a87008a19dd1e392e9e12e962f9c11586577965"
+    }
+  ],
+  "layout_revision": "First overview layout crossed a branch behind the timing node. The second routes all three constraints into executable policies. First overview exports remain in local scratch; final linked exports use pass 2."
+}

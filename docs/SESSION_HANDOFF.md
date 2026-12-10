@@ -1,5 +1,28 @@
 # CARTAN session handoff
 
+## Independent foundations integration — 10 December 2026
+
+Daniel explicitly instructed integration to public `main`, with README and diagram
+updates, following the separate foundations investigation. See the
+[integration checkpoint](../memory/checkpoints/foundations-20261210-integration.md)
+and [review](qa/foundations-integration-20261210/REVIEW.md) for exact content and
+delivery verification. The earlier local-only checkpoint is historical for this
+publication; completed authorized research should normally be integrated unless
+explicitly held local or a concrete reason for a local candidate is recorded.
+
+The [foundations result](../research/foundations/renewal-boundaries/RESULT.md)
+rejects renewable fraction and nominal maintenance workload as complete classifiers
+of sustained renewal. The deadline obstruction is established scheduling theory,
+independently derived and checked here. It adds a timing constraint to ADR-014's
+support/reference requirement; neither result selects hardware or proves physical
+renewability. The independent lane is `research/foundations`; its next question is
+timed viability with measured operations and temporary independent support.
+
+The architecture lane continues from ADR-014 below. Both lanes must account for
+service, support, timing, resources and observation before a physical comparison.
+This integration preserves its published findings, earlier negative results, UI,
+frozen contracts and setup. It does not deploy the site or start a model session.
+
 ## Support and reference handover — 10 December 2026
 
 **Resume at [the updated strict brief](ADR-014-HANDOFF.md) and

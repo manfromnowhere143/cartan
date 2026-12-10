@@ -1,5 +1,14 @@
 # CARTAN research
 
+Independent foundations: [executable renewal](foundations/renewal-boundaries/README.md)
+rejects a universal classifier based on renewable dependency fraction. The same
+renewable fraction and nominal workload can yield opposite sustained-renewal
+feasibility because operations compete under deadlines. The packet contains an
+independent proof of the known scheduling obstruction, exact checks, a current
+primary-method review and a proposed physical discriminator. No mathematical
+novelty or hardware result is claimed. This adds a timing constraint to the
+architecture investigation below; it does not supersede ADR-014.
+
 Current decision: [ADR-014](decisions/ADR-014.md) requires usable service through
 physical support and reference handover. [The packet](foundations/minimum-support/README.md)
 contains a task-dependent bound, geometric counterexamples, exact verification,
@@ -91,7 +100,16 @@ Interrupted retention remains parked: ordinary retry and supported abort suffice
 in SYN-RC-1. The completed [archive admission review](admissions/REA1-D2-2026-12-06.md)
 does not admit a physical retention record. Its physical-evidence gate remains open.
 
-## Start with the current question
+## Current research entry points
+
+1. [Independent foundations result](foundations/renewal-boundaries/RESULT.md):
+   counterexamples, timing requirements and the next physical discriminator.
+2. [ADR-014](decisions/ADR-014.md) and [architecture continuation](../docs/ADR-014-HANDOFF.md):
+   useful support/reference handover and conventional alternatives.
+3. [Research priorities](ROADMAP.md) and [session handoff](../docs/SESSION_HANDOFF.md):
+   current boundaries, independent lanes and reviewed integration.
+
+## Earlier retention entry points
 
 1. [Retention decision memo](decisions/RETENTION-2026-11-23.md): architecture,
    source audit, complete-history witnesses, independent check and negative result.

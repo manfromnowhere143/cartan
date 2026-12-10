@@ -1,0 +1,43 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Physical obligations determine the candidate architecture
+    accDescr: Useful service and future changes determine the physical limits, prerequisites and information needed for executable renewal. A removable common power cut requires support across the boundary. ADR-014 adds usable reference handover. Independent foundations show that renewable fractions and nominal maintenance load do not guarantee a recurring schedule. Compare fixed, renewable, external and distributed organizations against all these constraints. This is a research formulation, not an implemented self-renewing system.
+    M["Functional obligations<br/>Useful service · required future changes"] --> P["Physical limits<br/>Usable resources · geometry · transfer dynamics"]
+    M --> H["Transformation prerequisites<br/>Support · access · tools · observations"]
+    P --> C["Current analytical constraint<br/>A removed common power cut needs<br/>support beyond it or service migration"]
+    H --> L["ADR-014 / analytical design constraint<br/>Usable service and reference handover<br/>Compare migration and external support"]
+    M --> D["Independent timing constraint<br/>Renewable fraction and nominal load<br/>do not guarantee a renewal schedule"]
+    C --> A["Executable causal policies<br/>Service · deadlines · recovery · next change"]
+    L --> A
+    D --> A
+    A --> X["Compare physical organizations<br/>Fixed · renewable · external · distributed"]
+    X -->|"Supported candidate"| N["Measure and attempt falsification<br/>Include renewal of the support itself"]
+    X -->|"Unresolved or refuted"| I["Revise the design or requirement<br/>Retain the result"]
+    N -. "New evidence changes the feasible choices" .-> A
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class M,P,H,A,X,N model;
+    class I open;
