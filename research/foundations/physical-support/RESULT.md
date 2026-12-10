@@ -35,7 +35,7 @@ marked otherwise. They are not fitted measurements or uncertainty distributions.
 | Alternate heat path | 100 mm free conducting length, 150 mm width; 30 mm clamp allowance at each end, 160 mm overall longitudinal envelope. Up to 10 mm sheet-stack space. Actual spreader/contact losses are included in the resistance budget. |
 | Long co-routed alternative | 500 mm free heat path; a continuous graphite stack is optimistic because stock length, splices, bends and encapsulation are unresolved. |
 | Shared mechanical member | 500 mm effective cantilever, 60 × 60 × 2 mm aluminum square tube; end fixtures not included in tube mass. |
-| Permanent local member | One 100 mm cantilever per bay, 40 × 40 × 2 mm aluminum square tube. A conventional comparator need not use a robot connector. |
+| Permanent local member | One 100 mm cantilever per bay, 20 × 20 × 2 mm aluminum square tube. The initial 40 mm comparator is retained as an over-stiff baseline, not the primary comparison. A conventional comparator need not use a robot connector. |
 | Disturbance | 400 N transverse end force; ideal tube deflection limit 1 mm. The force magnitude is informed by HOTDOCK's fluid-connection specification, not a measured load on this fixture. Other forces/moments must be qualified separately. |
 | Thermal contacts | Sum of both contacts **plus spreading, seams and other unmodeled series losses** denoted R_c. Evaluate zero as an unattainable best case and 0.02 K/W as a required design target, not a measured interface property. |
 | Material | 6061-T6 k(T) and E(293 K) from NIST; nominal density 2700 kg/m³. Graphite uses Panasonic's paired 25 µm reference values, 1600 W/(m K), 1900 kg/m³; assembled-stack performance is unestablished. |
@@ -188,3 +188,83 @@ aluminum. These verify analytical computations, not physical realizability.
 Numerical results, the executable handover/recovery protocol, primary-source
 limitations and the proposed decisive experiment will be retained alongside this
 derivation before selecting any architectural conclusion.
+
+## 7. Computed comparison and architectural decision
+
+The [retained run](results.json) and [independent-formulation checks](verification.json)
+give the following conditional results. Masses below include ideal tube and
+conductor material only; H remains unknown. They are not weighed assemblies.
+
+| Design at R_c = 0.02 K/W | Aluminum conductor | 25 µm graphite reference | 10 µm graphite reference |
+|---|---:|---:|---:|
+| Four permanent short bypasses | 8.927 kg | 0.749 kg | 0.702 kg |
+| Shared fixture, short thermal shunt | 2.819 kg | 0.775 kg | 0.763 kg |
+| Shared fixture, long thermal path | 55.447 kg | 4.337 kg | 4.040 kg |
+| Allowed extra H for shared short path | 6.108 kg | **−0.0256 kg** | **−0.0613 kg** |
+
+The shared tube weighs 0.626 kg, with ideal deflection 0.909 mm and bending stress
+23.0 MPa. Each compact local tube weighs 0.0389 kg, with ideal deflection 0.241 mm
+and stress 50.8 MPa. Neither constitutes a qualified mechanical assembly. Strength
+allowables, local connections and other load directions still require verification.
+In particular, the shared tube leaves only 0.091 mm of the stated displacement
+allowance for connection motion and omitted shear deformation; a compliant
+connector can reject it immediately.
+
+The shared aluminum tube itself transfers only **1.43 W** at the 10 K limit,
+even without contact resistance. Even a solid 60 mm square aluminum member
+would carry only **11.1 W**. Reject using that member as the sole 100 W steady
+thermal path. Increasing its life cannot remove this heat-flow obstruction.
+
+Using graphite does not erase the long-path penalty: the ideal long conductor
+alone weighs 3.711 kg versus 0.594 kg for all four short conductors. The required
+150 mm-wide long graphite stack is 26.0 mm thick at the declared contact target,
+so it also violates the selected 10 mm stack envelope. Shortening the heat path
+changes the attainable design; merely sharing a long one does not.
+
+The short 25 µm construction needs 5.21 mm of ideal graphite, or 209 nominal
+sheets rounded upward. Discrete rounding adds less than 0.5 g to one shunt;
+adhesives, gaps, clamps and effective contact/spreading resistance can dominate
+that rounding. Nominal sheet conductivity is not an assembled-stack guarantee.
+The 10 µm reference is a stronger material sensitivity, with 428 nominal sheets;
+more interfaces and handling do not follow a simple bulk-material scaling.
+
+At perfect contacts, the extra-H allowance falls to −0.115 kg for 25 µm graphite
+and −0.143 kg for 10 µm graphite. These endpoints and the 0.02 K/W target are
+**requirements comparisons, not a confidence interval**. Worsening contact makes
+all thermal hardware heavier; the apparent increase in sharing allowance is not
+a reason to accept a poor interface. At R_c ≥ 0.10 K/W there is no finite steady
+solution; the 10 mm short-stack envelope already fails above approximately
+0.0583 K/W for the 25 µm reference.
+
+![Calculated extra-overhead allowance; contact resistance is not measured](overhead.svg)
+
+**Adversarial correction:** the first comparison used 40 × 40 × 2 mm local tubes,
+which had far more bending stiffness than required. It produced a 0.147 kg
+allowance with the 25 µm reference. The compact 20 mm tubes also satisfy the
+declared ideal deflection requirement and remove that apparent bulk advantage.
+Their higher stress and attachment requirements remain explicit. This is not an
+optimized global design, but it is enough to invalidate a robust sharing claim
+based on the larger comparator. The initial result remains in `results.json`.
+
+**Decision:** reject the selected tube-as-cooler and long solid-path organization
+for the declared service/envelope. Do not select the shared short-shunt design
+as a mass winner. An aluminum-only comparison would have made its allowance
+appear over 6 kg. With graphite and compact conventional supports, the shared
+design is already 26–61 g heavier in the ideal bulk account at the stated contact
+target. It must save at least that much in **net other hardware**, rather than
+affording extra hardware, just to break even. Complete fittings can change this
+small difference in either direction. Retain the side access and renew its own
+wear parts before accepting any complete design.
+Existing active interfaces have kilogram-scale published masses; using even one
+additional head is a serious burden, but net comparison still includes the
+baseline's eliminated hardware and any truly common manipulator. We do not
+subtract a robot from only one side or count a specification as a measured mass.
+
+This decision is about the declared designs. It does not establish the best
+possible tube section, truss, bay arrangement, thermal material, heat pipe, fluid
+loop or spacecraft. Shorter mechanical spans, different cross-sections, larger
+allowed motion, more bays, unequal loads, or an existing manipulator can change
+the result. Existing engineering may resolve all of those options without new
+mathematics. No original mechanism or overall architectural advantage is yet
+established. [The physical protocol](PHYSICAL-PROTOCOL.md) specifies the narrow
+measurements that can now decide whether this candidate deserves further work.

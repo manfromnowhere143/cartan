@@ -65,3 +65,12 @@ The chosen heat, temperature, geometry, load and deflection requirements are an
 explicit engineering benchmark, not CARTAN measurements or a flight design.
 `RESULT.md` derives the comparison before `compare.py` is implemented. No new
 physical law, universal optimum or empirical advantage will be claimed.
+
+## Adversarial comparator correction
+
+The initial 40 × 40 × 2 mm local tube was unnecessarily stiff for the declared
+one-axis requirement. Retain its calculation as a rejected comparison choice,
+and use a 20 × 20 × 2 mm local tube as the stronger primary comparator. It also
+needs end fittings, allowable-load verification and all other qualified load cases.
+Do not present the larger bracket's 0.147 kg sharing allowance as robust. The
+correction asks whether that allowance survives a competent smaller fixed support.
