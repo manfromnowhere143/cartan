@@ -26,10 +26,10 @@ contracts, and a catalogue of physically realizable modifications. For a design 
 let K_d be admissible physical states and V_d its robust renewal viability set.
 An intervention and subsequent policy must obey
 
-$$
+```math
  \exists(d,\pi)\ \forall w:\quad x_{d,\pi,w}(t)\in K_d,
  \quad x_{d,\pi,w}(T)\in\mathcal V_d.
-$$
+```
 
 The policy must be causal under the actual observations. V_d includes the continuing
 renewal of tools, interfaces, references, controllers and support introduced by d,
@@ -66,9 +66,9 @@ admissible execution:
 
 **Equation (1).**
 
-$$
+```math
 0\le q\le q_0+S n-gN+E,\qquad n\ge0.
-$$
+```
 
 Column S_j bounds the net capacity created and consumed by the complete operation,
 including access, inspection, commissioning, support wear and required recovery.
@@ -94,18 +94,18 @@ Suppose there is a nonzero weight vector w >= 0 with
 
 **Equation (2).**
 
-$$
+```math
 w^T S\le0,\qquad w^T g>0.
-$$
+```
 
 Weights convert each coordinate into the common units of this mathematical account;
 they are not asserted to be economic prices. If w^T E <= B for a finite B, then
 
 **Equation (3).**
 
-$$
+```math
 N\le {w^Tq_0+B\over w^Tg}.
-$$
+```
 
 **Proof.** Multiply (1) by w. Its left side is nonnegative. Since n >= 0, the
 term w^T S n is nonpositive, so `0 <= w^T q_0 - (w^T g) N + B`.
@@ -169,9 +169,9 @@ consumption rate. A continuous, divisible, unlimited-rate **balance relaxation**
 
 **Equation (4).**
 
-$$
+```math
 z\ge Az+b,\qquad z\ge0.
-$$
+```
 
 Restoration rates z are not automatically executable discrete operations. For an
 irreducible A and nonzero b, finite z satisfying (4) exists **iff** rho(A)<1.
@@ -207,10 +207,10 @@ this balance relaxation.
 
 Partition a candidate's consumption matrix between primary and helper accounts:
 
-$$
+```math
  A_d=\begin{pmatrix}P&B\\C&D\end{pmatrix},\qquad
  b_d=\begin{pmatrix}b_p\\b_h\end{pmatrix}.
-$$
+```
 
 P describes primary consumption **after** the proposed intervention. It may improve
 on the original design. C is helper capacity consumed by primary restoration;
@@ -219,10 +219,10 @@ internal consumption. For rho(D)<1, elimination of helper demand gives
 
 **Equation (5).**
 
-$$
+```math
 h=(I-D)^{-1}(b_h+Cp),\qquad
  p\ge [P+B(I-D)^{-1}C]p+b_p+B(I-D)^{-1}b_h.
-$$
+```
 
 For any feasible inequalities, h is at least the displayed quantity, proving the
 necessary primary inequality. Conversely a feasible primary p, together with that
@@ -237,10 +237,10 @@ possible precisely when
 
 **Equation (6).**
 
-$$
+```math
 \alpha<1,\quad\delta<1,\quad
  \beta\gamma<(1-\alpha)(1-\delta).
-$$
+```
 
 This follows by applying (5): `alpha + beta*gamma/(1-delta) < 1`.
 A helper may make alpha<1 while the combined design still fails (6). Conversely reducing

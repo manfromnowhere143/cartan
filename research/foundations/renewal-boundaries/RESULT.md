@@ -86,9 +86,9 @@ For n slots, task i requires at least floor(n/p_i) executions. Because at most
 one operation occupies each slot, dividing by n and taking n to infinity gives
 the necessary load condition
 
-$$
+```math
  D=\sum_i 1/p_i\leq 1.
-$$
+```
 
 This is a lower bound on workload, not a realizable schedule. For A and B alone
 D=5/6, but their timing forces the resource to remain occupied. The nominal
@@ -174,10 +174,10 @@ Let K encode acceptable service and physical limits, including finite deadlines
 for required renewals. In an **exact finite-state**, fully observed deterministic
 abstraction, define
 
-$$
+```math
  P(V)=\{x\in K:\exists a,\ \text{the complete action is admissible and stays in K,
  and its successor belongs to V}\}.
-$$
+```
 
 Starting at V_0=K, repeatedly set V_(n+1)=P(V_n). The stabilized set V_* is the
 set from which an infinite safe action sequence exists. One direction follows by
@@ -256,9 +256,9 @@ There is also a simple infinite-horizon caution. Let S_n be survival through n
 required renewals. If, conditional on every surviving history, the next renewal
 has irrecoverable-failure probability at least p>0, then
 
-$$
+```math
  P(S_n)\leq(1-p)^n\longrightarrow0.
-$$
+```
 
 **Proof:** conditional survival is at most 1-p; apply conditional expectation and
 iterate. Independence is unnecessary. This is a conditional analytical bound,
