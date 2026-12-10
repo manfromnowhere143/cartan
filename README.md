@@ -25,6 +25,7 @@ is established by these artifacts.
 [Renewal foundations](research/foundations/renewability/README.md) ·
 [Executable renewal](research/foundations/renewal-boundaries/README.md) ·
 [Inverse renewal design](research/foundations/inverse-renewal/README.md) ·
+[Physical support comparison](research/foundations/physical-support/README.md) ·
 [Support/reference checks](research/foundations/minimum-support/verification.json) ·
 [Research record](research/README.md) ·
 [Visual laboratory](https://cartan.danielwahnich.dev/) ·
@@ -48,6 +49,7 @@ experiment is an instrument for this research, not the limit of the architecture
 
 | Work | Finding or decision | Engineering consequence |
 |---|---|---|
+| Physical support comparison | The selected long aluminum support cannot provide the declared continuous thermal service. Graphite and compact conventional brackets remove the separated shared design's apparent bulk-mass saving. | Separate mechanical reach from thermal transport; measure complete fittings, deployment, recovery and support renewal before selecting sharing. This is a conditional design rejection, not physical validation or a new mechanism. |
 | Independent foundations: inverse design | A finite support-capacity bound survives any intervention that leaves its limiting restoration and consumption relations unchanged. Added support must include its own renewal demand. | Compare physical changes to the limiting account. Established duality supplies an exclusion test; it does not establish a minimum-cost viable architecture. |
 | Independent foundations: executable renewal | Equal renewable fractions and equal nominal maintenance load can have opposite sustained-renewal feasibility. | Require an executable schedule for renewing the support itself. The counterexample applies established scheduling theory; it is not a new theorem or a hardware result. |
 | Minimum support, ADR-014 | Power continuity, task observability and usable calibration margin are different requirements. | Compare overlapping support/reference handover against ordinary migration; retain a failed-commissioning branch. No hardware winner is selected. |
@@ -61,6 +63,14 @@ experiment is an instrument for this research, not the limit of the architecture
 | Earlier minimum-support investigation, retained in ADR-014 | ISS servicing records distinguish service preservation from recovery. A removable common power connection remains a cut despite additional upstream sources. | Retain the shared-cut constraint while accounting for induced failures, capability gains and finite logistics. The support/reference decision extends this result without establishing a hardware winner. |
 | Earlier retention and RCA-1 | Ordinary recovery suffices in SYN-RC-1; some decisions need behavior, others absolute physical scale. No retention archive is admitted. | Preserve null findings and decision-specific calibration requirements. |
 | Visual laboratory | December 6 identity/research update and Escape correction released by the UI owner. | Integrated source is retained; the viewer still uses synthetic v1 and has no ECA adapter. This update publishes repository research, not a new site release. |
+
+The [physical design screen](research/foundations/physical-support/RESULT.md)
+compares dimensioned support and heat paths against ordinary local bypasses.
+Its strongest negative result is that a tube meeting the stated ideal bending
+criterion carries only 1.43 W within the selected thermal limit, against a 100 W
+requirement. A separate short shunt avoids that obstruction, but competent
+conventional graphite paths and compact supports remove the apparent bulk-mass
+advantage. Complete hardware remains unmeasured; no spacecraft winner is selected.
 
 The [inverse-design continuation](research/foundations/inverse-renewal/RESULT.md)
 identifies changes that cannot remove a specified support-capacity obstruction and
@@ -266,6 +276,72 @@ advantage over conventional engineering is established. The
 [committed architecture handoff](research/foundations/inverse-renewal/ARCHITECTURE-HANDOFF.md)
 specifies the physical inputs needed to make that comparison decisive.
 
+## Physical architecture: transferring support has a cost
+
+The [new packet](research/foundations/physical-support/README.md) investigates one
+physical operation: renew an operating payload's carrier, restore its primary
+support, renew the temporary helper's wear parts and then perform another change.
+The [frontier assessment](research/foundations/physical-support/SOURCES.md) treats
+ARMADAS, MIT recursive assembly, NOM4D and multifunctional interfaces as substantial
+prior art. Temporary support and conduction mathematics are also established.
+
+For the declared four-bay, 100 W, 10 K comparison, a 500 mm aluminum support tube
+cannot also be the sole cooling path. A separate 100 mm graphite shunt is a more
+credible candidate, but ordinary short bypasses use graphite too. After replacing
+an unnecessarily stiff baseline bracket with a compact one, the shared design is
+26–61 g heavier in the ideal bulk account. Complete clamps, adapters, deployment
+and renewal hardware can reverse that small difference in either direction.
+This is a conditional comparison, not a measured advantage or uncertainty interval.
+
+```mermaid
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: A shared support must earn its complete physical burden
+    accDescr: Conditional dimensioned design screen, not a hardware demonstration. A 500 millimeter aluminum tube meets the selected ideal bending criterion but conducts only 1.43 watts within a 10 kelvin limit against a 100 watt requirement. Separate short heat transport avoids that obstruction. Graphite and compact conventional brackets remove the apparent shared bulk-mass saving. Measure complete support, contacts, recovery and helper renewal; fluid transport and service migration may win.
+    R["Declared physical service<br/>Four bays · 100 W heat · 10 K limit<br/>400 N handling load"] --> L["Long shared solid path<br/>500 mm mechanical and thermal reach"]
+    L --> X["Reject selected tube as sole cooler<br/>Ideal heat transport: 1.43 W<br/>Required: 100 W"]
+    R --> S["Separate the paths<br/>500 mm support · 100 mm heat shunt"]
+    S --> C["Competent conventional comparator<br/>Short graphite paths · compact brackets<br/>Shared bulk saving disappears"]
+    C --> M["Measure complete assemblies<br/>Contacts · joints · net hardware burden<br/>Recovery · helper renewal · next change"]
+    M --> A["Retain alternatives<br/>Local bypass · fluid or heat pipe<br/>Service migration"]
+    classDef bounded fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef rejected fill:#fff0e9,stroke:#a75b36,color:#63381f,stroke-width:1.6px;
+    classDef pending fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    class R,L,S bounded;
+    class X,C rejected;
+    class M,A pending;
+```
+
+[Full-size diagram](docs/qa/physical-support-20261210/comparison.svg) ·
+[Dimensioned geometry](research/foundations/physical-support/geometry.svg) ·
+[Conditional overhead curve](research/foundations/physical-support/overhead.svg)
+
+The [proposed experiment](research/foundations/physical-support/PHYSICAL-PROTOCOL.md)
+first measures a complete short thermal assembly and actual joint compliance.
+Only a surviving candidate warrants a service-preserving exchange, rejected
+commissioning/recovery branch, helper renewal and second exchange. The radiator,
+cold bus, anchors, service station, reference and finite supply remain explicit
+boundaries. No original mechanism or full recursive spacecraft renewal is established.
+
 ## Architecture for cumulative evolution
 
 One retained physical candidate is coarse functional modules organized into
@@ -315,7 +391,7 @@ config:
 ---
 flowchart TB
     accTitle: Physical obligations determine the candidate architecture
-    accDescr: Useful service and future changes determine the physical limits, prerequisites and information needed for executable renewal. A removable common power cut requires support across the boundary. ADR-014 adds usable reference handover. Independent foundations show that renewable fractions and nominal maintenance load do not guarantee a recurring schedule. Compare physical interventions against these constraints, including the support capacity consumed by renewing added helpers. This is a research formulation, not an implemented self-renewing system.
+    accDescr: Useful service and future changes determine the physical limits, prerequisites and information needed for executable renewal. A removable common power cut requires support across the boundary. ADR-014 adds usable reference handover. Independent foundations show that renewable fractions and nominal maintenance load do not guarantee a recurring schedule. Compare physical interventions against these constraints, including the support capacity consumed by renewing added helpers. The dimensioned dry-support comparison rejects the selected long cooling path and finds no shared bulk advantage against compact conventional bypasses. This is a research formulation, not an implemented self-renewing system.
     M["Functional obligations<br/>Useful service · required future changes"] --> P["Physical limits<br/>Usable resources · geometry · transfer dynamics"]
     M --> H["Transformation prerequisites<br/>Support · access · tools · observations"]
     P --> C["Current analytical constraint<br/>A removed common power cut needs<br/>support beyond it or service migration"]
@@ -325,7 +401,8 @@ flowchart TB
     L --> A
     D --> A
     A --> X["Compare physical interventions<br/>Change limiting restoration relations<br/>Include helper renewal and complete burden"]
-    X -->|"Supported candidate"| N["Measure and attempt falsification<br/>Include renewal of the support itself"]
+    X --> Q["Physical design screen<br/>Long dry cooler rejected in declared envelope<br/>Compact conventional support erases bulk saving"]
+    Q -->|"Surviving candidate"| N["Measure and attempt falsification<br/>Include renewal of the support itself"]
     X -->|"Unresolved or refuted"| I["Revise the design or requirement<br/>Retain the result"]
     N -. "New evidence changes the feasible choices" .-> A
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
@@ -333,10 +410,10 @@ flowchart TB
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
     class M,P,H,A,X,N model;
-    class I open;
+    class I,Q open;
 ```
 
-[Full-size diagram](docs/qa/inverse-renewal-20261210/foundations.svg) · [PNG](docs/qa/inverse-renewal-20261210/foundations.png)
+[Full-size diagram](docs/qa/physical-support-20261210/foundations.svg) · [PNG](docs/qa/physical-support-20261210/foundations.png)
 
 For operational semantics, ADR-010 selects hybrid physical models with bounded
 uncertainty. Conservation-based subsystem models provide the physical basis;
@@ -886,7 +963,7 @@ config:
 ---
 flowchart TB
     accTitle: Research constraints converge on a physical renewal comparison
-    accDescr: The spacecraft mission and retained studies lead to ADR-013's requirements-first investigation. Two complementary results constrain the next comparison: ADR-014 requires usable support and reference handover, while independent foundations reject renewable fraction and nominal workload as complete renewal classifiers. Inverse design adds a cumulative support-capacity exclusion and helper-renewal feedback. Compare physical interventions under joint service, timing, support and observation bounds against conventional migration and external support. Mathematical witnesses do not validate hardware. Physical work remains proposed.
+    accDescr: The spacecraft mission and retained studies lead to ADR-013's requirements-first investigation. Two complementary results constrain the next comparison: ADR-014 requires usable support and reference handover, while independent foundations reject renewable fraction and nominal workload as complete renewal classifiers. Inverse design adds a cumulative support-capacity exclusion and helper-renewal feedback. Compare physical interventions under joint service, timing, support and observation bounds against conventional migration and external support. The dimensioned support comparison rejects the selected long dry cooler and removes the apparent shared bulk saving with a competent compact comparator. Mathematical and numerical witnesses do not validate hardware. Physical work remains proposed.
     M["Selected mission / ADR-009<br/>Cumulative spacecraft evolution"] --> R["Reference / ADR-008, ADR-010<br/>Imaging host · utility renewal"]
     R --> E["Analytical results<br/>ECA-1: conventional tie<br/>ECA-2: full service envelope<br/>ECA-3: conditional physical trade"]
     E --> T["ADR-011 / conditional direction<br/>Renewable domains · optional sharing<br/>Close geometry, service and overhead"]
@@ -898,18 +975,19 @@ flowchart TB
     V --> G["Next physical comparison<br/>Joint service, timing and support envelope<br/>Migration · external support · full cost"]
     D --> I["Inverse design / analytical exclusion<br/>Change the limiting support balance<br/>Count helper renewal feedback"]
     I --> G
-    G -. "Required evidence established" .-> P["Proposed physical discriminator<br/>Renew previously relied-upon support<br/>Then complete another useful change"]
+    G --> H["Dimensioned physical comparison<br/>Selected long dry cooler rejected<br/>No shared bulk advantage over compact bypasses"]
+    H -. "Complete physical envelope established" .-> P["Proposed physical discriminator<br/>Renew previously relied-upon support<br/>Then complete another useful change"]
     P --> O["Retain all measured outcomes<br/>Benefit · tie · null · refuted"]
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
     classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
     class M,R,E evidence;
-    class T,J,F,B,D,V,G,I open;
+    class T,J,F,B,D,V,G,I,H open;
     class P,O future;
 ```
 
-[Full-size diagram](docs/qa/inverse-renewal-20261210/progression.svg) · [PNG](docs/qa/inverse-renewal-20261210/progression.png)
+[Full-size diagram](docs/qa/physical-support-20261210/progression.svg) · [PNG](docs/qa/physical-support-20261210/progression.png)
 
 The retention track can reopen if a record meets
 [REA-1](research/experiments/retention-evidence-admission.md). Its
@@ -1046,8 +1124,8 @@ as dated records, not fresh acceptance of the current design.
 
 Research and UI use separate worktrees; setup owns launch configuration. The
 [handoff](docs/SESSION_HANDOFF.md) and [coordination record](docs/COORDINATION.md)
-identify current ownership. The [current integration review](docs/qa/inverse-renewal-20261210/REVIEW.md)
-records the new intervention diagram and updated architecture/progression diagrams,
+identify current ownership. The [current integration review](docs/qa/physical-support-20261210/REVIEW.md)
+records the physical comparison and updated architecture/progression diagrams,
 with accessible Mermaid sources and SVG/PNG exports. The
 [earlier diagram review](docs/qa/readme-20261210/REVIEW.md) retains its original scope.
 

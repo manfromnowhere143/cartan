@@ -1,5 +1,13 @@
 # CARTAN research
 
+Latest foundations: [physical support comparison](foundations/physical-support/README.md).
+A dimensioned carrier-renewal study rejects the selected long dry cooling path.
+Graphite and compact conventional brackets remove the separate-shunt candidate's
+apparent ideal bulk saving; complete assembly cost and performance remain unknown.
+The packet includes governing equations, primary-source limits, independent
+numerical checks, geometry, recovery/helper-renewal accounting and a decisive
+measurement protocol. No original mechanism or physical advantage is established.
+
 Independent foundations continuation: [inverse renewal design](foundations/inverse-renewal/README.md)
 derives a conditional exclusion for ineffective interventions and includes the added
 support's own renewal feedback. Existing co-design and supportability optimization

@@ -1,0 +1,38 @@
+{
+  "readme_diagrams": 11,
+  "changed_or_added": 3,
+  "unchanged_prior_diagrams": 8,
+  "exports": [
+    {
+      "file": "comparison.svg",
+      "seconds": 1.871,
+      "sha256": "fb860c65f251ad91754664b6f6131a42595cfde54f9e9540edd397a2cc5a6438"
+    },
+    {
+      "file": "comparison.png",
+      "seconds": 1.71,
+      "sha256": "2245599744a8b280c9a566b3687555f9c11c9192ca061e21f92aa43e029b0684"
+    },
+    {
+      "file": "foundations.svg",
+      "seconds": 1.656,
+      "sha256": "3b7741bd32301ce93b7797548e4ab4daa8566a6daf4194cea58665db85f3f507"
+    },
+    {
+      "file": "foundations.png",
+      "seconds": 1.716,
+      "sha256": "e6003ac79aec6183e1a43a1f15f66644ff7efc16f8db4066f8062deece5eaad3"
+    },
+    {
+      "file": "progression.svg",
+      "seconds": 1.764,
+      "sha256": "1e8555c00c952b66c777a0649564f1a13324c314a7e77bc695269958a87067aa"
+    },
+    {
+      "file": "progression.png",
+      "seconds": 1.732,
+      "sha256": "4ab425a3218e77e32263a633ef945e847173f9b4555ce1ec0df18634899f7621"
+    }
+  ],
+  "visual_review": "pass: all new/updated local images inspected; no observed clipping, unreadable labels or intersecting annotation text"
+}

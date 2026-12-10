@@ -1,6 +1,12 @@
 # CARTAN memory
 
-Latest foundations continuation: [inverse renewal synthesis](checkpoints/foundations-20261210T1457-inverse-renewal.md).
+Latest foundations: [physical support comparison](checkpoints/foundations-20261210-physical-support.md).
+The selected long dry cooling path is rejected. A stronger graphite/compact-local
+comparator removes the apparent shared bulk-mass saving. Complete hardware remains
+unmeasured; the packet fixes physical measurements, recovery and helper renewal
+needed next. [Integration review](../docs/qa/physical-support-20261210/REVIEW.md).
+
+Earlier foundations continuation: [inverse renewal synthesis](checkpoints/foundations-20261210T1457-inverse-renewal.md).
 A physical balance certificate identifies interventions unable to remove a limiting
 support-consumption relation; added helpers include their own renewal feedback.
 Established duality/co-design methods supply the mathematics. No novel theorem,

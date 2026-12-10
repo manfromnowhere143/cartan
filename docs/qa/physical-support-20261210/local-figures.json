@@ -1,0 +1,19 @@
+{
+  "equations": 6,
+  "syntax": "pass",
+  "screenshots": [
+    {
+      "file": "local-geometry.png",
+      "sha256": "4f9f454309973b0de954826c5bd6a412817a9ba0eb28ae896479d433d98296ef"
+    },
+    {
+      "file": "local-overhead.png",
+      "sha256": "f6db314198d136d0899999d36b0c049afdf711fc1269d809218cf41303d4d3e6"
+    },
+    {
+      "file": "local-math.png",
+      "sha256": "27ee22e569cbc223236fd30931c8633a6128fd5f88b0c3617b9a590b261c0e19"
+    }
+  ],
+  "visual_review": "pass: all new/updated local images inspected; no observed clipping, unreadable labels or intersecting annotation text"
+}

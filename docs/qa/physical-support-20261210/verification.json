@@ -1,0 +1,26 @@
+{
+  "base": "be43c88d857b8b655e3be0737ff93ecce848d06c",
+  "source": "408d2d4038f73d08d38e1cdef1a85914536e553c",
+  "source_files_preserved": 13,
+  "prior_blobs": 1009,
+  "prior_blobs_unchanged": 1004,
+  "changed_existing_files": [
+    "README.md",
+    "docs/SESSION_HANDOFF.md",
+    "memory/INDEX.md",
+    "research/README.md",
+    "research/ROADMAP.md"
+  ],
+  "no_deleted_files": true,
+  "local_links_checked": 389,
+  "local_links": "pass",
+  "readme_mermaid_count": 11,
+  "prior_mermaid_sources_unchanged": 8,
+  "deterministic_replay_seconds": 0.0873,
+  "output_hashes": {
+    "results.json": "aeb3b251cbd8bf7a0f9d588f2091453564ce0ffd1f4fe8d69c95cd33d9602755",
+    "verification.json": "d276aca70f871dfa1d3a8b3259442b79a934c8394b1c4b8130ee799ef5014d54",
+    "overhead.svg": "114e6de2f3fe1c5c0c1b1c809bc88c743a5ae25bfa0f3bc25d2ececbd77d8501"
+  },
+  "whitespace": "pass"
+}

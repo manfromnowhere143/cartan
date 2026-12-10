@@ -1,5 +1,21 @@
 # CARTAN research priorities
 
+## Physical support comparison: 10 December 2026
+
+The [dimensioned packet](foundations/physical-support/README.md) rejects a selected
+long solid cooling path and retains a complete-overhead boundary for a separate
+short thermal shunt. A competent graphite/compact-support baseline removes the
+apparent shared bulk-mass advantage. This is a scoped negative result, not a
+global rejection of transferable support or a novel physical mechanism.
+
+Next measure a complete short-shunt assembly, joint compliance and full incremental
+hardware burden, with useful service/reference requirements fixed jointly with
+ADR-014. Compare local bypasses, fluid/heat-pipe transport and service migration.
+Only surviving mechanisms warrant the proposed two-change experiment with helper
+renewal and a failed-commissioning recovery branch. No physical execution is
+authorized by the research packet. Keep common boundaries and finite logistics
+explicit; do not extend the abstract framework in place of this discriminator.
+
 ## Inverse renewal design: 10 December 2026
 
 The [inverse-design packet](foundations/inverse-renewal/README.md) shifts from

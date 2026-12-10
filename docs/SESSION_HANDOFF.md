@@ -1,5 +1,26 @@
 # CARTAN session handoff
 
+## Physical support comparison — 10 December 2026
+
+Daniel authorized a focused physical-machine investigation and normal publication.
+Start at the [packet](../research/foundations/physical-support/README.md),
+[source checkpoint](../memory/checkpoints/foundations-20261210-physical-support.md)
+and [integration review](qa/physical-support-20261210/REVIEW.md). Source `408d2d4` (substantive result `895792a`)
+follows the pre-computation derivation `d42a9af`, based on published `be43c88`.
+
+The selected aluminum support meets one ideal bending criterion but transfers
+only 1.43 W against the declared 100 W heat service. A short separate shunt avoids
+that failure; graphite and compact conventional brackets erase its apparent ideal
+bulk saving. The initial over-stiff baseline is retained as a correction. Complete
+hardware remains unmeasured; no new mechanism or superiority is established.
+
+Next resolve actual short-shunt transport, joint compliance, net deployment/renewal
+burden and useful reference requirements. The proposed experiment requires recovery,
+renewal of relied-upon helper parts and a second exchange; common radiator, frame,
+station, reference and supplies remain finite mission boundaries. ADR-014 and all
+earlier results remain intact. Setup configuration and other active checkouts were
+not edited; no physical operation, paid work, new session or website deployment.
+
 ## Inverse renewal synthesis — 10 December 2026
 
 Daniel redirected foundations from another scheduling extension to minimum physically

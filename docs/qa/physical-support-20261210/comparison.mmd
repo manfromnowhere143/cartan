@@ -1,0 +1,35 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: A shared support must earn its complete physical burden
+    accDescr: Conditional dimensioned design screen, not a hardware demonstration. A 500 millimeter aluminum tube meets the selected ideal bending criterion but conducts only 1.43 watts within a 10 kelvin limit against a 100 watt requirement. Separate short heat transport avoids that obstruction. Graphite and compact conventional brackets remove the apparent shared bulk-mass saving. Measure complete support, contacts, recovery and helper renewal; fluid transport and service migration may win.
+    R["Declared physical service<br/>Four bays · 100 W heat · 10 K limit<br/>400 N handling load"] --> L["Long shared solid path<br/>500 mm mechanical and thermal reach"]
+    L --> X["Reject selected tube as sole cooler<br/>Ideal heat transport: 1.43 W<br/>Required: 100 W"]
+    R --> S["Separate the paths<br/>500 mm support · 100 mm heat shunt"]
+    S --> C["Competent conventional comparator<br/>Short graphite paths · compact brackets<br/>Shared bulk saving disappears"]
+    C --> M["Measure complete assemblies<br/>Contacts · joints · net hardware burden<br/>Recovery · helper renewal · next change"]
+    M --> A["Retain alternatives<br/>Local bypass · fluid or heat pipe<br/>Service migration"]
+    classDef bounded fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef rejected fill:#fff0e9,stroke:#a75b36,color:#63381f,stroke-width:1.6px;
+    classDef pending fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    class R,L,S bounded;
+    class X,C rejected;
+    class M,A pending;

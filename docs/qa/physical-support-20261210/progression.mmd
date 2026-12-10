@@ -1,0 +1,46 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Research constraints converge on a physical renewal comparison
+    accDescr: The spacecraft mission and retained studies lead to ADR-013's requirements-first investigation. Two complementary results constrain the next comparison: ADR-014 requires usable support and reference handover, while independent foundations reject renewable fraction and nominal workload as complete renewal classifiers. Inverse design adds a cumulative support-capacity exclusion and helper-renewal feedback. Compare physical interventions under joint service, timing, support and observation bounds against conventional migration and external support. The dimensioned support comparison rejects the selected long dry cooler and removes the apparent shared bulk saving with a competent compact comparator. Mathematical and numerical witnesses do not validate hardware. Physical work remains proposed.
+    M["Selected mission / ADR-009<br/>Cumulative spacecraft evolution"] --> R["Reference / ADR-008, ADR-010<br/>Imaging host · utility renewal"]
+    R --> E["Analytical results<br/>ECA-1: conventional tie<br/>ECA-2: full service envelope<br/>ECA-3: conditional physical trade"]
+    E --> T["ADR-011 / conditional direction<br/>Renewable domains · optional sharing<br/>Close geometry, service and overhead"]
+    T --> J["ADR-012 / renewal across generations<br/>Physical and lifecycle bounds<br/>Preserve service and the next change"]
+    J --> F["ADR-013 / foundations first<br/>Resources · prerequisites · causal feasibility<br/>No assumed permanent core or body boundary"]
+    F --> B["ADR-014 / design constraint<br/>Physical support · reference overlap<br/>Usable service · next transformation"]
+    F --> D["Independent foundations / analytical<br/>Deadline counterexample<br/>Renewable fraction is insufficient"]
+    B --> V["Exact analytical counterexamples<br/>Task ambiguity · shared losses<br/>Full rank with inadequate accuracy"]
+    V --> G["Next physical comparison<br/>Joint service, timing and support envelope<br/>Migration · external support · full cost"]
+    D --> I["Inverse design / analytical exclusion<br/>Change the limiting support balance<br/>Count helper renewal feedback"]
+    I --> G
+    G --> H["Dimensioned physical comparison<br/>Selected long dry cooler rejected<br/>No shared bulk advantage over compact bypasses"]
+    H -. "Complete physical envelope established" .-> P["Proposed physical discriminator<br/>Renew previously relied-upon support<br/>Then complete another useful change"]
+    P --> O["Retain all measured outcomes<br/>Benefit · tie · null · refuted"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class M,R,E evidence;
+    class T,J,F,B,D,V,G,I,H open;
+    class P,O future;
