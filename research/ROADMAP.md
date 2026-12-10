@@ -1,5 +1,22 @@
 # CARTAN research priorities
 
+## Inverse renewal design: 10 December 2026
+
+The [inverse-design packet](foundations/inverse-renewal/README.md) shifts from
+checking fixed architectures to excluding modifications that cannot remove a
+specified support-capacity obstruction. Finite reserves do not remove an unchanged
+non-restoration relation; the helper's own renewal can reverse an apparent benefit.
+The balance mathematics is established. A feasible balance still needs a complete
+timed causal physical path, including ADR-014's support/reference constraints.
+
+Next obtain a concrete operation catalogue and defensible capacity-consumption,
+restoration, timing and reference bounds. Compare retained interfaces, replaceable
+wear inserts, reconditioning, migration and external support under the same useful
+obligations and complete burden. Do not launch another normalized scheduling study
+or claim a minimum intervention without that physical input. The
+[architecture handoff](foundations/inverse-renewal/ARCHITECTURE-HANDOFF.md) is a
+committed coordination record; no apparatus or physical execution is selected.
+
 ## Executable renewal under competing deadlines: 10 December 2026
 
 The independent [foundations result](foundations/renewal-boundaries/RESULT.md)

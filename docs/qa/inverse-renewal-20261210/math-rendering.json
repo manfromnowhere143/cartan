@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "check": "GitHub Markdown API: old delimiters render as plain brackets; dollar delimiters create display math elements. Equation contents unchanged.",
+  "items": [
+    {
+      "path": "research/foundations/inverse-renewal/RESULT.md",
+      "format_only_change": "display delimiters \\[...\\] to $$...$$",
+      "equations": 8,
+      "github_math_renderers": 8,
+      "rendered_html_sha256": "636d3fdef7ba283e1f7d71a99e9262fef2a57c5e8a21c2a32111423f79d503c3"
+    },
+    {
+      "path": "research/foundations/renewal-boundaries/RESULT.md",
+      "format_only_change": "display delimiters \\[...\\] to $$...$$",
+      "equations": 3,
+      "github_math_renderers": 3,
+      "rendered_html_sha256": "5d1c9fb5cc294610a17b0c75351410eb29b093b46485ec782e568b9363cfd158"
+    }
+  ]
+}

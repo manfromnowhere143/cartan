@@ -1,6 +1,14 @@
 # CARTAN memory
 
-Latest integration: [10 December independent foundations publication](checkpoints/foundations-20261210-integration.md).
+Latest foundations continuation: [inverse renewal synthesis](checkpoints/foundations-20261210T1457-inverse-renewal.md).
+A physical balance certificate identifies interventions unable to remove a limiting
+support-consumption relation; added helpers include their own renewal feedback.
+Established duality/co-design methods supply the mathematics. No novel theorem,
+minimum hardware design or physical superiority is claimed. Next obtain a concrete
+operation catalogue and bounds; use the committed architecture handoff in the packet.
+[Integration checkpoint](checkpoints/foundations-20261210-inverse-integration.md).
+
+Earlier integration: [10 December independent foundations publication](checkpoints/foundations-20261210-integration.md).
 The [result](../research/foundations/renewal-boundaries/RESULT.md) rejects a universal
 renewable-fraction classifier using a known deadline obstruction. Equal nominal
 load does not establish an executable renewal schedule. Proof, exact checks,

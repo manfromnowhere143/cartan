@@ -1,5 +1,12 @@
 # CARTAN research
 
+Independent foundations continuation: [inverse renewal design](foundations/inverse-renewal/README.md)
+derives a conditional exclusion for ineffective interventions and includes the added
+support's own renewal feedback. Existing co-design and supportability optimization
+are close precedents; no novel theorem or minimum hardware design is claimed.
+The [versioned handoff](foundations/inverse-renewal/ARCHITECTURE-HANDOFF.md) identifies
+the physical inputs needed for a decisive comparison.
+
 Independent foundations: [executable renewal](foundations/renewal-boundaries/README.md)
 rejects a universal classifier based on renewable dependency fraction. The same
 renewable fraction and nominal workload can yield opposite sustained-renewal
@@ -102,11 +109,13 @@ does not admit a physical retention record. Its physical-evidence gate remains o
 
 ## Current research entry points
 
-1. [Independent foundations result](foundations/renewal-boundaries/RESULT.md):
+1. [Inverse renewal design](foundations/inverse-renewal/RESULT.md): ineffective
+   interventions, helper feedback, physical consequence and prior-art limits.
+2. [Independent foundations result](foundations/renewal-boundaries/RESULT.md):
    counterexamples, timing requirements and the next physical discriminator.
-2. [ADR-014](decisions/ADR-014.md) and [architecture continuation](../docs/ADR-014-HANDOFF.md):
+3. [ADR-014](decisions/ADR-014.md) and [architecture continuation](../docs/ADR-014-HANDOFF.md):
    useful support/reference handover and conventional alternatives.
-3. [Research priorities](ROADMAP.md) and [session handoff](../docs/SESSION_HANDOFF.md):
+4. [Research priorities](ROADMAP.md) and [session handoff](../docs/SESSION_HANDOFF.md):
    current boundaries, independent lanes and reviewed integration.
 
 ## Earlier retention entry points

@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-10",
+  "method": "Installed Mermaid CLI, sequential SVG/PNG exports; 1600px layout, white background, scale 1.5; 60s timeout each",
+  "exports": [
+    {
+      "source": "intervention.mmd",
+      "output": "intervention.svg",
+      "pass": 1,
+      "exit_code": 0,
+      "wall_seconds": 1.754127000051085,
+      "sha256": "d9494b395ae34792a168c7c6b690022c2f103bcc8d35debab41dc413e349c44f"
+    },
+    {
+      "source": "intervention.mmd",
+      "output": "intervention.png",
+      "pass": 1,
+      "exit_code": 0,
+      "wall_seconds": 1.58775354095269,
+      "sha256": "7d954c08249e341c1eeaa7a8f8c5a97800d6fe90e19330c3b5ece722071bc854"
+    },
+    {
+      "source": "foundations.mmd",
+      "output": "foundations.svg",
+      "pass": 1,
+      "exit_code": 0,
+      "wall_seconds": 1.4993668750394136,
+      "sha256": "a78163e55183dbebf5cd042707f9ab564c28062447ed45a66fad8c26ceee316b"
+    },
+    {
+      "source": "foundations.mmd",
+      "output": "foundations.png",
+      "pass": 1,
+      "exit_code": 0,
+      "wall_seconds": 1.5999040419701487,
+      "sha256": "2fe7b2da23b45c2e012e2b59e3782b5aca37a6a61e145ae270e8204dfafefcbc"
+    },
+    {
+      "source": "progression.mmd",
+      "output": "progression.svg",
+      "pass": 1,
+      "exit_code": 0,
+      "wall_seconds": 1.51621862500906,
+      "sha256": "f5da5cf981aa9a61307b1ebceb24ebc71cef350d24483b60409f78b5e5e204d1"
+    },
+    {
+      "source": "progression.mmd",
+      "output": "progression.png",
+      "pass": 1,
+      "exit_code": 0,
+      "wall_seconds": 1.5682944580330513,
+      "sha256": "d6e562a8b2dc1f497f9bcad6db3e37c2b453d67669380df1470bd524069480a2"
+    }
+  ],
+  "visual_review": "Passed: all three final PNG exports inspected; readable labels, no observed clipping or crossing through nodes. Native GitHub rendering will be checked after publication."
+}

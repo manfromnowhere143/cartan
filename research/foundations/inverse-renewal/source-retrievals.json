@@ -1,0 +1,42 @@
+{
+  "access_date": "2026-12-10",
+  "scope": "Primary PDF retrievals only; HTML read scopes and access gaps are in SOURCES.md. Files remain local scratch.",
+  "items": [
+    {
+      "url": "https://mers-papers.csail.mit.edu/Theses/Andrew%20Owens/Owens%20PhD%202019.pdf",
+      "file": "owens-2019.pdf",
+      "bytes": 9389724,
+      "sha256": "633f08c20783900bc1ff095711312fbcd1424d56aae4057aa9e340b4c4170e21"
+    },
+    {
+      "url": "https://ntrs.nasa.gov/api/citations/20250006613/downloads/CombinedReport_forPR_R4.pdf",
+      "file": "scalos-2025.pdf",
+      "exit_code": 63,
+      "seconds": 2.154,
+      "error": "curl: (63) Maximum file size exceeded"
+    },
+    {
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "file": "boyd-2004.pdf",
+      "exit_code": 0,
+      "seconds": 18.019,
+      "bytes": 6881335,
+      "sha256": "40d976c83c18cce1900eff8c41bd5ad408c102b813af39d05ff85678ccf8d76e"
+    },
+    {
+      "url": "https://www.emis.de/journals/ELA/ela-articles/articles/vol16_pp44-59.pdf",
+      "file": "weak-hawkins-simon-2007.pdf",
+      "bytes": 491042,
+      "sha256": "0f4ba41f2bb82f26a9b8e878df03d0f0d4ec2805b49dd8752b1371a7e38e3e00",
+      "status": "not a PDF; HTML response; text extraction failed; not read"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1803.07928v3",
+      "file": "structural-2018.pdf",
+      "exit_code": 0,
+      "seconds": 0.638,
+      "bytes": 286250,
+      "sha256": "41343f4ff9af2e92d91c892653726eb90d6d1ce85b50ac358c3bb07762e51951"
+    }
+  ]
+}

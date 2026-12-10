@@ -1,5 +1,22 @@
 # CARTAN session handoff
 
+## Inverse renewal synthesis — 10 December 2026
+
+Daniel redirected foundations from another scheduling extension to minimum physically
+realizable intervention. Start at the [packet](../research/foundations/inverse-renewal/README.md)
+and [checkpoint](../memory/checkpoints/foundations-20261210T1457-inverse-renewal.md).
+A cumulative support-capacity certificate excludes interventions that leave its
+limiting restoration relations unchanged. Exact helper-feedback elimination adds
+a necessary balance constraint; it does not establish timed physical viability.
+
+The prior-art review rejects novelty claims based on joint architecture/policy
+optimization or the matrix mathematics. No minimum hardware choice or superiority
+is established. Next needs a concrete physical operation catalogue and full comparator
+burdens, as specified in the [versioned architecture handoff](../research/foundations/inverse-renewal/ARCHITECTURE-HANDOFF.md).
+ADR-014 and both lanes' earlier results remain intact. Publish completed reviewed
+work normally; no physical action, site deployment or other session is started.
+[Integration review](qa/inverse-renewal-20261210/REVIEW.md) records delivery checks.
+
 ## Independent foundations integration — 10 December 2026
 
 Daniel explicitly instructed integration to public `main`, with README and diagram

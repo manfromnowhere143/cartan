@@ -24,6 +24,7 @@ is established by these artifacts.
 [Support and reference transfer](research/foundations/minimum-support/README.md) ·
 [Renewal foundations](research/foundations/renewability/README.md) ·
 [Executable renewal](research/foundations/renewal-boundaries/README.md) ·
+[Inverse renewal design](research/foundations/inverse-renewal/README.md) ·
 [Support/reference checks](research/foundations/minimum-support/verification.json) ·
 [Research record](research/README.md) ·
 [Visual laboratory](https://cartan.danielwahnich.dev/) ·
@@ -47,6 +48,7 @@ experiment is an instrument for this research, not the limit of the architecture
 
 | Work | Finding or decision | Engineering consequence |
 |---|---|---|
+| Independent foundations: inverse design | A finite support-capacity bound survives any intervention that leaves its limiting restoration and consumption relations unchanged. Added support must include its own renewal demand. | Compare physical changes to the limiting account. Established duality supplies an exclusion test; it does not establish a minimum-cost viable architecture. |
 | Independent foundations: executable renewal | Equal renewable fractions and equal nominal maintenance load can have opposite sustained-renewal feasibility. | Require an executable schedule for renewing the support itself. The counterexample applies established scheduling theory; it is not a new theorem or a hardware result. |
 | Minimum support, ADR-014 | Power continuity, task observability and usable calibration margin are different requirements. | Compare overlapping support/reference handover against ordinary migration; retain a failed-commissioning branch. No hardware winner is selected. |
 | Frontier review and CPR-0 | Civilian instrument host and a ground processing-cassette reference selected. A compression-only replacement product is rejected on present evidence. | Compare useful mission output against software/FPGA updates, headroom, ordinary replacement and distributed alternatives. |
@@ -59,6 +61,12 @@ experiment is an instrument for this research, not the limit of the architecture
 | Earlier minimum-support investigation, retained in ADR-014 | ISS servicing records distinguish service preservation from recovery. A removable common power connection remains a cut despite additional upstream sources. | Retain the shared-cut constraint while accounting for induced failures, capability gains and finite logistics. The support/reference decision extends this result without establishing a hardware winner. |
 | Earlier retention and RCA-1 | Ordinary recovery suffices in SYN-RC-1; some decisions need behavior, others absolute physical scale. No retention archive is admitted. | Preserve null findings and decision-specific calibration requirements. |
 | Visual laboratory | December 6 identity/research update and Escape correction released by the UI owner. | Integrated source is retained; the viewer still uses synthetic v1 and has no ECA adapter. This update publishes repository research, not a new site release. |
+
+The [inverse-design continuation](research/foundations/inverse-renewal/RESULT.md)
+identifies changes that cannot remove a specified support-capacity obstruction and
+accounts for the added helper's own renewal. Existing co-design and supportability
+methods remain strong precedents; physical costs and executable alternatives are
+still needed before choosing a minimum intervention.
 
 The [independent foundations result](research/foundations/renewal-boundaries/RESULT.md)
 rejects a universal classifier based on the fraction of renewable dependencies.
@@ -193,6 +201,71 @@ records prior art and review limits. The proposed physical comparison must use
 measured durations and service reserves, including conventional alternatives;
 these integer witnesses are not spacecraft parameters.
 
+### Which architectural intervention can remove the obstruction?
+
+The [inverse-design result](research/foundations/inverse-renewal/RESULT.md) asks
+which physical relation an intervention must change. If required useful operations
+consume a bounded support account and every available renewal leaves that account
+unchanged or depleted, finite reserves impose a finite bound on future changes.
+An intervention must restore the consumed capacity, remove its necessary consumption,
+or establish a continuing supply. A finite visit can have a lasting effect when it
+installs such a change; adding only finite capacity cannot do so.
+
+```mermaid
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: An intervention must change the limiting support balance
+    accDescr: Conditional physical balance result. Required useful changes consume a bounded support account that available renewal operations cannot replenish. Finite reserves permit only a finite number of changes. A candidate intervention changes restoration, necessary consumption or ongoing supply. Include the added support's own renewal, then prove access, reference quality, timing and causal continuation. This is an established duality-based exclusion, not a physically verified minimum-cost design.
+    Q["Required useful changes<br/>Consume a support account"] --> W["Available renewal operations<br/>Cannot replenish that account"]
+    W --> R["Same restoration relations<br/>Finite reserves or finite help<br/>Finite transformation bound"]
+    W --> I["Candidate intervention<br/>Change restoration or consumption<br/>Or provide continuing supply"]
+    I --> H["Include helper renewal<br/>What support does it consume?"]
+    H --> V["Prove the complete physical path<br/>Access · reference · timing · recovery"]
+    V --> C["Compare complete burden<br/>Conventional designs remain candidates<br/>No hardware minimum established"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    class Q,W,R model;
+    class I,H,V,C open;
+```
+
+[Full-size diagram](docs/qa/inverse-renewal-20261210/intervention.svg) · [PNG](docs/qa/inverse-renewal-20261210/intervention.png)
+
+Added support brings its own renewal demand. A favorable primary-only balance can
+fail when renewing the helper consumes primary capacity. The derivation gives an
+exact feedback boundary for a restricted balance model; access, deadlines,
+observability and service continuity still require separate proof.
+
+A retained contact or wear surface illustrates the physical question: compare a
+replaceable insert, reconditioning, a different load path and conventional external
+support. Include renewal of the seating and support used for each alternative.
+[Prior-art review](research/foundations/inverse-renewal/SOURCES.md) identifies close
+spacecraft supportability and control co-design precedents. These results use
+established duality and matrix methods; no new theorem, minimum-cost hardware or
+advantage over conventional engineering is established. The
+[committed architecture handoff](research/foundations/inverse-renewal/ARCHITECTURE-HANDOFF.md)
+specifies the physical inputs needed to make that comparison decisive.
+
 ## Architecture for cumulative evolution
 
 One retained physical candidate is coarse functional modules organized into
@@ -242,7 +315,7 @@ config:
 ---
 flowchart TB
     accTitle: Physical obligations determine the candidate architecture
-    accDescr: Useful service and future changes determine the physical limits, prerequisites and information needed for executable renewal. A removable common power cut requires support across the boundary. ADR-014 adds usable reference handover. Independent foundations show that renewable fractions and nominal maintenance load do not guarantee a recurring schedule. Compare fixed, renewable, external and distributed organizations against all these constraints. This is a research formulation, not an implemented self-renewing system.
+    accDescr: Useful service and future changes determine the physical limits, prerequisites and information needed for executable renewal. A removable common power cut requires support across the boundary. ADR-014 adds usable reference handover. Independent foundations show that renewable fractions and nominal maintenance load do not guarantee a recurring schedule. Compare physical interventions against these constraints, including the support capacity consumed by renewing added helpers. This is a research formulation, not an implemented self-renewing system.
     M["Functional obligations<br/>Useful service · required future changes"] --> P["Physical limits<br/>Usable resources · geometry · transfer dynamics"]
     M --> H["Transformation prerequisites<br/>Support · access · tools · observations"]
     P --> C["Current analytical constraint<br/>A removed common power cut needs<br/>support beyond it or service migration"]
@@ -251,7 +324,7 @@ flowchart TB
     C --> A["Executable causal policies<br/>Service · deadlines · recovery · next change"]
     L --> A
     D --> A
-    A --> X["Compare physical organizations<br/>Fixed · renewable · external · distributed"]
+    A --> X["Compare physical interventions<br/>Change limiting restoration relations<br/>Include helper renewal and complete burden"]
     X -->|"Supported candidate"| N["Measure and attempt falsification<br/>Include renewal of the support itself"]
     X -->|"Unresolved or refuted"| I["Revise the design or requirement<br/>Retain the result"]
     N -. "New evidence changes the feasible choices" .-> A
@@ -263,7 +336,7 @@ flowchart TB
     class I open;
 ```
 
-[Full-size diagram](docs/qa/foundations-integration-20261210/foundations.svg) · [PNG](docs/qa/foundations-integration-20261210/foundations.png)
+[Full-size diagram](docs/qa/inverse-renewal-20261210/foundations.svg) · [PNG](docs/qa/inverse-renewal-20261210/foundations.png)
 
 For operational semantics, ADR-010 selects hybrid physical models with bounded
 uncertainty. Conservation-based subsystem models provide the physical basis;
@@ -813,7 +886,7 @@ config:
 ---
 flowchart TB
     accTitle: Research constraints converge on a physical renewal comparison
-    accDescr: The spacecraft mission and retained studies lead to ADR-013's requirements-first investigation. Two complementary results constrain the next comparison: ADR-014 requires usable support and reference handover, while independent foundations reject renewable fraction and nominal workload as complete renewal classifiers. Compare joint service, timing, support and observation bounds against conventional migration and external support. Mathematical witnesses do not validate hardware. Physical work remains proposed.
+    accDescr: The spacecraft mission and retained studies lead to ADR-013's requirements-first investigation. Two complementary results constrain the next comparison: ADR-014 requires usable support and reference handover, while independent foundations reject renewable fraction and nominal workload as complete renewal classifiers. Inverse design adds a cumulative support-capacity exclusion and helper-renewal feedback. Compare physical interventions under joint service, timing, support and observation bounds against conventional migration and external support. Mathematical witnesses do not validate hardware. Physical work remains proposed.
     M["Selected mission / ADR-009<br/>Cumulative spacecraft evolution"] --> R["Reference / ADR-008, ADR-010<br/>Imaging host · utility renewal"]
     R --> E["Analytical results<br/>ECA-1: conventional tie<br/>ECA-2: full service envelope<br/>ECA-3: conditional physical trade"]
     E --> T["ADR-011 / conditional direction<br/>Renewable domains · optional sharing<br/>Close geometry, service and overhead"]
@@ -823,7 +896,8 @@ flowchart TB
     F --> D["Independent foundations / analytical<br/>Deadline counterexample<br/>Renewable fraction is insufficient"]
     B --> V["Exact analytical counterexamples<br/>Task ambiguity · shared losses<br/>Full rank with inadequate accuracy"]
     V --> G["Next physical comparison<br/>Joint service, timing and support envelope<br/>Migration · external support · full cost"]
-    D --> G
+    D --> I["Inverse design / analytical exclusion<br/>Change the limiting support balance<br/>Count helper renewal feedback"]
+    I --> G
     G -. "Required evidence established" .-> P["Proposed physical discriminator<br/>Renew previously relied-upon support<br/>Then complete another useful change"]
     P --> O["Retain all measured outcomes<br/>Benefit · tie · null · refuted"]
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
@@ -831,11 +905,11 @@ flowchart TB
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
     class M,R,E evidence;
-    class T,J,F,B,D,V,G open;
+    class T,J,F,B,D,V,G,I open;
     class P,O future;
 ```
 
-[Full-size diagram](docs/qa/foundations-integration-20261210/progression.svg) · [PNG](docs/qa/foundations-integration-20261210/progression.png)
+[Full-size diagram](docs/qa/inverse-renewal-20261210/progression.svg) · [PNG](docs/qa/inverse-renewal-20261210/progression.png)
 
 The retention track can reopen if a record meets
 [REA-1](research/experiments/retention-evidence-admission.md). Its
@@ -864,6 +938,12 @@ runs with `python3 -B research/foundations/renewal-boundaries/check.py` and
 regenerates that packet's deterministic `results.json`. It compares exact
 finite-state formulations and direct deadline-window checks; it does not reproduce
 the literature's large computer-assisted density theorem or validate hardware.
+
+The [inverse-design check](research/foundations/inverse-renewal/README.md) runs with
+`python3 -B research/foundations/inverse-renewal/check.py`. Exact rational controls
+compare full and reduced support balances and verify exclusion witnesses, inactive
+dependencies and unit invariance. It regenerates the packet's `results.json`; it
+supplies no physical coefficients or minimum-cost hardware solution.
 
 ```sh
 run_dir=$(mktemp -d /private/tmp/cartan-replay-XXXXXX)
@@ -916,6 +996,9 @@ Architecture decisions [001](research/decisions/ADR-001.md),
 [014](research/decisions/ADR-014.md) constrains usable support and reference handover.
 The independent [foundations decision](research/foundations/renewal-boundaries/DECISION.md)
 defines the deadline investigation without selecting a new physical architecture.
+The [inverse-design decision](research/foundations/inverse-renewal/DECISION.md)
+selects the subsequent physical-intervention question and preserves the distinction
+between an exclusion test and an executable sufficient design.
 
 The December 10 [frontier](research/successor/frontier-sources-2026-12-10.md),
 [evolution](research/successor/evolution-sources-2026-12-10.md) and
@@ -963,8 +1046,8 @@ as dated records, not fresh acceptance of the current design.
 
 Research and UI use separate worktrees; setup owns launch configuration. The
 [handoff](docs/SESSION_HANDOFF.md) and [coordination record](docs/COORDINATION.md)
-identify current ownership. The [current integration review](docs/qa/foundations-integration-20261210/REVIEW.md)
-records the new deadline diagram and updated architecture/progression diagrams,
+identify current ownership. The [current integration review](docs/qa/inverse-renewal-20261210/REVIEW.md)
+records the new intervention diagram and updated architecture/progression diagrams,
 with accessible Mermaid sources and SVG/PNG exports. The
 [earlier diagram review](docs/qa/readme-20261210/REVIEW.md) retains its original scope.
 
