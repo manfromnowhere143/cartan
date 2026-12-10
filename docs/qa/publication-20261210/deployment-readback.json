@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-10T06:49:09.544274+00:00",
+  "method": "GET",
+  "project": "cartan",
+  "production_id": "dpl_JED4uQjnwcKeKCsrqZ27CKhpoS5w",
+  "unchanged_since_before_push": true,
+  "link": null,
+  "gitProviderOptions": {
+    "createDeployments": "disabled",
+    "disableRepositoryDispatchEvents": true
+  }
+}

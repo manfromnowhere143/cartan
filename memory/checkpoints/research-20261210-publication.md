@@ -37,3 +37,15 @@ readback. Earlier local/uncommitted summaries remain dated history.
 Resume research at [ADR-010](../../research/decisions/ADR-010.md): compare shared,
 independently renewable and distributed infrastructure using spatial/radiative,
 useful-service and full-overhead budgets. No host-selection question is pending.
+
+## Publication readback
+
+Reviewed content is on GitHub main at `cad6147a6cdba779661db4387c6570073aa88119`.
+The complete 798-blob tree matches; six critical files also match independently
+downloaded bytes. Anonymous Chrome confirms all six native Mermaid frames render
+with titles/descriptions and no parser errors. A premature SVG-placeholder check
+was corrected and retained in QA. GitHub About reflects the founding mission.
+The production deployment remains `dpl_JED4uQjnwcKeKCsrqZ27CKhpoS5w`.
+The follow-up receipt commit changes documentation/QA only. Local main, research
+and remote main are synchronized after that push; setup's local pin remains the
+only pending worktree modification.

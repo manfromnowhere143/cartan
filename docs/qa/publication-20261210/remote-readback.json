@@ -1,0 +1,48 @@
+{
+  "checked_utc": "2026-12-10T06:48:30.445208+00:00",
+  "content_commit": "cad6147a6cdba779661db4387c6570073aa88119",
+  "remote_main": "cad6147a6cdba779661db4387c6570073aa88119",
+  "whole_tree_blob_count": 798,
+  "whole_tree_matches": true,
+  "content_readback": [
+    {
+      "path": "README.md",
+      "bytes": 37081,
+      "sha256": "ad95db625ba16d7d586e8b26dccc4daf7fe896b437bae28e0383117c491ee375"
+    },
+    {
+      "path": "research/decisions/ADR-010.md",
+      "bytes": 6674,
+      "sha256": "925f7a554c00af4f8b3215fde407c5fa7e5dc09aaa4e3684ebba4b45e49b18d6"
+    },
+    {
+      "path": "research/successor/eca1/results.json",
+      "bytes": 23760,
+      "sha256": "9650623a8e15b2aee5480188a8472f4836e5226e65a54e8f11453fde4f4d79c2"
+    },
+    {
+      "path": "research/successor/eca2/results.json",
+      "bytes": 29679,
+      "sha256": "e41419447564b88af31d944a536552d3dc15ef01de51e3d21cde5861a8857810"
+    },
+    {
+      "path": "docs/qa/readme-20261210/diagram-1.mmd",
+      "bytes": 2040,
+      "sha256": "0ed52e349d39713788522389b8f56d2c7b544593ece0eb3f98623cb0b773d59f"
+    },
+    {
+      "path": "docs/qa/readme-20261210/diagram-6.mmd",
+      "bytes": 1974,
+      "sha256": "85ca8f4c0db4d615726b1e8f63bb22ca5a7e70107724989505513ec3a84eb099"
+    }
+  ],
+  "repository": {
+    "full_name": "manfromnowhere143/cartan",
+    "html_url": "https://github.com/manfromnowhere143/cartan",
+    "description": "Researching spacecraft designed for cumulative physical capability evolution: physical architecture, service continuity and evidence across successive changes.",
+    "homepage": "https://cartan.danielwahnich.dev/",
+    "default_branch": "main",
+    "visibility": "public"
+  },
+  "method": "Authenticated GitHub GET readback and local Git blob comparison; no force push"
+}

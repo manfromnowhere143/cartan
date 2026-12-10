@@ -25,3 +25,8 @@ README blocks and `.mmd` copies match exactly. Earlier diagram artifacts remain 
 preservation checks. Local rendering establishes syntax and presentation only.
 Native GitHub rendering and the published README are checked separately in the
 [publication record](../publication-20261210/REVIEW.md).
+
+After publication, all six native GitHub diagrams render without parser errors
+and retain their accessible title and description. GitHub's renderer produces a
+different layout from the local CLI; the linked SVG/PNG exports retain the reviewed
+local layout. See the [browser receipt](../publication-20261210/github-browser.json).

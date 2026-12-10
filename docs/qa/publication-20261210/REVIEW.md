@@ -49,3 +49,25 @@ launchers, paid work or new model sessions are changed or started.
 Remote content, native GitHub diagram rendering and final ref synchronization are
 recorded in a follow-up readback after the reviewed content is pushed. This section
 does not claim those checks before they occur.
+
+## Completed remote verification
+
+Content commit `cad6147a6cdba779661db4387c6570073aa88119` was published by normal
+fast-forward push to main. [Remote readback](remote-readback.json) verifies all
+798 Git blobs against the local tree and independently reads six critical files,
+including README, ADR-010 and both new result files. GitHub About now describes
+the accepted cumulative-evolution mission and retains the laboratory homepage.
+
+[Native browser verification](github-browser.json) records HTTP 200 and all six
+GitHub Mermaid frames with accessible titles/descriptions and no parser errors.
+The initial harness checked GitHub's empty SVG placeholder before asynchronous
+rendering completed. A diagnostic confirmed that timing error; the corrected
+check waits for populated graph nodes and accessibility metadata. The
+[initial failed check](github-browser-failure.json) is retained. No diagram source
+was changed to hide a failure. The final [README capture](github-readme.png) is
+an actual anonymous Chrome screenshot.
+
+[Post-push deployment readback](deployment-readback.json) confirms the same
+December 6 production deployment and disabled Git deployment creation. The
+follow-up documentation commit records these observations; it changes no research,
+README diagram source, runtime or deployment.
