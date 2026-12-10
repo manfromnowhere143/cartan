@@ -20,3 +20,11 @@ only the five intended navigation documents changed; none disappeared. The prote
 setup hash matches. Four sequential Mermaid renders succeeded; both PNGs were
 visually inspected and SVG titles/descriptions are present. No clipping or parser
 errors were observed. `git diff --check` passes. See the JSON receipts for scope.
+
+Remote readback completed for content commit
+`3d89a8d37d7b23866622d2e3c39f44a8beb8ce85`: all 913 Git blobs matched;
+seven raw documents/results matched byte-for-byte. An anonymous Chrome session
+received HTTP 200 and verified all eight native GitHub Mermaid frames, including
+accessible titles/descriptions and absence of parser errors. The README screenshot
+was visually inspected. These receipts verify this content commit, not physical
+performance. The subsequent receipt-only commit does not change research or README.

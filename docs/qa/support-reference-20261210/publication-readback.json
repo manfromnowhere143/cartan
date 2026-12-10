@@ -1,0 +1,52 @@
+{
+  "checked_utc": "2026-12-10T13:15:13.316555+00:00",
+  "content_commit": "3d89a8d37d7b23866622d2e3c39f44a8beb8ce85",
+  "github_main_at_readback": "3d89a8d37d7b23866622d2e3c39f44a8beb8ce85",
+  "blob_tree_equal": true,
+  "blob_count": 913,
+  "raw_readbacks": [
+    {
+      "path": "README.md",
+      "status": 200,
+      "sha256": "3767f8e32435d9d3fa5a78e4a977e7f5f109a87bb37f96f96b8141eb0c0b4c34",
+      "same_bytes": true
+    },
+    {
+      "path": "research/decisions/ADR-014.md",
+      "status": 200,
+      "sha256": "e084b082450b339c9fb0ab669de77ef7910dd9dc8afbd05d8461166747880c1a",
+      "same_bytes": true
+    },
+    {
+      "path": "research/foundations/minimum-support/service-overlap.md",
+      "status": 200,
+      "sha256": "db61a2e6ac07a908885dd6693b2659a23f8a95258577ba25d2b92908abd5387e",
+      "same_bytes": true
+    },
+    {
+      "path": "research/foundations/minimum-support/architecture-comparison.md",
+      "status": 200,
+      "sha256": "1aaf7c8b745a0ea178a6eb7c894aacac65abf6fe1d3fb69f93ac8ab7a48399cd",
+      "same_bytes": true
+    },
+    {
+      "path": "research/foundations/minimum-support/reliability-boundary.md",
+      "status": 200,
+      "sha256": "8bf7e069b6226b6ef46fe1226585c8a27dc0be6863f4bd9d1ba2e295c5719107",
+      "same_bytes": true
+    },
+    {
+      "path": "research/foundations/minimum-support/verification.json",
+      "status": 200,
+      "sha256": "be0c1f9daac858e6d630a13b9d85844776a40ce01937dc55ed2fc12f02f8c4f4",
+      "same_bytes": true
+    },
+    {
+      "path": "docs/ADR-014-HANDOFF.md",
+      "status": 200,
+      "sha256": "558239a1bef0f31da6ac50db8d4b1e1b687bfb60745f7494bc8e9cf37e12b830",
+      "same_bytes": true
+    }
+  ],
+  "scope": "Repository delivery, not validation of physical or originality claims"
+}

@@ -49,3 +49,16 @@ causal observations and full burden first. Do not turn a three-point registratio
 fact into a new theorem, a parts list, or evidence of superiority. Reject this
 candidate if conventional engineering wins. No new session, setup changes, physical
 action, purchase, outreach or deployment is authorized by this continuation.
+
+## Publication completed
+
+Content commit `3d89a8d37d7b23866622d2e3c39f44a8beb8ce85` was fast-forwarded to
+GitHub `main`; local `main` matched. CLI identity was verified as
+`manfromnowhere143`, and the commit retained Daniel's configured human identity
+without model trailers. All 913 remote blob IDs and seven raw artifacts matched.
+All eight native GitHub Mermaid frames rendered successfully; the front-page
+screenshot was inspected. [Publication receipt](../../docs/qa/support-reference-20261210/publication-readback.json)
+and [browser receipt](../../docs/qa/support-reference-20261210/github-browser.json)
+retain exact scope. A following receipt-only commit records this readback; no
+research result or README content changes in that commit. The only excluded local
+change remains setup's preexisting `config/environment.json`.
