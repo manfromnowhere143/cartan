@@ -1,0 +1,50 @@
+# Physical support renewal: investigation decision
+
+10 December 2026 · independent foundations lane · starting from published `be43c88`.
+Status: investigation authorized; no physical design or advantage accepted.
+
+Daniel selected a physical-machine comparison, superseding further abstract
+scheduling/balance examples. Foundations owns this packet and its quantitative
+support/thermal comparison. The architecture lane remains at ADR-014, source
+`38829c3`, investigating general usable support/reference handover. We do not edit
+its checkout, shared ADRs or contracts. This committed scope is coordination
+through versioned records; consumption by another lane is not presumed.
+
+## Selected question and alternatives
+
+Can one transferable support-and-cooling bridge renew an operating payload's
+support/utility carrier at lower complete burden than local alternate paths?
+Investigate a geometrically explicit bay before choosing a mechanism. Preserve
+useful power/data service, load support, thermal limits, access, observation and
+recovery; then renew the bridge's own relied-upon parts and execute another change.
+A finite mission boundary is permitted only when named and charged explicitly.
+
+Compare (A) multifunctional lattice organization, (B) transferable support,
+(C) temporary infrastructure, local permanent alternate paths, whole-service
+migration and pumped/two-phase cooling. The first discriminating calculation will
+address whether the extra path length of a removable dry conducting bridge defeats
+sharing. It must not become a universal bound on fluid or heat-pipe systems.
+Selection will be revised if primary hardware specifications suggest a stronger
+problem. No declared requirement or design dimension is physical evidence.
+
+## Decision gates
+
+Read primary implementation methods and specifications before writing the model.
+Separate demonstrated capability, design target, marketing statement and missing
+measurement. Do not infer that an unreported capability is impossible. Derive
+resource/geometry bounds before code. A favorable ideal lower bound cannot prove
+an achievable design; a credible conventional comparator may reject a candidate.
+Include contact and access overhead, the support's own renewal, finite logistics,
+induced/common-cause failures and uncertainty without invented probabilities.
+Retain the exact condition a missing measurement would resolve.
+
+## Bounded work
+
+At most twelve primary PDFs, 250 MiB total and 60 MiB per file, outside Git;
+45 seconds per retrieval with no automatic retry loop. Read relevant full methods,
+not every catalogue entry. Use existing local tools only. One numerical process at
+a time, at most 60 seconds per comparison run, no heavy finite-element sweep,
+no model sessions, installations, paid jobs, equipment or physical operations.
+Scientific figures use deterministic vector/code artifacts with retained inputs.
+Publish the completed reviewed packet, navigation and diagrams through an isolated
+integration candidate and normal forward push, preserving concurrent work.
