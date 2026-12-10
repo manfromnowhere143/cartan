@@ -1,58 +1,218 @@
 # CARTAN
 
-**A longer life for spacecraft.**
+**Spacecraft designed to evolve.**
 
-CARTAN investigates how spacecraft can be repaired, upgraded and expanded after
-launch. The engineering question is how to make a physical change—and establish
-what that change permits—without repeating the entire vehicle's development.
+CARTAN investigates spacecraft that can acquire useful physical capabilities
+through successive changes after launch. That includes replacing functional
+modules, adding capabilities and renewing the power, thermal, communications or
+control infrastructure that makes further evolution possible.
 
-The current direction is to study physical interfaces and the evidence needed to
-assess successive hardware changes together. An interface may be valuable because
-it constrains a consequential uncertainty, makes that uncertainty measurable, or
-reduces the work required to establish a valid operating envelope. Conventional
-calibration, better sensing and simpler hardware are first-class alternatives.
+The central engineering question is how to make each change while preserving
+required services, maintaining a feasible recovery path and retaining only the
+engineering evidence whose assumptions still hold. Physical architecture and
+change assessment must be designed together. Conservation, degradation, finite
+resources and full lifecycle cost constrain every proposed capability gain.
 
-This repository contains research specifications, executable analytical models,
-retained software studies and a visual laboratory. It establishes no physical
-prototype, measured comparative advantage, customer demand or flight capability.
-Persistent, physically upgradeable spacecraft remain the long-term objective.
+This repository contains architectural decisions, mathematical derivations,
+executable analytical models, retained software studies and a visual laboratory.
+The mission is selected; physical feasibility, original contribution and comparative
+advantage remain research questions. No physical prototype or flight capability
+is established by these artifacts.
 
+[Founding architecture](research/decisions/ADR-009.md) ·
+[Current decision](research/decisions/ADR-010.md) ·
+[Latest calculation](research/successor/eca2/README.md) ·
 [Research record](research/README.md) ·
-[Successor decision](research/decisions/ADR-006.md) ·
-[Latest study](research/successor/rca1/README.md) ·
 [Visual laboratory](https://cartan.danielwahnich.dev/) ·
 [Continue the work](docs/SESSION_HANDOFF.md)
 
-## Current position — 6 December 2026
+## Current position — 10 December 2026
 
-The successor program is **physical architecture and evidence co-design for
-repeated hardware changes**. The [source audit](research/successor/sources-2026-12-06.md)
-checks that direction against existing spacecraft upgrades, modular interfaces,
-reconfiguration, control and qualification methods. Modularity and compositional
-reasoning alone are not novelty claims. The proposed advantage must survive a
-comparison with competent existing engineering.
+[ADR-009](research/decisions/ADR-009.md) establishes cumulative physical capability
+evolution as the founding mission. [ADR-008](research/decisions/ADR-008.md) selects
+a persistent civilian imaging host as the first reference; [ADR-010](research/decisions/ADR-010.md)
+compares mathematical formulations and makes utility renewal and service continuity
+explicit. The first experiment is an instrument for this research, not the limit
+of the architecture.
 
-| Work | Result | Consequence |
+| Work | Finding or decision | Engineering consequence |
 |---|---|---|
-| Interrupted retention, SYN-RC-1 | Ordinary retry and supported park suffice in the constructed case. | Freeze the result; park a new retention observer. |
-| Archival evidence admission, REA-1 D2 | Archive inventory and three numerical members inspected; required retention semantics, independent reference and limits remain missing. | No physical retention evidence admitted. |
-| Decision information, RCA-1 | Command-to-motion behavior can be sufficient for some decisions; physical loads can require absolute scale. Across-change actuation uncertainty controls whether scale is identifiable. | Select the decision and calibration evidence before selecting an estimator. |
-| Physical comparison, RCA-0 | Four-arm, repeated-change experiment specified. | Proposal only; an accepted change dossier and actual measurements are still needed. |
-| Visual laboratory | Completed UI lane work merged; the December 1 deployed design recovered and reproduced locally. | Source reconciled; Escape correction awaits release. No production deployment in this update. |
+| Frontier review and CPR-0 | Civilian instrument host and a ground processing-cassette reference selected. A compression-only replacement product is rejected on present evidence. | Compare useful mission output against software/FPGA updates, headroom, ordinary replacement and distributed alternatives. |
+| Evolution architecture, ADR-009 | Functional changes and renewal of limiting infrastructure belong to the same mission. | Essential services must persist as required; their hardware need not remain permanent. |
+| Successive-change calculation, ECA-1 | Endpoint-only and part-identity-only reasoning are insufficient. Conventional measurement ties the finite optimal selector. | Track transition conditions, installation history and evidence applicability; retain the simpler method when it suffices. |
+| Utility-renewal calculation, ECA-2 | Exchange survival does not guarantee commissioning within resource budgets. More thermal conductance cannot repair an energy deficit. | Budget preparation, completion and recovery; constructed supported cases have zero abort-buffer margin. |
+| Earlier retention and RCA-1 | Ordinary recovery suffices in SYN-RC-1; some decisions need behavior, others absolute physical scale. No retention archive is admitted. | Preserve null findings and decision-specific calibration requirements. |
+| Visual laboratory | December 6 identity/research update and Escape correction released by the UI owner. | Integrated source is retained; the viewer still uses synthetic v1 and has no ECA adapter. This update publishes repository research, not a new site release. |
 
-[RCA-1](research/successor/rca1/README.md) adds twelve constructed analytical cases
-and twelve tests, including more than 900 exact checks against the forward
-equations. The conventional calculation already gives sharp bounds under its
-assumptions. This is a useful constraint on what to build next, not evidence of
-an algorithmic advantage or a measured hardware benefit.
+The next decision compares **shared, independently renewable and distributed
+infrastructure** under the same useful-service requirements. Spatial heat paths,
+radiation, contact degradation, electrical continuity, recovery and the mass,
+energy and engineering overhead of the architecture must enter that trade.
+[The roadmap](research/ROADMAP.md) identifies the next parameter and error budget.
 
-The next physical milestone is **one accepted civilian hardware-change dossier**:
-current revision, decision requirements, ordinary workflow, independent reference
-measurements and justified calibration across the change. The public Astrobee
-reference supplies architectural context, not an owner-approved test article or
-flight access. See the [requirements packet](research/successor/rca1/PACKET.md).
+## Architecture for cumulative evolution
 
-## The interrupted exchange
+The working physical hypothesis is coarse functional modules organized into
+characterized resource domains. A domain may bound selected consequences of a
+change; it cannot make heat, momentum, electrical coupling, timing or shared
+capacity disappear. Local compatibility and global obligations remain separate.
+Fixed integrated spacecraft, planned headroom, shared utilities, whole replacement
+and fractionated capability remain alternatives capable of winning.
+
+The [foundations](research/successor/evolution-foundations.md) and
+[renewal derivation](research/successor/renewal-analysis-2026-12-10.md) describe a
+system whose topology, governing dynamics, physical state, installation history,
+uncertainty and requirements can change. State transfer must account for incoming
+or removed mass, energy and momentum. Evidence has a domain of applicability;
+restoring a part number does not necessarily restore its prior calibration.
+
+Three responsibilities define the proposed architecture:
+
+| Responsibility | Obligation |
+|---|---|
+| Physical infrastructure | Supply useful capability and preserve required services through characterized connections and renewable resource paths. |
+| Engineering assessment | Establish conditional operating and transition envelopes from physical models, observations, uncertainty and applicable evidence. |
+| Change execution | Observe actual progress, handle interruption and reach an accepted operating, isolated or recovery state. |
+
+```mermaid
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Research architecture for cumulative spacecraft evolution
+    accDescr: The selected mission requires physical infrastructure, engineering assessment and constrained change execution to be designed together. Configuration, installation history and observations inform assessment. A change requires a justified service and recovery envelope; unresolved proposals require information or revision. These are architectural responsibilities, not implemented flight systems.
+    M["Mission requirements<br/>Useful capability · surviving services"] --> P["Physical infrastructure<br/>Functional modules · renewable utilities<br/>Characterized resource domains"]
+    P --> A["Engineering assessment<br/>Conservation · uncertainty · evidence applicability"]
+    H["Configuration and history<br/>Observations · calibration · degradation"] --> A
+    A -->|"Envelope established"| X["Constrained change execution<br/>Observe progress · preserve recovery"]
+    A -->|"Unresolved or refuted"| I["Measure, revise or withhold<br/>Preserve the outcome"]
+    X --> N["Established next configuration<br/>Retain applicable evidence; reassess the rest"]
+    N -. "Next useful change or utility renewal" .-> P
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class M,P,H,A,X,N model;
+    class I open;
+```
+
+[Full-size diagram](docs/qa/readme-20261210/diagram-1.svg) · [PNG](docs/qa/readme-20261210/diagram-1.png)
+
+For operational semantics, ADR-010 selects hybrid physical models with bounded
+uncertainty. Conservation-based subsystem models provide the physical basis;
+contracts summarize established bounds. Probabilistic planning remains an
+alternative when its distributions and losses can be justified. These choices
+assign mathematical roles; they do not introduce a universal software platform.
+
+The derivation includes finite-consumable limits, a common stability functional
+for a restricted passive thermal network and a continuous uncertainty enclosure
+for a scalar thermal transient. These are scoped analytical tools, not claims
+of new general theorems or a computed spacecraft viability kernel. Sustained
+renewal requires explicit external resource flows; finite closed stocks do not
+support unlimited irreversible changes.
+
+## The first reference and the complete service operation
+
+[CPR-0](research/successor/reference-mission-2026-12-10.md) is a ground research
+reference for an imaging host with two coupled payloads and replaceable processing
+cassettes. Its first electronics comparison names Jetson Orin Nano 8 GB
+`P3767-0003` and Orin NX 16 GB `P3767-0000` on a `P3768-0000` carrier, exchanged
+as a prepared cassette. This is a design reference, not acquired hardware,
+space-qualified electronics or a claimed customer mission. Astrobee remains a
+separate public reference.
+
+The [sequence protocol](research/successor/evolution-protocol.md) includes a useful
+upgrade, a harmful change, an unresolved change, a second successive upgrade,
+restoration and utility renewal. Comparisons include conventional similarity and
+dependency-based reassessment, compositional verification, full requalification
+and hardware/procedure alternatives. Added instrumentation, mass, power, service
+interruption and engineering work belong in the cost accounting.
+
+[ECA-1](research/successor/eca1/README.md) implements an exact finite screen of
+shared resources, change history and measurement selection. The conventional
+measurement ties the exact selector at cost 2; cheap-first costs 3. The costs and
+states are constructed. Neither a new selector nor a physical advantage follows.
+
+[ECA-2](research/successor/eca2/README.md) derives a thermal, energy and buffer
+budget through the full operation. In its constructed nominal case, a 0.2 W/K
+thermal path survives exchange and the stipulated abort but needs 23.07 s of
+commissioning cooldown, exceeding the buffer budget. A stronger path can establish
+a conditional envelope; a 20 J energy reserve still cannot support any of the
+compared alternatives. All supported rows use the entire abort-buffer allowance.
+
+```mermaid
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Utility renewal includes commissioning and a reserved abort branch
+    accDescr: The ECA-2 reduced model budgets preparation, exchange and commissioning separately from the alternative abort branch. Both branches must fit thermal, energy and buffer constraints. A thermally survivable exchange can still exceed commissioning time. Constructed supported cases have zero abort buffer margin and do not authorize physical operation.
+    B["Before the operation<br/>Bound heat, reserve energy and free buffer"] --> P["Prepare<br/>Precool if required; charge pause costs"]
+    P --> E["Exchange utility<br/>Essential service continues"]
+    E --> C["Completion branch<br/>Restore heat path; cool to readiness"]
+    E --> A["Abort branch<br/>Return old utility within reserved allowance"]
+    C --> K["Assess both complete branches<br/>Temperature · energy · data service"]
+    A --> K
+    K --> R["Conditional result only<br/>Model support or unresolved requirement"]
+    R --> M["ECA-2 boundary cases<br/>Zero abort-buffer margin; no physical release"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class B,P,E,C,A,K model;
+    class R evidence;
+    class M open;
+```
+
+[Full-size diagram](docs/qa/readme-20261210/diagram-2.svg) · [PNG](docs/qa/readme-20261210/diagram-2.png)
+
+The scalar model is a deliberately restricted calculation with a fixed sink,
+constant rates and stipulated abort availability. It establishes neither physical
+reconnection nor performance after activation. Its result changes the requirement:
+**design the full service envelope before selecting a thermal interface**. Hardware
+selection requires geometry, radiation, uncertainty, useful output and actual
+physical overhead. The [calculation record](research/successor/eca2/README.md)
+contains the comparisons, assumptions and reproducible outputs.
+
+## Earlier foundation: interrupted exchange
 
 A capture request is acknowledged. The operation stops before completion is
 independently established. The module might be retained, partially captured, or
@@ -114,7 +274,7 @@ flowchart TB
     class X open;
 ```
 
-[Full-size diagram](docs/qa/readme-20261123/diagram-1.svg) · [PNG](docs/qa/readme-20261123/diagram-1.png)
+[Full-size diagram](docs/qa/readme-20261210/diagram-3.svg) · [PNG](docs/qa/readme-20261210/diagram-3.png)
 
 The central hypothesis is that explicit uncertainty can improve recovery when
 ordinary sensing, interlocks and competent procedures leave a consequential
@@ -122,14 +282,14 @@ ambiguity. The first obligation is to establish that such an ambiguity exists.
 An inexpensive sensor, a passive interlock, an operator procedure or a conventional
 state machine may resolve it more effectively.
 
-## Architecture
+## Implemented research models
 
 Physical truth, observations, commands and inferred belief have separate roles.
 Missing, unknown, unmeasured and null values remain distinct from known zero or
 false. Each study records its assumptions and keeps the attempted cases, including
 contradictions and failures.
 
-Six offline research paths address separate questions. The abstract exchange model
+Eight offline research paths address separate questions. The abstract exchange model
 exercises guarded transitions and separate truth scoring. The certificate module
 examines bounded report errors, set intersections and a scalar electrical envelope.
 The interface evaluator checks declared actions over possible logical worlds.
@@ -137,8 +297,9 @@ The observation module calculates conditional voltage bounds and source
 connectivity. The retention fixture constructs complete histories and checks
 bounded recovery with a distinct enumerator. RCA-1 checks decision-specific
 identifiability and exact inertia bounds under declared calibration assumptions.
-They remain separate studies; there
-is no combined runtime recovery controller or actuator connection.
+ECA-1 examines successive changes and information selection; ECA-2 derives
+resource bounds through utility exchange and recovery. They remain separate
+studies; there is no combined runtime controller or actuator connection.
 
 ```mermaid
 ---
@@ -164,31 +325,24 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: Six offline research paths and a separate presentation contract
-    accDescr: Sources and declared assumptions feed six separate offline studies, including the RCA-1 successor calculation. Checks support scoped findings and evidence gates. The visual laboratory consumes only frozen synthetic contract v1; successor research has no runtime adapter.
-    A["Sources · assumptions · frozen inputs"]
-    A --> B["Exchange / certificates / interface<br/>Guarded state · report errors · logical worlds"]
-    A --> O["Observation model<br/>Voltage inversion · source connectivity"]
-    A --> R["Retention case / SYN-RC-1<br/>Complete histories · bounded recovery"]
-    A --> S["Successor / RCA-1<br/>Decision information · calibration bounds"]
-    S --> E
-    B --> E["Scoped results and retained records<br/>Truth scoring · conventional references · hashes"]
-    O --> E
-    R --> K["Distinct checker<br/>Independent trace enumeration"]
-    K --> E
-    E --> D["Research decision<br/>Claim · limitation · next evidence"]
-    V["Presentation / frozen v1<br/>Synthetic fixture and hashes pinned"] --> U["Visual laboratory<br/>Concept illustration; no physical evidence"]
-    D -. "New-study adapter remains proposed" .-> U
+    accTitle: Eight isolated research paths and a separate presentation contract
+    accDescr: Public sources and stated assumptions feed separate exchange, certificate, interface, observation, retention, RCA-1, ECA-1 and ECA-2 studies. Conventional references, checks and retained results support scoped research decisions. The visual laboratory consumes the unchanged synthetic v1 contract and has no adapter for the newer studies.
+    A["Sources · assumptions<br/>Retained inputs"]
+    A --> B["Earlier models<br/>Exchange · certificates · interface<br/>Observation · retention"]
+    A --> E["Successor studies<br/>RCA-1: decision information<br/>ECA-1: history and measurement<br/>ECA-2: resource continuity"]
+    B --> V["Conventional references<br/>Separate numerical checks<br/>Retained outcomes and hashes"]
+    E --> V
+    V --> D["Scoped research decision<br/>Claim · limitation · next evidence"]
+    F["Frozen presentation v1<br/>Synthetic fixture · pinned hashes"] --> U["Visual laboratory<br/>Concept illustration"]
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
     classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
-    class A,B,O,R,S,V model;
-    class K,E,D evidence;
-    class U model;
+    class A,B,E,F,U model;
+    class V,D evidence;
 ```
 
-[Full-size diagram](docs/qa/readme-20261206/diagram-2.svg) · [PNG](docs/qa/readme-20261206/diagram-2.png)
+[Full-size diagram](docs/qa/readme-20261210/diagram-4.svg) · [PNG](docs/qa/readme-20261210/diagram-4.png)
 
 The interface evaluator returns admissible when every remaining world satisfies
 an action's declared predicate, refuted when none does, and unresolved when both
@@ -212,7 +366,7 @@ relationships from unverified calibration, fault coverage and current hardware
 applicability. No numerical cam profile or qualified retention limit is supplied
 by the software.
 
-## Findings
+## Preserved findings
 
 The first four studies were completed on 16 November 2026 and rechecked on
 23 November. The retention case and evidence-admission review followed on
@@ -298,20 +452,20 @@ flowchart TB
     class C,P,B evidence;
 ```
 
-[Full-size diagram](docs/qa/readme-20261123/diagram-3.svg) · [PNG](docs/qa/readme-20261123/diagram-3.png)
+[Full-size diagram](docs/qa/readme-20261210/diagram-5.svg) · [PNG](docs/qa/readme-20261210/diagram-5.png)
 
 Each study has an identical-core replay with matching input hashes. A replay
 establishes repeatability of the recorded computation, not independent scientific
 replication. Recovery time, safety benefit, mass, power and economic advantage
 remain unmeasured. Hardware and flight validation are separate obligations.
 
-## The successor study and its evidence gate
+## Earlier physical comparison and evidence gates
 
 [ADR-006](research/decisions/ADR-006.md) preserves the completed retention work
 and establishes a successor question: can physical architecture make repeated
-capability changes easier to assess at a worthwhile lifecycle cost? A spacecraft
-platform is a long-term option, not the first development commitment. Existing
-interfaces must be evaluated before a proprietary connector is justified.
+capability changes easier to assess at a worthwhile lifecycle cost? ADR-009 now defines the broader founding mission; this earlier comparison
+remains a scoped proposal. Existing interfaces must be evaluated before a
+proprietary connector is justified.
 
 The [four-arm study proposal](research/successor/first-study.md), RCA-0, separates
 hardware effects from verification effects:
@@ -321,7 +475,7 @@ hardware effects from verification effects:
 | Conventional | A: baseline | B: verification contribution |
 | Designed for verification | C: hardware contribution | D: combined system |
 
-The initial candidate is a contained single-axis ground rig with equal-mass
+The earlier candidate is a contained single-axis ground rig with equal-mass
 modules of different mass distribution. Repeated changes, calibration drift,
 independent truth measurements and full integration burden matter more than one
 successful swap. Algorithms receive the same information; conventional procedures
@@ -364,23 +518,24 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: Completed research, the proposed comparison and the missing physical evidence
-    accDescr: Frozen retention results and completed archive review remain distinct from the successor program. The source review and RCA-1 analysis inform a change dossier. Missing owner requirements and calibration block a physical four-arm comparison. A simpler baseline or no benefit remains a valid result. Flight qualification is a separate later gate.
-    R["Retention / frozen<br/>Baseline sufficient in SYN-RC-1"] --> A["REA-1 D2 / reviewed<br/>No retention record admitted"]
-    S["Successor / completed desk research<br/>Source audit + RCA-1 analysis"] --> G["Missing physical dossier<br/>Requirement · ordinary workflow<br/>Reference measurements · calibration"]
-    G -. "Admission and study review" .-> F["Proposed four-arm comparison<br/>Hardware × verification<br/>Repeated changes; lifecycle burden"]
-    F --> B["Retain the measured outcome<br/>Useful benefit · baseline sufficient<br/>Null · unresolved · refuted"]
-    B -. "Separate later gates" .-> Q["Representative ground validation<br/>Environmental testing → flight qualification"]
+    accTitle: Selected mission, completed analytical work and the next physical comparison
+    accDescr: ADR-009 selects cumulative spacecraft evolution. ADR-008 selects a civilian imaging reference and ADR-010 defines renewal and service continuity. Completed ECA-1 and ECA-2 calculations inform a spatial, radiative and useful-service trade. Physical requirements and measurements are needed before a repeated-change comparison.
+    M["Selected mission / ADR-009<br/>Cumulative spacecraft evolution"] --> R["Reference / ADR-008, ADR-010<br/>Imaging host · utility renewal"]
+    R --> E["Analytical results<br/>ECA-1: conventional tie<br/>ECA-2: full service envelope"]
+    E --> T["Next architecture trade<br/>Shared · renewable · distributed<br/>Useful service · full overhead"]
+    T --> G["Physical admission before a pilot<br/>Requirements · metrology<br/>Installation · recovery"]
+    G -. "Required evidence established" .-> P["Proposed change sequence<br/>Useful · harmful · unresolved<br/>Successive · restore · renew"]
+    P --> O["Retain all measured outcomes<br/>Benefit · tie · null · refuted"]
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
     classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
-    class R,A,S evidence;
-    class G open;
-    class F,B,Q future;
+    class M,R,E evidence;
+    class T,G open;
+    class P,O future;
 ```
 
-[Full-size diagram](docs/qa/readme-20261206/diagram-4.svg) · [PNG](docs/qa/readme-20261206/diagram-4.png)
+[Full-size diagram](docs/qa/readme-20261210/diagram-6.svg) · [PNG](docs/qa/readme-20261210/diagram-6.png)
 
 The retention track can reopen if a record meets
 [REA-1](research/experiments/retention-evidence-admission.md). Its
@@ -401,6 +556,12 @@ package installation. From the research checkout, use a new directory for each r
 
 ```sh
 run_dir=$(mktemp -d /private/tmp/cartan-replay-XXXXXX)
+python3 -B -m unittest discover -s research/successor/eca1 -p 'test_*.py' -v
+python3 -B research/successor/eca1/model.py > "$run_dir/eca1.json"
+cmp research/successor/eca1/results.json "$run_dir/eca1.json"
+python3 -B -m unittest discover -s research/successor/eca2 -p 'test_*.py' -v
+python3 -B research/successor/eca2/model.py > "$run_dir/eca2.json"
+cmp research/successor/eca2/results.json "$run_dir/eca2.json"
 python3 -B backend/retention_case/enumerate_case.py > "$run_dir/retention.json"
 python3 -B backend/retention_case/check_case.py "$run_dir/retention.json"
 python3 -B backend/retention_case/enumerate_case.py > "$run_dir/retention-replay.json"
@@ -435,6 +596,16 @@ Architecture decisions [001](research/decisions/ADR-001.md),
 [004](research/decisions/ADR-004.md) precede the original implementation blocks.
 [006](research/decisions/ADR-006.md) establishes the successor direction;
 [007](research/decisions/ADR-007.md) bounds the RCA-1 calculation before its implementation.
+[008](research/decisions/ADR-008.md) selects the imaging reference;
+[009](research/decisions/ADR-009.md) establishes cumulative evolution;
+[010](research/decisions/ADR-010.md) defines the mathematical and utility-renewal decision.
+
+The December 10 [frontier](research/successor/frontier-sources-2026-12-10.md),
+[evolution](research/successor/evolution-sources-2026-12-10.md) and
+[renewal](research/successor/renewal-sources-2026-12-10.md) ledgers record primary
+NASA/JPL, ISAM, modular-spacecraft, industry and mathematical sources, including
+what was read, unavailable or insufficient. Established prior art, vendor reports,
+research proposals and measured results remain distinct.
 [Retained evidence](research/evidence/) includes full cases, witnesses,
 input/output hashes and execution receipts. Memory helps locate those records;
 it is not independent evidence.
@@ -456,9 +627,12 @@ its source recovery; [the integration review](docs/qa/publication-20261206/REVIE
 records fresh tests and exact public-file comparisons. Original authoring provenance
 for that refinement remains unavailable; recovered bytes are identified as such.
 
-A stale film-dialog reference in the Escape handler is corrected in the repository;
-that fix remains undeployed. This repository update does not deploy the site. Native phone/pinch, assistive
-technology and representative performance acceptance remain open. Earlier
+[UI 016](frontend/docs/ADR-UI-016-authorized-identity-release.md) records the
+separately authorized December 6 release of the Escape correction and unified
+research/authorship presentation. Its recorded public checks supersede the earlier
+release hold for that finite release. The newer ADR-008–010 and ECA studies are
+published here; this update does not deploy the site. Native phone/pinch,
+assistive technology and representative performance acceptance remain open. Earlier
 [spatial](frontend/docs/ADR-UI-007-spatial-instrument.md),
 [aperture](frontend/qa/REVIEW-APERTURE-2026-11-23.md) and
 [mobile](frontend/qa/RELEASE-MOBILE-2026-11-23.md) decisions and QA are retained
@@ -466,7 +640,7 @@ as dated records, not fresh acceptance of the current design.
 
 Research and UI use separate worktrees; setup owns launch configuration. The
 [handoff](docs/SESSION_HANDOFF.md) and [coordination record](docs/COORDINATION.md)
-identify current ownership. The [diagram review](docs/qa/readme-20261206/REVIEW.md)
+identify current ownership. The [diagram review](docs/qa/readme-20261210/REVIEW.md)
 provides accessible Mermaid sources and rendered SVG/PNG copies.
 
 ## Local operation

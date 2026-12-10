@@ -1,0 +1,47 @@
+{
+  "record": "CARTAN frontier documentation verification",
+  "utc": "2026-12-10T00:25:37.279783+00:00",
+  "starting_head": "b4b2b71897eb3b2ae059ae9a62cabb0020807bef",
+  "initial_file_count": 731,
+  "unchanged_preexisting_count": 727,
+  "changed_preexisting": [
+    "docs/SESSION_HANDOFF.md",
+    "memory/INDEX.md",
+    "research/README.md",
+    "research/ROADMAP.md"
+  ],
+  "expected_navigation_changes": [
+    "docs/SESSION_HANDOFF.md",
+    "memory/INDEX.md",
+    "research/README.md",
+    "research/ROADMAP.md"
+  ],
+  "unexpected_changes": [],
+  "missing_preexisting": [],
+  "setup_environment_sha256": "037f8df30fff64f1b300f6c59a7be5f80fbe45530b91f21b057e20c49acda8d1",
+  "local_link_count": 134,
+  "broken_local_links": [],
+  "trailing_whitespace": [],
+  "git_diff_check": {
+    "exit_code": 0,
+    "output": ""
+  },
+  "retrieval_json_valid": true,
+  "direct_response_bytes": 31649798,
+  "scratch_bytes_at_check": 17647029,
+  "artifacts_sha256": {
+    "docs/SESSION_HANDOFF.md": "baa0e11a37ff0de4aeb9654da054ec162076352833416156c1bb4199e8f6570b",
+    "memory/INDEX.md": "9d5a43dda44bcf035ede22930d1924cc276b39f65767f50565679560e44a817c",
+    "research/README.md": "a718f68b8e5cb6f96edb1b1ea3fd73e6aa2ab3c76b906b98ce8595a748035dd8",
+    "research/ROADMAP.md": "3d56fa88e28b99449aab13e91f5e5add3ceb73fc39e62c667b5225e1b3d879fd",
+    "research/decisions/ADR-008.md": "b188a0240388ed7a285e1782217fb0c803f7a0be38b051fef9b36eb224bbde03",
+    "research/successor/frontier-assessment-2026-12-10.md": "a41a82c3dedc9c74e835d5d07623c28106172ca201c2613a0952e63c404dfdf9",
+    "research/successor/frontier-sources-2026-12-10.md": "7fde8e398a00dddfe9945ea5d0c8ffa34f4bb46526d78d4a2062add47609731e",
+    "research/successor/reference-mission-2026-12-10.md": "63acb29b9f43f89eb33f2e8ba07721eea7063366dd00bd674b49348204ffc48a",
+    "research/successor/design-screen-2026-12-10.md": "eaaa4abe2ef88588a4c392e8b8f8616b981a2f8c6a059db8c5bc40cd633fbbd3",
+    "research/successor/frontier-retrievals-2026-12-10.json": "54829022cd2ead170332190f568b15d4ded93c15ef682fbe10e4cc10d4a66e9a",
+    "memory/checkpoints/research-20261210-frontier-review.md": "133b85b01ac96ac212d6ff84c82e8bd4f6e60288e19f8b6820143f7811b6596f"
+  },
+  "tests": "Documentation and preservation checks only. No new implementation or scientific/physical test in this block. Earlier same-day 12 RCA-1 and 7 retention controls are separately recorded.",
+  "passed": true
+}

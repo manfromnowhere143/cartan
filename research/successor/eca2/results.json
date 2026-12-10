@@ -1,0 +1,999 @@
+{
+  "alternatives": [
+    {
+      "architecture": "break_reconnect",
+      "energy_limited": {
+        "abort_seconds_total": 95.86050301766386,
+        "assessment": "unresolved",
+        "buffer_occupancy_upper_units": 99.4993808240869,
+        "completion_seconds": 99.4993808240869,
+        "cooldown_seconds": 23.638877806423032,
+        "energy_consumed_upper_J": 99.4993808240869,
+        "limits": {
+          "buffer": false,
+          "energy": false,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 20.0,
+        "preparation_seconds": 15.860503017663858,
+        "service_conductance_lower_W_per_K": 0.0,
+        "temperature_upper_K": {
+          "abort_end": 10.0,
+          "exchange_end": 9.6,
+          "peak": 10.0,
+          "service_entry": 8.4
+        },
+        "worst_paused_seconds": 99.4993808240869
+      },
+      "nominal": {
+        "abort_seconds_total": 95.86050301766386,
+        "assessment": "unresolved",
+        "buffer_occupancy_upper_units": 99.4993808240869,
+        "completion_seconds": 99.4993808240869,
+        "cooldown_seconds": 23.638877806423032,
+        "energy_consumed_upper_J": 99.4993808240869,
+        "limits": {
+          "buffer": false,
+          "energy": true,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 80.0,
+        "preparation_seconds": 15.860503017663858,
+        "service_conductance_lower_W_per_K": 0.0,
+        "temperature_upper_K": {
+          "abort_end": 10.0,
+          "exchange_end": 9.6,
+          "peak": 10.0,
+          "service_entry": 8.4
+        },
+        "worst_paused_seconds": 99.4993808240869
+      },
+      "uncertainty_enclosure": {
+        "abort_seconds_total": 125.41237228642942,
+        "assessment": "unresolved",
+        "buffer_occupancy_upper_units": 132.1895984441346,
+        "completion_seconds": 132.1895984441346,
+        "cooldown_seconds": 26.777226157705172,
+        "energy_consumed_upper_J": 132.1895984441346,
+        "limits": {
+          "buffer": false,
+          "energy": false,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 80.0,
+        "preparation_seconds": 45.412372286429424,
+        "service_conductance_lower_W_per_K": 0.0,
+        "temperature_upper_K": {
+          "abort_end": 10.0,
+          "exchange_end": 9.375,
+          "peak": 10.0,
+          "service_entry": 7.5
+        },
+        "worst_paused_seconds": 132.1895984441346
+      }
+    },
+    {
+      "architecture": "bridge_0.2",
+      "energy_limited": {
+        "abort_seconds_total": 80.0,
+        "assessment": "unresolved",
+        "buffer_occupancy_upper_units": 83.06539153453025,
+        "completion_seconds": 83.06539153453025,
+        "cooldown_seconds": 23.065391534530253,
+        "energy_consumed_upper_J": 83.06539153453025,
+        "limits": {
+          "buffer": false,
+          "energy": false,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 20.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 0.2,
+        "temperature_upper_K": {
+          "abort_end": 9.573928105516895,
+          "exchange_end": 9.55653978164142,
+          "peak": 9.573928105516895,
+          "service_entry": 9.5
+        },
+        "worst_paused_seconds": 83.06539153453025
+      },
+      "nominal": {
+        "abort_seconds_total": 80.0,
+        "assessment": "unresolved",
+        "buffer_occupancy_upper_units": 83.06539153453025,
+        "completion_seconds": 83.06539153453025,
+        "cooldown_seconds": 23.065391534530253,
+        "energy_consumed_upper_J": 83.06539153453025,
+        "limits": {
+          "buffer": false,
+          "energy": true,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 80.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 0.2,
+        "temperature_upper_K": {
+          "abort_end": 9.573928105516895,
+          "exchange_end": 9.55653978164142,
+          "peak": 9.573928105516895,
+          "service_entry": 9.5
+        },
+        "worst_paused_seconds": 83.06539153453025
+      },
+      "uncertainty_enclosure": {
+        "abort_seconds_total": 93.4863747637368,
+        "assessment": "unresolved",
+        "buffer_occupancy_upper_units": 106.97461120145647,
+        "completion_seconds": 106.97461120145647,
+        "cooldown_seconds": 33.48823643771966,
+        "energy_consumed_upper_J": 106.97461120145647,
+        "limits": {
+          "buffer": false,
+          "energy": true,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 80.0,
+        "preparation_seconds": 13.486374763736807,
+        "service_conductance_lower_W_per_K": 0.16000000000000003,
+        "temperature_upper_K": {
+          "abort_end": 10.0,
+          "exchange_end": 9.770439395167816,
+          "peak": 10.0,
+          "service_entry": 9.024001350671067
+        },
+        "worst_paused_seconds": 106.97461120145647
+      }
+    },
+    {
+      "architecture": "bridge_0.4",
+      "energy_limited": {
+        "abort_seconds_total": 80.0,
+        "assessment": "unresolved",
+        "buffer_occupancy_upper_units": 80.0,
+        "completion_seconds": 68.61509947835762,
+        "cooldown_seconds": 8.61509947835762,
+        "energy_consumed_upper_J": 80.0,
+        "limits": {
+          "buffer": true,
+          "energy": false,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 20.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 0.4,
+        "temperature_upper_K": {
+          "abort_end": 8.26767066683161,
+          "exchange_end": 8.53982537479949,
+          "peak": 9.5,
+          "service_entry": 9.5
+        },
+        "worst_paused_seconds": 80.0
+      },
+      "nominal": {
+        "abort_seconds_total": 80.0,
+        "assessment": "supported",
+        "buffer_occupancy_upper_units": 80.0,
+        "completion_seconds": 68.61509947835762,
+        "cooldown_seconds": 8.61509947835762,
+        "energy_consumed_upper_J": 80.0,
+        "limits": {
+          "buffer": true,
+          "energy": true,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 80.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 0.4,
+        "temperature_upper_K": {
+          "abort_end": 8.26767066683161,
+          "exchange_end": 8.53982537479949,
+          "peak": 9.5,
+          "service_entry": 9.5
+        },
+        "worst_paused_seconds": 80.0
+      },
+      "uncertainty_enclosure": {
+        "abort_seconds_total": 80.0,
+        "assessment": "unresolved",
+        "buffer_occupancy_upper_units": 89.04458555537397,
+        "completion_seconds": 89.04458555537397,
+        "cooldown_seconds": 29.04458555537397,
+        "energy_consumed_upper_J": 89.04458555537397,
+        "limits": {
+          "buffer": false,
+          "energy": true,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 80.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 0.32000000000000006,
+        "temperature_upper_K": {
+          "abort_end": 9.418175008500858,
+          "exchange_end": 9.506135780570345,
+          "peak": 9.8,
+          "service_entry": 9.8
+        },
+        "worst_paused_seconds": 89.04458555537397
+      }
+    },
+    {
+      "architecture": "bridge_0.8",
+      "energy_limited": {
+        "abort_seconds_total": 80.0,
+        "assessment": "unresolved",
+        "buffer_occupancy_upper_units": 80.0,
+        "completion_seconds": 60.0,
+        "cooldown_seconds": 0.0,
+        "energy_consumed_upper_J": 80.0,
+        "limits": {
+          "buffer": true,
+          "energy": false,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 20.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 0.8,
+        "temperature_upper_K": {
+          "abort_end": 6.19104696830134,
+          "exchange_end": 6.831483742642986,
+          "peak": 9.5,
+          "service_entry": 9.5
+        },
+        "worst_paused_seconds": 80.0
+      },
+      "nominal": {
+        "abort_seconds_total": 80.0,
+        "assessment": "supported",
+        "buffer_occupancy_upper_units": 80.0,
+        "completion_seconds": 60.0,
+        "cooldown_seconds": 0.0,
+        "energy_consumed_upper_J": 80.0,
+        "limits": {
+          "buffer": true,
+          "energy": true,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 80.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 0.8,
+        "temperature_upper_K": {
+          "abort_end": 6.19104696830134,
+          "exchange_end": 6.831483742642986,
+          "peak": 9.5,
+          "service_entry": 9.5
+        },
+        "worst_paused_seconds": 80.0
+      },
+      "uncertainty_enclosure": {
+        "abort_seconds_total": 80.0,
+        "assessment": "supported",
+        "buffer_occupancy_upper_units": 80.0,
+        "completion_seconds": 63.99087819902387,
+        "cooldown_seconds": 3.9908781990238658,
+        "energy_consumed_upper_J": 80.0,
+        "limits": {
+          "buffer": true,
+          "energy": true,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 80.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 0.6400000000000001,
+        "temperature_upper_K": {
+          "abort_end": 7.752989093623745,
+          "exchange_end": 8.185990887253066,
+          "peak": 9.8,
+          "service_entry": 9.8
+        },
+        "worst_paused_seconds": 80.0
+      }
+    },
+    {
+      "architecture": "overlap_old_return",
+      "energy_limited": {
+        "abort_seconds_total": 80.0,
+        "assessment": "unresolved",
+        "buffer_occupancy_upper_units": 80.0,
+        "completion_seconds": 60.0,
+        "cooldown_seconds": 0.0,
+        "energy_consumed_upper_J": 80.0,
+        "limits": {
+          "buffer": true,
+          "energy": false,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 20.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 1.0,
+        "temperature_upper_K": {
+          "abort_end": 5.369967230879162,
+          "exchange_end": 6.116087270705199,
+          "peak": 9.5,
+          "service_entry": 9.5
+        },
+        "worst_paused_seconds": 80.0
+      },
+      "nominal": {
+        "abort_seconds_total": 80.0,
+        "assessment": "supported",
+        "buffer_occupancy_upper_units": 80.0,
+        "completion_seconds": 60.0,
+        "cooldown_seconds": 0.0,
+        "energy_consumed_upper_J": 80.0,
+        "limits": {
+          "buffer": true,
+          "energy": true,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 80.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 1.0,
+        "temperature_upper_K": {
+          "abort_end": 5.369967230879162,
+          "exchange_end": 6.116087270705199,
+          "peak": 9.5,
+          "service_entry": 9.5
+        },
+        "worst_paused_seconds": 80.0
+      },
+      "uncertainty_enclosure": {
+        "abort_seconds_total": 80.0,
+        "assessment": "supported",
+        "buffer_occupancy_upper_units": 80.0,
+        "completion_seconds": 60.0,
+        "cooldown_seconds": 0.0,
+        "energy_consumed_upper_J": 80.0,
+        "limits": {
+          "buffer": true,
+          "energy": true,
+          "thermal": true
+        },
+        "meaning": "Conditional enclosure established to numerical tolerance; otherwise not established, not proof all physical worlds fail",
+        "pause_limit_seconds": 80.0,
+        "preparation_seconds": 0.0,
+        "service_conductance_lower_W_per_K": 1.0,
+        "temperature_upper_K": {
+          "abort_end": 6.247944968937922,
+          "exchange_end": 6.927673815902224,
+          "peak": 9.8,
+          "service_entry": 9.8
+        },
+        "worst_paused_seconds": 80.0
+      }
+    }
+  ],
+  "assumptions": [
+    "Fixed reference sink and lumped linear heat path",
+    "All paused phases share the declared heat, electrical deficit and data ingress",
+    "Abort return physically available within declared allowance; unverified in hardware",
+    "Old/new connected paths are exactly 1 W/K in this comparison",
+    "No post-activation mission performance modeled"
+  ],
+  "evidence_class": "analytic reduced-model research, constructed inputs",
+  "limits": [
+    "No physical calibration, orbital environment or hardware economics",
+    "No interval-certified transcendental arithmetic; numerical margins required for later use",
+    "Conservative enclosure can reject viable parameter combinations",
+    "No global optimality claim for preparation or hardware trade"
+  ],
+  "nominal_inputs": {
+    "abort_seconds": 20.0,
+    "arrival_rate": 1.0,
+    "available_energy": 120.0,
+    "capacity_high": 100.0,
+    "capacity_low": 100.0,
+    "electrical_deficit": 1.0,
+    "exchange_seconds": 60.0,
+    "free_buffer": 80.0,
+    "heat_high": 2.0,
+    "heat_low": 2.0,
+    "initial_high": 9.5,
+    "initial_low": 9.5,
+    "new_return": 1.0,
+    "old_return": 1.0,
+    "ready_ceiling": 8.0,
+    "service_ceiling": 10.0
+  },
+  "numerical_tolerance": 1e-09,
+  "printed_source_control": {
+    "energy_balance_T_next_K": "15001/50",
+    "interpretation": "Printed-equation discrepancy; author implementation/results not reproduced",
+    "printed_update_T_next_K": "7501/25",
+    "source": "arXiv:2610.07294v1, printed Eq. 15 with M_cond=I, q_rad=0"
+  },
+  "sensitivity": [
+    {
+      "architecture": "break_reconnect",
+      "assessment": "supported",
+      "buffer_units": 60,
+      "exchange_seconds": 20,
+      "worst_pause": 47.72107725844855
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 40,
+      "worst_pause": 73.43691864244342
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 60,
+      "worst_pause": 99.4993808240869
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 80,
+      "worst_pause": 125.953232937844
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 20,
+      "worst_pause": 47.72107725844855
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 40,
+      "worst_pause": 73.43691864244342
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "unresolved",
+      "buffer_units": 80,
+      "exchange_seconds": 60,
+      "worst_pause": 99.4993808240869
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "unresolved",
+      "buffer_units": 80,
+      "exchange_seconds": 80,
+      "worst_pause": 125.953232937844
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 20,
+      "worst_pause": 47.72107725844855
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 40,
+      "worst_pause": 73.43691864244342
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 60,
+      "worst_pause": 99.4993808240869
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "unresolved",
+      "buffer_units": 100,
+      "exchange_seconds": 80,
+      "worst_pause": 125.953232937844
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 20,
+      "worst_pause": 47.72107725844855
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 40,
+      "worst_pause": 73.43691864244342
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 60,
+      "worst_pause": 99.4993808240869
+    },
+    {
+      "architecture": "break_reconnect",
+      "assessment": "unresolved",
+      "buffer_units": 140,
+      "exchange_seconds": 80,
+      "worst_pause": 125.953232937844
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "supported",
+      "buffer_units": 60,
+      "exchange_seconds": 20,
+      "worst_pause": 42.5754178050741
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 40,
+      "worst_pause": 62.82560371662031
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 60,
+      "worst_pause": 83.06539153453025
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 80,
+      "worst_pause": 103.29523679325189
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 20,
+      "worst_pause": 42.5754178050741
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 40,
+      "worst_pause": 62.82560371662031
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "unresolved",
+      "buffer_units": 80,
+      "exchange_seconds": 60,
+      "worst_pause": 83.06539153453025
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "unresolved",
+      "buffer_units": 80,
+      "exchange_seconds": 80,
+      "worst_pause": 103.29523679325189
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 20,
+      "worst_pause": 42.5754178050741
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 40,
+      "worst_pause": 62.82560371662031
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 60,
+      "worst_pause": 83.06539153453025
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "unresolved",
+      "buffer_units": 100,
+      "exchange_seconds": 80,
+      "worst_pause": 103.29523679325189
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 20,
+      "worst_pause": 42.5754178050741
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 40,
+      "worst_pause": 62.82560371662031
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 60,
+      "worst_pause": 83.06539153453025
+    },
+    {
+      "architecture": "bridge_0.2",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 80,
+      "worst_pause": 103.29523679325189
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 60,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 60,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "unresolved",
+      "buffer_units": 80,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "bridge_0.4",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 60,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 60,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "unresolved",
+      "buffer_units": 80,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "bridge_0.8",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 60,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 60,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "unresolved",
+      "buffer_units": 60,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 80,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "unresolved",
+      "buffer_units": 80,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 100,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 20,
+      "worst_pause": 40.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 40,
+      "worst_pause": 60.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 60,
+      "worst_pause": 80.0
+    },
+    {
+      "architecture": "overlap_old_return",
+      "assessment": "supported",
+      "buffer_units": 140,
+      "exchange_seconds": 80,
+      "worst_pause": 100.0
+    }
+  ],
+  "study": "ECA-2",
+  "uncertain_inputs": {
+    "abort_seconds": 20.0,
+    "arrival_rate": 1.0,
+    "available_energy": 120.0,
+    "capacity_high": 120,
+    "capacity_low": 80,
+    "electrical_deficit": 1.0,
+    "exchange_seconds": 60.0,
+    "free_buffer": 80.0,
+    "heat_high": 2.5,
+    "heat_low": 1.5,
+    "initial_high": 9.8,
+    "initial_low": 9.2,
+    "new_return": 1.0,
+    "old_return": 1.0,
+    "ready_ceiling": 8.0,
+    "service_ceiling": 10.0
+  }
+}

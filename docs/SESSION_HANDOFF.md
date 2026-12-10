@@ -1,5 +1,108 @@
 # CARTAN session handoff
 
+## Research publication — 10 December 2026
+
+Daniel authorized bringing GitHub/main, the README and Mermaid diagrams up to
+date. [The publication checkpoint](../memory/checkpoints/research-20261210-publication.md)
+and [verification](qa/publication-20261210/REVIEW.md) record the reviewed candidate
+and remote readback. Earlier descriptions of the December 10 work as local and
+uncommitted are historical after this publication.
+
+The research lane incorporated published main `5ff9f2b`, including UI 015/016.
+UI 016 records the separately authorized December 6 release of the identity/research
+presentation and Escape fix; it supersedes the earlier hold for that finite release.
+This task makes no new website deployment. UI source, media and frozen v1 are
+unchanged from that published main. Setup's pending local pin remains excluded.
+
+The README now presents ADR-008–010, CPR-0, ECA-1/ECA-2 and the current physical
+architecture trade. Six accessible diagrams distinguish selected architecture,
+analytical findings, retained earlier results and proposed physical work. Resume
+scientific work at ADR-010 and the renewal checkpoint below. No host-selection
+or strategic-approval question is pending.
+
+## Physical renewal and mathematical alternatives — 10 December 2026
+
+Start at [the renewal checkpoint](../memory/checkpoints/research-20261210-renewal.md)
+and [ADR-010](../research/decisions/ADR-010.md). ADR-009's mission remains selected.
+The new decision compares four mathematical formulations and uses hybrid physical
+semantics, conservation-derived models and conditional contract summaries. It
+does not select a general solver or product dependency. NASA's documented trade
+process, current modeling handbook and new thermal research were checked.
+
+The [derivation](../research/successor/renewal-analysis-2026-12-10.md) addresses
+finite-resource limits, restricted passive-network stability and continuous
+uncertainty bounds. [ECA-2](../research/successor/eca2/README.md) exposes a missing
+design requirement: utility exchange must include commissioning and a reserved
+abort branch. Stronger thermal paths cannot repair an energy deficit. Supported
+constructed cases have zero buffer margin; none is a physical release decision.
+Ten checks pass and two outputs match. A printed-equation inconsistency in a
+recent paper is retained narrowly; author implementation/results were not audited.
+
+Next compare shared, independently renewable and distributed heat-rejection
+architectures using spatial/radiative and mission-service budgets. Derive physical
+requirements before selecting hardware, with useful output and full overhead.
+Do not expand the scalar example into flight or novelty claims. Earlier research,
+UI, frozen v1 and setup bytes are preserved. No new authorization question is
+pending; work remains local and uncommitted.
+
+## Cumulative evolution architecture — 10 December 2026
+
+Start at [the evolution checkpoint](../memory/checkpoints/research-20261210-evolution.md)
+and [ADR-009](../research/decisions/ADR-009.md). Daniel explicitly accepted cumulative
+physical capability evolution as CARTAN's founding mission and delegated
+architectural decisions. Qualification enables the mission; CPR-0 does not bound it.
+Retain ADR-008's civilian imaging reference provisionally. Essential services
+must persist through required changes, but their hardware need not be permanent.
+
+The [foundations](../research/successor/evolution-foundations.md) distinguish endpoint
+and transition feasibility, physical and evidence dependencies, and evidence
+transport across installation history. The [sequence protocol](../research/successor/evolution-protocol.md)
+adds a second functional upgrade, harmful/ambiguous cases, restoration and utility
+renewal. [Named and emerging primary methods](../research/successor/evolution-sources-2026-12-10.md)
+establish substantial prior art; originality remains a specific research question.
+
+[ECA-1](../research/successor/eca1/README.md) is a new exact constructed calculation:
+12 checks pass, 72 heat-balance comparisons and 45 decisions agree with a separate
+formulation. Conventional measurement ties the finite optimal selector. No physical
+claim follows. Next is the coupled transient resource/error budget across C0/C1/C2
+and utility renewal, including useful output and service handover. Do not ask Daniel
+to select the host again. Earlier results, frozen v1, UI and setup bytes are preserved;
+full-access/YOLO still controls launch behavior. Work remains local and uncommitted.
+
+## Frontier decision and delegated reference selection — 10 December 2026
+
+Start at [the frontier checkpoint](../memory/checkpoints/research-20261210-frontier-review.md),
+[assessment](../research/successor/frontier-assessment-2026-12-10.md) and
+[ADR-008](../research/decisions/ADR-008.md). Daniel explicitly delegated mission
+and host/change reference selection to the research lead. Do not ask him to make
+that choice again or treat the absence of an external owner as a block on design.
+
+Selected: a civilian instrument host with replaceable processing cassettes;
+[CPR-0](../research/successor/reference-mission-2026-12-10.md) specifies the ground
+reference, named electronics pair, internal targets and coupled-resource comparison.
+The [design screen](../research/successor/design-screen-2026-12-10.md) rejects a
+compression-only replacement product and includes software/FPGA updates and initial
+headroom as competitors. Hardware is unacquired; physical limits, calibration,
+market need and advantage remain unestablished. Astrobee remains a public reference.
+
+Next: CPR-0 workload portfolio and controlled electrical/thermal documentation,
+then a closed resource/error budget and discriminating pilot design. Research
+selection is complete; physical readiness is not. Earlier single-axis and retention
+findings are preserved, v1 is unchanged, UI/production and setup are untouched.
+Full-access/YOLO launch policy remains controlling. All new work is local.
+
+## Earlier research resume — 10 December 2026
+
+The [resume checkpoint](../memory/checkpoints/research-20261210-resume.md) records
+verified lane/packet identity, fresh RCA-1 and SYN-RC-1 replays and a
+[public workflow review](../research/successor/workflow-review-2026-12-10.md).
+Twelve RCA-1 tests and seven retention controls pass; output hashes match the
+retained results. No physical evidence or new implementation is added.
+Next remains one accepted change dossier, with actual requirements, ordinary
+incremental workflow, reference metrology and applicable calibration. Retention
+stays parked. Setup-owned pending config bytes and all earlier evidence remain
+preserved; current full-access/YOLO instructions still control launch behavior.
+
 ## Current integration — 6 December 2026
 
 Daniel authorized GitHub/main publication of completed research, README/diagram

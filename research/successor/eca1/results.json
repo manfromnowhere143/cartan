@@ -1,0 +1,1081 @@
+{
+  "catalogue": [
+    {
+      "contact_b_K_per_W": "1",
+      "shared_K_per_W": "1/4",
+      "sink_offset_K": "0"
+    },
+    {
+      "contact_b_K_per_W": "1",
+      "shared_K_per_W": "1/4",
+      "sink_offset_K": "1"
+    },
+    {
+      "contact_b_K_per_W": "1",
+      "shared_K_per_W": "3/4",
+      "sink_offset_K": "0"
+    },
+    {
+      "contact_b_K_per_W": "1",
+      "shared_K_per_W": "3/4",
+      "sink_offset_K": "1"
+    }
+  ],
+  "cheap_first_runs": [
+    {
+      "cost": 1,
+      "decision": "supported",
+      "observations": [
+        {
+          "observed_B_K": "5/2",
+          "probe_W": "0"
+        }
+      ]
+    },
+    {
+      "cost": 3,
+      "decision": "supported",
+      "observations": [
+        {
+          "observed_B_K": "7/2",
+          "probe_W": "0"
+        },
+        {
+          "observed_B_K": "15/4",
+          "probe_W": "1"
+        }
+      ]
+    },
+    {
+      "cost": 3,
+      "decision": "contradicted",
+      "observations": [
+        {
+          "observed_B_K": "7/2",
+          "probe_W": "0"
+        },
+        {
+          "observed_B_K": "17/4",
+          "probe_W": "1"
+        }
+      ]
+    },
+    {
+      "cost": 1,
+      "decision": "contradicted",
+      "observations": [
+        {
+          "observed_B_K": "9/2",
+          "probe_W": "0"
+        }
+      ]
+    }
+  ],
+  "cheap_first_worst_case_cost": 3,
+  "conventional_separating_probe": {
+    "probe_W": "1",
+    "runs": [
+      {
+        "cost": 2,
+        "decision": "supported",
+        "observations": [
+          {
+            "observed_B_K": "11/4",
+            "probe_W": "1"
+          }
+        ]
+      },
+      {
+        "cost": 2,
+        "decision": "supported",
+        "observations": [
+          {
+            "observed_B_K": "15/4",
+            "probe_W": "1"
+          }
+        ]
+      },
+      {
+        "cost": 2,
+        "decision": "contradicted",
+        "observations": [
+          {
+            "observed_B_K": "17/4",
+            "probe_W": "1"
+          }
+        ]
+      },
+      {
+        "cost": 2,
+        "decision": "contradicted",
+        "observations": [
+          {
+            "observed_B_K": "21/4",
+            "probe_W": "1"
+          }
+        ]
+      }
+    ],
+    "same_information": true,
+    "worst_case_cost": 2
+  },
+  "decisions": [
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "contradicted",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "contradicted",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "contradicted",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "contradicted",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "contradicted",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 2,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 2,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "contradicted",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "contradicted",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "supported",
+      "minimum_worst_case_probe_cost": 0,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 2,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 2,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 2,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 2,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 1,
+      "target_W": "2",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 2,
+      "target_W": "4",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    },
+    {
+      "decision": "unresolved",
+      "minimum_worst_case_probe_cost": 2,
+      "target_W": "6",
+      "worlds": [
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "1/4",
+          "sink_offset_K": "1"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "0"
+        },
+        {
+          "contact_b_K_per_W": "1",
+          "shared_K_per_W": "3/4",
+          "sink_offset_K": "1"
+        }
+      ]
+    }
+  ],
+  "endpoint_vs_transition": {
+    "endpoint_6W": "supported",
+    "intermediate_steady_stage_14W": "contradicted"
+  },
+  "evidence_class": "constructed exact finite-model calculation",
+  "limitations": [
+    "Exact noiseless sensor and finite catalogue",
+    "Constructed probe costs",
+    "No continuous transient or orbital model",
+    "No useful-output or economic result",
+    "No physical calibration, safety or novelty claim"
+  ],
+  "one_unit_budget": [
+    {
+      "cost": 1,
+      "decision": "supported",
+      "observations": [
+        {
+          "observed_B_K": "5/2",
+          "probe_W": "0"
+        }
+      ]
+    },
+    {
+      "cost": 1,
+      "decision": "unresolved",
+      "observations": [
+        {
+          "observed_B_K": "7/2",
+          "probe_W": "0"
+        }
+      ]
+    },
+    {
+      "cost": 1,
+      "decision": "unresolved",
+      "observations": [
+        {
+          "observed_B_K": "7/2",
+          "probe_W": "0"
+        }
+      ]
+    },
+    {
+      "cost": 1,
+      "decision": "contradicted",
+      "observations": [
+        {
+          "observed_B_K": "9/2",
+          "probe_W": "0"
+        }
+      ]
+    }
+  ],
+  "optimal_plan_target_6W": {
+    "branches": {
+      "11/4": {
+        "cost": 0,
+        "status": "supported"
+      },
+      "15/4": {
+        "cost": 0,
+        "status": "supported"
+      },
+      "17/4": {
+        "cost": 0,
+        "status": "contradicted"
+      },
+      "21/4": {
+        "cost": 0,
+        "status": "contradicted"
+      }
+    },
+    "cost": 2,
+    "probe": "1",
+    "status": "unresolved"
+  },
+  "outside_catalogue": {
+    "actual_constructed_world": "contradicted",
+    "decision_using_wrong_catalogue": "supported",
+    "meaning": "Model coverage must be established externally; finite checks cannot detect all unmodeled change."
+  },
+  "physical_data": false,
+  "restoration": {
+    "fresh_reference_world": "contradicted",
+    "identity_only_negative_control": "supported",
+    "old_epoch_evidence": "invalid"
+  },
+  "sequence_witnesses": [
+    {
+      "decision": "supported",
+      "load_A_W": "2",
+      "stage": "original",
+      "temperature_offsets_K": [
+        "3",
+        "3"
+      ],
+      "world": {
+        "contact_b_K_per_W": "1",
+        "shared_K_per_W": "1/4",
+        "sink_offset_K": "0"
+      }
+    },
+    {
+      "decision": "supported",
+      "load_A_W": "4",
+      "stage": "first_change",
+      "temperature_offsets_K": [
+        "11/2",
+        "7/2"
+      ],
+      "world": {
+        "contact_b_K_per_W": "1",
+        "shared_K_per_W": "1/4",
+        "sink_offset_K": "0"
+      }
+    },
+    {
+      "decision": "supported",
+      "load_A_W": "6",
+      "stage": "second_change",
+      "temperature_offsets_K": [
+        "8",
+        "4"
+      ],
+      "world": {
+        "contact_b_K_per_W": "1",
+        "shared_K_per_W": "1/4",
+        "sink_offset_K": "0"
+      }
+    },
+    {
+      "decision": "contradicted",
+      "load_A_W": "4",
+      "stage": "shared_path_harm",
+      "temperature_offsets_K": [
+        "17/2",
+        "13/2"
+      ],
+      "world": {
+        "contact_b_K_per_W": "1",
+        "shared_K_per_W": "3/4",
+        "sink_offset_K": "0"
+      }
+    },
+    {
+      "decision": "contradicted",
+      "load_A_W": "2",
+      "stage": "restored_parts_changed_contact",
+      "temperature_offsets_K": [
+        "3",
+        "7"
+      ],
+      "world": {
+        "contact_b_K_per_W": "3",
+        "shared_K_per_W": "1/4",
+        "sink_offset_K": "0"
+      }
+    }
+  ],
+  "source_of_numbers": "evolution-foundations.md, arbitrary research fixture",
+  "study": "ECA-1"
+}

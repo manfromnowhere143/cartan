@@ -1,0 +1,38 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Eight isolated research paths and a separate presentation contract
+    accDescr: Public sources and stated assumptions feed separate exchange, certificate, interface, observation, retention, RCA-1, ECA-1 and ECA-2 studies. Conventional references, checks and retained results support scoped research decisions. The visual laboratory consumes the unchanged synthetic v1 contract and has no adapter for the newer studies.
+    A["Sources · assumptions<br/>Retained inputs"]
+    A --> B["Earlier models<br/>Exchange · certificates · interface<br/>Observation · retention"]
+    A --> E["Successor studies<br/>RCA-1: decision information<br/>ECA-1: history and measurement<br/>ECA-2: resource continuity"]
+    B --> V["Conventional references<br/>Separate numerical checks<br/>Retained outcomes and hashes"]
+    E --> V
+    V --> D["Scoped research decision<br/>Claim · limitation · next evidence"]
+    F["Frozen presentation v1<br/>Synthetic fixture · pinned hashes"] --> U["Visual laboratory<br/>Concept illustration"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class A,B,E,F,U model;
+    class V,D evidence;

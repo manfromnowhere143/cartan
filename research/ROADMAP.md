@@ -1,5 +1,65 @@
 # CARTAN research priorities
 
+## Renewal of limiting infrastructure: 10 December 2026
+
+[ADR-010](decisions/ADR-010.md) retains the founding mission and selects a physical
+formulation before tooling. [ECA-2](successor/eca2/README.md) completes the scalar
+transient screen. Commissioning, recovery and nonthermal budgets can decide the
+trade; conductance alone cannot identify a hardware winner. Supported examples
+have zero abort-buffer margin. Do not present them as an engineering release.
+
+The next architecture comparison is shared heat rejection, independently renewable
+thermal domains and distributed capability. Use the imaging mission as an
+instrument for the trade, with the same required useful service and external
+resource assumptions. Extend only the physics needed to discriminate them:
+spatial heat paths, radiative area/view factors, installation/contact degradation,
+surviving power/data service and attainable recovery. Derive how much useful
+capability each architecture can sustain and add, including its own mass, energy,
+instrumentation and service overhead. Values lacking physical support remain
+explicit design variables or unknowns.
+
+Prepare a public-source parameter/error budget and sensitivity boundaries before
+another implementation. Determine which missing measurements could change the
+architecture decision. Physical measurements and controlled limits are needed
+before an actual pilot; their absence does not prevent analytical design work.
+Do not select a general planner, learned model or framework merely to fill gaps.
+
+## Cumulative evolution: 10 December 2026
+
+[ADR-009](decisions/ADR-009.md) makes cumulative physical capability evolution the
+founding mission. The imaging host is the first reference, not the company's
+architectural limit. [ECA-1](successor/eca1/README.md) has completed its bounded
+logical screen; a conventional measurement ties the exact selector. More finite
+toy cases do not substitute for physical characterization.
+
+Next close the transient thermal, electrical, data and useful-output budget for
+the first processor change, a second functional storage/data-handling change and
+a utility renewal. Track installation history, resource coupling, service handover
+and reachable recovery states. Compare characterized domains, shared utilities,
+whole replacement and fractionated capability using the same mission needs.
+The [sequence protocol](successor/evolution-protocol.md) defines prospective
+criteria; controlled limits, calibration, workload and economic assumptions still
+need closure before a physical pilot. No owner-choice question is pending.
+
+## Selected reference and coupled-resource study: 10 December 2026
+
+[ADR-008](decisions/ADR-008.md) supersedes waiting for Daniel to select a host.
+He explicitly delegated that decision. The [frontier assessment](successor/frontier-assessment-2026-12-10.md)
+selects a persistent civilian instrument host with replaceable processing;
+[CPR-0](successor/reference-mission-2026-12-10.md) names the ground electronics
+reference, requirement authority, useful-output targets and comparison.
+
+First close the workload portfolio and thermal/electrical/error budget. Compare
+software/FPGA updates, initial headroom, ordinary swaps, additional sensing/passive
+design and whole-host replacement. The [design screen](successor/design-screen-2026-12-10.md)
+rejects a compression-only replacement product on present evidence. A coupled
+two-payload study takes priority over another isolated inertia example.
+
+Then prepare a qualified contained pilot and held-out repeated-change comparison.
+Hardware remains unacquired; no physical operation, market validation or superiority
+is established. The single-axis results remain valid within their scope, retention
+stays parked and v1 remains frozen. Earlier priorities below are dated history.
+
 ## Analytical continuation: 6 December 2026
 
 [RCA-1](successor/rca1/README.md) now supplies the public-reference packet and

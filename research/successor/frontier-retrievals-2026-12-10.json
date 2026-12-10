@@ -1,0 +1,156 @@
+{
+  "record": "CARTAN frontier targeted review",
+  "access_date": "2026-12-10",
+  "owner": "research",
+  "scope": "Direct public-source responses only; hosted web retrieval bytes are unmeasured. Download does not imply full reading. See source ledger for read scopes.",
+  "limits": {
+    "per_source_bytes": 16777216,
+    "cumulative_bytes": 41943040,
+    "scratch_bytes": 104857600,
+    "request_timeout_seconds": 25,
+    "local_workers": 1
+  },
+  "cumulative_response_bytes": 31649798,
+  "source_records": [
+    {
+      "id": "2610.23068v1",
+      "url": "https://arxiv.org/html/2610.23068v1",
+      "utc": "2026-12-10T00:07:21.523808+00:00",
+      "status": 200,
+      "bytes": 302566,
+      "sha256": "974b964bbd32ec98428925c578d050b5bc877e33730ac889ac88a492d4dd5264"
+    },
+    {
+      "id": "2604.14399v1",
+      "url": "https://arxiv.org/html/2604.14399v1",
+      "utc": "2026-12-10T00:07:21.928772+00:00",
+      "status": 200,
+      "bytes": 226449,
+      "sha256": "9bd95fbb3cbd4d5768aea6eec5f65204342af06e5951583fec9e63d9aef357d7"
+    },
+    {
+      "id": "2612.05862v1",
+      "url": "https://arxiv.org/html/2612.05862v1",
+      "utc": "2026-12-10T00:07:22.286266+00:00",
+      "status": 200,
+      "bytes": 234011,
+      "sha256": "40bfbfd4cc48fc10369c3662c60a2991a2a9f37e520e68eba351563a502b73ce"
+    },
+    {
+      "id": "2610.20433v1",
+      "url": "https://arxiv.org/html/2610.20433v1",
+      "utc": "2026-12-10T00:07:22.642559+00:00",
+      "status": 200,
+      "bytes": 255915,
+      "sha256": "403d0f5e96588f528f128e93be1154036c3de6e6ea4042e0fbb7befad601bf6f"
+    },
+    {
+      "id": "2610.00237v1",
+      "url": "https://arxiv.org/html/2610.00237v1",
+      "utc": "2026-12-10T00:07:23.080316+00:00",
+      "status": 200,
+      "bytes": 394716,
+      "sha256": "2f751283ead2c1e23231b5b7b1cfd8a6dfff0ebc91680ea0a42d711ba487752e"
+    },
+    {
+      "id": "2610.05642v1",
+      "url": "https://arxiv.org/html/2610.05642v1",
+      "utc": "2026-12-10T00:07:23.580155+00:00",
+      "status": 200,
+      "bytes": 221531,
+      "sha256": "5d3a51c6a029fbad24dee66bbf8d161547ffcd015ef8283b398165872146e000"
+    },
+    {
+      "id": "2607.12130v1",
+      "url": "https://arxiv.org/html/2607.12130v1",
+      "utc": "2026-12-10T00:07:24.088532+00:00",
+      "status": 200,
+      "bytes": 245498,
+      "sha256": "8203ee8dd61889dafc2d3c3bdd505a265fa73be220a7a6bd4718bb589482766d"
+    },
+    {
+      "id": "2512.19576v1",
+      "url": "https://arxiv.org/html/2512.19576v1",
+      "utc": "2026-12-10T00:07:24.538417+00:00",
+      "status": 200,
+      "bytes": 391879,
+      "sha256": "322a43f7f736ea78b05f343646f26dc4f0f6a155592a3136e0fc1cb94e586cf9"
+    },
+    {
+      "id": "2512.19576v5",
+      "url": "https://arxiv.org/html/2512.19576v5",
+      "utc": "2026-12-10T00:08:25.045880+00:00",
+      "status": 200,
+      "bytes": 623328,
+      "sha256": "dd8dab9eb40e687bcc69d01f5c6bdb8c2f16d374424fbccff812201a5c375d3c"
+    },
+    {
+      "id": "2607.12130v3",
+      "url": "https://arxiv.org/html/2607.12130v3",
+      "utc": "2026-12-10T00:08:25.492869+00:00",
+      "status": 200,
+      "bytes": 248049,
+      "sha256": "cabda4bb6fe1690786aa546a43cca4ac345f5c531353d7b0d5cf4b0b397937c6"
+    },
+    {
+      "file": "hwo-2026.pdf",
+      "url": "https://ntrs.nasa.gov/api/citations/20260000389/downloads/HWO_JATIS_CML3_260109.pdf",
+      "retrieved_utc": "2026-12-10T00:12:17.750788+00:00",
+      "bytes_read": 16777217,
+      "status": "unavailable",
+      "error": "16 MiB individual bound exceeded"
+    },
+    {
+      "file": "serviceable-2025.pdf",
+      "url": "https://d11avd6t8zdcx0.cloudfront.net/uploads/2026/01/Technical-Considerations-for-Serviceable-Spacecraft_Final.pdf",
+      "retrieved_utc": "2026-12-10T00:12:21.939271+00:00",
+      "bytes_read": 1076425,
+      "status": "retrieved",
+      "sha256": "18812b76acc06ba5c7b8d5839e7ff10fbb140cc50f08d120a9e3252bd33c8b2c",
+      "extraction_exit_code": 0
+    },
+    {
+      "file": "gevs-b-2021.pdf",
+      "url": "https://standards.nasa.gov/sites/default/files/standards/GSFC/B/0/gsfc-std-7000b_signature_cycle_04_28_2021_fixed_links.pdf",
+      "retrieved_utc": "2026-12-10T00:12:22.518705+00:00",
+      "bytes_read": 8507191,
+      "status": "retrieved",
+      "sha256": "80330065c571790f5a6301e8a0fc45a879858dca93082af8b1355666d8f1505c",
+      "extraction_exit_code": 0
+    },
+    {
+      "file": "jetson-thermal-v1.5.pdf",
+      "url": "https://developer.download.nvidia.com/assets/embedded/secure/jetson/orin_nx/docs/Jetson-Orin-NX-Nano-Thermal-AppNote_TDG-11127-001v1.5.pdf",
+      "retrieved_utc": "2026-12-10T00:20:15.616599+00:00",
+      "bytes_read": 3168,
+      "status": "unavailable",
+      "sha256": "671b5b4354b963a60d4f6342fcd73893fce378f929e8e2c2300ab30efdac53c0",
+      "error": "not PDF content"
+    },
+    {
+      "file": "ccsds-123-b2-e2c3.pdf",
+      "url": "https://ccsds.org/Pubs/123x0b2e2c3.pdf",
+      "retrieved_utc": "2026-12-10T00:20:16.035033+00:00",
+      "bytes_read": 1318968,
+      "status": "retrieved",
+      "sha256": "a169a5e237a6180b826421704a405f59ac2f1dd318586a19f9330458c4041187",
+      "extraction_exit_code": 0
+    },
+    {
+      "file": "2604.27197v1.html",
+      "url": "https://arxiv.org/html/2604.27197v1",
+      "retrieved_utc": "2026-12-10T00:20:17.008706+00:00",
+      "bytes_read": 822887,
+      "status": "retrieved",
+      "sha256": "821eab13d5922733f8d24332feeaeff732029c2ef26413e458a64653b346dfe3"
+    }
+  ],
+  "scratch_directory": "/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-frontier-20261210-5rqkwefy",
+  "unretrieved_notes": [
+    "HWO 2026 full preprint exceeded source limit; discarded sample counted.",
+    "Current GEVS administrative-extension PDF failed in hosted web reader; earlier fixed-links B PDF read only at stated scope.",
+    "Jetson thermal guide v1.5 URL returned non-PDF content; its hash identifies an invalid response, not the guide.",
+    "Some initial arXiv v1 copies were superseded in reading by later pinned versions; both retrievals retained."
+  ],
+  "web_only": "Other sources are retained by URL, date and scope in frontier-sources-2026-12-10.md; no local hash is claimed."
+}

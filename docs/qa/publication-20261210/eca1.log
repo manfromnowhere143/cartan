@@ -1,0 +1,17 @@
+test_45_decisions_against_reference (test_model.StudyChecks.test_45_decisions_against_reference) ... ok
+test_72_balance_equations (test_model.StudyChecks.test_72_balance_equations) ... ok
+test_budget_one_retains_two_unresolved_worlds (test_model.StudyChecks.test_budget_one_retains_two_unresolved_worlds) ... ok
+test_competent_conventional_policy_ties (test_model.StudyChecks.test_competent_conventional_policy_ties) ... ok
+test_empty_is_invalid (test_model.StudyChecks.test_empty_is_invalid) ... ok
+test_endpoint_does_not_cover_transition (test_model.StudyChecks.test_endpoint_does_not_cover_transition) ... ok
+test_every_selected_probe_and_leaf_against_balance (test_model.StudyChecks.test_every_selected_probe_and_leaf_against_balance) ... ok
+test_global_capacity_depends_on_shared_path (test_model.StudyChecks.test_global_capacity_depends_on_shared_path) ... ok
+test_identity_only_restoration_can_be_wrong (test_model.StudyChecks.test_identity_only_restoration_can_be_wrong) ... ok
+test_impossible_observation_is_invalid (test_model.StudyChecks.test_impossible_observation_is_invalid) ... ok
+test_no_auto_repair_of_out_of_catalogue_model (test_model.StudyChecks.test_no_auto_repair_of_out_of_catalogue_model) ... ok
+test_probe_cannot_use_target_truth (test_model.StudyChecks.test_probe_cannot_use_target_truth) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.020s
+
+OK

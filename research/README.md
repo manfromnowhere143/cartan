@@ -1,5 +1,37 @@
 # CARTAN research
 
+Current mathematical/physical decision: [ADR-010](decisions/ADR-010.md) compares
+formulations for cumulative evolution and selects conservation-grounded hybrid
+semantics with bounded uncertainty. The [derivation](successor/renewal-analysis-2026-12-10.md)
+and [ECA-2](successor/eca2/README.md) establish a service-envelope requirement
+covering utility exchange, commissioning and recovery. Their constructed trade
+retains nonthermal bottlenecks and zero-margin boundary cases. Next: spatial and
+radiative architecture, useful service and full overhead. No physical architecture
+winner, flight result or novel mathematics is established.
+
+Founding architecture: [ADR-009](decisions/ADR-009.md) adopts cumulative physical
+capability evolution as CARTAN's founding mission. The
+[foundations](successor/evolution-foundations.md), [successive-change protocol](successor/evolution-protocol.md)
+and [additional primary-source review](successor/evolution-sources-2026-12-10.md)
+extend the architecture beyond the first experiment. [ECA-1](successor/eca1/README.md)
+checks change-history, transition and shared-resource semantics; competent
+conventional measurement ties the exact finite selector. No physical advantage
+or novelty follows. Next is a coupled transient resource/error budget and useful
+capability assessment across functional upgrades and utility renewal.
+
+Earlier decision, 10 December 2026: [frontier assessment](successor/frontier-assessment-2026-12-10.md)
+and [ADR-008](decisions/ADR-008.md) select a civilian instrument host with replaceable
+processing cassettes under Daniel's delegation. [CPR-0](successor/reference-mission-2026-12-10.md)
+specifies the ground reference; the [design screen](successor/design-screen-2026-12-10.md)
+rejects a compression-only replacement product. The [source ledger](successor/frontier-sources-2026-12-10.md)
+distinguishes methods, flight reports, ground studies and plans. No physical
+advantage, customer or flight readiness is established.
+
+Earlier review: [change-assessment workflow](successor/workflow-review-2026-12-10.md),
+10 December 2026. Public integration and repair lessons sharpen the ordinary
+comparison; an actual change dossier remains missing. RCA-1 and SYN-RC-1 replay
+their retained outputs. No new implementation or physical result is added.
+
 Latest continuation: [RCA-1](successor/rca1/README.md), 6 December 2026, completes
 a public-reference requirements packet and exact conditional calculations. It
 distinguishes behavioral decisions from absolute-load decisions and quantifies
@@ -27,7 +59,8 @@ does not admit a physical retention record. Its physical-evidence gate remains o
 4. [Session handoff](../docs/SESSION_HANDOFF.md): integrated state and lane ownership.
 
 The four links above preserve the retention question. For the current successor
-assessment, begin with ADR-006 and its linked sources/protocol. Earlier results
+assessment, begin with ADR-010 and ADR-009's foundations; ADR-008 and CPR-0 remain the
+reference mission, and ADR-006/007 retain their scoped findings. Earlier results
 below have not been revised to support the broader ambition.
 
 ## Completed studies

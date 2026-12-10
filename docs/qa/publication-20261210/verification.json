@@ -1,0 +1,346 @@
+{
+  "checked_utc": "2026-12-10T06:47:23.206828+00:00",
+  "remote_base": "5ff9f2b",
+  "github_account": "manfromnowhere143",
+  "target": "https://github.com/manfromnowhere143/cartan.git",
+  "tests": [
+    {
+      "name": "exchange",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "backend",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0665,
+      "log": "exchange.log",
+      "log_sha256": "40f3da8337356814ca2861d7026f3c4a2f4ad0ce5429d6c0d6ccbf54054e856e",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "certificates",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "backend/certificates",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0557,
+      "log": "certificates.log",
+      "log_sha256": "b4836bd0da8f86bd3018543fbbb79197353bfd698beee61f6be3df6a80e4264e",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "interface",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "backend/interface_evidence",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.058,
+      "log": "interface.log",
+      "log_sha256": "37a09e34c71f42ab90d92dd81267359a2eac05a2122049af61b0ecea22487049",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "observation",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "backend/observation_model",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0488,
+      "log": "observation.log",
+      "log_sha256": "7133aa5e6ba0122382884c73fa8a006414ee2276b0e34b4e34e823996190e4fd",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "rca1",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "research/successor/rca1",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0596,
+      "log": "rca1.log",
+      "log_sha256": "a9e738dd13b47e28d192d51088955ba7e8d9a8fb2a904fdb978bbd7f1b214fe2",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "eca1",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "research/successor/eca1",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0663,
+      "log": "eca1.log",
+      "log_sha256": "c8a127357189234d19b5980bb58c227e4276ea00c48ef608508d0fa57a41bede",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "eca2",
+      "command": [
+        "python3",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "research/successor/eca2",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0858,
+      "log": "eca2.log",
+      "log_sha256": "261b0853f835a5d3b02755681c5d9decb0a752a536f7e37896ad81c17055c01b",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "eca1-replay",
+      "command": [
+        "python3",
+        "-B",
+        "research/successor/eca1/model.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0348,
+      "log": "eca1-replay.log",
+      "log_sha256": "9650623a8e15b2aee5480188a8472f4836e5226e65a54e8f11453fde4f4d79c2",
+      "log_retained_in_repository": false
+    },
+    {
+      "name": "eca2-replay",
+      "command": [
+        "python3",
+        "-B",
+        "research/successor/eca2/model.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.032,
+      "log": "eca2-replay.log",
+      "log_sha256": "e41419447564b88af31d944a536552d3dc15ef01de51e3d21cde5861a8857810",
+      "log_retained_in_repository": false
+    },
+    {
+      "name": "rca1-replay",
+      "command": [
+        "python3",
+        "-B",
+        "research/successor/rca1/reference.py",
+        "research/successor/rca1/cases.json"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0443,
+      "log": "rca1-replay.log",
+      "log_sha256": "753c519c3568d5c6a876178a678073dcd582341dd427cc1469ff09690c6aff83",
+      "log_retained_in_repository": false
+    },
+    {
+      "name": "retention-producer",
+      "command": [
+        "python3",
+        "-B",
+        "backend/retention_case/enumerate_case.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.028,
+      "log": "retention-producer.log",
+      "log_sha256": "f32db1581a8d0e335a75870b6f943058b92ca021e29ef1d4a776b5c6a0850c72",
+      "log_retained_in_repository": false
+    },
+    {
+      "name": "retention-checker",
+      "command": [
+        "python3",
+        "-B",
+        "backend/retention_case/check_case.py",
+        "/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publish-20261210-pjtpodpi/retention.json"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0309,
+      "log": "retention-checker.log",
+      "log_sha256": "f8e99c90eddd7f6190c383dd110247452a9ac9aa5efbb1a801f5a4577518a5ae",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "retention-replay",
+      "command": [
+        "python3",
+        "-B",
+        "backend/retention_case/enumerate_case.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.0285,
+      "log": "retention-replay.log",
+      "log_sha256": "f32db1581a8d0e335a75870b6f943058b92ca021e29ef1d4a776b5c6a0850c72",
+      "log_retained_in_repository": false
+    },
+    {
+      "name": "contract",
+      "command": [
+        "python3",
+        "-B",
+        "contracts/cartan/v1/validate.py",
+        "contracts/cartan/v1/fixture.json",
+        "--self-test",
+        "--manifest"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.6519,
+      "log": "contract.log",
+      "log_sha256": "87ff7150a41ed082956878aee6c46423619a7c2cbce8b34e47e9fd56680020c1",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "frontend-core",
+      "command": [
+        "node",
+        "--test",
+        "frontend/tests/adapter.test.mjs",
+        "frontend/tests/aperture-model.test.mjs",
+        "frontend/tests/contract.test.mjs",
+        "frontend/tests/hero-controller.test.mjs",
+        "frontend/tests/presentation.test.mjs",
+        "frontend/tests/routes.test.mjs",
+        "frontend/tests/scene-annotation.test.mjs",
+        "frontend/tests/scene-picking.test.mjs",
+        "frontend/tests/spatial-geometry.test.mjs",
+        "frontend/tests/theme.test.mjs",
+        "frontend/tests/webgl-lifecycle.test.mjs",
+        "frontend/tests/workspace-state.test.mjs"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 1.9208,
+      "log": "frontend-core.log",
+      "log_sha256": "032d039495c77e72710d6177cf8193b3384c60c5fa5e8cb43c91254a7250108b",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "package-build",
+      "command": [
+        "python3",
+        "-B",
+        "frontend/release/build_site.py",
+        "/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publish-20261210-pjtpodpi/site"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.1545,
+      "log": "package-build.log",
+      "log_sha256": "82c65e92f48b4ae1e8f7a386a3a79af80b72306f4c2d0536c1d7b29a4be92c6b",
+      "log_retained_in_repository": true
+    },
+    {
+      "name": "package-verify",
+      "command": [
+        "python3",
+        "-B",
+        "frontend/release/verify_package.py",
+        "/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-publish-20261210-pjtpodpi/site"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.1058,
+      "log": "package-verify.log",
+      "log_sha256": "b519f022429ae0c6293b652f80bacfb528871e783fb426bf3bd3ae647800348d",
+      "log_retained_in_repository": true
+    }
+  ],
+  "python_tests_passed": 80,
+  "frontend_core_passed": 59,
+  "package_assertions_passed": 633,
+  "contract_negative_controls_rejected": 16,
+  "replays": {
+    "eca1": "9650623a8e15b2aee5480188a8472f4836e5226e65a54e8f11453fde4f4d79c2",
+    "eca2": "e41419447564b88af31d944a536552d3dc15ef01de51e3d21cde5861a8857810",
+    "rca1": "753c519c3568d5c6a876178a678073dcd582341dd427cc1469ff09690c6aff83"
+  },
+  "retention": "Distinct checker passed; fresh producer outputs identical",
+  "preservation": {
+    "start_files": 759,
+    "unchanged": 751,
+    "changed": [
+      "README.md",
+      "docs/SESSION_HANDOFF.md",
+      "frontend/index.html",
+      "frontend/release/verify_publication.py",
+      "frontend/routes.mjs",
+      "frontend/seo.json",
+      "frontend/workspace-shell.mjs",
+      "memory/INDEX.md"
+    ],
+    "missing": [],
+    "ui_snapshot_files_matching_prior_receipt": 234,
+    "frontend_and_contract": "Exact bytes match published main 5ff9f2b",
+    "setup_config_excluded_sha256": "037f8df30fff64f1b300f6c59a7be5f80fbe45530b91f21b057e20c49acda8d1"
+  },
+  "deployment": "No linked Git repository; Git deployment creation disabled; no GitHub workflows or webhooks; no website release",
+  "resource_plan": {
+    "workers": 1,
+    "research_run_timeout_seconds": 30,
+    "browser_page_timeout_seconds": 60000,
+    "browser_sessions_at_once": 1,
+    "scratch_limit_bytes": 268435456,
+    "dependencies": "existing Python, Node, Mermaid CLI and Chrome; no installation",
+    "scope": "Publish completed research, integrate already-published identity history, update README and diagrams, verify GitHub; no website deployment, setup changes or new model sessions"
+  },
+  "scratch_bytes_observed": 10884093,
+  "publication_checks": {
+    "local_markdown_links": 292,
+    "missing": [],
+    "markdown_fences": "balanced",
+    "known_secret_patterns": "no matches in publication candidate",
+    "git_diff_check": "passed",
+    "scientific_diagrams_preserved": [
+      3,
+      5
+    ]
+  }
+}

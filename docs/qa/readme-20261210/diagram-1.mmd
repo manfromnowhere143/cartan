@@ -1,0 +1,38 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Research architecture for cumulative spacecraft evolution
+    accDescr: The selected mission requires physical infrastructure, engineering assessment and constrained change execution to be designed together. Configuration, installation history and observations inform assessment. A change requires a justified service and recovery envelope; unresolved proposals require information or revision. These are architectural responsibilities, not implemented flight systems.
+    M["Mission requirements<br/>Useful capability · surviving services"] --> P["Physical infrastructure<br/>Functional modules · renewable utilities<br/>Characterized resource domains"]
+    P --> A["Engineering assessment<br/>Conservation · uncertainty · evidence applicability"]
+    H["Configuration and history<br/>Observations · calibration · degradation"] --> A
+    A -->|"Envelope established"| X["Constrained change execution<br/>Observe progress · preserve recovery"]
+    A -->|"Unresolved or refuted"| I["Measure, revise or withhold<br/>Preserve the outcome"]
+    X --> N["Established next configuration<br/>Retain applicable evidence; reassess the rest"]
+    N -. "Next useful change or utility renewal" .-> P
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class M,P,H,A,X,N model;
+    class I open;

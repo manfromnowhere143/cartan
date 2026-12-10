@@ -1,6 +1,34 @@
 # CARTAN memory
 
-Resume here: [6 December publication and source recovery](checkpoints/research-20261206-publication.md)
+Latest integration: [10 December research publication](checkpoints/research-20261210-publication.md).
+Records the current GitHub/main integration, updated README and six diagrams,
+fresh checks and remote verification. Published UI 015/016 history is incorporated;
+no new website deployment or setup/configuration change is made.
+
+Resume here: [10 December physical renewal](checkpoints/research-20261210-renewal.md).
+ADR-010 compares mathematical formulations under ADR-009's founding mission.
+ECA-2 derives and checks thermal/energy/buffer budgets through commissioning and
+abort; stronger thermal paths cannot repair an energy deficit. The next decision
+needs spatial/radiative physics and useful-service budgets, not more scalar cases.
+
+Earlier: [10 December cumulative evolution](checkpoints/research-20261210-evolution.md).
+ADR-009 adopts the operator-approved founding mission, with physical/evidence
+co-design across successive functional and utility changes. ECA-1 retains a
+conventional-method tie and rejects endpoint-only/identity-only reasoning.
+Next: coupled transient resource/error budgets, useful output and service handover.
+
+Earlier: [10 December frontier decision](checkpoints/research-20261210-frontier-review.md).
+Daniel delegated reference selection; ADR-008 selects the instrument-host mission
+and CPR-0 ground design. Source review and the compression-only product rejection
+are retained. Next is workload/resource/error-budget closure, not another request
+for Daniel to identify a host. Physical readiness and advantage remain open.
+
+Earlier: [10 December research recovery](checkpoints/research-20261210-resume.md)
+records packet integrity, reproducible RCA-1/retention checks and the public
+workflow follow-up. The next input remains one actual change dossier; no new
+model or physical study began.
+
+Latest publication: [6 December publication and source recovery](checkpoints/research-20261206-publication.md)
 records GitHub/main synchronization, research preservation, README diagrams,
 UI owner merge, recovered production source and an undeployed Escape fix.
 Production publication is explicitly deferred to Daniel. Setup's pending pin

@@ -1,0 +1,69 @@
+{
+  "access_date": "2026-12-10",
+  "scratch": "/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-evolution-20261210-2a4dk68x",
+  "resource_plan": {
+    "scope": "Source review and isolated sequential-evolution decision analysis; no hardware/flight/software product integration",
+    "limits": {
+      "per_source_bytes": 33554432,
+      "cumulative_direct_response_bytes": 67108864,
+      "scratch_bytes": 167772160,
+      "workers": 1,
+      "model_run_seconds": 30,
+      "model_memory_MiB": 256
+    },
+    "rationale": "User explicitly requested NASA 2026 ISAM catalog and contract methods; larger catalog source cap than ADR-008 block, finite targeted reading. No installs, paid calls, training, other sessions, hardware or publication."
+  },
+  "retrievals": [
+    {
+      "name": "isam-2026.pdf",
+      "url": "https://assets.science.nasa.gov/content/dam/science/missions/isam/ISAM_State_of_Play_2026.pdf",
+      "accessed_utc": "2026-12-10T00:35:23.860760+00:00",
+      "status": 200,
+      "content_type": "application/pdf",
+      "bytes": 5845784,
+      "sha256": "6e10281bb0a757acf80e14c3ca6bc3550520d4d21d1b2740f7b09397b0920860",
+      "valid_format": true
+    },
+    {
+      "name": "contracts-2409.02218v1.html",
+      "url": "https://arxiv.org/html/2409.02218v1",
+      "accessed_utc": "2026-12-10T00:35:26.031063+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 346106,
+      "sha256": "64166273a0ff189a2e9b13ab0022e89fb2e487d684e5ea23539823e67068be73",
+      "valid_format": true
+    },
+    {
+      "name": "pacti-2025.pdf",
+      "url": "https://authors.library.caltech.edu/records/j06fg-7xf75/files/3704736.pdf?download=1",
+      "accessed_utc": "2026-12-10T00:35:26.497621+00:00",
+      "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "2511.02164v2.html",
+      "url": "https://arxiv.org/html/2511.02164v2",
+      "accessed_utc": "2026-12-10T00:36:43.700692+00:00",
+      "status": 200,
+      "bytes": 425152,
+      "sha256": "aefa9d041d148b1438a68dadcd0819529408c83637d5b5c43f033925d797428d"
+    },
+    {
+      "name": "2602.05340v1.html",
+      "url": "https://arxiv.org/html/2602.05340v1",
+      "accessed_utc": "2026-12-10T00:36:44.106258+00:00",
+      "status": 200,
+      "bytes": 837335,
+      "sha256": "225e082c6be54c74ef8b61f7fafe0ee5838caf79294b060b1490f7021e85bada"
+    },
+    {
+      "name": "2611.12822v1.html",
+      "url": "https://arxiv.org/html/2611.12822v1",
+      "accessed_utc": "2026-12-10T00:36:44.556914+00:00",
+      "status": 200,
+      "bytes": 712154,
+      "sha256": "f076821d05468ae5e22102864a1555f32353167fe925179a0d1f5bede4ff7194"
+    }
+  ],
+  "scope": "Direct retrieval receipt, not proof of reading or scientific validity. Web tool requests have separate hosted transport; byte counts unavailable."
+}

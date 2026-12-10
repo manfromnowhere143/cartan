@@ -1,0 +1,17 @@
+test_command_ack_is_not_latch_measurement (test_model.ModelVerification.test_command_ack_is_not_latch_measurement) ... ok
+test_false_positive_breaks_assumed_coverage_not_truth (test_model.ModelVerification.test_false_positive_breaks_assumed_coverage_not_truth) ... ok
+test_guard_requires_all_candidates_and_nonempty_belief (test_model.ModelVerification.test_guard_requires_all_candidates_and_nonempty_belief) ... ok
+test_invalid_states_and_unbounded_time_rejected (test_model.ModelVerification.test_invalid_states_and_unbounded_time_rejected) ... ok
+test_isolation_preserves_residual_energy_and_known_decay (test_model.ModelVerification.test_isolation_preserves_residual_energy_and_known_decay) ... ok
+test_oracle_checks_connector_event_before_discharge (test_model.ModelVerification.test_oracle_checks_connector_event_before_discharge) ... ok
+test_partial_latch_does_not_earn_retention_credit (test_model.ModelVerification.test_partial_latch_does_not_earn_retention_credit) ... ok
+test_rejected_step_and_restart_preserve_state (test_model.ModelVerification.test_rejected_step_and_restart_preserve_state) ... ok
+test_rejects_impossible_separation_without_mutation (test_model.ModelVerification.test_rejects_impossible_separation_without_mutation) ... ok
+test_restart_stale_future_and_missing_evidence_never_establish_lock (test_model.ModelVerification.test_restart_stale_future_and_missing_evidence_never_establish_lock) ... ok
+test_threshold_boundary_and_monotonic_direction (test_model.ModelVerification.test_threshold_boundary_and_monotonic_direction) ... ok
+test_unsafe_completion_cannot_be_laundered (test_model.ModelVerification.test_unsafe_completion_cannot_be_laundered) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK

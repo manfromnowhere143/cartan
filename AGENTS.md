@@ -1,7 +1,10 @@
 # CARTAN project contract
 
-CARTAN investigates spacecraft serviceability, beginning with interrupted exchange
-of a prepared module under uncertain mechanical retention and electrical isolation.
+CARTAN investigates spacecraft designed for cumulative physical capability
+evolution throughout their operational lives. Qualification and evidence continuity
+enable that mission. Research began with interrupted exchange of a prepared module
+under uncertain mechanical retention and electrical isolation; that first problem
+does not define the long-term architecture. See research/decisions/ADR-009.md.
 This checkout contains research models, retained software studies and an integrated
 visual laboratory. It establishes no physical prototype, customer, novelty,
 comparative advantage, physical safety or flight qualification.

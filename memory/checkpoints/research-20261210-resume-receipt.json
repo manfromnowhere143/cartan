@@ -1,0 +1,222 @@
+{
+  "python": "3.14.2 (main, Dec  5 2025, 16:49:16) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "checks": [
+    {
+      "id": "rca1-tests",
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "research/successor/rca1",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.06753349999780767,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 0,
+      "stderr": "test_drift_target_is_a_sharp_conditional_boundary (test_reference.ReferenceChecks.test_drift_target_is_a_sharp_conditional_boundary) ... ok\ntest_empty_set_is_not_vacuous_success (test_reference.ReferenceChecks.test_empty_set_is_not_vacuous_success) ... ok\ntest_exact_reference_and_boundary_decision (test_reference.ReferenceChecks.test_exact_reference_and_boundary_decision) ... ok\ntest_fixture_cannot_be_relabeled_as_physical (test_reference.ReferenceChecks.test_fixture_cannot_be_relabeled_as_physical) ... ok\ntest_forward_relation_agrees_for_every_supported_case (test_reference.ReferenceChecks.test_forward_relation_agrees_for_every_supported_case) ... ok\ntest_gain_drift_confounds_same_observations (test_reference.ReferenceChecks.test_gain_drift_confounds_same_observations) ... ok\ntest_general_coefficient_scaling_preserves_normalized_dynamics (test_reference.ReferenceChecks.test_general_coefficient_scaling_preserves_normalized_dynamics) ... ok\ntest_invalid_numeric_input_rejected (test_reference.ReferenceChecks.test_invalid_numeric_input_rejected) ... ok\ntest_missing_relation_and_zero_are_distinct (test_reference.ReferenceChecks.test_missing_relation_and_zero_are_distinct) ... ok\ntest_motion_equivalence_does_not_imply_load_equivalence (test_reference.ReferenceChecks.test_motion_equivalence_does_not_imply_load_equivalence) ... ok\ntest_singular_case_has_no_finite_upper_bound (test_reference.ReferenceChecks.test_singular_case_has_no_finite_upper_bound) ... ok\ntest_systematic_drift_accumulates (test_reference.ReferenceChecks.test_systematic_drift_accumulates) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.006s\n\nOK\n",
+      "cumulative_child_max_rss_bytes": 23773184
+    },
+    {
+      "id": "rca1-replay",
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "research/successor/rca1/reference.py",
+        "research/successor/rca1/cases.json"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.04411729201092385,
+      "stdout_sha256": "753c519c3568d5c6a876178a678073dcd582341dd427cc1469ff09690c6aff83",
+      "stdout_bytes": 4026,
+      "stderr": "",
+      "cumulative_child_max_rss_bytes": 23773184
+    },
+    {
+      "id": "retention-replay",
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "backend/retention_case/enumerate_case.py"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.026412000006530434,
+      "stdout_sha256": "f32db1581a8d0e335a75870b6f943058b92ca021e29ef1d4a776b5c6a0850c72",
+      "stdout_bytes": 32065,
+      "stderr": "",
+      "cumulative_child_max_rss_bytes": 23773184
+    },
+    {
+      "id": "retention-check",
+      "argv": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "-B",
+        "backend/retention_case/check_case.py",
+        "/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-research-20261210-556hf6ai/retention-replay.stdout"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 0.027537499991012737,
+      "stdout_sha256": "f8e99c90eddd7f6190c383dd110247452a9ac9aa5efbb1a801f5a4577518a5ae",
+      "stdout_bytes": 758,
+      "stderr": "",
+      "cumulative_child_max_rss_bytes": 23773184
+    }
+  ],
+  "rca1_matches_retained": true,
+  "retention_matches_retained": true,
+  "record": "Research resume verification, documentation-only continuation",
+  "utc": "2026-12-10T00:04:07.089117+00:00",
+  "starting_head": "b4b2b71897eb3b2ae059ae9a62cabb0020807bef",
+  "ending_head": "b4b2b71897eb3b2ae059ae9a62cabb0020807bef",
+  "physical_validation": false,
+  "packet_integrity": [
+    {
+      "file": "00-LOCAL-READING-LIST.md",
+      "bytes": 3957,
+      "sha256": "b8ea95daedc4c2abcea4dd80a87a87c71c0b9a1457d6d0dd9081ad77d76ee166",
+      "matches": true
+    },
+    {
+      "file": "READ-FIRST-AUDIT-2026-11-16.md",
+      "bytes": 6019,
+      "sha256": "a220bd31ee787130088fc2cc65d43fc62986631d93baa9b2c6f5ffa65523e178",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-00-Environment-Setup-Prompt.txt",
+      "bytes": 4751,
+      "sha256": "b29fecee314f5149afd0697e474754525a791fd08f2618a50e98f827e2ed03f6",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Monday-Research-Handoff-v3-2026-11-15.md",
+      "bytes": 15522,
+      "sha256": "694a3ffafb4bd031bf2442fc5606242d2c9501b9cd9c4fe2b0bc2da8879861a5",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Evidence-Prior-Art-Ledger-v1-2026-11-15.md",
+      "bytes": 12196,
+      "sha256": "30f8da594a2e703fec57dd0dc427cc0f797859380215afc4a30c9945f3e43d74",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Gemini-Source-Audit-2026-11-15.md",
+      "bytes": 15599,
+      "sha256": "9da56a86f1b6c8f83cfda1f664dccac71ce560ed3951337534c4b4663a4123b9",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Codex-Handoff-v2-2026-11-15.md",
+      "bytes": 23214,
+      "sha256": "a2556279b9802b23f13ee8e61cd6afb31924bc006fc3a2964c957e387523f307",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Research-Appendix-2026-11-15.pdf",
+      "bytes": 6557287,
+      "sha256": "c786405d43b1588ffa1626ada9c5614a2be6ab781f89723763c60c5524a58028",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Visual-Deck-2026-11-15.pdf",
+      "bytes": 2459753,
+      "sha256": "17a54aad89a2399fac2bdad8ce13d8040ac0c4e8ca5a443e7cc81f2055279594",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-Visual-Laboratory-Codex-Mission-2026-11-15.md",
+      "bytes": 13715,
+      "sha256": "7db20983496e9990c070a417918c55249711314ceb2900aa79f6e188fcc03626",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-01-Backend-Research-Prompt.txt",
+      "bytes": 12614,
+      "sha256": "f0419a6fdb18a574bd6d94ce4f9030b28b500a3d6cee9c3ea7f4d52a11c9c9a2",
+      "matches": true
+    },
+    {
+      "file": "CARTAN-02-Frontend-Visual-Laboratory-Prompt.txt",
+      "bytes": 12582,
+      "sha256": "d1b0e0a0368120ea83f7ff9b67cd08014b1fa22dec75255fada5e4ed64681ff8",
+      "matches": true
+    }
+  ],
+  "direct_source": {
+    "url": "https://ntrs.nasa.gov/api/citations/20260001396/downloads/astrobee_IEEE_TFR_2026_compressed.pdf",
+    "utc": "2026-12-10T00:02:22.797568+00:00",
+    "bytes": 1854947,
+    "sha256": "e11b7d37b3bdae10d1ad2121b53798273989b9f34ee77d7ed5f34a8082fdf9f6",
+    "status": 200,
+    "matches_20261206": true
+  },
+  "source_read_scope": {
+    "Astrobee_20260001396": "VI-B/C, printed pages 35-38, selected lessons pp. 39-40; rendered pp. 38 and 40 inspected; not entire paper",
+    "ReSWARM_2301_01319v2": "Selected passages in 5.1-5.2, 5.5 and 6.2 including offline replay qualification; hosted HTML, no local hash"
+  },
+  "failures_and_limits": [
+    "Hosted NASA PDF parser could not access source; one bounded direct retrieval succeeded.",
+    "Previous RCA-1 scratch directory no longer present.",
+    "Full historical Guest Science Guide not retried.",
+    "No current installed-unit dossier admitted; no new hardware or scientific comparison."
+  ],
+  "retention_checker_stdout": "{\"checker_id\": \"RC-independent/1.0.0\", \"controls_passed\": 7, \"paired_terminal_traces_examined\": {\"C00\": {\"action_words_per_initial_state\": 258, \"paired_terminal_traces\": 90, \"safe_terminal_paths_per_initial_state\": [5, 18]}, \"C01\": {\"action_words_per_initial_state\": 6, \"paired_terminal_traces\": 1, \"safe_terminal_paths_per_initial_state\": [1]}, \"C04\": {\"action_words_per_initial_state\": 258, \"paired_terminal_traces\": 14, \"safe_terminal_paths_per_initial_state\": [1, 14]}, \"C05\": {\"action_words_per_initial_state\": 399, \"paired_terminal_traces\": 162, \"safe_terminal_paths_per_initial_state\": [6, 27]}, \"C06\": {\"action_words_per_initial_state\": 7, \"paired_terminal_traces\": 0, \"safe_terminal_paths_per_initial_state\": [0, 1]}}, \"physical_validation\": false}\n",
+  "preservation": {
+    "preexisting_files_checked": 728,
+    "unchanged_files": 725,
+    "intentional_navigation_edits": [
+      "docs/SESSION_HANDOFF.md",
+      "memory/INDEX.md",
+      "research/README.md"
+    ],
+    "all_other_preexisting_files_unchanged": true,
+    "config_environment_sha256": "037f8df30fff64f1b300f6c59a7be5f80fbe45530b91f21b057e20c49acda8d1",
+    "earlier_evidence_backend_contract_frontend_setup_preserved": true,
+    "original_packet_files_unchanged": true
+  },
+  "document_checks": {
+    "local_links_checked": 90,
+    "balanced_fences": true,
+    "git_diff_check": "PASS"
+  },
+  "artifact_sha256": {
+    "backend/retention_case/check_case.py": "681cc782eca4dbbf237c28c5d03f36425eef4a72f6a13ef75ca6a166f056251e",
+    "backend/retention_case/enumerate_case.py": "06716de5963f7f1fcca7cef32cdb60927d2d9a48f0c354ef55314913759e9710",
+    "backend/retention_case/fixture.json": "aca1dc8c228a304b82381c6f9c59de409c42b3880a8781bd8d432f9891b059d7",
+    "docs/SESSION_HANDOFF.md": "bf92e0308605a7af6c5189dabf9185a43ec871f96ac6db17da8ac98e973730a2",
+    "memory/INDEX.md": "2e1bac61dee6ea76af64124cd03bef2c6dd6d2fb12b79cfe8540491158a03485",
+    "memory/checkpoints/research-20261210-resume.md": "f2c6853c9781c6c6b31723b845f7021b4a17c509acf83839f89e0b89016b21d3",
+    "research/README.md": "8a3273368500211f42cc45a5f0aea9d05ed7ef8986de941a3b29270c0d849980",
+    "research/successor/rca1/cases.json": "eb8c812a54d99e8cd00d833cc7db5b24037deb143b4a9181ba1f5074b96558ba",
+    "research/successor/rca1/reference.py": "75f0bc22a2f30d9b788154e47a569767c4a69fd5aa2fadf7221f95c820291cf7",
+    "research/successor/rca1/result.json": "753c519c3568d5c6a876178a678073dcd582341dd427cc1469ff09690c6aff83",
+    "research/successor/rca1/test_reference.py": "1c96a4f8d917a3b2bed99209b519020c899264ba6fbf34c68903854f8bce2f2b",
+    "research/successor/workflow-review-2026-12-10.md": "5ec6c7100474a3cc5afe9eae39180b6a072678f83b21a68e99cef7465291c39f"
+  },
+  "resource_observations": {
+    "local_workers": 1,
+    "scratch_bytes_at_check": 4952192,
+    "scratch_limit_bytes": 52428800,
+    "direct_response_bytes": 1854947,
+    "direct_response_limit_bytes": 3145728,
+    "direct_response_timeout_seconds": 25,
+    "hosted_transfer_bytes": null,
+    "child_max_rss_scope": "cumulative across the four small checks, not per-command",
+    "new_dependencies": 0
+  },
+  "not_run": [
+    "full backend suite",
+    "contract negative controls",
+    "historical retention corruption controls",
+    "UI/browser checks",
+    "setup validation",
+    "physical experiment",
+    "remote publication or deployment"
+  ]
+}

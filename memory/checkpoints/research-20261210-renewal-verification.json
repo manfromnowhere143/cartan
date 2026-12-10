@@ -1,0 +1,134 @@
+{
+  "checked_utc": "2026-12-10T01:05:42.455997+00:00",
+  "checks": {
+    "file_hash_readback": "passed",
+    "git_diff_check": "passed",
+    "json_parse": "passed",
+    "local_markdown_links_checked": 151,
+    "markdown_fence_balance": "passed",
+    "missing_local_links": []
+  },
+  "evidence_class": "analytical reduced model with constructed inputs; no physical evidence",
+  "execution": {
+    "byte_identical": true,
+    "command": "python3 -B model.py",
+    "final_runs": 2,
+    "maximum_resident_set_bytes": 15286272,
+    "output_sha256": "e41419447564b88af31d944a536552d3dc15ef01de51e3d21cde5861a8857810",
+    "python_version": "3.14.2",
+    "resource_log_sha256": "616d8a26e556bd1f9f1d57f6c8e83cdef26b1891ba3ed745a9fa9ac943fde9f7",
+    "sensitivity_rows": 80,
+    "wall_seconds_measured": 0.02
+  },
+  "files_sha256": {
+    "docs/SESSION_HANDOFF.md": "ea414c482619ffd43fe2bce99ecdbd6c9c223b974cba366670d766bfc062d489",
+    "memory/INDEX.md": "ee11b84e63572cf4a126326b73d99342e8be66e0823abed9fc7c1206903dcd62",
+    "memory/checkpoints/research-20261210-renewal.md": "d7124422db0f22c127ed12f18be2b429a8c891e3c34817c6306d0a185f1633b8",
+    "research/README.md": "69a93e64a19990f099948c196437fd77e06ff1a6dcf3d0122e72eaafb823c21d",
+    "research/ROADMAP.md": "c689feaa385a2e29b63fc8b3e41e6c863c747ab70368bd70c81c28607b6b2aca",
+    "research/decisions/ADR-010.md": "925f7a554c00af4f8b3215fde407c5fa7e5dc09aaa4e3684ebba4b45e49b18d6",
+    "research/successor/eca2/README.md": "58399e614625d54dcec6ce8c88664c30672731eb6c04c6b2ae39371046155ecc",
+    "research/successor/eca2/model.py": "0526b46b02a6e8506430e777a3017ad259c8f9e9a175efbfbc5967249e4d807c",
+    "research/successor/eca2/results.json": "e41419447564b88af31d944a536552d3dc15ef01de51e3d21cde5861a8857810",
+    "research/successor/eca2/test_model.py": "0c03a5fedf1054dc575bf36f890338a4b00a3ed6e1d17e5e30431b300042b92d",
+    "research/successor/renewal-analysis-2026-12-10.md": "1ee57283aff9b5a3692ce4ecb6a1947e7f9f31e998210521c054b187d4860a43",
+    "research/successor/renewal-sources-2026-12-10.md": "ff59e28c43b7d515b688c1ab8c380dae0114dfbb2603bf968ae67745bf257d0a"
+  },
+  "identity": {
+    "branch": "research/architecture",
+    "common_directory": "/Users/danielwahnich/workspace/cartan/.git",
+    "head_unchanged": "b4b2b71897eb3b2ae059ae9a62cabb0020807bef",
+    "origin": "https://github.com/manfromnowhere143/cartan.git",
+    "publication": "none; local uncommitted work",
+    "root": "/Users/danielwahnich/workspace/cartan-worktrees/research"
+  },
+  "preservation": {
+    "baseline_files": 750,
+    "baseline_manifest_sha256": "bbbeab173068bee180757ccac2b899e3701fffbc0e91aed51c40994a9d9101ba",
+    "changed_files": [
+      "docs/SESSION_HANDOFF.md",
+      "memory/INDEX.md",
+      "research/README.md",
+      "research/ROADMAP.md"
+    ],
+    "missing_files": [],
+    "setup_config_sha256": "037f8df30fff64f1b300f6c59a7be5f80fbe45530b91f21b057e20c49acda8d1",
+    "unchanged_files": 746
+  },
+  "receipt_self_hash": "excluded to avoid a self-referential checksum",
+  "resource_plan": {
+    "dependencies": "Python standard library only",
+    "excluded": "No hardware, paid jobs, product/UI/config edits, sessions, messages or publication",
+    "model_memory_budget_MiB": 256,
+    "model_timeout_seconds": 30,
+    "per_source_bytes": 33554432,
+    "scope": "Competing evolution formulations, physical conservation/renewal bounds and isolated analytic-transient research model",
+    "scratch_bytes": 167772160,
+    "total_direct_content_bytes": 67108864,
+    "workers": 1
+  },
+  "scratch": {
+    "direct_content_bytes": 30367229,
+    "observed_file_bytes": 32113577,
+    "path": "/var/folders/fl/_txhnxc90xl00n3xtq0r4nq40000gn/T/cartan-renewal-20261210-07bgkcl2"
+  },
+  "source_limitations": [
+    "Hosted-tool transfer bytes unmeasured",
+    "Thermal PDF web-tool open failed; direct retrieval succeeded",
+    "Thermal PDF font extraction warning; selected equations visually checked",
+    "Switched-systems paper indexed abstract/description only; theorem not adopted",
+    "Printed Eq. 15 limiting-case control is not an audit of author implementation/results"
+  ],
+  "source_read_scope": "research/successor/renewal-sources-2026-12-10.md",
+  "source_retrievals": [
+    {
+      "accessed_utc": "2026-12-10T00:51:11.478462+00:00",
+      "bytes": 8147085,
+      "content_type": "application/pdf",
+      "name": "systems-modeling-1009a.pdf",
+      "sha256": "0433f3e9d7de8999182e2f64584ff3cbbcec507b2152aadd4bc48206f16f2cf9",
+      "status": 200,
+      "url": "https://standards.nasa.gov/system/files/tmp/2025-03-12-NASA-HDBK-1009A.pdf",
+      "valid_pdf": true
+    },
+    {
+      "accessed_utc": "2026-12-10T00:52:01.337282+00:00",
+      "bytes": 21854963,
+      "name": "thermal-2610.07294v1.pdf",
+      "sha256": "9961572e46518a294a7319027d75db5121ad551508e2c390ab425fce90228450",
+      "status": 200,
+      "url": "https://arxiv.org/pdf/2610.07294v1",
+      "valid_pdf": true
+    },
+    {
+      "accessed_utc": "2026-12-10T00:52:14.839885+00:00",
+      "bytes": 365181,
+      "name": "thermal-2610.07294v1.html",
+      "sha256": "6b89c1ecfeb4f415a2a72e6e493e2cbc411da9b9a1b2fd9f3251555b7ba919ee",
+      "status": 200,
+      "url": "https://arxiv.org/html/2610.07294v1"
+    }
+  ],
+  "study": "ECA-2 and ADR-010",
+  "tests": {
+    "case_names": [
+      "test_abort_reserve_changes_preparation",
+      "test_analytic_against_separate_integrator",
+      "test_box_upper_encloses_independent_parameter_samples",
+      "test_commissioning_cooldown_is_charged",
+      "test_heat_loss_quadrature_balance",
+      "test_insulated_energy_balance_and_published_control",
+      "test_more_thermal_path_does_not_repair_energy_deficit",
+      "test_no_abort_availability_is_not_assumed",
+      "test_stable_mode_maximum_and_target_cooldown",
+      "test_zero_rates_and_invalid_inputs"
+    ],
+    "command": "python3 -B -m unittest -v",
+    "cwd": "research/successor/eca2",
+    "earlier_model_suites": "not rerun; their bytes and receipts preserved",
+    "elapsed_seconds_reported": 0.041,
+    "failures": 0,
+    "log_sha256": "261b0853f835a5d3b02755681c5d9decb0a752a536f7e37896ad81c17055c01b",
+    "passed": 10
+  }
+}

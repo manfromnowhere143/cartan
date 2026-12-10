@@ -1,0 +1,197 @@
+{
+  "renderer": "Mermaid CLI 11.4.2 with existing Chrome",
+  "width": 1200,
+  "png_scale": 2,
+  "readme_sha256": "ad95db625ba16d7d586e8b26dccc4daf7fe896b437bae28e0383117c491ee375",
+  "diagrams": [
+    {
+      "diagram": 1,
+      "source_sha256": "0ed52e349d39713788522389b8f56d2c7b544593ece0eb3f98623cb0b773d59f",
+      "svg_sha256": "9412bcc03c9ddebc8a556fdc6eaf34a966fecea78f5a5d7f5db76f6e6ca55074",
+      "png_sha256": "26b2ffd423d2fca8c59deac12adfdba97d39ff777868c1c1be8eadf2cc92c134",
+      "viewBox": "0 0 722.75 776",
+      "title_and_description": true,
+      "scientific_source_preserved": false
+    },
+    {
+      "diagram": 2,
+      "source_sha256": "f0e067af0c2cb5f25b11a99a35f71703b944eb35d517795b119854e4cde7ee62",
+      "svg_sha256": "a299e624f3d481c3de025f0b7c12469714236407a0eb5895eedf4dc7bf25f80f",
+      "png_sha256": "04860636710ca23ef0bbcdaa01471843803a8e83287394c805118b69e7ae5d09",
+      "viewBox": "0 0 538 892",
+      "title_and_description": true,
+      "scientific_source_preserved": false
+    },
+    {
+      "diagram": 3,
+      "source_sha256": "6bd131becf33c39b1880dec08da6ac7581a849dee01891ccb2fff3cb5dbf6cde",
+      "svg_sha256": "49db3197dda1b2fc390625bcc2ea5fd700253b292c8bc0f25c32195d9ff95af7",
+      "png_sha256": "fa999a47d628b91467497d75a71e018ff8b8b343f1f175e2a2141da619b22ed9",
+      "viewBox": "0 0 925.65625 560",
+      "title_and_description": true,
+      "scientific_source_preserved": true
+    },
+    {
+      "diagram": 4,
+      "source_sha256": "311da4ab239816673d71003fe3bea35eede5e6dabf42fe040eade400581724b9",
+      "svg_sha256": "c003012c8dacf5ba0c8add52eab48c6f664aa42501bd6752db0516bc95a692fa",
+      "png_sha256": "fc84974c196a267930724d37daf65fc8203ea7b6702fbada10ea53c76e61bcaf",
+      "viewBox": "0 0 786.703125 574",
+      "title_and_description": true,
+      "scientific_source_preserved": false
+    },
+    {
+      "diagram": 5,
+      "source_sha256": "a94189d2cff2369366cf6d913ceb38119f67fa6262d5a05bf2f27e2c6398bf25",
+      "svg_sha256": "4ce18bacdf045d91490307cff71a4d6f9e26286f05a3ab36f14525e435874a77",
+      "png_sha256": "5249067ed24841f1844d9403bbdcf5aa5a281a0cfeb15cbb91361363a6693e60",
+      "viewBox": "0 0 498.9375 608",
+      "title_and_description": true,
+      "scientific_source_preserved": true
+    },
+    {
+      "diagram": 6,
+      "source_sha256": "85ca8f4c0db4d615726b1e8f63bb22ca5a7e70107724989505513ec3a84eb099",
+      "svg_sha256": "a7a6e0f6da47b26308dc38dfe0f034435059efaf9c58c5908ca750b3f3a027c1",
+      "png_sha256": "c990c9f431fc0a27965ceeb1b0e5186b38dd0861a42522f4e44b78cf5fa6343f",
+      "viewBox": "0 0 264 1108",
+      "title_and_description": true,
+      "scientific_source_preserved": false
+    }
+  ],
+  "visual_review": "All six inspected. Diagrams 4 and 6 simplified after first render. No clipping or obscured labels observed.",
+  "render_runs": [
+    {
+      "diagram": 1,
+      "format": "svg",
+      "exit_code": 0,
+      "wall_seconds": 2.018,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 1,
+      "format": "png",
+      "exit_code": 0,
+      "wall_seconds": 1.639,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 2,
+      "format": "svg",
+      "exit_code": 0,
+      "wall_seconds": 1.292,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 2,
+      "format": "png",
+      "exit_code": 0,
+      "wall_seconds": 1.376,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 3,
+      "format": "svg",
+      "exit_code": 0,
+      "wall_seconds": 1.309,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 3,
+      "format": "png",
+      "exit_code": 0,
+      "wall_seconds": 1.397,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 4,
+      "format": "svg",
+      "exit_code": 0,
+      "wall_seconds": 1.31,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 4,
+      "format": "png",
+      "exit_code": 0,
+      "wall_seconds": 1.521,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 5,
+      "format": "svg",
+      "exit_code": 0,
+      "wall_seconds": 1.3,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 5,
+      "format": "png",
+      "exit_code": 0,
+      "wall_seconds": 1.392,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 6,
+      "format": "svg",
+      "exit_code": 0,
+      "wall_seconds": 1.313,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 6,
+      "format": "png",
+      "exit_code": 0,
+      "wall_seconds": 1.43,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 4,
+      "format": "svg",
+      "revision": 2,
+      "exit_code": 0,
+      "wall_seconds": 1.37,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 4,
+      "format": "png",
+      "revision": 2,
+      "exit_code": 0,
+      "wall_seconds": 1.39,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 6,
+      "format": "svg",
+      "revision": 2,
+      "exit_code": 0,
+      "wall_seconds": 1.311,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "diagram": 6,
+      "format": "png",
+      "revision": 2,
+      "exit_code": 0,
+      "wall_seconds": 1.491,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

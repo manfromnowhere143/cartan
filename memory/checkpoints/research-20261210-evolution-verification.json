@@ -1,0 +1,76 @@
+{
+  "baseline_files": 739,
+  "unchanged_files": 734,
+  "changed_existing": [
+    "AGENTS.md",
+    "docs/SESSION_HANDOFF.md",
+    "memory/INDEX.md",
+    "research/README.md",
+    "research/ROADMAP.md"
+  ],
+  "new_files": [
+    "memory/checkpoints/research-20261210-evolution.md",
+    "research/decisions/ADR-009.md",
+    "research/successor/eca1/README.md",
+    "research/successor/eca1/model.py",
+    "research/successor/eca1/results.json",
+    "research/successor/eca1/test_model.py",
+    "research/successor/evolution-foundations.md",
+    "research/successor/evolution-protocol.md",
+    "research/successor/evolution-retrievals-2026-12-10.json",
+    "research/successor/evolution-sources-2026-12-10.md"
+  ],
+  "missing": [],
+  "local_links_checked": 145,
+  "source_content_bytes": 8166531,
+  "scratch_bytes": 9934246,
+  "config_sha256": "037f8df30fff64f1b300f6c59a7be5f80fbe45530b91f21b057e20c49acda8d1",
+  "artifact_sha256": {
+    "AGENTS.md": "3dd8a50696201a2871796cd7dfac20d3ccc8fc5f1fc95c7da6b54e804e0b8285",
+    "docs/SESSION_HANDOFF.md": "cd4d8fbd6c992398211953d518775305a3467eabac45741e5485c4399d6a2812",
+    "memory/INDEX.md": "d71f50427609b8bb2f239c3a162ad552ce66c448d8420cc07a2a4b96130ea12a",
+    "research/README.md": "98df62f3d95e31c7bc4f050f31fa87ec315fa9c5c2a444f0bd38a67af78d83f5",
+    "research/ROADMAP.md": "3558de75ecb46f233f1f255fdc7c92cb89b680a211936ee899c173231f842dfd",
+    "memory/checkpoints/research-20261210-evolution.md": "0bfb34fb6695e3cf1f24903c17efb76b694c7b6d33ddfbbad248949311b7c5c8",
+    "research/decisions/ADR-009.md": "9c3e4cbb7f9b6529d5e5ceb7c9c79a4a6b5f1aad81f9b13e43896edc9b245d4a",
+    "research/successor/eca1/README.md": "15e37c55a96da9b0bee59db07a1cbaf9d4eb936485e286a60194e04d09498019",
+    "research/successor/eca1/model.py": "e11326640ebae4bbbc671f99c003799fb0c353ad728968e84eb5c5db186d9d0c",
+    "research/successor/eca1/results.json": "9650623a8e15b2aee5480188a8472f4836e5226e65a54e8f11453fde4f4d79c2",
+    "research/successor/eca1/test_model.py": "4325fef080d210091435bfb5a92ecbf20c1e352f96e4282f553d818ec878bc65",
+    "research/successor/evolution-foundations.md": "a555951a1552cb867fff7bbdbf7f78c70bed19b446a97eec8814ffa05090cc75",
+    "research/successor/evolution-protocol.md": "50044f7bcd3c5d89a618fb7e13a8a37348f85bf8c6915ac36688a173584aa579",
+    "research/successor/evolution-retrievals-2026-12-10.json": "0122b34f844421ede52262247aab8df75b66f7c8be8b8655d6f3e2457d0245d7",
+    "research/successor/evolution-sources-2026-12-10.md": "640102fb8e14e535001e5b975323dbc8c84d854bac5f4055934507bbeeb58c2b"
+  },
+  "verified_utc": "2026-12-10T00:45:36.003727+00:00",
+  "head": "b4b2b71897eb3b2ae059ae9a62cabb0020807bef",
+  "branch": "research/architecture",
+  "scope": "Cumulative evolution research block; previous pending work preserved except listed scientific scope/navigation updates. This receipt does not hash itself.",
+  "checks": {
+    "eca1_unittest": {
+      "passed": 12,
+      "log": "test_45_decisions_against_reference (test_model.StudyChecks.test_45_decisions_against_reference) ... ok\ntest_72_balance_equations (test_model.StudyChecks.test_72_balance_equations) ... ok\ntest_budget_one_retains_two_unresolved_worlds (test_model.StudyChecks.test_budget_one_retains_two_unresolved_worlds) ... ok\ntest_competent_conventional_policy_ties (test_model.StudyChecks.test_competent_conventional_policy_ties) ... ok\ntest_empty_is_invalid (test_model.StudyChecks.test_empty_is_invalid) ... ok\ntest_endpoint_does_not_cover_transition (test_model.StudyChecks.test_endpoint_does_not_cover_transition) ... ok\ntest_every_selected_probe_and_leaf_against_balance (test_model.StudyChecks.test_every_selected_probe_and_leaf_against_balance) ... ok\ntest_global_capacity_depends_on_shared_path (test_model.StudyChecks.test_global_capacity_depends_on_shared_path) ... ok\ntest_identity_only_restoration_can_be_wrong (test_model.StudyChecks.test_identity_only_restoration_can_be_wrong) ... ok\ntest_impossible_observation_is_invalid (test_model.StudyChecks.test_impossible_observation_is_invalid) ... ok\ntest_no_auto_repair_of_out_of_catalogue_model (test_model.StudyChecks.test_no_auto_repair_of_out_of_catalogue_model) ... ok\ntest_probe_cannot_use_target_truth (test_model.StudyChecks.test_probe_cannot_use_target_truth) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.020s\n\nOK\n"
+    },
+    "deterministic_replays": 2,
+    "results_sha256": "9650623a8e15b2aee5480188a8472f4836e5226e65a54e8f11453fde4f4d79c2",
+    "independent_balance_cases": 72,
+    "independent_decision_cases": 45,
+    "json_parse": "pass",
+    "relative_links": "pass",
+    "git_diff_check": "pass",
+    "agents_authority_and_security_tail_unchanged": true
+  },
+  "measured_model_run": {
+    "wall_seconds": 0.03,
+    "maximum_resident_set_bytes": 15908864,
+    "raw_log": "        0.03 real         0.02 user         0.00 sys\n            15908864  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n                1360  page reclaims\n                  44  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                   0  messages sent\n                   0  messages received\n                   0  signals received\n                   0  voluntary context switches\n                  12  involuntary context switches\n           316626140  instructions retired\n           103966892  cycles elapsed\n            10487168  peak memory footprint\n",
+    "limitation": "Single resource observation, not performance benchmark; 30-second subprocess timeout; 256 MiB budget checked against observed RSS."
+  },
+  "limitations": [
+    "No physical measurements or advantage",
+    "No final Pacti journal full-text retrieval",
+    "No full NASA catalogue audit",
+    "No physical pilot, novel method or independent scientific review",
+    "No commit, remote write, installation, setup/global edits, product/UI change or model-session launch"
+  ]
+}

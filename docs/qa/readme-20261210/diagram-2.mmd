@@ -1,0 +1,40 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Utility renewal includes commissioning and a reserved abort branch
+    accDescr: The ECA-2 reduced model budgets preparation, exchange and commissioning separately from the alternative abort branch. Both branches must fit thermal, energy and buffer constraints. A thermally survivable exchange can still exceed commissioning time. Constructed supported cases have zero abort buffer margin and do not authorize physical operation.
+    B["Before the operation<br/>Bound heat, reserve energy and free buffer"] --> P["Prepare<br/>Precool if required; charge pause costs"]
+    P --> E["Exchange utility<br/>Essential service continues"]
+    E --> C["Completion branch<br/>Restore heat path; cool to readiness"]
+    E --> A["Abort branch<br/>Return old utility within reserved allowance"]
+    C --> K["Assess both complete branches<br/>Temperature · energy · data service"]
+    A --> K
+    K --> R["Conditional result only<br/>Model support or unresolved requirement"]
+    R --> M["ECA-2 boundary cases<br/>Zero abort-buffer margin; no physical release"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class B,P,E,C,A,K model;
+    class R evidence;
+    class M open;

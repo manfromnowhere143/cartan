@@ -1,0 +1,15 @@
+test_abort_reserve_changes_preparation (test_model.PhysicalChecks.test_abort_reserve_changes_preparation) ... ok
+test_analytic_against_separate_integrator (test_model.PhysicalChecks.test_analytic_against_separate_integrator) ... ok
+test_box_upper_encloses_independent_parameter_samples (test_model.PhysicalChecks.test_box_upper_encloses_independent_parameter_samples) ... ok
+test_commissioning_cooldown_is_charged (test_model.PhysicalChecks.test_commissioning_cooldown_is_charged) ... ok
+test_heat_loss_quadrature_balance (test_model.PhysicalChecks.test_heat_loss_quadrature_balance) ... ok
+test_insulated_energy_balance_and_published_control (test_model.PhysicalChecks.test_insulated_energy_balance_and_published_control) ... ok
+test_more_thermal_path_does_not_repair_energy_deficit (test_model.PhysicalChecks.test_more_thermal_path_does_not_repair_energy_deficit) ... ok
+test_no_abort_availability_is_not_assumed (test_model.PhysicalChecks.test_no_abort_availability_is_not_assumed) ... ok
+test_stable_mode_maximum_and_target_cooldown (test_model.PhysicalChecks.test_stable_mode_maximum_and_target_cooldown) ... ok
+test_zero_rates_and_invalid_inputs (test_model.PhysicalChecks.test_zero_rates_and_invalid_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.041s
+
+OK
