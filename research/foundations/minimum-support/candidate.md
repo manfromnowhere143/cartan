@@ -1,5 +1,10 @@
 # Candidate operation: alternate complete power-path cassettes
 
+**Continuation:** [ADR-014](../../decisions/ADR-014.md) and the
+[updated packet](README.md) supersede this note as the current work selection.
+The original requirements and unresolved research below remain historical context;
+the full stochastic extension is not claimed complete.
+
 10 December 2026. Proposed research instrument; not a selected BOM, released
 electrical design, acquired apparatus or accepted ADR-014 architecture.
 

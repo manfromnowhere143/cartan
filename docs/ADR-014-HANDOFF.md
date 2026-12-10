@@ -1,3 +1,76 @@
+# Continue CARTAN after ADR-014
+
+10 December 2026. Daniel explicitly requested continuing this session rather than
+stopping at its earlier context estimate. [ADR-014](../research/decisions/ADR-014.md)
+now accepts an analytical design constraint and the next architectural comparison.
+It does **not** select flight hardware, prove novelty or establish advantage.
+ADR-009/013 remain authoritative. The earlier pending-ADR brief is retained below
+as dated history; this section supersedes its immediate work selection.
+
+## What changed and what did not
+
+The [current packet](../research/foundations/minimum-support/README.md) derives a
+task-dependent observation condition, conditional reference-point overlap counts
+and calibration-error limits. Exact rational ranks and finite-rotation witnesses
+agree with the derivation. Powered, connected hardware can still be unusable for
+a required task; a service invariant to the missing mode needs no added sensing.
+A power-cassette-only experiment therefore remains a subsystem study.
+
+[Competing organizations](../research/foundations/minimum-support/architecture-comparison.md)
+include overlapping physical support/reference carriers, whole-service migration,
+external support and a fixed backbone. Existing ARMADAS, AAReST and registration
+work prohibit broad invention claims. The next possible contribution is a physically
+realizable joint organization and a discriminating comparison, not a new name.
+
+[Conditional reliability bounds](../research/foundations/minimum-support/reliability-boundary.md)
+retain induced failures, benign failed commissioning, useful output, finite stock
+and common-cause concerns. NASA K-factor/MaRS/supportability methods were examined
+at the scopes in the [ledger](../research/foundations/minimum-support/continuation-sources.md).
+No applicable failure rates were obtained. The full stochastic extension, complete
+novelty assessment, mission ranking and lifecycle-cost comparison remain unfinished.
+
+## Strict next investigation
+
+1. Freeze a useful measurement service, its accuracy/cadence/allowed interruption,
+   the next required transformation and causal information. Choose only physically
+   necessary degrees of freedom; the full-pose example is not a universal demand.
+2. Derive a source-backed joint envelope for support release, electrical/thermal
+   transfer, reference-carrier renewal and subsequent useful work. Include correlated
+   carrier/sensor losses, deformation, calibration bias, access and recovery. Do not
+   assume monocular pixels are 3-D points or graph connectivity is service continuity.
+3. Compare fixed support, migration and external servicing with the same workload,
+   information, environment and complete burden. Give conventional methods the same
+   calibration tools. Every proposed contribution must identify the precise existing
+   limitation, changed physical organization, prior-art distinction and falsifier.
+4. Decide whether any feasible overlap earns its added mass, volume, energy,
+   instrumentation, induced failure, engineering and logistics burden. Preserve an
+   ordinary-engineering win. Reject the candidate if its margins require an
+   unavailable or permanently hidden support/reference.
+5. Only then dimension the minimum experiment in the architecture comparison.
+   Ground truth and external laboratory support are explicit anchors. The useful
+   result may be a sharper physical obstruction or a rejected construction.
+
+No broad survey, general simulator or additional philosophical framework unless a
+specific unresolved decision requires it. No arbitrary numerical example to advance
+the repository. Read relevant current primary **methods**, check assumptions and
+units, distinguish necessity from sufficiency, and preserve counterexamples. Exact
+software agreement is not physical validation. Unsupported claims of being the
+world's most advanced architecture are prohibited; rigor and consequential results
+are the standard. Do not manufacture novelty to answer a subjective review score.
+
+Publication/verification details: [the current checkpoint](../memory/checkpoints/research-20261210-support-reference.md).
+The unchanged startup, authority, protected setup hash and exact assigned prompt
+appear below. Continue autonomously within research authority; do not launch another
+session, alter setup/global configuration, purchase or actuate hardware, send
+messages, or deploy a website. Existing GitHub/main publication authority persists.
+
+---
+
+## Historical brief prepared earlier in this session
+
+The following text records the superseded pending-decision state and broader work
+queue. It does not override the current decision or claim its unfinished work done.
+
 # Continue CARTAN toward ADR-014
 
 Prepared 10 December 2026 at Daniel's explicit request to preserve rigor across

@@ -1,21 +1,15 @@
 # CARTAN research priorities
 
-## Pending ADR-014: one concentrated renewal investigation
+## Joint physical support and useful reference transfer: 10 December 2026
 
-The [latest operator problem](foundations/minimum-support/next-problem.md)
-supersedes the immediate broad survey. Retain ADR-009/013. Extend the existing
-alternating-renewal semantics to induced failure, degradation, capability gain,
-causal uncertainty and finite logistics. Use established reliability theory as a
-baseline and distinguish conventional active redundancy. Read NASA's induced
-K-factor, MaRS and operational supportability methods; do not turn aggregate
-factors into per-renewal probabilities without evidence.
-
-Separate reliability, recoverability, renewability and evolvability. Seek an
-analytical boundary, dominance condition or meaningful counterexample before
-implementation. Pre-analysis rejection rules apply at mechanism, organization,
-application and thesis levels. Stop at the next substantive scientific decision.
-Wider mission/standards surveys and optional cassette selection are downstream,
-not a parallel program. [Full handoff](../docs/ADR-014-HANDOFF.md).
+[ADR-014](decisions/ADR-014.md) selects a discriminator, not a hardware winner.
+Close the [joint feasibility and measurement budget](foundations/minimum-support/architecture-comparison.md)
+for support/reference handover against fixed backbone, whole-service migration and
+external support. Useful service, admitted common losses and comparator boundaries
+must be fixed before dimensions or statistical laws. Read actual relevant methods
+and seek counterexamples before building a broader model. Reject extra metrology
+if the service is invariant to the missing mode. The full stochastic extension,
+lifecycle economics and mission ranking remain open.
 
 ## Foundations determine the architecture: 10 December 2026
 

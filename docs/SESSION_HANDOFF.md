@@ -1,5 +1,23 @@
 # CARTAN session handoff
 
+## Support and reference handover — 10 December 2026
+
+**Resume at [the updated strict brief](ADR-014-HANDOFF.md) and
+[ADR-014](../research/decisions/ADR-014.md).** Daniel requested continued architectural
+invention in this session; this supersedes the pending-decision entry below.
+Power continuity alone does not preserve usable service or next-operation accuracy.
+A task-dependent observation bound and exact geometric counterexamples constrain
+the next physical comparison. The power cassette remains a subsystem candidate.
+
+Compare overlapping support/reference transfer against whole-service migration,
+external support and a fixed backbone. Close useful service, physical geometry,
+uncertainty and complete burden before dimensioning apparatus. NASA reliability
+records do not supply CARTAN failure rates; the full stochastic extension remains
+open. No hardware winner, novelty or physical result is claimed. See the
+[checkpoint](../memory/checkpoints/research-20261210-support-reference.md) for actual
+verification and publication. ADR-009/013, earlier negative results, UI and setup
+ownership remain intact. No additional permission question is pending.
+
 ## Concentrated renewal investigation — 10 December 2026
 
 **Resume at [the strict ADR-014 brief](ADR-014-HANDOFF.md) and

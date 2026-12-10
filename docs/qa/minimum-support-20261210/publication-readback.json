@@ -1,0 +1,39 @@
+{
+  "checked_utc": "2026-12-10T12:55:15.971368+00:00",
+  "content_commit": "bfd213b3a1250dcad6a6eb7d1cfad205c8b311b0",
+  "remote_tree_blobs": 892,
+  "all_blob_ids_match": true,
+  "raw_file_checks": [
+    {
+      "path": "README.md",
+      "sha256": "b3847e1c2ba4f28d5c1856c123fef2d7122cd9a147b7ab648f987a01eb100c03",
+      "matches": true
+    },
+    {
+      "path": "docs/ADR-014-HANDOFF.md",
+      "sha256": "a0fb0e3f9bec9fc474e24d9791a10f77453297dfcacccf7ee55169f4dffc84c3",
+      "matches": true
+    },
+    {
+      "path": "docs/SESSION_HANDOFF.md",
+      "sha256": "b549fac117c571d3f14e8ae29bc6ac21b4f80f43dd33bc52bedb96109c94256e",
+      "matches": true
+    },
+    {
+      "path": "research/foundations/minimum-support/bounds.md",
+      "sha256": "d36565c81ad3fcc13c759b611d2d89dcae7853bb0328b238d8ec289dbd295f21",
+      "matches": true
+    },
+    {
+      "path": "research/foundations/minimum-support/sources.md",
+      "sha256": "8342b45d1ed410cd775245f0fda642e6fe89493a347352dc09429d3d2776c671",
+      "matches": true
+    },
+    {
+      "path": "research/foundations/minimum-support/reliability-next.md",
+      "sha256": "55d240180fff0187e117caf7acd17f7c5a707d0e19e998688eff1cfe3d46f275",
+      "matches": true
+    }
+  ],
+  "scope": "GitHub repository delivery; no site deployment or scientific validation"
+}

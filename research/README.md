@@ -1,15 +1,14 @@
 # CARTAN research
 
-Active investigation: [the concentrated renewal problem](foundations/minimum-support/next-problem.md),
-toward **ADR-014, pending**. Extend ADR-013's alternating-renewal semantics with
-induced failures, capability gains, uncertainty and finite logistics; distinguish
-ordinary active redundancy. Derive a bound or counterexample before numerical
-studies and stop at the next substantive scientific decision. The wider survey is
-deferred. [The retained packet](foundations/minimum-support/README.md) includes
-ISS evidence, temporal-network methods, conditional support bounds and an optional
-physical candidate. [Strict handoff](../docs/ADR-014-HANDOFF.md).
+Current decision: [ADR-014](decisions/ADR-014.md) requires usable service through
+physical support and reference handover. [The packet](foundations/minimum-support/README.md)
+contains a task-dependent bound, geometric counterexamples, exact verification,
+conditional reliability/value limits and competing physical organizations. Ordinary
+service migration and external support remain capable of winning. No hardware,
+novelty or cost advantage is established. [Continue here](../docs/ADR-014-HANDOFF.md).
+The full stochastic extension and mission trade remain unfinished.
 
-Current decision: [ADR-013](decisions/ADR-013.md) investigates renewal requirements
+Earlier decision: [ADR-013](decisions/ADR-013.md) investigates renewal requirements
 before choosing the physical organization. The [foundations](foundations/renewability/principles.md)
 span physical/exergy balances, explicit prerequisites, causal viability and a
 restricted alternating-renewal construction. [Primary-method review](foundations/renewability/sources.md)

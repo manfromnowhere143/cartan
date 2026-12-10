@@ -122,5 +122,89 @@
     "bytes": 3388278,
     "sha256": "f7ca5c4979c6069c709da423bd050a8debea871a4deadba852a804c22d979901",
     "accessed_date_utc": "2026-12-10"
+  },
+  {
+    "name": "nasa-20090033144.pdf",
+    "url": "https://ntrs.nasa.gov/api/citations/20090033144/downloads/20090033144.pdf",
+    "status": 200,
+    "sha256": "1320d26d855bda7851bf2a1817d1a660cfbe964bbd250c3bbb5c8f07367aada7",
+    "bytes": 4813145,
+    "accessed_date_utc": "2026-12-10"
+  },
+  {
+    "name": "nasa-20200002558.pdf",
+    "url": "https://ntrs.nasa.gov/api/citations/20200002558/downloads/20200002558.pdf",
+    "status": 200,
+    "sha256": "572106edbb6835f147946764ff5d2b65c6f65a2a4381cfeed6bbe39d368aa26e",
+    "bytes": 735974,
+    "accessed_date_utc": "2026-12-10"
+  },
+  {
+    "name": "nasa-20170011660.pdf",
+    "url": "https://ntrs.nasa.gov/api/citations/20170011660/downloads/20170011660.pdf",
+    "status": 200,
+    "sha256": "be833d5f4ab207c6d528b9b6257b57ac9f9a7004ceb6aef4fb92005a92b70a59",
+    "bytes": 666120,
+    "accessed_date_utc": "2026-12-10"
+  },
+  {
+    "name": "stress-2607.13444.pdf",
+    "url": "https://arxiv.org/pdf/2607.13444",
+    "status": 200,
+    "sha256": "6c3f8c2db54a2510ecfeff4e967a93bb42490801717d8ab47fda1327b4be7e03",
+    "bytes": 1642321,
+    "accessed_date_utc": "2026-12-10",
+    "observed_version": "2607.13444v2, 21 July 2026"
+  },
+  {
+    "name": "armadas-2025-maintenance.pdf",
+    "url": "https://ntrs.nasa.gov/api/citations/20250010156/downloads/ASCE_295.pdf",
+    "status": 200,
+    "sha256": "1e4913f54667bdfe367e6c47acab8eb2d03cc03a45774bf596987baa9b5018da",
+    "bytes": 594319,
+    "accessed_date_utc": "2026-12-10"
+  },
+  {
+    "name": "lattice-precision-2024.pdf",
+    "url": "https://ntrs.nasa.gov/api/citations/20240000666/downloads/IEEE-Aeroconf24-Precision_Final_shortname.pdf",
+    "status": 200,
+    "sha256": "b30f7cd0f7f3f337d7aa51ced542e86e592b3dbb9ca3f12bd7b3107cf0812cb0",
+    "bytes": 1534693,
+    "accessed_date_utc": "2026-12-10"
+  },
+  {
+    "name": "slam-gauge-1510.06263.pdf",
+    "url": "https://arxiv.org/pdf/1510.06263",
+    "status": 200,
+    "sha256": "71a678f51fcf78f64a20d87a37f212ebe8119a0b39c993b897a4de6d9024ef42",
+    "bytes": 519329,
+    "accessed_date_utc": "2026-12-10",
+    "observed_version": "1510.06263v3, 2 September 2016"
+  },
+  {
+    "name": "pose-2605.02054v1.pdf",
+    "url": "https://arxiv.org/pdf/2605.02054v1",
+    "accessed_utc": "2026-12-10T13:04:53.144495+00:00",
+    "status": 200,
+    "bytes": 654978,
+    "sha256": "cdd9347aae8c7482310f6a522063fe6d526fdd7db2d931e3e4fc5d255792da77",
+    "text_exit_code": 0
+  },
+  {
+    "name": "nist-registration.html",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6508671/",
+    "accessed_utc": "2026-12-10T13:04:53.493547+00:00",
+    "status": 200,
+    "bytes": 21527,
+    "sha256": "fbb1b122b68ea8df436e9849fc4be1f7eacc71d31d2c53da66b848d336cb7b44",
+    "content_status": "CAPTCHA response, not article; selected article text read via web tool"
+  },
+  {
+    "name": "aarest-overview.html",
+    "url": "https://www.pellegrino.caltech.edu/aarest1",
+    "accessed_utc": "2026-12-10T13:04:54.174954+00:00",
+    "status": 200,
+    "bytes": 107743,
+    "sha256": "9da8d96c00dfa0480293f1f65c910463a34be3ddf5b15c074d7c62b0119f593b"
   }
 ]

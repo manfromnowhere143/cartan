@@ -1,6 +1,14 @@
 # CARTAN memory
 
-Resume here: [10 December concentrated renewal handoff](checkpoints/research-20261210-minimum-support-handoff.md).
+Resume here: [10 December support/reference decision](checkpoints/research-20261210-support-reference.md).
+Read [ADR-014](../research/decisions/ADR-014.md) and the
+[updated strict brief](../docs/ADR-014-HANDOFF.md). Exact counterexamples constrain
+physical/reference overlap for usable service. No hardware winner or originality
+is established. Next close a joint physical envelope against conventional migration
+and external support. The complete stochastic/lifecycle investigation remains open.
+This supersedes the pending-ADR state below, while retaining earlier findings.
+
+Earlier: [10 December concentrated renewal handoff](checkpoints/research-20261210-minimum-support-handoff.md).
 Read [the strict brief](../docs/ADR-014-HANDOFF.md) and [latest problem](../research/foundations/minimum-support/next-problem.md).
 ADR-014 is unfinished. Retain ADR-009/013. The latest instruction narrows the
 immediate task to alternating renewal, induced failures, useful capability,

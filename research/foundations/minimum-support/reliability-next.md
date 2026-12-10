@@ -1,5 +1,10 @@
 # Reliability and supportability: next methods review
 
+**Continuation:** [ADR-014](../../decisions/ADR-014.md) and the
+[updated packet](README.md) supersede this note as the current work selection.
+The original requirements and unresolved research below remain historical context;
+the full stochastic extension is not claimed complete.
+
 10 December 2026. Added after Daniel's latest instruction. **Discovery only:**
 the records/excerpts below were located through primary NASA sources; their full
 methods have not been read in this block. Do not cite this queue as a completed

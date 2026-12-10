@@ -1,40 +1,40 @@
 # Minimum support for renewing the means of renewal
 
-10 December 2026. Research in progress toward ADR-014. **ADR-014 is not yet
-accepted or complete.** Daniel requested a continuation handoff before the session
-context became a reason to rush the physical design or its verification.
+10 December 2026. [ADR-014](../../decisions/ADR-014.md) accepts an analytical design
+constraint and selects the next architectural comparison. It does not accept a
+flight architecture, hardware, mathematical novelty or comparative advantage.
+This continuation supersedes the earlier pending-decision handoff and the
+cassette-only candidate as the leading experiment. ADR-009/013 remain in force.
 
-The question is now specific: what additional physical support permits an active
-utility to be replaced, its temporary support to be replaced, and another useful
-change to be executed under the same declared service obligations?
+The central result is specific: preserving power and connectivity can leave a
+required service unobservable or insufficiently accurate. More redundant hardware
+cannot repair the wrong geometry. Conversely, no added sensing is warranted for
+a mode irrelevant to the service and next operation.
 
-- [ISS reconstruction and method review](sources.md): operational evidence,
-  exact paper versions, applicability and limits.
-- [Analytical design constraints](bounds.md): a shared-cut obstruction and a
-  restricted support-count bound, with assumptions and proof sketches.
-- [Candidate physical operation and unresolved requirements](candidate.md).
-- [Latest concentrated problem](next-problem.md): alternating renewal, induced
-  failure, capability acquisition and finite logistics; stop at the next scientific decision.
-- [Strict continuation instruction](../../../docs/ADR-014-HANDOFF.md).
-- [Reliability/supportability discovery queue](reliability-next.md), added under
-  Daniel's latest instruction; full-method review remains pending.
-- [Retrieval receipts](source-retrievals.json): hashes of accessed primary files;
-  source PDFs remain local scratch inputs and are not republished.
+- [Service overlap derivation](service-overlap.md): task-dependent identifiability,
+  rigid-reference geometry, conditional minimum counts and error limits.
+- [Competing physical organizations and experiment](architecture-comparison.md).
+- [Conditional reliability and capability boundary](reliability-boundary.md).
+- [Exact verification](verification.json) and [standalone checker](verify_overlap.py):
+  rational ranks, finite rotations and every declared individual-loss set.
+- [New source assessment](continuation-sources.md) and [retrieval receipts](source-retrievals.json).
+- [ISS reconstruction and temporal methods](sources.md), [power bounds](bounds.md)
+  and [earlier subsystem candidate](candidate.md), retained with their original scope.
+- [Continuation brief](../../../docs/ADR-014-HANDOFF.md).
 
-The consequential constraint is already clear within its stated model: adding
-providers upstream of a common removable connection cannot keep an unbuffered
-load downstream powered while that connection is absent. The architecture must
-provide a path or reserve across that boundary, permit an interruption, or move
-the useful service. More upstream redundancy alone does not solve it.
+Reproduce the mathematical controls with:
 
-The bound is elementary conservation/cut reasoning, not a new CARTAN theorem.
-The support-count construction remains an idealized model. No new numerical
-study, physical test, hardware selection or comparative advantage is reported.
-The next session must verify the derivation and constrain an actual construction
-before closing ADR-014. Existing ADR-013 results retain their original scope.
+```sh
+python3 research/foundations/minimum-support/verify_overlap.py
+```
 
-Latest scope: the [concentrated problem](next-problem.md) supersedes the broad
-reliability/mission survey as the immediate task. The latter remains background.
-Extend ADR-013's actual semantics; preserve useful capability as well as reliability.
-No arbitrary numerical example or premature demonstrator selection. External
-assessments remain adversarial input, not architectural authority.
+Two executions agreed byte-for-byte. No hardware values, measured noise, failure
+probabilities or costs enter the check. Elimination uses exact rational arithmetic.
+The nonlinear ambiguity witness supplies a separate geometric check. These results
+verify restricted mathematics, not a physical design.
+
+Next establish a jointly realizable support, access, calibration and useful-output
+envelope, including renewal of the carriers used by the preceding operation.
+Compare complete burden with ordinary service migration and external support.
+The [earlier concentrated brief](next-problem.md) preserves the larger reliability
+obligations; its full stochastic extension and broad mission trade remain unfinished.

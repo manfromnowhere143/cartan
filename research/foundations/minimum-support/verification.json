@@ -1,0 +1,55 @@
+{
+  "all_points_on_removed_common_carrier_rank": 0,
+  "coordinates": "dimensionless rational witnesses; no hardware parameters",
+  "evidence_class": "exact mathematical checks, not physical validation",
+  "finite_rotation_counterexample": "identical point observations, changed off-axis task",
+  "full_rank_but_ambiguous_with_bounded_noise": {
+    "a": "1/100",
+    "observations": "same exact midpoint under both poses",
+    "service_separation_squared": "2",
+    "stacked_noise_norm_squared_each": "1/20000"
+  },
+  "limitations": [
+    "no deformation or dynamics model",
+    "no bearing-only inference",
+    "no probability law",
+    "no hardware or comparative advantage"
+  ],
+  "loss_sets": {
+    "five_points_withdrawal_and_one_loss": {
+      "loss_sets_exhausted": 10,
+      "surviving_ranks": [
+        6
+      ]
+    },
+    "four_points_one_withdrawal": {
+      "loss_sets_exhausted": 4,
+      "surviving_ranks": [
+        6
+      ]
+    },
+    "four_points_withdrawal_and_one_loss": {
+      "loss_sets_exhausted": 6,
+      "surviving_ranks": [
+        5
+      ]
+    }
+  },
+  "methods": [
+    "rational row elimination",
+    "explicit proper finite rotation",
+    "exhaustion of declared individual point-loss sets"
+  ],
+  "ranks": {
+    "five_collinear": 5,
+    "planar_triangle": 6,
+    "single_point": 3,
+    "two_points": 5
+  },
+  "schema": "cartan.adr014.exact-witnesses.v1",
+  "status": "all declared witnesses verified",
+  "task_identifiability_for_collinear_points": {
+    "off_axis": false,
+    "on_axis": true
+  }
+}

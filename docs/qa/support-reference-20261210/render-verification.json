@@ -1,0 +1,26 @@
+[
+  {
+    "diagram": 1,
+    "format": "svg",
+    "exit_code": 0,
+    "sha256": "01b9c17f9fdcd6b42a70879b2da9a5dcf0005e5ab913b3d1de70b79f1960ce9a"
+  },
+  {
+    "diagram": 1,
+    "format": "png",
+    "exit_code": 0,
+    "sha256": "155611f0cd99707a870e845632419544fe018b1cb57335e82ba93926d1638bb1"
+  },
+  {
+    "diagram": 8,
+    "format": "svg",
+    "exit_code": 0,
+    "sha256": "59f6366edc162b829dd96f83e686c5a6fe3dc6286c9338c4f8dd97e398fa76c9"
+  },
+  {
+    "diagram": 8,
+    "format": "png",
+    "exit_code": 0,
+    "sha256": "887763e4dbc96af86973bc3bfb9c68322b865527fc2cd810d9c073456548d236"
+  }
+]

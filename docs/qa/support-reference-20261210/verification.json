@@ -1,0 +1,23 @@
+{
+  "entry_commit": "f45f4f79406e148d1f096ae20df68943d67ba2c8",
+  "continuation_entry": "aede1a74a68a85318702549521d9088b1423c491",
+  "entry_files_checked": 875,
+  "entry_files_changed": [
+    "README.md",
+    "docs/SESSION_HANDOFF.md",
+    "memory/INDEX.md",
+    "research/README.md",
+    "research/ROADMAP.md"
+  ],
+  "missing_entry_files": [],
+  "protected_setup_sha256": "037f8df30fff64f1b300f6c59a7be5f80fbe45530b91f21b057e20c49acda8d1",
+  "local_markdown_links_checked": 361,
+  "link_errors": [],
+  "source_byte_receipts_checked": 26,
+  "mermaid_count": 8,
+  "changed_mermaid_from_continuation_entry": [
+    1,
+    8
+  ],
+  "scientific_check": "Two byte-identical exact runs; see retained verification.json. Earlier studies not rerun."
+}
