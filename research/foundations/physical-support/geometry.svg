@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="0 0 1200 950" role="img" aria-labelledby="title desc">
+<title id="title">Separate the mechanical reach from the thermal path</title>
+<desc id="desc">Dimensioned schematic of a shared 500 millimeter mechanical fixture and 100 millimeter thermal shunt beside a 350 millimeter carrier opening. Four bays are served one at a time. This is a concept projection, not a fabrication drawing or a verified collision model.</desc>
+<defs>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#173746"/></marker>
+ <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10L10 0" stroke="#dbe3e7"/></pattern>
+</defs>
+<rect width="1200" height="950" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#173746">
+ <text x="45" y="42" font-size="27" font-weight="bold">Separate mechanical reach from thermal transport</text>
+ <text x="45" y="72" font-size="17">Dimensioned concept projection · four 350 mm bays at 450 mm pitch · one exchange at a time</text>
+ <text x="45" y="98" font-size="15">Not a fabrication drawing, connector selection, collision certification or flight-qualified design.</text>
+
+ <path d="M80 130H580" stroke="#173746" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+ <text x="330" y="121" text-anchor="middle" font-size="17">500 mm effective mechanical span</text>
+ <rect x="55" y="145" width="25" height="65" fill="#173746"/>
+ <rect x="80" y="145" width="500" height="60" fill="#d8e7ee" stroke="#173746" stroke-width="2"/>
+ <text x="105" y="171" font-size="17">Shared aluminum tube</text>
+ <text x="105" y="194" font-size="16">60 × 60 mm outer section · 2 mm wall</text>
+ <text x="45" y="238" font-size="15">Independent root;</text>
+ <text x="45" y="258" font-size="15">end fixtures unselected</text>
+ <rect x="500" y="220" width="350" height="350" rx="4" fill="#f5f8f9" stroke="#173746" stroke-width="2"/>
+ <rect x="515" y="235" width="320" height="320" fill="url(#hatch)" stroke="#899ca6" stroke-dasharray="7 5"/>
+ <path d="M580 205V220" stroke="#173746" stroke-width="6"/>
+ <path d="M580 235V295" stroke="#173746" stroke-width="2" marker-end="url(#arrow)"/>
+ <text x="600" y="268" font-size="16">400 N test load</text>
+ <text x="675" y="355" text-anchor="middle" font-size="20" font-weight="bold">Operating payload stays</text>
+ <text x="675" y="384" text-anchor="middle" font-size="16">Primary carrier beneath it</text>
+ <text x="675" y="410" text-anchor="middle" font-size="16">is withdrawn through the front</text>
+ <text x="675" y="480" text-anchor="middle" font-size="16">Hot port ≤ 295 K</text>
+ <text x="675" y="504" text-anchor="middle" font-size="16">100 W net path heat</text>
+
+ <rect x="850" y="300" width="100" height="150" fill="#d0eee8" stroke="#087e79" stroke-width="2"/>
+ <rect x="820" y="300" width="30" height="150" fill="#79b7ac" stroke="#087e79"/>
+ <rect x="950" y="300" width="30" height="150" fill="#79b7ac" stroke="#087e79"/>
+ <rect x="980" y="265" width="25" height="240" fill="#087e79"/>
+ <path d="M850 280H950" stroke="#173746" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+ <text x="900" y="268" text-anchor="middle" font-size="16">100 mm</text>
+ <path d="M820 472H980" stroke="#173746" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+ <text x="900" y="494" text-anchor="middle" font-size="14">160 mm with end clamps</text>
+ <text x="900" y="355" text-anchor="middle" font-size="16">Short</text>
+ <text x="900" y="378" text-anchor="middle" font-size="16">thermal</text>
+ <text x="900" y="401" text-anchor="middle" font-size="16">shunt</text>
+ <text x="1020" y="300" font-size="15">Alternate sink</text>
+ <text x="1020" y="322" font-size="15">285 K</text>
+ <text x="1020" y="358" font-size="15">Outside the</text>
+ <text x="1020" y="380" font-size="15">removed carrier</text>
+ <text x="870" y="530" font-size="15">150 mm width · ≤ 10 mm stack</text>
+ <text x="870" y="552" font-size="15">Reserved side corridor</text>
+
+ <path d="M500 600H850" stroke="#173746" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+ <text x="675" y="625" text-anchor="middle" font-size="17">350 mm clear front opening</text>
+ <path d="M675 637V685" stroke="#173746" stroke-width="2" marker-end="url(#arrow)"/>
+ <text x="695" y="672" font-size="16">Carrier extraction; helper stays clear</text>
+
+ <text x="45" y="330" font-size="20" font-weight="bold">Conventional comparator</text>
+ <text x="45" y="359" font-size="16">One fixed short bypass at each bay</text>
+ <rect x="70" y="405" width="100" height="20" fill="#d8e7ee" stroke="#173746" stroke-width="2"/>
+ <path d="M70 455H170" stroke="#173746" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+ <text x="120" y="482" text-anchor="middle" font-size="16">100 mm</text>
+ <text x="190" y="414" font-size="16">20 × 20 × 2 mm tube</text>
+ <text x="45" y="519" font-size="16">Same short thermal mechanism;</text>
+ <text x="45" y="543" font-size="16">ordinary bolts may replace robot heads.</text>
+ <text x="45" y="577" font-size="16">Both sides pay for all contacts, ports,</text>
+ <text x="45" y="601" font-size="16">restraints, access, spares and renewal.</text>
+
+ <path d="M45 716H1155" stroke="#ccd9df"/>
+ <text x="45" y="751" font-size="20" font-weight="bold">Replace the support, then prove another change is attainable</text>
+ <text x="45" y="784" font-size="17">Primary on → attach / verify alternate paths → replace carrier → commission primary → renew helper → repeat</text>
+ <text x="45" y="825" font-size="16">Common boundary: radiator / cold bus, main frame, service station, manipulator, references and finite spare supply.</text>
+ <text x="45" y="851" font-size="16">Their availability is assumed for this finite experiment; their own replacement is not established by this drawing.</text>
+ <text x="45" y="893" font-size="16" font-weight="bold">Compact local supports erase the shared design’s bulk saving. Complete assembly mass remains unmeasured.</text>
+ <text x="45" y="920" font-size="15">Source: CARTAN physical-support/RESULT.md and results.json · declared geometry, not a demonstrated machine</text>
+</g></svg>

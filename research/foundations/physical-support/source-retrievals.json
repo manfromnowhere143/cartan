@@ -1,0 +1,117 @@
+{
+  "access_date": "2026-12-10",
+  "unique_pdf_sources_attempted": 12,
+  "retrieved_bytes": 40574815,
+  "records": [
+    {
+      "id": "isam-2026",
+      "url": "https://assets.science.nasa.gov/content/dam/science/missions/isam/ISAM_State_of_Play_2026.pdf",
+      "status": "retrieved",
+      "bytes": 5845784,
+      "sha256": "6e10281bb0a757acf80e14c3ca6bc3550520d4d21d1b2740f7b09397b0920860",
+      "pdf_pages": "454",
+      "seconds": 1.736
+    },
+    {
+      "id": "mit-icra-2024",
+      "url": "https://cba.mit.edu/docs/papers/24.05.ICRA.pdf",
+      "status": "retrieved",
+      "bytes": 3025572,
+      "sha256": "c313fc17a45bdcf946ccc02a06a09f0b72157898b2ac4d12c08c6dcee13f2f29",
+      "pdf_pages": "8",
+      "seconds": 3.672
+    },
+    {
+      "id": "hotdock-ddf",
+      "url": "https://www.h2020-mosar.eu/wp-content/uploads/2021/08/MOSAR-WP3-D3.7-SA_1.1.0-HOTDOCK-Design-Definition-File.pdf",
+      "status": "retrieved",
+      "bytes": 5330731,
+      "sha256": "6512139427e740501c02cd3c7e2c237b67cf201cb6171e19603163fb42a9560d",
+      "pdf_pages": "76",
+      "seconds": 1.165
+    },
+    {
+      "id": "mosar-design",
+      "url": "https://www.h2020-mosar.eu/wp-content/uploads/2021/08/MOSAR-WP3-D3.6-SA_1.2.0-Detailed-Design-Document.pdf",
+      "status": "retrieved",
+      "bytes": 9019909,
+      "sha256": "f272fcbf7e08e05a85aa8b4dd449f9ab46f5a60357f92bb02efdf874fe93fbdd",
+      "pdf_pages": "125",
+      "seconds": 1.218
+    },
+    {
+      "id": "hotdock-manual",
+      "url": "https://www.h2020-mosar.eu/wp-content/uploads/2020/06/MOSAR-WP2-D2.7-SA_1.0.0-HOTDOCK-User-Manual-.pdf",
+      "status": "retrieved",
+      "bytes": 2080226,
+      "sha256": "9a9c929b7dff78f0fe9595a5e2f90bcc12321b2e63e94277152239c72938fe17",
+      "pdf_pages": "27",
+      "seconds": 0.762
+    },
+    {
+      "id": "assembly-compliance",
+      "url": "https://ntrs.nasa.gov/api/citations/20240000491/downloads/Automated_Multi_Robot_Assembly_JG.pdf",
+      "status": "retrieved",
+      "bytes": 5188439,
+      "sha256": "dfda6d589aa36b5bb6f61b72557e0d9c46b57dfbef47f2d6c54728e416eba258",
+      "pdf_pages": "12",
+      "seconds": 4.405
+    },
+    {
+      "id": "armadas",
+      "url": "https://ntrs.nasa.gov/api/citations/20230005194/downloads/SciRobotics-ARMADAS_System_Paper_Distribution.pdf",
+      "status": "retrieved",
+      "bytes": 1931039,
+      "sha256": "bf0c767ee121236a2f3eb7dd4e47159ae616ffe5a9ca667315f98694add372b1",
+      "pdf_pages": "29",
+      "seconds": 3.706
+    },
+    {
+      "id": "assemblers",
+      "url": "https://ntrs.nasa.gov/api/citations/20205007550/downloads/Assemblers_Ascend_v2.7.pdf",
+      "status": "retrieved",
+      "bytes": 6914847,
+      "sha256": "2945ca6d43cc66a4af125562a1680dee45288c12f2bbe87869e65dacacc0b56d",
+      "pdf_pages": "23",
+      "seconds": 3.532
+    },
+    {
+      "id": "pgs",
+      "url": "https://industrial.panasonic.com/cdbs/www-data/pdf/AYA0000/AYA0000C59.pdf",
+      "status": "unavailable",
+      "error": "The read operation timed out",
+      "seconds": 30.35
+    },
+    {
+      "id": "pcm-handbook",
+      "url": "https://ecss.nl/wp-content/uploads/handbooks/ecss-e-hb/ECSS-E-HB-31-01_Part10A.pdf",
+      "status": "unavailable",
+      "error": "The read operation timed out",
+      "seconds": 30.281
+    },
+    {
+      "id": "pcm-transfer",
+      "url": "https://ntrs.nasa.gov/api/citations/20120015406/downloads/20120015406.pdf",
+      "status": "retrieved",
+      "bytes": 628167,
+      "sha256": "c7e38e27cd0a24e2e72798ce54d0f889643508c71e3a5b690a5f90f633ebcdae",
+      "pdf_pages": "10",
+      "seconds": 2.689
+    },
+    {
+      "id": "qstore",
+      "url": "https://redwirespace.com/wp-content/uploads/2023/06/redwire-qstore-flysheet.pdf",
+      "status": "unavailable",
+      "error": "HTTP Error 520: <none>",
+      "seconds": 13.194
+    },
+    {
+      "id": "pgs-manufacturer-mirror",
+      "url": "https://mediap.industry.panasonic.eu/assets/imported/industrial.panasonic.com/cdbs/www-data/pdf/AYA0000/AYA0000C59.pdf",
+      "reason": "Original URL timed out locally; manufacturer mirror is an alternate retrieval of the same source.",
+      "status": "retrieved",
+      "bytes": 610101,
+      "sha256": "8b5bec4c3d3dfcbc66782817acbe30744b2ba01cd75c78ca0406b27c70454293"
+    }
+  ]
+}

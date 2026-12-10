@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="title desc">
+<title id="title">Maximum extra mass that sharing can afford</title>
+<desc id="desc">Conditional calculated allowance for a shared short graphite shunt and 500 millimeter fixture compared with four permanent local bypasses. Contact resistance is a design requirement, not measured data.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#122c3a">
+<text x="48" y="36" font-size="25" font-weight="bold">Sharing must earn its deployment and renewal hardware</text>
+<text x="48" y="62" font-size="16">100 W · 10 K · four compact local brackets · 100 mm thermal shunt · no measurements</text>
+<rect x="678.75" y="90" width="211.25" height="380" fill="#f5e5dd"/>
+<text x="688.75" y="115" font-size="14">Exceeds 10 mm stack</text>
+<path d="M110 470.0H890" stroke="#d7e0e5"/>
+<text x="95" y="475.0" text-anchor="end" font-size="14">-0.4</text>
+<path d="M110 406.66666666666663H890" stroke="#d7e0e5"/>
+<text x="95" y="411.66666666666663" text-anchor="end" font-size="14">0.0</text>
+<path d="M110 343.3333333333333H890" stroke="#d7e0e5"/>
+<text x="95" y="348.3333333333333" text-anchor="end" font-size="14">0.4</text>
+<path d="M110 280.0H890" stroke="#d7e0e5"/>
+<text x="95" y="285.0" text-anchor="end" font-size="14">0.8</text>
+<path d="M110 216.66666666666663H890" stroke="#d7e0e5"/>
+<text x="95" y="221.66666666666663" text-anchor="end" font-size="14">1.2</text>
+<path d="M110 153.33333333333331H890" stroke="#d7e0e5"/>
+<text x="95" y="158.33333333333331" text-anchor="end" font-size="14">1.6</text>
+<path d="M110 90.0H890" stroke="#d7e0e5"/>
+<text x="95" y="95.0" text-anchor="end" font-size="14">2.0</text>
+<path d="M110.0 90V470" stroke="#e3e9ed"/>
+<text x="110.0" y="495" text-anchor="middle" font-size="14">0.00</text>
+<path d="M305.0 90V470" stroke="#e3e9ed"/>
+<text x="305.0" y="495" text-anchor="middle" font-size="14">0.02</text>
+<path d="M500.0 90V470" stroke="#e3e9ed"/>
+<text x="500.0" y="495" text-anchor="middle" font-size="14">0.04</text>
+<path d="M695.0 90V470" stroke="#e3e9ed"/>
+<text x="695.0" y="495" text-anchor="middle" font-size="14">0.06</text>
+<path d="M890.0 90V470" stroke="#e3e9ed"/>
+<text x="890.0" y="495" text-anchor="middle" font-size="14">0.08</text>
+<polyline points="110.00,424.82 119.75,424.25 129.50,423.67 139.25,423.07 149.00,422.47 158.75,421.85 168.50,421.22 178.25,420.57 188.00,419.91 197.75,419.24 207.50,418.55 217.25,417.84 227.00,417.12 236.75,416.39 246.50,415.63 256.25,414.86 266.00,414.07 275.75,413.26 285.50,412.43 295.25,411.59 305.00,410.71 314.75,409.82 324.50,408.91 334.25,407.97 344.00,407.00 353.75,406.01 363.50,405.00 373.25,403.95 383.00,402.88 392.75,401.78 402.50,400.64 412.25,399.47 422.00,398.27 431.75,397.03 441.50,395.76 451.25,394.44 461.00,393.09 470.75,391.69 480.50,390.24 490.25,388.75 500.00,387.21 509.75,385.62 519.50,383.97 529.25,382.26 539.00,380.50 548.75,378.67 558.50,376.77 568.25,374.80 578.00,372.75 587.75,370.62 597.50,368.41 607.25,366.11 617.00,363.71 626.75,361.21 636.50,358.60 646.25,355.88 656.00,353.03 665.75,350.05 675.50,346.92 685.25,343.65 695.00,340.21 704.75,336.59 714.50,332.79 724.25,328.77 734.00,324.54 743.75,320.06 753.50,315.32 763.25,310.29 773.00,304.95 782.75,299.27 792.50,293.20 802.25,286.72 812.00,279.77 821.75,272.31 831.50,264.28 841.25,255.60 851.00,246.20 860.75,235.98 870.50,224.83 880.25,212.62 890.00,199.19" fill="none" stroke="#067a83" stroke-width="3"/>
+<circle cx="305.0" cy="410.7148541666667" r="6" fill="#b94920"/>
+<path d="M309.0 402.7148541666667L323.0 355.7148541666667" stroke="#b94920" fill="none"/>
+<text x="323.0" y="345.7148541666667" font-size="17">Target R_c = 0.02 K/W: -0.026 kg</text>
+<text x="500" y="535" text-anchor="middle" font-size="17">Aggregate contact + spreading resistance, R_c (K/W)</text>
+<text transform="translate(30 290) rotate(-90)" text-anchor="middle" font-size="17">Allowed H_shared − H_local (kg)</text>
+<text x="48" y="568" font-size="15">Higher resistance increases conductor mass in BOTH designs; it is not a reason to worsen an interface.</text>
+<text x="48" y="590" font-size="15">At R_c ≥ 0.10 K/W no finite conductor meets the requirement. Near-limit stacks may not fit.</text>
+</g></svg>

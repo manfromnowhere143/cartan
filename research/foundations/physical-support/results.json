@@ -1,0 +1,581 @@
+{
+  "co_routed_tube_ideal_heat_W": 1.4282778678901253,
+  "comparisons": [
+    {
+      "contact_budget_K_W": 0.0,
+      "fixed_bulk_kg": 7.172641965773549,
+      "material": "6061-T6",
+      "maximum_extra_shared_overhead_kg": 4.7919614743301615,
+      "shared_long_bulk_kg": 44.483412286084686,
+      "shared_short_bulk_kg": 2.3806804914433877
+    },
+    {
+      "contact_budget_K_W": 0.02,
+      "fixed_bulk_kg": 8.926837590936316,
+      "material": "6061-T6",
+      "maximum_extra_shared_overhead_kg": 6.107608193202237,
+      "shared_long_bulk_kg": 55.447134943351976,
+      "shared_short_bulk_kg": 2.81922939773408
+    },
+    {
+      "contact_budget_K_W": 0.0,
+      "fixed_bulk_kg": 0.6305200000000001,
+      "material": "PGS-25um",
+      "maximum_extra_shared_overhead_kg": -0.11463000000000056,
+      "shared_long_bulk_kg": 3.5951500000000007,
+      "shared_short_bulk_kg": 0.7451500000000006
+    },
+    {
+      "contact_budget_K_W": 0.02,
+      "fixed_bulk_kg": 0.7492700000000001,
+      "material": "PGS-25um",
+      "maximum_extra_shared_overhead_kg": -0.02556750000000052,
+      "shared_long_bulk_kg": 4.3373375,
+      "shared_short_bulk_kg": 0.7748375000000006
+    },
+    {
+      "contact_budget_K_W": 0.0,
+      "fixed_bulk_kg": 0.592443076923077,
+      "material": "PGS-10um",
+      "maximum_extra_shared_overhead_kg": -0.1431876923076929,
+      "shared_long_bulk_kg": 3.3571692307692316,
+      "shared_short_bulk_kg": 0.7356307692307699
+    },
+    {
+      "contact_budget_K_W": 0.02,
+      "fixed_bulk_kg": 0.7016738461538461,
+      "material": "PGS-10um",
+      "maximum_extra_shared_overhead_kg": -0.06126461538461603,
+      "shared_long_bulk_kg": 4.039861538461539,
+      "shared_short_bulk_kg": 0.7629384615384621
+    }
+  ],
+  "contact_limit_K_W": 0.1,
+  "curve_contact_K_W_and_overhead_kg": [
+    [
+      0.0,
+      -0.11463000000000056
+    ],
+    [
+      0.001,
+      -0.11103151515151566
+    ],
+    [
+      0.002,
+      -0.10735959183673527
+    ],
+    [
+      0.003,
+      -0.10361195876288709
+    ],
+    [
+      0.004,
+      -0.09978625000000052
+    ],
+    [
+      0.005,
+      -0.09588000000000052
+    ],
+    [
+      0.006,
+      -0.09189063829787292
+    ],
+    [
+      0.007,
+      -0.08781548387096827
+    ],
+    [
+      0.008,
+      -0.08365173913043533
+    ],
+    [
+      0.009,
+      -0.0793964835164841
+    ],
+    [
+      0.01,
+      -0.07504666666666726
+    ],
+    [
+      0.011,
+      -0.07059910112359613
+    ],
+    [
+      0.012,
+      -0.0660504545454551
+    ],
+    [
+      0.013,
+      -0.061397241379310796
+    ],
+    [
+      0.014,
+      -0.056635813953488934
+    ],
+    [
+      0.015,
+      -0.05176235294117704
+    ],
+    [
+      0.016,
+      -0.04677285714285773
+    ],
+    [
+      0.017,
+      -0.041663132530121216
+    ],
+    [
+      0.018,
+      -0.0364287804878054
+    ],
+    [
+      0.019,
+      -0.031065185185185862
+    ],
+    [
+      0.02,
+      -0.02556750000000052
+    ],
+    [
+      0.021,
+      -0.019930632911392965
+    ],
+    [
+      0.022,
+      -0.014149230769231358
+    ],
+    [
+      0.023,
+      -0.008217662337662968
+    ],
+    [
+      0.024,
+      -0.0021300000000005204
+    ],
+    [
+      0.025,
+      0.0041199999999995685
+    ],
+    [
+      0.026,
+      0.010538918918918339
+    ],
+    [
+      0.027,
+      0.017133698630136363
+    ],
+    [
+      0.028,
+      0.02391166666666622
+    ],
+    [
+      0.029,
+      0.030880563380281223
+    ],
+    [
+      0.03,
+      0.038048571428570876
+    ],
+    [
+      0.031,
+      0.0454243478260864
+    ],
+    [
+      0.032,
+      0.05301705882352892
+    ],
+    [
+      0.033,
+      0.06083641791044736
+    ],
+    [
+      0.034,
+      0.06889272727272677
+    ],
+    [
+      0.035,
+      0.07719692307692261
+    ],
+    [
+      0.036,
+      0.08576062499999948
+    ],
+    [
+      0.037,
+      0.09459619047618972
+    ],
+    [
+      0.038,
+      0.10371677419354774
+    ],
+    [
+      0.039,
+      0.1131363934426225
+    ],
+    [
+      0.04,
+      0.12286999999999948
+    ],
+    [
+      0.041,
+      0.1329335593220332
+    ],
+    [
+      0.042,
+      0.14334413793103395
+    ],
+    [
+      0.043,
+      0.15411999999999948
+    ],
+    [
+      0.044,
+      0.16528071428571367
+    ],
+    [
+      0.045,
+      0.1768472727272722
+    ],
+    [
+      0.046,
+      0.18884222222222158
+    ],
+    [
+      0.047,
+      0.20128981132075408
+    ],
+    [
+      0.048,
+      0.21421615384615345
+    ],
+    [
+      0.049,
+      0.22764941176470532
+    ],
+    [
+      0.05,
+      0.2416199999999994
+    ],
+    [
+      0.051,
+      0.25616081632653
+    ],
+    [
+      0.052,
+      0.2713074999999995
+    ],
+    [
+      0.053,
+      0.2870987234042549
+    ],
+    [
+      0.054,
+      0.3035765217391301
+    ],
+    [
+      0.055,
+      0.3207866666666662
+    ],
+    [
+      0.056,
+      0.33877909090909053
+    ],
+    [
+      0.057,
+      0.35760837209302265
+    ],
+    [
+      0.058,
+      0.3773342857142853
+    ],
+    [
+      0.059,
+      0.3980224390243897
+    ],
+    [
+      0.06,
+      0.4197449999999995
+    ],
+    [
+      0.061,
+      0.4425815384615378
+    ],
+    [
+      0.062,
+      0.4666199999999995
+    ],
+    [
+      0.063,
+      0.4919578378378372
+    ],
+    [
+      0.064,
+      0.518703333333333
+    ],
+    [
+      0.065,
+      0.5469771428571423
+    ],
+    [
+      0.066,
+      0.5769141176470586
+    ],
+    [
+      0.067,
+      0.6086654545454541
+    ],
+    [
+      0.068,
+      0.6424012499999997
+    ],
+    [
+      0.069,
+      0.6783135483870965
+    ],
+    [
+      0.07,
+      0.7166199999999999
+    ],
+    [
+      0.071,
+      0.7575682758620682
+    ],
+    [
+      0.072,
+      0.8014414285714276
+    ],
+    [
+      0.073,
+      0.8485644444444437
+    ],
+    [
+      0.074,
+      0.8993123076923067
+    ],
+    [
+      0.075,
+      0.9541199999999995
+    ],
+    [
+      0.076,
+      1.0134949999999994
+    ],
+    [
+      0.077,
+      1.0780330434782606
+    ],
+    [
+      0.078,
+      1.148438181818181
+    ],
+    [
+      0.079,
+      1.225548571428571
+    ],
+    [
+      0.08,
+      1.3103699999999994
+    ]
+  ],
+  "evidence_class": "Conditional analytical design comparison; no physical validation or calibrated uncertainty",
+  "fit_limit_contact_K_W": 0.05833333333333333,
+  "initial_40mm_comparator_allowance_kg": 0.1472324999999991,
+  "members": {
+    "initial_40mm_comparator": {
+      "area_m2": 0.0003039999999999998,
+      "elastic_modulus_Pa": 70358592182.7291,
+      "fem_free_residual_N_or_Nm": 1.6407284419983625e-08,
+      "fem_tip_deflection_mm": 0.02583037436404107,
+      "ideal_deflection_requirement_pass": true,
+      "inertia_m4": 7.336533333333327e-08,
+      "length_m": 0.1,
+      "mass_kg": 0.08207999999999994,
+      "peak_bending_stress_MPa": 10.904332654841532,
+      "root_moment_Nm": 40.0,
+      "tip_deflection_mm": 0.025830374364043007,
+      "wall_m": 0.002,
+      "width_m": 0.04
+    },
+    "local": {
+      "area_m2": 0.00014400000000000003,
+      "elastic_modulus_Pa": 70358592182.7291,
+      "fem_free_residual_N_or_Nm": 3.0195224098861217e-09,
+      "fem_tip_deflection_mm": 0.24073348899175676,
+      "ideal_deflection_requirement_pass": true,
+      "inertia_m4": 7.872e-09,
+      "length_m": 0.1,
+      "mass_kg": 0.03888000000000001,
+      "peak_bending_stress_MPa": 50.81300813008131,
+      "root_moment_Nm": 40.0,
+      "tip_deflection_mm": 0.24073348899171773,
+      "wall_m": 0.002,
+      "width_m": 0.02
+    },
+    "shared": {
+      "area_m2": 0.00046400000000000044,
+      "elastic_modulus_Pa": 70358592182.7291,
+      "fem_free_residual_N_or_Nm": 2.0721927285194397e-08,
+      "fem_tip_deflection_mm": 0.9094792513510549,
+      "ideal_deflection_requirement_pass": true,
+      "inertia_m4": 2.6045866666666683e-07,
+      "length_m": 0.5,
+      "mass_kg": 0.6264000000000006,
+      "peak_bending_stress_MPa": 23.03628470800228,
+      "root_moment_Nm": 200.0,
+      "tip_deflection_mm": 0.9094792513508863,
+      "wall_m": 0.002,
+      "width_m": 0.06
+    }
+  },
+  "property_inputs": {
+    "density_aluminum_kg_m3": 2700.0,
+    "integral_k_285_295_W_m": 1539.092530054013,
+    "k_at_290K_W_mK": 153.9133893512905,
+    "nist_E_coefficients": [
+      77.71221,
+      0.01030646,
+      -0.00029241,
+      8.9936e-07,
+      -1.0709e-09
+    ],
+    "nist_k_coefficients": [
+      0.07918,
+      1.0957,
+      -0.07277,
+      0.08084,
+      0.02803,
+      -0.09464,
+      0.04179,
+      -0.00571,
+      0.0
+    ],
+    "pgs_10um": {
+      "density_kg_m3": 2130,
+      "k_in_plane_W_mK": 1950
+    },
+    "pgs_25um": {
+      "density_kg_m3": 1900,
+      "k_in_plane_W_mK": 1600
+    }
+  },
+  "required_graphite_25um_layers_at_rc002": 209,
+  "requirements": {
+    "bays": 4,
+    "cold_K": 285.0,
+    "fixture_force_N": 400,
+    "fixture_ideal_tip_limit_mm": 1,
+    "heat_W": 100.0,
+    "hot_limit_K": 295.0
+  },
+  "solid_60mm_envelope_ideal_heat_W": 11.081466216388893,
+  "thermal_paths": [
+    {
+      "bulk_area_m2": 0.006497335153494026,
+      "bulk_mass_kg": 1.7542804914433872,
+      "contact_budget_K_W": 0.0,
+      "endpoint_integral_W_m": 1539.092530054013,
+      "length_m": 0.1,
+      "material": "6061-T6",
+      "stack_thickness_at_150mm_width_mm": 43.315567689960176
+    },
+    {
+      "bulk_area_m2": 0.00812159036197807,
+      "bulk_mass_kg": 2.192829397734079,
+      "contact_budget_K_W": 0.02,
+      "endpoint_integral_W_m": 1231.2859371504217,
+      "length_m": 0.1,
+      "material": "6061-T6",
+      "stack_thickness_at_150mm_width_mm": 54.14393574652048
+    },
+    {
+      "bulk_area_m2": 0.032486675767470136,
+      "bulk_mass_kg": 43.85701228608468,
+      "contact_budget_K_W": 0.0,
+      "endpoint_integral_W_m": 1539.092530054013,
+      "length_m": 0.5,
+      "material": "6061-T6",
+      "stack_thickness_at_150mm_width_mm": 216.5778384498009
+    },
+    {
+      "bulk_area_m2": 0.04060795180989035,
+      "bulk_mass_kg": 54.82073494335197,
+      "contact_budget_K_W": 0.02,
+      "endpoint_integral_W_m": 1231.2859371504217,
+      "length_m": 0.5,
+      "material": "6061-T6",
+      "stack_thickness_at_150mm_width_mm": 270.7196787326024
+    },
+    {
+      "bulk_area_m2": 0.000625,
+      "bulk_mass_kg": 0.11875000000000001,
+      "contact_budget_K_W": 0.0,
+      "endpoint_integral_W_m": 16000.0,
+      "length_m": 0.1,
+      "material": "PGS-25um",
+      "stack_thickness_at_150mm_width_mm": 4.166666666666667
+    },
+    {
+      "bulk_area_m2": 0.00078125,
+      "bulk_mass_kg": 0.1484375,
+      "contact_budget_K_W": 0.02,
+      "endpoint_integral_W_m": 12800.0,
+      "length_m": 0.1,
+      "material": "PGS-25um",
+      "stack_thickness_at_150mm_width_mm": 5.208333333333334
+    },
+    {
+      "bulk_area_m2": 0.003125,
+      "bulk_mass_kg": 2.96875,
+      "contact_budget_K_W": 0.0,
+      "endpoint_integral_W_m": 16000.0,
+      "length_m": 0.5,
+      "material": "PGS-25um",
+      "stack_thickness_at_150mm_width_mm": 20.833333333333336
+    },
+    {
+      "bulk_area_m2": 0.00390625,
+      "bulk_mass_kg": 3.7109375,
+      "contact_budget_K_W": 0.02,
+      "endpoint_integral_W_m": 12800.0,
+      "length_m": 0.5,
+      "material": "PGS-25um",
+      "stack_thickness_at_150mm_width_mm": 26.041666666666668
+    },
+    {
+      "bulk_area_m2": 0.0005128205128205128,
+      "bulk_mass_kg": 0.10923076923076923,
+      "contact_budget_K_W": 0.0,
+      "endpoint_integral_W_m": 19500.0,
+      "length_m": 0.1,
+      "material": "PGS-10um",
+      "stack_thickness_at_150mm_width_mm": 3.4188034188034186
+    },
+    {
+      "bulk_area_m2": 0.000641025641025641,
+      "bulk_mass_kg": 0.13653846153846153,
+      "contact_budget_K_W": 0.02,
+      "endpoint_integral_W_m": 15600.0,
+      "length_m": 0.1,
+      "material": "PGS-10um",
+      "stack_thickness_at_150mm_width_mm": 4.273504273504274
+    },
+    {
+      "bulk_area_m2": 0.002564102564102564,
+      "bulk_mass_kg": 2.730769230769231,
+      "contact_budget_K_W": 0.0,
+      "endpoint_integral_W_m": 19500.0,
+      "length_m": 0.5,
+      "material": "PGS-10um",
+      "stack_thickness_at_150mm_width_mm": 17.094017094017097
+    },
+    {
+      "bulk_area_m2": 0.003205128205128205,
+      "bulk_mass_kg": 3.4134615384615383,
+      "contact_budget_K_W": 0.02,
+      "endpoint_integral_W_m": 15600.0,
+      "length_m": 0.5,
+      "material": "PGS-10um",
+      "stack_thickness_at_150mm_width_mm": 21.367521367521366
+    }
+  ]
+}

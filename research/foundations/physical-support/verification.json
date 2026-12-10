@@ -1,0 +1,16 @@
+{
+  "beam_method": "Assembled 8-element Euler-Bernoulli stiffness equations; clamped root; reaction equilibrium checked",
+  "contact_limit_rejected": true,
+  "discrete_heat_flux_max_W": 100.00000000001137,
+  "discrete_heat_flux_min_W": 99.99999999998863,
+  "discrete_hot_cold_temperature_K": [
+    295.0,
+    285.0
+  ],
+  "nonuniform_equal_volume_heat_W": 78.94736842105519,
+  "physical_validation": false,
+  "quadrature_relative_difference": 3.3598756407608255e-12,
+  "randomized_inputs": false,
+  "result_sha256": "aeb3b251cbd8bf7a0f9d588f2091453564ce0ffd1f4fe8d69c95cd33d9602755",
+  "source_sha256": "1ea965157529f3e7c27467cd91a02bfe7bc7e5f2e90c7b6c1e4bbdf66e973964"
+}
