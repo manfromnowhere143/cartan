@@ -3,28 +3,24 @@
     "diagram": 1,
     "format": "svg",
     "exit_code": 0,
-    "seconds": 1.908,
-    "stderr": ""
+    "seconds": 1.761
   },
   {
     "diagram": 1,
     "format": "png",
     "exit_code": 0,
-    "seconds": 1.843,
-    "stderr": ""
+    "seconds": 1.643
   },
   {
     "diagram": 8,
     "format": "svg",
     "exit_code": 0,
-    "seconds": 1.647,
-    "stderr": ""
+    "seconds": 1.527
   },
   {
     "diagram": 8,
     "format": "png",
     "exit_code": 0,
-    "seconds": 1.677,
-    "stderr": ""
+    "seconds": 1.64
   }
 ]

@@ -1,20 +1,21 @@
 # CARTAN research priorities
 
-## Pending ADR-014: physical renewal, reliability and lifecycle value
+## Pending ADR-014: one concentrated renewal investigation
 
-Follow [the latest operator brief](../docs/ADR-014-HANDOFF.md). Retain ADR-009/013;
-no pivot or permanent core is assumed. Read the [minimum-support packet](foundations/minimum-support/README.md)
-and distinguish its reviewed sources from the [new discovery queue](foundations/minimum-support/reliability-next.md).
-Audit common-cut, finite-reserve and independent-path assumptions. Investigate
-repairable-system reliability, degradation, common causes, imperfect repair,
-epistemic uncertainty, causal logistics and lifecycle capability value together.
+The [latest operator problem](foundations/minimum-support/next-problem.md)
+supersedes the immediate broad survey. Retain ADR-009/013. Extend the existing
+alternating-renewal semantics to induced failure, degradation, capability gain,
+causal uncertainty and finite logistics. Use established reliability theory as a
+baseline and distinguish conventional active redundancy. Read NASA's induced
+K-factor, MaRS and operational supportability methods; do not turn aggregate
+factors into per-renewal probabilities without evidence.
 
-Study ISS ORU/MaRS, failure inference, component repair, physics of failure and
-current standards. Compare mission regimes and physical organizations beyond
-avionics cassettes. Preserve conventional winners and unresolved inputs. Select
-one consequential mathematical or physical discriminator before expanding software
-or choosing the demonstrator. No arbitrary numerical example, invented probability
-law, hardware selection or ADR-014 completion is authorized by publication alone.
+Separate reliability, recoverability, renewability and evolvability. Seek an
+analytical boundary, dominance condition or meaningful counterexample before
+implementation. Pre-analysis rejection rules apply at mechanism, organization,
+application and thesis levels. Stop at the next substantive scientific decision.
+Wider mission/standards surveys and optional cassette selection are downstream,
+not a parallel program. [Full handoff](../docs/ADR-014-HANDOFF.md).
 
 ## Foundations determine the architecture: 10 December 2026
 

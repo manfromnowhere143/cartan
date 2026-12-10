@@ -6,6 +6,13 @@ methods have not been read in this block. Do not cite this queue as a completed
 assessment, use its excerpts as calibrated CARTAN parameters or infer database
 access from a public description.
 
+Immediate priority is now [the concentrated problem](next-problem.md), including
+[ISS induced K-factor analysis](https://ntrs.nasa.gov/citations/20090033144)
+(publication 14 September 2009) and [ISS operational supportability](https://ntrs.nasa.gov/citations/20200002558)
+(publication 8 July 2018; acquired 2020). Their metadata/abstracts were checked;
+full methods remain unread here. Do not equate aggregate induced-failure factors
+with per-renewal probabilities. The wider queue below is deferred background.
+
 | Primary starting record | Question for the full-method review |
 |---|---|
 | [MaRS, NTRS 20160005891](https://ntrs.nasa.gov/citations/20160005891), publication 2 May 2016 | What underlying operating-hours, failures, configuration and mass data are actually accessible? The description combines multiple ISS sources; a database description is not the data. |

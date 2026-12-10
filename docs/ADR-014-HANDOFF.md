@@ -5,6 +5,14 @@ the session boundary. **Research remains unfinished. ADR-013 is the latest
 accepted decision; ADR-014 is pending.** Publication of this handoff does not
 mean the proposed physical architecture passed its research gate.
 
+**Latest instruction supersedes the broad survey below:** concentrate on the
+stochastic and robust extension of ADR-013's two-provider alternating-renewal
+model. Include capability acquisition, renewal-induced failures and finite
+logistics; distinguish it from conventional active redundancy. Stop at the next
+substantive scientific decision. Read [the concentrated problem brief](../research/foundations/minimum-support/next-problem.md)
+first after the required startup records. The wider mission/standards/architecture
+review is deferred background, not a parallel work program or prerequisite survey.
+
 ## Start and authority
 
 Use `/Users/danielwahnich/workspace/cartan-worktrees/research`, branch
@@ -54,14 +62,16 @@ terminology posing as novelty, inflated test counts and documents that restate
 ambition. Every additional model or artifact must resolve an identified decision.
 Preserve failed, null, ambiguous and conventional-winner outcomes.
 
-## Latest operator extension: reliability, supportability and mission choice
+## Earlier operator extension: retained background, immediate scope narrowed
 
 Daniel subsequently supplied an external assessment that had seen the README but
 not the complete derivations, ADRs or implementation. Treat it as adversarial
 input, not independent verification or architectural authority. Retain ADR-009
 and ADR-013; do not pivot the company or commit to the cassette candidate.
-This extension takes precedence over a narrower plan to select that demonstrator
-immediately. The demonstrator must emerge from the investigation below.
+This earlier extension rejected immediate cassette selection. Daniel's subsequent
+instruction above narrows the next investigation; it supersedes the breadth of
+this section while retaining its cautions. The demonstrator must emerge from the
+focused result, rather than constrain it.
 
 Investigate one coherent mathematical problem connecting physical renewability,
 degradation, maintainability, common-cause failures, causal viability, external
@@ -126,10 +136,10 @@ which candidate can plausibly meet the service requirement.
 
 ## Finish these consequential tasks
 
-First carry out the latest extension above far enough to determine which physical
-class, mission regime and uncertainty model deserve the next discriminator.
-The narrower tasks below remain useful, but their candidate is optional and their
-ordering must follow what that investigation establishes.
+First execute the concentrated problem brief. The tasks below are retained
+downstream obligations, not permission to expand the immediate investigation.
+Their candidate is optional. Stop at the next substantive scientific decision,
+record its implications and do not automatically proceed through all these tasks.
 
 1. **Audit the bounds.** Check all quantifiers, finite-reserve/prefix constraints,
    common return and fault assumptions. Look for a stronger existing formulation

@@ -1,14 +1,13 @@
 # CARTAN research
 
-Active investigation: [minimum physical support](foundations/minimum-support/README.md),
-toward **ADR-014, pending**. ISS operations and two temporal-network method reviews
-constrain the next question. Upstream redundancy cannot bridge an absent common
-connection to an unbuffered load. [Conditional bounds](foundations/minimum-support/bounds.md)
-need further verification; the cassette instrument is optional. Daniel's latest
-instruction adds reliability, degradation, maintainability, causal logistics and
-lifecycle capability value across LEO, GEO, cislunar, lunar surface and large orbital
-construction. The demonstrator must emerge from that investigation.
-[Continue from the strict handoff](../docs/ADR-014-HANDOFF.md).
+Active investigation: [the concentrated renewal problem](foundations/minimum-support/next-problem.md),
+toward **ADR-014, pending**. Extend ADR-013's alternating-renewal semantics with
+induced failures, capability gains, uncertainty and finite logistics; distinguish
+ordinary active redundancy. Derive a bound or counterexample before numerical
+studies and stop at the next substantive scientific decision. The wider survey is
+deferred. [The retained packet](foundations/minimum-support/README.md) includes
+ISS evidence, temporal-network methods, conditional support bounds and an optional
+physical candidate. [Strict handoff](../docs/ADR-014-HANDOFF.md).
 
 Current decision: [ADR-013](decisions/ADR-013.md) investigates renewal requirements
 before choosing the physical organization. The [foundations](foundations/renewability/principles.md)

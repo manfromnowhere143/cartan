@@ -13,6 +13,8 @@ change to be executed under the same declared service obligations?
 - [Analytical design constraints](bounds.md): a shared-cut obstruction and a
   restricted support-count bound, with assumptions and proof sketches.
 - [Candidate physical operation and unresolved requirements](candidate.md).
+- [Latest concentrated problem](next-problem.md): alternating renewal, induced
+  failure, capability acquisition and finite logistics; stop at the next scientific decision.
 - [Strict continuation instruction](../../../docs/ADR-014-HANDOFF.md).
 - [Reliability/supportability discovery queue](reliability-next.md), added under
   Daniel's latest instruction; full-method review remains pending.
@@ -31,7 +33,8 @@ study, physical test, hardware selection or comparative advantage is reported.
 The next session must verify the derivation and constrain an actual construction
 before closing ADR-014. Existing ADR-013 results retain their original scope.
 
-Latest scope: investigate reliability, degradation, causal logistics and lifecycle
-capability value together, comparing mission environments and physical organizations
-beyond cassettes. The demonstrator must emerge from that investigation. The
-external assessment is adversarial input, not architectural authority.
+Latest scope: the [concentrated problem](next-problem.md) supersedes the broad
+reliability/mission survey as the immediate task. The latter remains background.
+Extend ADR-013's actual semantics; preserve useful capability as well as reliability.
+No arbitrary numerical example or premature demonstrator selection. External
+assessments remain adversarial input, not architectural authority.

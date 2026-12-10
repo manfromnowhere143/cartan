@@ -10,6 +10,13 @@ comparison of space environments/physical organizations before demonstrator choi
 The external assessment had only README access; it is adversarial input, not
 independent verification. **ADR-014 remains unfinished. Retain ADR-009/013.**
 
+**Latest steering supersedes that breadth:** Daniel narrowed the next task to
+ADR-013's stochastic/robust alternating-renewal extension, including capability
+acquisition and renewal-induced failure. See [the immediate problem](../../research/foundations/minimum-support/next-problem.md).
+Conventional active redundancy is a separate baseline. Read NASA K-factor, MaRS
+and supportability methods; no fabricated failure laws. Stop at the next
+substantive scientific decision. Wider mission comparison remains background.
+
 Resume from [the strict brief](../../docs/ADR-014-HANDOFF.md), which incorporates
 the latest instruction, authority, source pointers, unresolved work and rigorous
 acceptance requirements. No renewed strategy or host-selection permission is
@@ -43,8 +50,8 @@ No old study was rerun merely to increase test counts; no new scientific checker
 was implemented. Documentation/render/preservation checks are recorded in
 [QA](../../docs/qa/minimum-support-20261210/REVIEW.md).
 
-Next: integrate the reliability/supportability/logistics investigation with the
-physical bounds, compare mission regimes and conventional organizations, and let
-the result select the discriminator. Finish ADR-014 only when a verified bound,
-counterexample or source-grounded construction changes a physical design decision.
-Publishing this checkpoint does not complete that work.
+Next: execute the concentrated problem, audit the model semantics and derive the
+next consequential scientific decision. The external MTTF baseline is reproduced
+algebraically in the problem brief under explicit assumptions; no numerical check
+or CARTAN stochastic-model result is claimed. Keep mechanism rejection distinct
+from application or thesis rejection. Publication does not complete this research.
