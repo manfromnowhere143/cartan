@@ -35,4 +35,15 @@ Exact commands, result hashes, scopes and limitations are retained in QA receipt
 Scientific next actions remain separate: foundations needs measured physical
 operations for timed viability; architecture continues ADR-014's support/reference
 comparison. No physical execution, paid work or another model session is authorized
-by this repository publication. Delivery status is appended after remote readback.
+by this repository publication.
+
+Delivery: merged and published to public `main` in `b51a58bef3f21d82d820490d4df099d850d33c2d`.
+Remote readback verified all 939 content-tree blobs and eight selected file bodies.
+Native GitHub rendering passed all nine Mermaid DOM/parser and accessible-metadata
+checks. The README opening and three changed diagrams were visually inspected in
+eight retained screenshots. Initial blank element captures were rejected and
+replaced with verified viewport captures; the QA record preserves that limitation
+and correction. This checkpoint and the remote receipts are delivered in a
+subsequent documentation-only commit, leaving the reviewed research and README
+bytes unchanged. Future sessions should follow the publication clarification in
+AGENTS.md and preserve the independent scientific scopes.

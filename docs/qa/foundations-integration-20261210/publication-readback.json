@@ -1,0 +1,60 @@
+{
+  "checked_utc": "2026-12-10T14:37:56.542681+00:00",
+  "repository": "manfromnowhere143/cartan",
+  "branch": "main",
+  "content_commit": "b51a58bef3f21d82d820490d4df099d850d33c2d",
+  "branch_head_matches": true,
+  "remote_tree_matches": true,
+  "matched_git_blobs": 939,
+  "selected_content_readback": [
+    {
+      "path": "README.md",
+      "bytes": 59205,
+      "sha256": "00fae24be106890637514289fd8ae189fb47b75cb2dfc57345a7f8cb2fa24c6b",
+      "matches": true
+    },
+    {
+      "path": "research/foundations/renewal-boundaries/RESULT.md",
+      "bytes": 24009,
+      "sha256": "301513281caba08b89d9ee7cf247c39f8bb340ab306d2a68ff4ddc1de59c6cce",
+      "matches": true
+    },
+    {
+      "path": "research/foundations/renewal-boundaries/results.json",
+      "bytes": 3636,
+      "sha256": "f538c777a7d6467df2ba075fbb236953e3c4ed68c8b66c47cc11dbd762bb60ef",
+      "matches": true
+    },
+    {
+      "path": "research/foundations/renewal-boundaries/SOURCES.md",
+      "bytes": 15605,
+      "sha256": "27e36eee17d61b1c2d181905f75589103f0b2ea6bee35797b2f8ba91f0a48ad1",
+      "matches": true
+    },
+    {
+      "path": "research/decisions/ADR-014.md",
+      "bytes": 5665,
+      "sha256": "e084b082450b339c9fb0ab669de77ef7910dd9dc8afbd05d8461166747880c1a",
+      "matches": true
+    },
+    {
+      "path": "docs/qa/foundations-integration-20261210/deadlines.mmd",
+      "bytes": 1762,
+      "sha256": "febefe5b3dcbaa58a681fdb0f14f928ab74a100e7ed4a9993fb6be544b4a14bb",
+      "matches": true
+    },
+    {
+      "path": "docs/qa/foundations-integration-20261210/foundations.mmd",
+      "bytes": 2560,
+      "sha256": "16504a5cc90678a292fe55ee1cf79fcdcfeaf2d87981342d6c2d5be189f55595",
+      "matches": true
+    },
+    {
+      "path": "docs/qa/foundations-integration-20261210/progression.mmd",
+      "bytes": 2907,
+      "sha256": "a89d27d34a1ecfd8af7de11b6868f479a9b5c42dc11a1f9051b61e7773924fe5",
+      "matches": true
+    }
+  ],
+  "scope": "Content commit readback; later receipt-only commit is separately verified."
+}

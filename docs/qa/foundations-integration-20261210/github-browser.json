@@ -1,0 +1,118 @@
+{
+  "checked_utc": "2026-12-10T14:41:05.452Z",
+  "content_commit": "b51a58bef3f21d82d820490d4df099d850d33c2d",
+  "url": "https://github.com/manfromnowhere143/cartan/tree/b51a58bef3f21d82d820490d4df099d850d33c2d",
+  "browser": "Chrome/158.0.8127.108",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "mermaid_frames": [
+    {
+      "title": "Equal renewable fractions can have opposite renewal feasibility",
+      "description": "Mathematical witnesses assume one exclusive servicing resource, unit-duration operations and adequate external supplies. All three capabilities are locally renewable. Periods 2, 3 and 12 have no sustained schedule: any interior third action X forces A on both sides, leaving no B in that three-slot window. Periods 2, 4 and 6 admit the repeating schedule A B A C. Both have nominal load 11/12. This is an application of established scheduling theory, not physical validation.",
+      "viewBox": "-36 -36 472 704",
+      "parser_error": false
+    },
+    {
+      "title": "Physical obligations determine the candidate architecture",
+      "description": "Useful service and future changes determine the physical limits, prerequisites and information needed for executable renewal. A removable common power cut requires support across the boundary. ADR-014 adds usable reference handover. Independent foundations show that renewable fractions and nominal maintenance load do not guarantee a recurring schedule. Compare fixed, renewable, external and distributed organizations against all these constraints. This is a research formulation, not an implemented self-renewing system.",
+      "viewBox": "-36 -36 680 1464",
+      "parser_error": false
+    },
+    {
+      "title": "A choice of first upgrades does not guarantee cumulative growth",
+      "description": "ECA-3 is a constructed thermal calculation. For either 160 and 80 watt load placement, ideal pooling needs at least 0.592 square metres and independent domains 0.789. After both loads reach 160 watts, every candidate needs at least 0.789 square metres under the same nominal boundaries. These are zero-margin constraints, not flight hardware performance or a complete architecture ranking.",
+      "viewBox": "-36 -36 472 1160",
+      "parser_error": false
+    },
+    {
+      "title": "Proposed renewal sequence preserves service and the next change",
+      "description": "This unbuilt demonstrator has a protected service and a mutable capability. An old or temporary utility sustains service while its successor is installed and established under load. Removal requires a feasible terminal state with reserve and access for the next admitted change. Unresolved commissioning preserves the return path. No physical result is claimed.",
+      "viewBox": "-36 -36 748.3125 1368",
+      "parser_error": false
+    },
+    {
+      "title": "Utility renewal includes commissioning and a reserved abort branch",
+      "description": "The ECA-2 reduced model budgets preparation, exchange and commissioning separately from the alternative abort branch. Both branches must fit thermal, energy and buffer constraints. A thermally survivable exchange can still exceed commissioning time. Constructed supported cases have zero abort buffer margin and do not authorize physical operation.",
+      "viewBox": "-36 -36 472 1368",
+      "parser_error": false
+    },
+    {
+      "title": "Evidence separates six physical propositions",
+      "description": "Mechanical retention and support, contact and controller state, isolation and voltage remain distinct. Reports constrain possible states only through justified observation mappings. Action assessment is separate from bounded recovery.",
+      "viewBox": "-36 -36 956 790.296875",
+      "parser_error": false
+    },
+    {
+      "title": "Nine isolated research paths and a separate presentation contract",
+      "description": "Public sources and stated assumptions feed separate exchange, certificate, interface, observation, retention, RCA-1, ECA-1, ECA-2 and ECA-3 studies. Conventional references, checks and retained results support scoped research decisions. The visual laboratory consumes the unchanged synthetic v1 contract and has no adapter for the newer studies.",
+      "viewBox": "-36 -36 680 1080",
+      "parser_error": false
+    },
+    {
+      "title": "The synthetic ambiguity survives but ordinary recovery succeeds",
+      "description": "After interrupted capture and controller restart, two feasible complete histories share the same operator observations. One retains the payload and one does not. External support remains secured. The same retry completes capture in three modeled ticks including attestation; supported park completes abort in two. Neither permits real disconnection.",
+      "viewBox": "-36 -36 472 880",
+      "parser_error": false
+    },
+    {
+      "title": "Research constraints converge on a physical renewal comparison",
+      "description": "The spacecraft mission and retained studies lead to ADR-013's requirements-first investigation. Two complementary results constrain the next comparison: ADR-014 requires usable support and reference handover, while independent foundations reject renewable fraction and nominal workload as complete renewal classifiers. Compare joint service, timing, support and observation bounds against conventional migration and external support. Mathematical witnesses do not validate hardware. Physical work remains proposed.",
+      "viewBox": "-36 -36 473.84375 2984",
+      "parser_error": false
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "github-deadlines.png",
+      "scroll_y": 4704,
+      "sha256": "f067890eb0103864abd68cc9203336ea177b1f526729ff49e555d4dbbde5b455"
+    },
+    {
+      "file": "github-foundations-1.png",
+      "scroll_y": 6211,
+      "sha256": "b074c10e713a06868b8a45cf3a81c7684630c314b10528a8de82fa0c2842ff8e"
+    },
+    {
+      "file": "github-foundations-2.png",
+      "scroll_y": 6855,
+      "sha256": "b5b6074c9852c17d69e18e22371ac7e956747e711e7399708d37edaf276f16d7"
+    },
+    {
+      "file": "github-progression-1.png",
+      "scroll_y": 19211,
+      "sha256": "55e40176926350f7912767310da8e9d4884fe00da58b6b66fd73d7dcb09af9ba"
+    },
+    {
+      "file": "github-progression-2.png",
+      "scroll_y": 20031,
+      "sha256": "75341f56adc87678f266e2010900bde245cd73401428fbad65e7a0f2f14b805d"
+    },
+    {
+      "file": "github-progression-3.png",
+      "scroll_y": 20851,
+      "sha256": "88c2b8a567d1abb089c3157eb575fce1a36be025cc328f5a2ca0af54d6b354ff"
+    },
+    {
+      "file": "github-progression-4.png",
+      "scroll_y": 21375,
+      "sha256": "c88a54534f48255d1dc7f6233e575eeca9586360b6bdd162d8d1880747a3fe9f"
+    },
+    {
+      "file": "github-readme.png",
+      "scroll_y": 1128,
+      "sha256": "abc16bd03eb0650ffd04222c9fca223a7906f93b09b7ba02deaa2c8886fa14fa"
+    }
+  ],
+  "scope": "Anonymous native GitHub rendering at published content commit; no website deployment",
+  "capture_note": "Initial element screenshots were blank although SVG DOM checks passed. Those captures were rejected. Direct viewport capture through CDP after instant scrolling shows the painted diagrams; tall diagrams are captured in overlapping viewport sections.",
+  "http_status": 200,
+  "readme_foundations_text": true,
+  "dom_status": "pass",
+  "visual_review": {
+    "status": "pass",
+    "scope": "README opening and all three new or revised native GitHub diagrams; eight screenshots inspected, including overlapping sections of tall diagrams",
+    "observations": "Labels and edges are visible; no clipped diagram labels or parser errors observed. GitHub wraps labels more narrowly than local exports; full-size exports are linked. The other six diagrams passed DOM/parser and accessibility metadata checks and retain identical source bytes."
+  }
+}
