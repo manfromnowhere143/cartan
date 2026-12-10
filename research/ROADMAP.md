@@ -1,5 +1,30 @@
 # CARTAN research priorities
 
+## Renewal across generations: 10 December 2026
+
+[ADR-012](decisions/ADR-012.md) advances the selected mission through four
+deliverables: [physical feasibility](successor/generations/physical-envelope.md),
+[lifecycle break-even](successor/generations/lifecycle-envelope.md),
+[critical measurements](successor/generations/measurement-budget.md), and a
+[minimum demonstrator](successor/generations/demonstrator.md). The first candidate
+retains old or temporary utility support until its replacement is established
+under load, and preserves reserve/access for the next admitted renewal. No
+universal superiority, infinite growth or mathematical novelty is claimed.
+
+The next discriminator is measured useful workload and the actual path/transfer
+envelope, followed by access and complete commissioning/recovery duration. Do not
+expand simulation to hide those unknown inputs. Dimension and select hardware
+only where supported limits intersect the requirements. A future ground comparison
+must include two useful changes and renewal of an active supporting utility, with
+equal causal demand disclosure and full conventional cost boundaries. No physical
+execution, purchase or apparatus availability follows from this research decision.
+
+Preserve no-growth losses, conventional bypass ties, ambiguous metrology and failed
+commissioning. Thermal-vacuum, structural/orbital and logistics claims need their
+own relevant evidence. Earlier milestones below retain their original context;
+the four-part packet completes the analytical specification they requested, while
+physical and economic coefficients remain unresolved.
+
 ## Joint physical architecture envelope: 10 December 2026
 
 [ADR-011](decisions/ADR-011.md) conditionally retains renewable service domains

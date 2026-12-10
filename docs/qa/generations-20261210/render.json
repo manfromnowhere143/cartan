@@ -1,0 +1,26 @@
+[
+  {
+    "file": "renewal.svg",
+    "exit_code": 0,
+    "elapsed_s": 1.764,
+    "stderr": ""
+  },
+  {
+    "file": "renewal.png",
+    "exit_code": 0,
+    "elapsed_s": 1.582,
+    "stderr": ""
+  },
+  {
+    "file": "progression.svg",
+    "exit_code": 0,
+    "elapsed_s": 1.484,
+    "stderr": ""
+  },
+  {
+    "file": "progression.png",
+    "exit_code": 0,
+    "elapsed_s": 1.593,
+    "stderr": ""
+  }
+]

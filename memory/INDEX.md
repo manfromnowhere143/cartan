@@ -1,6 +1,14 @@
 # CARTAN memory
 
-Resume here: [10 December conditional physical architecture](checkpoints/research-20261210-architecture.md).
+Resume here: [10 December renewal across generations](checkpoints/research-20261210-generations.md).
+ADR-012 requires service and the next required renewal to remain attainable.
+The physical/lifecycle envelopes, measurement budget and proposed demonstrator
+select temporary overlapping support as the first mechanism to compare. No
+hardware, calibrated parameter box or cost winner is established. Next: useful
+workload, transport/power continuity, access and complete service-time measurements.
+The checkpoint records current publication status and preserved boundaries.
+
+Earlier: [10 December conditional physical architecture](checkpoints/research-20261210-architecture.md).
 ADR-011 retains renewable service domains with selective sharing as an option to
 earn its overhead. ECA-3 checks radiation, uneven future loads, successive upgrades
 and renewal. Ordinary shared bypasses also succeed; no full architecture winner

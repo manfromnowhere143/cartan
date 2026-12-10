@@ -1,0 +1,38 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Proposed renewal sequence preserves service and the next change
+    accDescr: This unbuilt demonstrator has a protected service and a mutable capability. An old or temporary utility sustains service while its successor is installed and established under load. Removal requires a feasible terminal state with reserve and access for the next admitted change. Unresolved commissioning preserves the return path. No physical result is claimed.
+    S["Established service<br/>Old utility supports required output"] --> C["First useful capability change<br/>Preserve service and renewal access"]
+    C --> U["Renew a limiting active utility<br/>Retain old or temporary support"]
+    U --> T["Establish new support under load<br/>Measure continuity and physical margins"]
+    T -->|"Established within bounds"| N["Accept new utility<br/>Retain next-renewal reserve and access"]
+    T -->|"Insufficient or unresolved"| R["Withhold removal or restore<br/>Use the bounded return path"]
+    N --> G["Second useful capability change<br/>Demand revealed after initial design"]
+    G -. "Re-establish conditions before each renewal" .-> U
+    R --> S
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class S,C,U,T,N,G future;
+    class R open;

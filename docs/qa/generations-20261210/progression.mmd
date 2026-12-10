@@ -1,0 +1,39 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Selected mission, generational design and the next physical comparison
+    accDescr: ADR-009 selects cumulative spacecraft evolution. ADR-008 selects a civilian imaging reference and ADR-010 defines renewal and service continuity. ECA-1 through ECA-3 inform conditional ADR-011. ADR-012 requires service, recovery and the next renewal to remain attainable. Physical and lifecycle bounds guide measurements before the proposed two-change and active-utility-renewal experiment.
+    M["Selected mission / ADR-009<br/>Cumulative spacecraft evolution"] --> R["Reference / ADR-008, ADR-010<br/>Imaging host · utility renewal"]
+    R --> E["Analytical results<br/>ECA-1: conventional tie<br/>ECA-2: full service envelope<br/>ECA-3: conditional physical trade"]
+    E --> T["ADR-011 / conditional direction<br/>Renewable domains · optional sharing<br/>Close geometry, service and overhead"]
+    T --> J["ADR-012 / renewal across generations<br/>Physical and lifecycle bounds<br/>Preserve service and the next change"]
+    J --> G["Physical admission before a pilot<br/>Requirements · metrology<br/>Installation · recovery"]
+    G -. "Required evidence established" .-> P["Proposed physical comparison<br/>Two useful changes · active utility renewal<br/>Harmful · unresolved · restoration cases"]
+    P --> O["Retain all measured outcomes<br/>Benefit · tie · null · refuted"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class M,R,E evidence;
+    class T,J,G open;
+    class P,O future;

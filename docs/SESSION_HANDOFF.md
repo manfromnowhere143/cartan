@@ -1,5 +1,28 @@
 # CARTAN session handoff
 
+## Renewal across generations — 10 December 2026
+
+Start at [the generations checkpoint](../memory/checkpoints/research-20261210-generations.md)
+and [ADR-012](../research/decisions/ADR-012.md). An accepted change must preserve
+required service and an attainable next renewal under the declared future family.
+Temporary overlapping utility paths are the first physical mechanism selected
+for comparison, with full overhead and conventional alternatives retained.
+
+The [four-part packet](../research/successor/generations/physical-envelope.md)
+provides conditional physical bounds, a symbolic lifecycle frontier, a critical
+measurement budget and an unbuilt two-channel demonstrator. No hardware values,
+costs or probabilities fill the missing measurements. There is no new simulator
+or physical result. ECA-3 remains a limiting result, not an architectural victory.
+
+Next close useful workload/resource demand, repeated-contact transport, actual
+power handover/isolation, access and complete commissioning/recovery time. The
+protocol requires two useful changes and renewal of an active supporting utility.
+Physical units, apparatus, calibrated limits and execution authority remain absent;
+research and design authority continue without another strategic approval request.
+README and diagrams lead to the new packet. See the checkpoint for publication
+readback; earlier receipts below are historical. Setup configuration, UI and frozen
+contracts are preserved. No new website deployment or model session is requested.
+
 ## Conditional physical architecture — 10 December 2026
 
 Start at [the architecture checkpoint](../memory/checkpoints/research-20261210-architecture.md)

@@ -1,6 +1,19 @@
 # CARTAN research
 
-Current physical decision: [ADR-011](decisions/ADR-011.md) conditionally retains
+Current decision: [ADR-012](decisions/ADR-012.md) requires an accepted change to
+preserve required services and the next feasible renewal under a declared future
+family. The new packet comprises a [physical envelope](successor/generations/physical-envelope.md),
+[lifecycle frontier](successor/generations/lifecycle-envelope.md),
+[measurement budget](successor/generations/measurement-budget.md) and
+[unbuilt demonstrator](successor/generations/demonstrator.md). Temporary overlapping
+utility paths are the first concrete mechanism selected for comparison; competent
+conventional alternatives may win. The [source review](successor/generations/sources.md)
+distinguishes existing multi-step changeability, servicing and hardware mechanisms
+from the proposed experiment. No new simulator, fabricated numerical inputs or
+physical advantage is added. Next: close workload, contact, power-handover, access
+and complete service-time limits before detailed hardware selection.
+
+Earlier physical decision: [ADR-011](decisions/ADR-011.md) conditionally retains
 renewable service domains, with selective sharing only when it earns its total
 burden. The [derivation](successor/architecture-analysis-2026-12-10.md),
 [primary-source review](successor/architecture-sources-2026-12-10.md) and
