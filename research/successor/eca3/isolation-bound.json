@@ -1,0 +1,7 @@
+{
+  "derivation": "local_hold(C_min=1600,entry_max=305,idle_max=12,K_off)=1200; ceiling=320",
+  "K_off_max_W_K": 1.2632065088202018,
+  "residual_s": 0.0,
+  "meaning": "conservative thermal hold boundary only; equality has no design margin; not a selected component",
+  "on_5_to_off_bound_ratio": 3.958180998188376
+}

@@ -1,0 +1,84 @@
+[
+  {
+    "name": "nasa-std-7009b.pdf",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B/1/NASA-STD-7009B-Final-3-5-2024.pdf",
+    "accessed_utc": "2026-12-10T10:48:22.150729+00:00",
+    "status": 200,
+    "bytes": 1417365,
+    "sha256": "7b95a2065325dc3035c35ce110557d817555d3f22210ce5f6ce0bb2fb4ccd8b4",
+    "content_type": "application/pdf",
+    "text_exit_code": 0,
+    "text_warning": ""
+  },
+  {
+    "name": "nasa-hdbk-7009b.pdf",
+    "url": "https://standards.nasa.gov/system/files/tmp/NASA-HDBK-7009B_Final%2002-03-2026.pdf",
+    "accessed_utc": "2026-12-10T10:48:24.003303+00:00",
+    "status": 200,
+    "bytes": 3017486,
+    "sha256": "dda7ef5ef938a021b6eca6a0bc74faf5a0cd27f609f4dcba1ecec7ca5f67af31",
+    "content_type": "application/pdf",
+    "text_exit_code": 0,
+    "text_warning": ""
+  },
+  {
+    "name": "ross-hastings-2006.pdf",
+    "url": "https://dspace.mit.edu/bitstreams/fe367c7f-3b0c-4acf-b698-3176ab789bcc/download",
+    "accessed_utc": "2026-12-10T10:48:24.742072+00:00",
+    "error": "HTTP Error 405: Not Allowed"
+  },
+  {
+    "name": "kampert-2026.pdf",
+    "url": "https://dspace.mit.edu/bitstreams/a57eda50-b837-4f2a-bed9-abf9bb220e62/download",
+    "accessed_utc": "2026-12-10T10:48:24.844919+00:00",
+    "error": "HTTP Error 405: Not Allowed"
+  },
+  {
+    "name": "marvl-2026.pdf",
+    "url": "https://ntrs.nasa.gov/api/citations/20260002836/downloads/ICES_Paper-MARVL_FINAL_v2.pdf",
+    "accessed_utc": "2026-12-10T10:48:24.876740+00:00",
+    "status": 200,
+    "bytes": 1419406,
+    "sha256": "c6e78e21339d11819794c3547d4151d9f65789cf7e734a4f63def60f8b6cee32",
+    "content_type": "application/pdf",
+    "text_exit_code": 0,
+    "text_warning": ""
+  },
+  {
+    "name": "robust-reachability-2602.22853v1.pdf",
+    "url": "https://arxiv.org/pdf/2602.22853v1",
+    "accessed_utc": "2026-12-10T10:48:28.073009+00:00",
+    "status": 200,
+    "bytes": 607356,
+    "sha256": "161a18d48acf0dc40fcb361708b11ef4bd1a24d888acfe5b270074d8b178cdcb",
+    "content_type": "application/pdf",
+    "text_exit_code": 0,
+    "text_warning": ""
+  },
+  {
+    "name": "pe3-2604.20910v1.html",
+    "url": "https://arxiv.org/html/2604.20910v1",
+    "accessed_utc": "2026-12-10T10:48:28.772689+00:00",
+    "status": 200,
+    "bytes": 531422,
+    "sha256": "11f106d759867bbe90679430f590aca0bd707b173ed6b9409aa302204e7bcfe6",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "nasa-thermal-2026.html",
+    "url": "https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/",
+    "accessed_utc": "2026-12-10T10:48:29.191130+00:00",
+    "status": 200,
+    "bytes": 409065,
+    "sha256": "9860ed3476ad472b716ca8a2e06a4d4ed313d327451a0ae0f25bcc9ce4090bfa",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "ross-2006-slides.pdf",
+    "url": "https://seari.mit.edu/documents/presentations/AIAA06_Ross_MIT.pdf",
+    "accessed_utc": "2026-12-10T10:52:14.595949+00:00",
+    "bytes": 2104345,
+    "sha256": "0d763e029417e826f2c3e226c5f8e0f68e9c3ed64e68442ce78535f937a24b76",
+    "status": 200
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "name": "tests",
+    "command": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "-v",
+      "test_model.py"
+    ],
+    "cwd": "research/successor/eca3",
+    "exit_code": 0,
+    "elapsed_s": 0.16632737504551187,
+    "children_max_rss_bytes": 20692992
+  },
+  {
+    "name": "results-1",
+    "command": [
+      "python3",
+      "-B",
+      "model.py"
+    ],
+    "cwd": "research/successor/eca3",
+    "exit_code": 0,
+    "elapsed_s": 0.11410362500464544,
+    "children_max_rss_bytes": 20692992
+  },
+  {
+    "name": "independent",
+    "command": [
+      "python3",
+      "-B",
+      "verify.py"
+    ],
+    "cwd": "research/successor/eca3",
+    "exit_code": 0,
+    "elapsed_s": 0.1194788750144653,
+    "children_max_rss_bytes": 20692992
+  },
+  {
+    "name": "results-2",
+    "command": [
+      "python3",
+      "-B",
+      "model.py"
+    ],
+    "cwd": "research/successor/eca3",
+    "exit_code": 0,
+    "elapsed_s": 0.1139073750237003,
+    "children_max_rss_bytes": 20692992
+  }
+]

@@ -1,0 +1,637 @@
+{
+  "all_architectures_second_upgrade_area_floor_m2": 0.7893544289743842,
+  "endpoint_comparisons": [
+    {
+      "area_m2": 0.6,
+      "coupling": 0.0,
+      "endpoints_only": [
+        {
+          "equilibrium_K": [
+            295.331786958137,
+            295.331786958137
+          ],
+          "loads_W": [
+            80,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            338.5715187286919,
+            295.331786958137
+          ],
+          "loads_W": [
+            160,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": false
+        },
+        {
+          "equilibrium_K": [
+            295.331786958137,
+            338.5715187286919
+          ],
+          "loads_W": [
+            80,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": false
+        },
+        {
+          "equilibrium_K": [
+            338.5715187286919,
+            338.5715187286919
+          ],
+          "loads_W": [
+            160,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": false
+        }
+      ]
+    },
+    {
+      "area_m2": 0.6,
+      "coupling": 5.0,
+      "endpoints_only": [
+        {
+          "equilibrium_K": [
+            295.331786958137,
+            295.331786958137
+          ],
+          "loads_W": [
+            80,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            322.4565563023802,
+            315.72215547127803
+          ],
+          "loads_W": [
+            160,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": false
+        },
+        {
+          "equilibrium_K": [
+            315.72215547127803,
+            322.4565563023802
+          ],
+          "loads_W": [
+            80,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": false
+        },
+        {
+          "equilibrium_K": [
+            338.5715187286919,
+            338.5715187286919
+          ],
+          "loads_W": [
+            160,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": false
+        }
+      ]
+    },
+    {
+      "area_m2": 0.6,
+      "coupling": "ideal_pool",
+      "endpoints_only": [
+        {
+          "equilibrium_K": [
+            295.331786958137,
+            295.331786958137
+          ],
+          "loads_W": [
+            80,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            319.1426422583523,
+            319.1426422583523
+          ],
+          "loads_W": [
+            160,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            319.1426422583523,
+            319.1426422583523
+          ],
+          "loads_W": [
+            80,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            338.5715187286919,
+            338.5715187286919
+          ],
+          "loads_W": [
+            160,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": false
+        }
+      ]
+    },
+    {
+      "area_m2": 0.8,
+      "coupling": 0.0,
+      "endpoints_only": [
+        {
+          "equilibrium_K": [
+            280.88118552835607,
+            280.88118552835607
+          ],
+          "loads_W": [
+            80,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            319.1426422583523,
+            280.88118552835607
+          ],
+          "loads_W": [
+            160,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            280.88118552835607,
+            319.1426422583523
+          ],
+          "loads_W": [
+            80,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            319.1426422583523,
+            319.1426422583523
+          ],
+          "loads_W": [
+            160,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": true
+        }
+      ]
+    },
+    {
+      "area_m2": 0.8,
+      "coupling": 5.0,
+      "endpoints_only": [
+        {
+          "equilibrium_K": [
+            280.88118552835607,
+            280.88118552835607
+          ],
+          "loads_W": [
+            80,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            305.0728006973964,
+            298.4718881988096
+          ],
+          "loads_W": [
+            160,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            298.4718881988096,
+            305.0728006973964
+          ],
+          "loads_W": [
+            80,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            319.1426422583523,
+            319.1426422583523
+          ],
+          "loads_W": [
+            160,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": true
+        }
+      ]
+    },
+    {
+      "area_m2": 0.8,
+      "coupling": "ideal_pool",
+      "endpoints_only": [
+        {
+          "equilibrium_K": [
+            280.88118552835607,
+            280.88118552835607
+          ],
+          "loads_W": [
+            80,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            301.82647613823235,
+            301.82647613823235
+          ],
+          "loads_W": [
+            160,
+            80
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            301.82647613823235,
+            301.82647613823235
+          ],
+          "loads_W": [
+            80,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": true
+        },
+        {
+          "equilibrium_K": [
+            319.1426422583523,
+            319.1426422583523
+          ],
+          "loads_W": [
+            160,
+            160
+          ],
+          "thermal_endpoint_within_ceiling": true
+        }
+      ]
+    }
+  ],
+  "evidence": "constructed thermal model and conditional analysis",
+  "fractionated_thermal_area_floor": [
+    {
+      "area_m2": 0.7893544289743842,
+      "link_heat_per_unit_W": 0
+    },
+    {
+      "area_m2": 0.8140217548798337,
+      "link_heat_per_unit_W": 5
+    },
+    {
+      "area_m2": 0.8880237325961823,
+      "link_heat_per_unit_W": 20
+    }
+  ],
+  "local_renewal_hold_bounds": [
+    {
+      "nominal_bound_s": 4000.0,
+      "off_W_K": 0.0,
+      "uncertain_bound_s": 2000.0
+    },
+    {
+      "nominal_bound_s": 3922.0713153281295,
+      "off_W_K": 0.02,
+      "uncertain_bound_s": 1975.4090072297197
+    },
+    {
+      "nominal_bound_s": 3364.7223662121296,
+      "off_W_K": 0.2,
+      "uncertain_bound_s": 1785.148410513678
+    },
+    {
+      "nominal_bound_s": 1609.4379124341003,
+      "off_W_K": 2.0,
+      "uncertain_bound_s": 1002.2103747962944
+    }
+  ],
+  "mass_economic_ranking": "unresolved: overheads, prices, geometry and mission value unmeasured",
+  "model_validation": "no physical data; none claimed",
+  "partial_area_conductance_frontier": [
+    {
+      "area_m2": 0.7893544289743842,
+      "area_saved_vs_independent_m2": 0.0,
+      "equilibrium_K": [
+        320.0,
+        281.5104152368972
+      ],
+      "on_W_K": 0.0
+    },
+    {
+      "area_m2": 0.6902787533845698,
+      "area_saved_vs_independent_m2": 0.09907567558981445,
+      "equilibrium_K": [
+        320.0,
+        299.91762950520587
+      ],
+      "on_W_K": 1.0
+    },
+    {
+      "area_m2": 0.6566210986988585,
+      "area_saved_vs_independent_m2": 0.1327333302755257,
+      "equilibrium_K": [
+        320.0,
+        306.54765713313475
+      ],
+      "on_W_K": 2.0
+    },
+    {
+      "area_m2": 0.623645526537145,
+      "area_saved_vs_independent_m2": 0.16570890243723924,
+      "equilibrium_K": [
+        320.00000000000006,
+        313.2822510606783
+      ],
+      "on_W_K": 5.0
+    },
+    {
+      "area_m2": 0.6090636933703777,
+      "area_saved_vs_independent_m2": 0.18029073560400655,
+      "equilibrium_K": [
+        320.0000000000001,
+        316.3455557303808
+      ],
+      "on_W_K": 10.0
+    }
+  ],
+  "pooled_first_area_lower_bound_m2": 0.5920158217307881,
+  "rejection_at_ceiling_W_m2": 405.3945708720214,
+  "renewal_cases": [
+    {
+      "area_m2": 0.6,
+      "bypass_area_m2": 0.0,
+      "commissioned_K": [
+        300.0
+      ],
+      "completion_from_withdrawal_s": 1763.7333498423377,
+      "kind": "shared",
+      "off_conductance_W_K": null,
+      "peak_including_abort_K": 327.00000000000955,
+      "physical_readiness": "unestablished",
+      "recovered_K": [
+        300.0
+      ],
+      "recovery_from_withdrawal_s": 2068.675645915391,
+      "thermal_only_assessment": "violated",
+      "withdrawal_end_K": [
+        322.50000000000796
+      ]
+    },
+    {
+      "area_m2": 0.6,
+      "bypass_area_m2": 0.15,
+      "commissioned_K": [
+        300.0
+      ],
+      "completion_from_withdrawal_s": 1419.3538921441796,
+      "kind": "shared",
+      "off_conductance_W_K": null,
+      "peak_including_abort_K": 312.35930661479273,
+      "physical_readiness": "unestablished",
+      "recovered_K": [
+        300.0
+      ],
+      "recovery_from_withdrawal_s": 1679.9634771602323,
+      "thermal_only_assessment": "within_constructed_model_limits",
+      "withdrawal_end_K": [
+        310.51029923421135
+      ]
+    },
+    {
+      "area_m2": 0.6,
+      "bypass_area_m2": 0.3,
+      "commissioned_K": [
+        300.0
+      ],
+      "completion_from_withdrawal_s": 1027.9685841965274,
+      "kind": "shared",
+      "off_conductance_W_K": null,
+      "peak_including_abort_K": 300.6890910695432,
+      "physical_readiness": "unestablished",
+      "recovered_K": [
+        300.0
+      ],
+      "recovery_from_withdrawal_s": 1232.3072583069716,
+      "thermal_only_assessment": "within_constructed_model_limits",
+      "withdrawal_end_K": [
+        300.5955322918891
+      ]
+    },
+    {
+      "area_m2": 0.8,
+      "bypass_area_m2": 0.0,
+      "commissioned_K": [
+        300.0
+      ],
+      "completion_from_withdrawal_s": 1478.6256619937794,
+      "kind": "shared",
+      "off_conductance_W_K": null,
+      "peak_including_abort_K": 327.00000000000955,
+      "physical_readiness": "unestablished",
+      "recovered_K": [
+        300.0
+      ],
+      "recovery_from_withdrawal_s": 1748.198683390443,
+      "thermal_only_assessment": "violated",
+      "withdrawal_end_K": [
+        322.50000000000796
+      ]
+    },
+    {
+      "area_m2": 0.8,
+      "bypass_area_m2": 0.15,
+      "commissioned_K": [
+        300.0
+      ],
+      "completion_from_withdrawal_s": 1256.4869125699788,
+      "kind": "shared",
+      "off_conductance_W_K": null,
+      "peak_including_abort_K": 312.35930661479273,
+      "physical_readiness": "unestablished",
+      "recovered_K": [
+        299.99999999999994
+      ],
+      "recovery_from_withdrawal_s": 1494.8661555015024,
+      "thermal_only_assessment": "within_constructed_model_limits",
+      "withdrawal_end_K": [
+        310.51029923421135
+      ]
+    },
+    {
+      "area_m2": 0.8,
+      "bypass_area_m2": 0.3,
+      "commissioned_K": [
+        300.0
+      ],
+      "completion_from_withdrawal_s": 1016.5929085161442,
+      "kind": "shared",
+      "off_conductance_W_K": null,
+      "peak_including_abort_K": 300.6890910695432,
+      "physical_readiness": "unestablished",
+      "recovered_K": [
+        300.0
+      ],
+      "recovery_from_withdrawal_s": 1219.1737060661326,
+      "thermal_only_assessment": "within_constructed_model_limits",
+      "withdrawal_end_K": [
+        300.5955322918891
+      ]
+    },
+    {
+      "area_m2": 0.6,
+      "bypass_area_m2": 0.0,
+      "commissioned_K": [
+        300.0,
+        297.36141513742854
+      ],
+      "completion_from_withdrawal_s": 1122.3582921500856,
+      "kind": "domains",
+      "off_conductance_W_K": 0.02,
+      "peak_including_abort_K": 305.94516139220116,
+      "physical_readiness": "unestablished",
+      "recovered_K": [
+        300.0,
+        297.0646017446495
+      ],
+      "recovery_from_withdrawal_s": 1345.2208632613456,
+      "thermal_only_assessment": "within_constructed_model_limits",
+      "withdrawal_end_K": [
+        304.9612694306813,
+        297.550959562684
+      ]
+    },
+    {
+      "area_m2": 0.8,
+      "bypass_area_m2": 0.0,
+      "commissioned_K": [
+        299.99999999999994,
+        288.04848461192705
+      ],
+      "completion_from_withdrawal_s": 1088.0124028957289,
+      "kind": "domains",
+      "off_conductance_W_K": 0.02,
+      "peak_including_abort_K": 305.87436188371083,
+      "physical_readiness": "unestablished",
+      "recovered_K": [
+        299.99999999999994,
+        286.8349250207881
+      ],
+      "recovery_from_withdrawal_s": 1304.3441810979657,
+      "thermal_only_assessment": "within_constructed_model_limits",
+      "withdrawal_end_K": [
+        304.9091729943075,
+        288.61896253587327
+      ]
+    }
+  ],
+  "sensitivity": [
+    {
+      "absorbed_W_m2": 60.0,
+      "coupled_5_first_area_m2": 0.6529253848599306,
+      "emissivity": 0.75,
+      "independent_first_area_m2": 0.829152190763658,
+      "pooled_first_area_m2": 0.6218641430727435,
+      "second_upgrade_area_floor_m2": 0.829152190763658
+    },
+    {
+      "absorbed_W_m2": 100.0,
+      "coupled_5_first_area_m2": 0.7319419737356554,
+      "emissivity": 0.75,
+      "independent_first_area_m2": 0.9250255621888128,
+      "pooled_first_area_m2": 0.6937691716416096,
+      "second_upgrade_area_floor_m2": 0.9250255621888128
+    },
+    {
+      "absorbed_W_m2": 140.0,
+      "coupled_5_first_area_m2": 0.8325099013900137,
+      "emissivity": 0.75,
+      "independent_first_area_m2": 1.0459690791193774,
+      "pooled_first_area_m2": 0.784476809339533,
+      "second_upgrade_area_floor_m2": 1.0459690791193774
+    },
+    {
+      "absorbed_W_m2": 60.0,
+      "coupled_5_first_area_m2": 0.5653313957164954,
+      "emissivity": 0.85,
+      "independent_first_area_m2": 0.7184640786561092,
+      "pooled_first_area_m2": 0.5388480589920819,
+      "second_upgrade_area_floor_m2": 0.7184640786561092
+    },
+    {
+      "absorbed_W_m2": 100.0,
+      "coupled_5_first_area_m2": 0.623645526537145,
+      "emissivity": 0.85,
+      "independent_first_area_m2": 0.7893544289743842,
+      "pooled_first_area_m2": 0.5920158217307881,
+      "second_upgrade_area_floor_m2": 0.7893544289743842
+    },
+    {
+      "absorbed_W_m2": 140.0,
+      "coupled_5_first_area_m2": 0.6952571678072637,
+      "emissivity": 0.85,
+      "independent_first_area_m2": 0.8757656120514151,
+      "pooled_first_area_m2": 0.6568242090385613,
+      "second_upgrade_area_floor_m2": 0.8757656120514151
+    },
+    {
+      "absorbed_W_m2": 60.0,
+      "coupled_5_first_area_m2": 0.498458439228216,
+      "emissivity": 0.95,
+      "independent_first_area_m2": 0.6338481792947129,
+      "pooled_first_area_m2": 0.4753861344710347,
+      "second_upgrade_area_floor_m2": 0.6338481792947129
+    },
+    {
+      "absorbed_W_m2": 100.0,
+      "coupled_5_first_area_m2": 0.5432590239585222,
+      "emissivity": 0.95,
+      "independent_first_area_m2": 0.6883900247758118,
+      "pooled_first_area_m2": 0.5162925185818589,
+      "second_upgrade_area_floor_m2": 0.6883900247758118
+    },
+    {
+      "absorbed_W_m2": 140.0,
+      "coupled_5_first_area_m2": 0.5968364633042944,
+      "emissivity": 0.95,
+      "independent_first_area_m2": 0.7532021287880082,
+      "pooled_first_area_m2": 0.5649015965910061,
+      "second_upgrade_area_floor_m2": 0.7532021287880082
+    }
+  ],
+  "shared_unbridged_exact_hold_s": 888.8888888888889,
+  "study": "ECA-3"
+}

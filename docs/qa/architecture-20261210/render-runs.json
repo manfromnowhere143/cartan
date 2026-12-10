@@ -1,0 +1,50 @@
+[
+  {
+    "diagram": "physical",
+    "format": "svg",
+    "exit_code": 0,
+    "elapsed_s": 1.7328771669999696,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "diagram": "physical",
+    "format": "png",
+    "exit_code": 0,
+    "elapsed_s": 1.5752966669970192,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "diagram": "paths",
+    "format": "svg",
+    "exit_code": 0,
+    "elapsed_s": 1.4823786249617115,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "diagram": "paths",
+    "format": "png",
+    "exit_code": 0,
+    "elapsed_s": 1.5690430420218036,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "diagram": "progression",
+    "format": "svg",
+    "exit_code": 0,
+    "elapsed_s": 1.498522333044093,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "diagram": "progression",
+    "format": "png",
+    "exit_code": 0,
+    "elapsed_s": 1.5667999580036849,
+    "stdout": "",
+    "stderr": ""
+  }
+]

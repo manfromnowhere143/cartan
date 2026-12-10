@@ -1,11 +1,18 @@
 # CARTAN memory
 
+Resume here: [10 December conditional physical architecture](checkpoints/research-20261210-architecture.md).
+ADR-011 retains renewable service domains with selective sharing as an option to
+earn its overhead. ECA-3 checks radiation, uneven future loads, successive upgrades
+and renewal. Ordinary shared bypasses also succeed; no full architecture winner
+or mathematical novelty is claimed. Next: joint geometry, transfer/isolation,
+service and lifecycle envelope. The checkpoint records current publication status.
+
 Latest integration: [10 December research publication](checkpoints/research-20261210-publication.md).
 Records the current GitHub/main integration, updated README and six diagrams,
 fresh checks and remote verification. Published UI 015/016 history is incorporated;
 no new website deployment or setup/configuration change is made.
 
-Resume here: [10 December physical renewal](checkpoints/research-20261210-renewal.md).
+Earlier: [10 December physical renewal](checkpoints/research-20261210-renewal.md).
 ADR-010 compares mathematical formulations under ADR-009's founding mission.
 ECA-2 derives and checks thermal/energy/buffer budgets through commissioning and
 abort; stronger thermal paths cannot repair an energy deficit. The next decision

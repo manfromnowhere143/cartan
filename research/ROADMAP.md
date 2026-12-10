@@ -1,5 +1,26 @@
 # CARTAN research priorities
 
+## Joint physical architecture envelope: 10 December 2026
+
+[ADR-011](decisions/ADR-011.md) conditionally retains renewable service domains
+and optional sharing. [ECA-3](successor/eca3/README.md) completes the first spatial/
+radiative screen: future choice is not cumulative growth, headroom can erase a
+cross-tie's area saving, and a conventional shared bypass can preserve renewal.
+The partial area/conductance frontier is not a full spacecraft or cost ranking.
+
+Next compare physically realizable utility layouts at the same useful service,
+future demand set and service horizon. Derive effective area/view factors, access
+for growth, repeated-contact/transport conductance and leakage, and surviving
+electrical/data/pointing budgets. Price or bound the entire bridge/domain/headroom
+burden. Preserve missing geometry, measurements and prices as unresolved inputs.
+Select an interface only when those jointly constrain it; do not assume a high
+on/off ratio, general planner or fractionated layout is inherently superior.
+
+Retain A–D and the selectively coupled candidate until evidence separates them.
+The founding ambition remains cumulative spacecraft evolution; no additional
+strategy or host-choice approval is needed. Earlier priorities below record the
+sequence of narrower decisions and are not erased by this continuation.
+
 ## Renewal of limiting infrastructure: 10 December 2026
 
 [ADR-010](decisions/ADR-010.md) retains the founding mission and selects a physical

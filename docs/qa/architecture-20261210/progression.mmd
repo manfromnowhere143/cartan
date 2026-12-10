@@ -1,0 +1,38 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Selected mission, conditional physical architecture and the next design envelope
+    accDescr: ADR-009 selects cumulative spacecraft evolution. ADR-008 selects a civilian imaging reference and ADR-010 defines renewal and service continuity. ECA-1 through ECA-3 inform ADR-011: renewable service domains with selective sharing only when it earns its overhead. Geometry, transfer, isolation and service budgets must be closed before a repeated-change physical comparison.
+    M["Selected mission / ADR-009<br/>Cumulative spacecraft evolution"] --> R["Reference / ADR-008, ADR-010<br/>Imaging host · utility renewal"]
+    R --> E["Analytical results<br/>ECA-1: conventional tie<br/>ECA-2: full service envelope<br/>ECA-3: conditional physical trade"]
+    E --> T["ADR-011 / conditional direction<br/>Renewable domains · optional sharing<br/>Close geometry, service and overhead"]
+    T --> G["Physical admission before a pilot<br/>Requirements · metrology<br/>Installation · recovery"]
+    G -. "Required evidence established" .-> P["Proposed change sequence<br/>Useful · harmful · unresolved<br/>Successive · restore · renew"]
+    P --> O["Retain all measured outcomes<br/>Benefit · tie · null · refuted"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class M,R,E evidence;
+    class T,G open;
+    class P,O future;

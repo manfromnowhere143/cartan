@@ -1,0 +1,13 @@
+test_adverse_boundary_and_capacity (test_model.PhysicalChecks.test_adverse_boundary_and_capacity) ... ok
+test_baseline_bypass_can_preserve_service (test_model.PhysicalChecks.test_baseline_bypass_can_preserve_service) ... ok
+test_causal_policy_quantifiers_and_duplicate_capability (test_model.PhysicalChecks.test_causal_policy_quantifiers_and_duplicate_capability) ... ok
+test_equal_loads_erase_pooling_area_gain (test_model.PhysicalChecks.test_equal_loads_erase_pooling_area_gain) ... ok
+test_future_choice_is_not_cumulative_upgrade (test_model.PhysicalChecks.test_future_choice_is_not_cumulative_upgrade) ... ok
+test_independent_solutions (test_model.PhysicalChecks.test_independent_solutions) ... ok
+test_insulated_exact_solution_and_hold (test_model.PhysicalChecks.test_insulated_exact_solution_and_hold) ... ok
+test_internal_transfer_conserves_energy (test_model.PhysicalChecks.test_internal_transfer_conserves_energy) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.096s
+
+OK

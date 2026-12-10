@@ -20,8 +20,8 @@ advantage remain research questions. No physical prototype or flight capability
 is established by these artifacts.
 
 [Founding architecture](research/decisions/ADR-009.md) ·
-[Current decision](research/decisions/ADR-010.md) ·
-[Latest calculation](research/successor/eca2/README.md) ·
+[Current decision](research/decisions/ADR-011.md) ·
+[Latest calculation](research/successor/eca3/README.md) ·
 [Research record](research/README.md) ·
 [Visual laboratory](https://cartan.danielwahnich.dev/) ·
 [Continue the work](docs/SESSION_HANDOFF.md)
@@ -32,7 +32,9 @@ is established by these artifacts.
 evolution as the founding mission. [ADR-008](research/decisions/ADR-008.md) selects
 a persistent civilian imaging host as the first reference; [ADR-010](research/decisions/ADR-010.md)
 compares mathematical formulations and makes utility renewal and service continuity
-explicit. The first experiment is an instrument for this research, not the limit
+explicit. [ADR-011](research/decisions/ADR-011.md) now compares physical organizations
+and conditionally retains renewable service domains with selective sharing as an
+option. The first experiment is an instrument for this research, not the limit
 of the architecture.
 
 | Work | Finding or decision | Engineering consequence |
@@ -41,13 +43,15 @@ of the architecture.
 | Evolution architecture, ADR-009 | Functional changes and renewal of limiting infrastructure belong to the same mission. | Essential services must persist as required; their hardware need not remain permanent. |
 | Successive-change calculation, ECA-1 | Endpoint-only and part-identity-only reasoning are insufficient. Conventional measurement ties the finite optimal selector. | Track transition conditions, installation history and evidence applicability; retain the simpler method when it suffices. |
 | Utility-renewal calculation, ECA-2 | Exchange survival does not guarantee commissioning within resource budgets. More thermal conductance cannot repair an energy deficit. | Budget preparation, completion and recovery; constructed supported cases have zero abort-buffer margin. |
+| Physical architecture, ADR-011 / ECA-3 | Sharing reduces area for uneven loads; its first-upgrade saving disappears after both loads increase. A conventional shared bypass also sustains the modeled renewal. | Retain renewable service domains conditionally; require sharing to earn its overhead. Close geometry, isolation, service and lifecycle budgets before choosing hardware. |
 | Earlier retention and RCA-1 | Ordinary recovery suffices in SYN-RC-1; some decisions need behavior, others absolute physical scale. No retention archive is admitted. | Preserve null findings and decision-specific calibration requirements. |
 | Visual laboratory | December 6 identity/research update and Escape correction released by the UI owner. | Integrated source is retained; the viewer still uses synthetic v1 and has no ECA adapter. This update publishes repository research, not a new site release. |
 
-The next decision compares **shared, independently renewable and distributed
-infrastructure** under the same useful-service requirements. Spatial heat paths,
-radiation, contact degradation, electrical continuity, recovery and the mass,
-energy and engineering overhead of the architecture must enter that trade.
+The next decision closes a **joint physical design envelope**: effective radiating
+geometry, growth access, transfer and isolation over repeated changes, essential
+service reserves and total overhead. Integrated headroom, shared bypasses,
+renewable domains and fractionated capability remain competitors. The thermal
+calculation does not establish a full spacecraft or economic winner.
 [The roadmap](research/ROADMAP.md) identifies the next parameter and error budget.
 
 ## Architecture for cumulative evolution
@@ -129,6 +133,71 @@ for a scalar thermal transient. These are scoped analytical tools, not claims
 of new general theorems or a computed spacecraft viability kernel. Sustained
 renewal requires explicit external resource flows; finite closed stocks do not
 support unlimited irreversible changes.
+
+## Physical architecture: sharing must earn its cost
+
+[ADR-011](research/decisions/ADR-011.md) compares integrated headroom, shared
+renewable utilities, independent domains, fractionated spacecraft and selectively
+coupled domains. These families overlap: a shared utility can be segmented or
+bridged during service. No architecture is made to fail merely by its label.
+
+[ECA-3](research/successor/eca3/README.md) derives a two-node radiative trade. At
+its nominal boundaries, a 5 W/K cross-tie reduces the area needed for either first
+upgrade from 0.789 to 0.624 m². Once both loads increase, every candidate needs at
+least 0.789 m². Under the adverse emissivity/absorbed-flux bounds, that floor rises
+to 1.046 m². These are constructed constraint boundaries with no engineering
+margin; watts have not been calibrated to useful imaging performance.
+
+```mermaid
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: A choice of first upgrades does not guarantee cumulative growth
+    accDescr: ECA-3 is a constructed thermal calculation. For either 160 and 80 watt load placement, ideal pooling needs at least 0.592 square metres and independent domains 0.789. After both loads reach 160 watts, every candidate needs at least 0.789 square metres under the same nominal boundaries. These are zero-margin constraints, not flight hardware performance or a complete architecture ranking.
+    M["Same thermal boundaries<br/>320 K ceiling · declared environment"] --> F["First upgrade<br/>Either payload grows: 160 + 80 W"]
+    F --> P["Ideal pooled lower bound<br/>0.592 m² effective area"]
+    F --> I["Independent domains<br/>0.789 m² effective area"]
+    P --> S["Second upgrade: 160 + 160 W<br/>Every candidate needs at least 0.789 m²"]
+    I --> S
+    S --> C["Architectural consequence<br/>Include renewal and growth of limiting utilities"]
+    C --> L["Conditional research result<br/>Geometry, service and full overhead still decide"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    class M,F,P,I model;
+    class S,C evidence;
+    class L open;
+```
+
+[Full-size diagram](docs/qa/architecture-20261210/physical.svg) · [PNG](docs/qa/architecture-20261210/physical.png)
+
+Local renewal sustains the modeled service, and a shared utility with a temporary
+radiator also succeeds. The decision is to retain renewable service domains as a
+working decomposition, with selective sharing added only when it earns its full
+burden. No component, complete spacecraft or lifecycle cost winner is selected.
+The [source review](research/successor/architecture-sources-2026-12-10.md) identifies
+substantial prior art in changeability, future configuration trades and modular
+thermal infrastructure; “evolutionary reachability” is not claimed as an invention.
 
 ## The first reference and the complete service operation
 
@@ -325,11 +394,11 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: Eight isolated research paths and a separate presentation contract
-    accDescr: Public sources and stated assumptions feed separate exchange, certificate, interface, observation, retention, RCA-1, ECA-1 and ECA-2 studies. Conventional references, checks and retained results support scoped research decisions. The visual laboratory consumes the unchanged synthetic v1 contract and has no adapter for the newer studies.
+    accTitle: Nine isolated research paths and a separate presentation contract
+    accDescr: Public sources and stated assumptions feed separate exchange, certificate, interface, observation, retention, RCA-1, ECA-1, ECA-2 and ECA-3 studies. Conventional references, checks and retained results support scoped research decisions. The visual laboratory consumes the unchanged synthetic v1 contract and has no adapter for the newer studies.
     A["Sources · assumptions<br/>Retained inputs"]
     A --> B["Earlier models<br/>Exchange · certificates · interface<br/>Observation · retention"]
-    A --> E["Successor studies<br/>RCA-1: decision information<br/>ECA-1: history and measurement<br/>ECA-2: resource continuity"]
+    A --> E["Successor studies<br/>RCA-1: decision information<br/>ECA-1: history and measurement<br/>ECA-2: resource continuity<br/>ECA-3: radiative architecture"]
     B --> V["Conventional references<br/>Separate numerical checks<br/>Retained outcomes and hashes"]
     E --> V
     V --> D["Scoped research decision<br/>Claim · limitation · next evidence"]
@@ -342,7 +411,7 @@ flowchart TB
     class V,D evidence;
 ```
 
-[Full-size diagram](docs/qa/readme-20261210/diagram-4.svg) · [PNG](docs/qa/readme-20261210/diagram-4.png)
+[Full-size diagram](docs/qa/architecture-20261210/paths.svg) · [PNG](docs/qa/architecture-20261210/paths.png)
 
 The interface evaluator returns admissible when every remaining world satisfies
 an action's declared predicate, refuted when none does, and unresolved when both
@@ -518,11 +587,11 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: Selected mission, completed analytical work and the next physical comparison
-    accDescr: ADR-009 selects cumulative spacecraft evolution. ADR-008 selects a civilian imaging reference and ADR-010 defines renewal and service continuity. Completed ECA-1 and ECA-2 calculations inform a spatial, radiative and useful-service trade. Physical requirements and measurements are needed before a repeated-change comparison.
+    accTitle: Selected mission, conditional physical architecture and the next design envelope
+    accDescr: ADR-009 selects cumulative spacecraft evolution. ADR-008 selects a civilian imaging reference and ADR-010 defines renewal and service continuity. ECA-1 through ECA-3 inform ADR-011: renewable service domains with selective sharing only when it earns its overhead. Geometry, transfer, isolation and service budgets must be closed before a repeated-change physical comparison.
     M["Selected mission / ADR-009<br/>Cumulative spacecraft evolution"] --> R["Reference / ADR-008, ADR-010<br/>Imaging host · utility renewal"]
-    R --> E["Analytical results<br/>ECA-1: conventional tie<br/>ECA-2: full service envelope"]
-    E --> T["Next architecture trade<br/>Shared · renewable · distributed<br/>Useful service · full overhead"]
+    R --> E["Analytical results<br/>ECA-1: conventional tie<br/>ECA-2: full service envelope<br/>ECA-3: conditional physical trade"]
+    E --> T["ADR-011 / conditional direction<br/>Renewable domains · optional sharing<br/>Close geometry, service and overhead"]
     T --> G["Physical admission before a pilot<br/>Requirements · metrology<br/>Installation · recovery"]
     G -. "Required evidence established" .-> P["Proposed change sequence<br/>Useful · harmful · unresolved<br/>Successive · restore · renew"]
     P --> O["Retain all measured outcomes<br/>Benefit · tie · null · refuted"]
@@ -535,7 +604,7 @@ flowchart TB
     class P,O future;
 ```
 
-[Full-size diagram](docs/qa/readme-20261210/diagram-6.svg) · [PNG](docs/qa/readme-20261210/diagram-6.png)
+[Full-size diagram](docs/qa/architecture-20261210/progression.svg) · [PNG](docs/qa/architecture-20261210/progression.png)
 
 The retention track can reopen if a record meets
 [REA-1](research/experiments/retention-evidence-admission.md). Its

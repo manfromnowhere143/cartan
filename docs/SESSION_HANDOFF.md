@@ -1,5 +1,29 @@
 # CARTAN session handoff
 
+## Conditional physical architecture — 10 December 2026
+
+Start at [the architecture checkpoint](../memory/checkpoints/research-20261210-architecture.md)
+and [ADR-011](../research/decisions/ADR-011.md). Daniel authorized autonomous
+physical architecture selection under ADR-009/010. Retain renewable service domains
+as the working decomposition, with selective sharing only when it earns its full
+burden. Integrated headroom, shared temporary paths and fractionation remain live
+alternatives. No complete spacecraft or economic winner is established.
+
+[ECA-3](../research/successor/eca3/README.md) derives radiative bounds and executes
+a two-node trade. Pooling helps either first upgrade but cannot preserve its area
+saving after both loads increase. Local renewal and a conventional shared bypass
+both succeed in constructed cases. Environmental sensitivity materially changes
+area requirements. Prior art rules out claiming future-configuration reachability
+or modular radiators as CARTAN inventions.
+
+Eight checks, distinct numerical formulations and repeated output agree. No
+empirical validation, actual hardware selection or independent external review
+is claimed. The next decision closes effective geometry/growth access, transfer
+and isolation over repeated changes, service budgets and total overhead. Earlier
+research, UI, frozen v1 and setup's pending configuration remain unchanged. See
+the checkpoint for the current publication state; earlier receipts below remain
+dated history. No strategic approval or host-selection question is pending.
+
 ## Research publication — 10 December 2026
 
 Daniel authorized bringing GitHub/main, the README and Mermaid diagrams up to

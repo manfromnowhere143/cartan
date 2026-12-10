@@ -1,0 +1,10 @@
+{
+  "recorded_utc": "2026-12-10T10:56:02.192885+00:00",
+  "stage": "before ECA-3 implementation",
+  "source_commit": "94d1e44b2c6354eac1ab7e8c88909a81720eab59",
+  "sha256": {
+    "research/decisions/ADR-011.md": "61f1ad25dace43b790816ffe8a0f03156dd2188cd43f0d84a3cc1b8e82ebed26",
+    "research/successor/architecture-analysis-2026-12-10.md": "b9f2bd4ba9bf16fb2410eb5cb8c3e7c8db9db7339181538bc2667ef0e83e7125",
+    "research/successor/architecture-sources-2026-12-10.md": "fa4ad462278cfc273c536bd442fc0bb80cce92500ef9883d360d3d1706f25614"
+  }
+}

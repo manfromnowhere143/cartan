@@ -1,0 +1,38 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: A choice of first upgrades does not guarantee cumulative growth
+    accDescr: ECA-3 is a constructed thermal calculation. For either 160 and 80 watt load placement, ideal pooling needs at least 0.592 square metres and independent domains 0.789. After both loads reach 160 watts, every candidate needs at least 0.789 square metres under the same nominal boundaries. These are zero-margin constraints, not flight hardware performance or a complete architecture ranking.
+    M["Same thermal boundaries<br/>320 K ceiling · declared environment"] --> F["First upgrade<br/>Either payload grows: 160 + 80 W"]
+    F --> P["Ideal pooled lower bound<br/>0.592 m² effective area"]
+    F --> I["Independent domains<br/>0.789 m² effective area"]
+    P --> S["Second upgrade: 160 + 160 W<br/>Every candidate needs at least 0.789 m²"]
+    I --> S
+    S --> C["Architectural consequence<br/>Include renewal and growth of limiting utilities"]
+    C --> L["Conditional research result<br/>Geometry, service and full overhead still decide"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    class M,F,P,I model;
+    class S,C evidence;
+    class L open;

@@ -1,0 +1,53 @@
+{
+  "checked_utc": "2026-12-10T11:03:04.415370+00:00",
+  "entry_commit": "94d1e44b2c6354eac1ab7e8c88909a81720eab59",
+  "entry_files": 803,
+  "changed_entry_files": [
+    "README.md",
+    "docs/SESSION_HANDOFF.md",
+    "memory/INDEX.md",
+    "research/README.md",
+    "research/ROADMAP.md"
+  ],
+  "preserved_entry_files": 798,
+  "setup_pending_sha256": "037f8df30fff64f1b300f6c59a7be5f80fbe45530b91f21b057e20c49acda8d1",
+  "preimplementation_hashes_match": {
+    "research/decisions/ADR-011.md": true,
+    "research/successor/architecture-analysis-2026-12-10.md": true,
+    "research/successor/architecture-sources-2026-12-10.md": true
+  },
+  "existing_diagram_sources_preserved": 4,
+  "readme_diagrams": 7,
+  "changed_diagrams": [
+    {
+      "name": "physical",
+      "source_sha256": "ab81bc6cdcb703f5b0ef642c63f53da9313d56e8f030e78f11a4804e55bf938b",
+      "svg_sha256": "3e23d282194326d501ea561a638de55d5bd11f237cc97937fd9100b6a5fb7b23",
+      "png_sha256": "a3155ee9959ab4321419616f1069957e39b64014b697b2312fe8d0c0456b0111",
+      "viewBox": "0 0 480.171875 762",
+      "accessible_title": "A choice of first upgrades does not guarantee cumulative growth"
+    },
+    {
+      "name": "paths",
+      "source_sha256": "d974e58a797f58548065343a46530cacd6e0ff6e61675b898065b3795aede646",
+      "svg_sha256": "271c7006811786c21943d21a1327dc1dcacda5fa848852be5291500b1f04e92d",
+      "png_sha256": "0967480de717f76a217fbc0eac69d99e37507bb5bf4e282d43c9af15c385ea71",
+      "viewBox": "0 0 786.703125 622",
+      "accessible_title": "Nine isolated research paths and a separate presentation contract"
+    },
+    {
+      "name": "progression",
+      "source_sha256": "f8c29d7267fa52fe3f37e68fb5e96cabb26009c083e1bfa4f3e363f5bf26ca95",
+      "svg_sha256": "48c567c4ac9315ad02b9ce823bc388434b908c4b9c871f1a56dbf6a7a5db5da5",
+      "png_sha256": "9bde4387a527b8211fd3c55b715a84eb9f52c8bcd99cdfd73b2bc253b67ad17f",
+      "viewBox": "0 0 264 1180",
+      "accessible_title": "Selected mission, conditional physical architecture and the next design envelope"
+    }
+  ],
+  "checked_local_links": 254,
+  "missing_local_links": [],
+  "model_repeat_equal": true,
+  "model_output_sha256": "30b0ecfb4ef3ff9116fb9a9a25ba77aa6a1c79013cff7e4ba3b4414f21ca166a",
+  "scratch_bytes": 11240921,
+  "source_download_bytes": 9506445
+}

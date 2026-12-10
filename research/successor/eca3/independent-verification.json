@@ -1,0 +1,38 @@
+{
+  "equilibrium_comparisons": 120,
+  "maximum_equilibrium_temperature_difference_K": 1.4495071809506044e-11,
+  "maximum_independent_balance_residual_W": 2.034994395216927e-11,
+  "scope": "algorithmic independence in one session, no external review or physical validation",
+  "transients": [
+    {
+      "areas_m2": [
+        0.0,
+        0.3
+      ],
+      "independent_heun_difference_K": 1.0642395409377059e-08,
+      "rk4_halving_difference_K": 6.821210263296962e-13
+    },
+    {
+      "areas_m2": [
+        0.3,
+        0.3
+      ],
+      "independent_heun_difference_K": 8.953486485552276e-08,
+      "rk4_halving_difference_K": 3.410605131648481e-13
+    },
+    {
+      "areas_m2": [
+        0.15
+      ],
+      "independent_heun_difference_K": 6.087532256060513e-09,
+      "rk4_halving_difference_K": 4.547473508864641e-13
+    },
+    {
+      "areas_m2": [
+        0.6
+      ],
+      "independent_heun_difference_K": 1.2372362334645004e-07,
+      "rk4_halving_difference_K": 1.5916157281026244e-12
+    }
+  ]
+}

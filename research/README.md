@@ -1,6 +1,16 @@
 # CARTAN research
 
-Current mathematical/physical decision: [ADR-010](decisions/ADR-010.md) compares
+Current physical decision: [ADR-011](decisions/ADR-011.md) conditionally retains
+renewable service domains, with selective sharing only when it earns its total
+burden. The [derivation](successor/architecture-analysis-2026-12-10.md),
+[primary-source review](successor/architecture-sources-2026-12-10.md) and
+[ECA-3](successor/eca3/README.md) distinguish future load flexibility from cumulative
+capability. First-upgrade pooling savings disappear when both loads increase;
+ordinary shared bypasses also sustain modeled renewal. No full spacecraft or
+economic winner, physical validation or original reachability theory is claimed.
+Next: geometry/growth access, transfer/isolation, service and full overhead.
+
+Mathematical foundation: [ADR-010](decisions/ADR-010.md) compares
 formulations for cumulative evolution and selects conservation-grounded hybrid
 semantics with bounded uncertainty. The [derivation](successor/renewal-analysis-2026-12-10.md)
 and [ECA-2](successor/eca2/README.md) establish a service-envelope requirement
@@ -59,7 +69,7 @@ does not admit a physical retention record. Its physical-evidence gate remains o
 4. [Session handoff](../docs/SESSION_HANDOFF.md): integrated state and lane ownership.
 
 The four links above preserve the retention question. For the current successor
-assessment, begin with ADR-010 and ADR-009's foundations; ADR-008 and CPR-0 remain the
+assessment, begin with ADR-011 and ADR-009/010's foundations; ADR-008 and CPR-0 remain the
 reference mission, and ADR-006/007 retain their scoped findings. Earlier results
 below have not been revised to support the broader ambition.
 
