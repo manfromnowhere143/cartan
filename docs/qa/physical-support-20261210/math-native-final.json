@@ -1,0 +1,127 @@
+{
+  "content_commit": "7c275b4f46f36b3fcdc461acc78e59f8f8ee9c10",
+  "checked_utc": "2026-12-10T17:28:52.073Z",
+  "visual_review": "pass: complete inequality and adjacent mass accounts visually inspected; other expressions unchanged and inspected in initial captures",
+  "url": "https://github.com/manfromnowhere143/cartan/blob/7c275b4f46f36b3fcdc461acc78e59f8f8ee9c10/research/foundations/physical-support/RESULT.md",
+  "http_status": 200,
+  "equations": [
+    {
+      "index": 0,
+      "text": "\u0398=\u222bTaTbk(T)dT=Q\u222b0LdsA(s),m=\u03c1\u222b0LA(s)ds.",
+      "operators": [
+        "=",
+        "\u222b",
+        "(",
+        ")",
+        "=",
+        "\u222b",
+        "(",
+        ")",
+        ",",
+        "=",
+        "\u222b",
+        "(",
+        ")",
+        "."
+      ],
+      "math_count": 1,
+      "error_count": 0
+    },
+    {
+      "index": 1,
+      "text": "m\u2265\u03c1QL2\u0398.",
+      "operators": [
+        "\u2265",
+        "."
+      ],
+      "math_count": 1,
+      "error_count": 0
+    },
+    {
+      "index": 2,
+      "text": "m\u2265\u03c1QL2k(\u0394T\u2212QRc),Rc<\u0394TQ.",
+      "operators": [
+        "\u2265",
+        "(",
+        "\u2212",
+        ")",
+        ",",
+        "<",
+        "."
+      ],
+      "math_count": 1,
+      "error_count": 0
+    },
+    {
+      "index": 3,
+      "text": "A=b2\u2212(b\u22122t)2,I=b4\u2212(b\u22122t)412,mb=\u03c1AL,\u03b4=FL33EI,\u03c3max=FLb2I.",
+      "operators": [
+        "=",
+        "\u2212",
+        "(",
+        "\u2212",
+        ")",
+        ",",
+        "=",
+        "\u2212",
+        "(",
+        "\u2212",
+        ")",
+        ",",
+        "=",
+        ",",
+        "=",
+        ",",
+        "max",
+        "=",
+        "."
+      ],
+      "math_count": 1,
+      "error_count": 0
+    },
+    {
+      "index": 4,
+      "text": "MS=BS+G(l)+HS,MD=N[BD+G(l)]+HD,",
+      "operators": [
+        "=",
+        "+",
+        "(",
+        ")",
+        "+",
+        ",",
+        "=",
+        "[",
+        "+",
+        "(",
+        ")",
+        "]",
+        "+",
+        ","
+      ],
+      "math_count": 1,
+      "error_count": 0
+    },
+    {
+      "index": 5,
+      "text": "MS<MD\u27faHS\u2212HD<(N\u22121)G(l)+NBD\u2212BS.",
+      "operators": [
+        "<",
+        "\u27fa",
+        "\u2212",
+        "<",
+        "(",
+        "\u2212",
+        ")",
+        "(",
+        ")",
+        "+",
+        "\u2212",
+        "."
+      ],
+      "math_count": 1,
+      "error_count": 0
+    }
+  ],
+  "screenshot_sha256": "4757d589b11d0be95d2030b6724ac91880f6463a6290a7e21eca4cbbaee58adf",
+  "status": "pass"
+}

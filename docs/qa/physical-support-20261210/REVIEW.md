@@ -38,7 +38,7 @@ The completed receipts below will identify the exact checked content and outcome
 
 ## Local outcomes
 
-All 13 source artifacts match `408d2d4` byte-for-byte. Of 1009 earlier main
+At the prepublication check, all 13 source artifacts matched `408d2d4` byte-for-byte. Of 1009 earlier main
 blobs, 1004 are unchanged; only the five declared navigation documents differ.
 No prior file was deleted. All 389 reviewed local links resolve. The comparison
 replayed in approximately 0.09 seconds with identical outputs; whitespace checks
@@ -57,3 +57,38 @@ The architecture, setup and UI worktrees were inspected read-only. Their pending
 work was not imported. Published ADRs, prior findings, contracts, UI and setup
 files are byte-preserved by the main-tree audit. No frontend/runtime test suite
 was rerun because those implementations did not change.
+
+## Native rendering correction and verified publication
+
+The reviewed packet/navigation was published as
+[`fad19fa`](https://github.com/manfromnowhere143/cartan/commit/fad19fafe5e322f95181ae88e4c0a489bbfb6acf).
+The initial native review found all eleven Mermaid diagrams with accessible
+titles/descriptions and no parser errors. The README opening and overlapping
+captures covering all three new/updated diagrams were visually inspected and
+passed. Eight unchanged diagrams received source/DOM checks, not a new complete
+visual audit. GitHub wraps labels differently from the local renderer; both
+readable versions are retained.
+
+Native inspection caught a math failure missed by both local KaTeX and a simple
+math-element count: the last expression was truncated at a literal `<M_D`.
+The initial [browser receipt](github-browser.json) and images retain that failure.
+[`7c275b4`](https://github.com/manfromnowhere143/cartan/commit/7c275b4f46f36b3fcdc461acc78e59f8f8ee9c10)
+replaces only the two less-than spellings in that expression with `\lt`.
+[Normalization verification](math-presentation-correction.json) confirms unchanged
+prose and mathematical meaning. Twelve source artifacts remain byte-identical;
+RESULT.md has only this documented presentation correction.
+
+The [final native math check](math-native-final.json) confirms all six complete
+expressions, including both inequalities and the equivalence operator. The final
+screenshot was visually inspected. Earlier captures show the unchanged other
+expressions; no clipped or missing expression remains in the reviewed viewport.
+README and diagrams are byte-identical across the correction, so their captures
+remain applicable.
+
+[Remote readback](publication-readback.json) confirms main at the corrected content
+commit, all 1038 blob paths/modes/hashes equal to the local Git tree, and five
+anonymous raw-file downloads equal byte-for-byte. The initial receipt is also
+retained. A following receipt commit adds this completed review, screenshots and
+continuity records. No scientific result, frontend, setup file or other lane's
+working files changes in that receipt. These checks establish computation,
+presentation and delivery, not physical validity or originality.

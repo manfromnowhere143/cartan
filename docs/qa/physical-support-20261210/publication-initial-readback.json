@@ -1,0 +1,40 @@
+{
+  "checked_utc": "2026-12-10T17:27:56.742997+00:00",
+  "content_commit": "fad19fafe5e322f95181ae88e4c0a489bbfb6acf",
+  "remote_main": "fad19fafe5e322f95181ae88e4c0a489bbfb6acf",
+  "git_tree": "fad19fafe5e322f95181ae88e4c0a489bbfb6acf",
+  "all_blob_paths_modes_hashes_equal": true,
+  "blobs_compared": 1038,
+  "anonymous_readback": [
+    {
+      "path": "README.md",
+      "http_status": 200,
+      "sha256": "193eb8f827b170e64b68bcbd2a1dd8d493f4ab37cf1b7607e3a76089db5a3282",
+      "byte_identical": true
+    },
+    {
+      "path": "research/foundations/physical-support/RESULT.md",
+      "http_status": 200,
+      "sha256": "fc2a308f3d1063e6c04fdab6a1d29771d13102ebf1c602acba6e0920a9a767c7",
+      "byte_identical": true
+    },
+    {
+      "path": "research/foundations/physical-support/results.json",
+      "http_status": 200,
+      "sha256": "aeb3b251cbd8bf7a0f9d588f2091453564ce0ffd1f4fe8d69c95cd33d9602755",
+      "byte_identical": true
+    },
+    {
+      "path": "research/foundations/physical-support/geometry.svg",
+      "http_status": 200,
+      "sha256": "f2440051bf53c911c346c53b7ad4fe20a0a7ed7e204e4a9995287e58bdca66fe",
+      "byte_identical": true
+    },
+    {
+      "path": "research/foundations/physical-support/overhead.svg",
+      "http_status": 200,
+      "sha256": "114e6de2f3fe1c5c0c1b1c809bc88c743a5ae25bfa0f3bc25d2ececbd77d8501",
+      "byte_identical": true
+    }
+  ]
+}

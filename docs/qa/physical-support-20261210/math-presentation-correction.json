@@ -1,0 +1,12 @@
+{
+  "source": "408d2d4",
+  "file": "research/foundations/physical-support/RESULT.md",
+  "only_changes": [
+    "M_S<M_D -> M_S\\lt M_D",
+    "H_S-H_D<(N-1) -> H_S-H_D\\lt (N-1)"
+  ],
+  "prose_and_mathematics_preserved": true,
+  "old_sha256": "fc2a308f3d1063e6c04fdab6a1d29771d13102ebf1c602acba6e0920a9a767c7",
+  "new_sha256": "c78058a7893ec35461b5bdc815087bff31550880215353079e40840301732791",
+  "reason": "Native GitHub renderer truncated the expression at literal less-than before M_D; local KaTeX did not."
+}

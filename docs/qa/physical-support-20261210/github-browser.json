@@ -1,0 +1,224 @@
+{
+  "checked_utc": "2026-12-10T17:27:37.377Z",
+  "content_commit": "fad19fafe5e322f95181ae88e4c0a489bbfb6acf",
+  "browser": "Chrome/158.0.8127.108",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "mermaid_frames": [
+    {
+      "title": "Equal renewable fractions can have opposite renewal feasibility",
+      "description": "Mathematical witnesses assume one exclusive servicing resource, unit-duration operations and adequate external supplies. All three capabilities are locally renewable. Periods 2, 3 and 12 have no sustained schedule: any interior third action X forces A on both sides, leaving no B in that three-slot window. Periods 2, 4 and 6 admit the repeating schedule A B A C. Both have nominal load 11/12. This is an application of established scheduling theory, not physical validation.",
+      "viewBox": "-36 -36 472 704",
+      "error": false
+    },
+    {
+      "title": "An intervention must change the limiting support balance",
+      "description": "Conditional physical balance result. Required useful changes consume a bounded support account that available renewal operations cannot replenish. Finite reserves permit only a finite number of changes. A candidate intervention changes restoration, necessary consumption or ongoing supply. Include the added support's own renewal, then prove access, reference quality, timing and causal continuation. This is an established duality-based exclusion, not a physically verified minimum-cost design.",
+      "viewBox": "-36 -36 472 1328",
+      "error": false
+    },
+    {
+      "title": "A shared support must earn its complete physical burden",
+      "description": "Conditional dimensioned design screen, not a hardware demonstration. A 500 millimeter aluminum tube meets the selected ideal bending criterion but conducts only 1.43 watts within a 10 kelvin limit against a 100 watt requirement. Separate short heat transport avoids that obstruction. Graphite and compact conventional brackets remove the apparent shared bulk-mass saving. Measure complete support, contacts, recovery and helper renewal; fluid transport and service migration may win.",
+      "viewBox": "-36 -36 472 1240",
+      "error": false
+    },
+    {
+      "title": "Physical obligations determine the candidate architecture",
+      "description": "Useful service and future changes determine the physical limits, prerequisites and information needed for executable renewal. A removable common power cut requires support across the boundary. ADR-014 adds usable reference handover. Independent foundations show that renewable fractions and nominal maintenance load do not guarantee a recurring schedule. Compare physical interventions against these constraints, including the support capacity consumed by renewing added helpers. The dimensioned dry-support comparison rejects the selected long cooling path and finds no shared bulk advantage against compact conventional bypasses. This is a research formulation, not an implemented self-renewing system.",
+      "viewBox": "-36 -36 680 1912",
+      "error": false
+    },
+    {
+      "title": "A choice of first upgrades does not guarantee cumulative growth",
+      "description": "ECA-3 is a constructed thermal calculation. For either 160 and 80 watt load placement, ideal pooling needs at least 0.592 square metres and independent domains 0.789. After both loads reach 160 watts, every candidate needs at least 0.789 square metres under the same nominal boundaries. These are zero-margin constraints, not flight hardware performance or a complete architecture ranking.",
+      "viewBox": "-36 -36 472 1160",
+      "error": false
+    },
+    {
+      "title": "Proposed renewal sequence preserves service and the next change",
+      "description": "This unbuilt demonstrator has a protected service and a mutable capability. An old or temporary utility sustains service while its successor is installed and established under load. Removal requires a feasible terminal state with reserve and access for the next admitted change. Unresolved commissioning preserves the return path. No physical result is claimed.",
+      "viewBox": "-36 -36 748.3125 1368",
+      "error": false
+    },
+    {
+      "title": "Utility renewal includes commissioning and a reserved abort branch",
+      "description": "The ECA-2 reduced model budgets preparation, exchange and commissioning separately from the alternative abort branch. Both branches must fit thermal, energy and buffer constraints. A thermally survivable exchange can still exceed commissioning time. Constructed supported cases have zero abort buffer margin and do not authorize physical operation.",
+      "viewBox": "-36 -36 472 1368",
+      "error": false
+    },
+    {
+      "title": "Evidence separates six physical propositions",
+      "description": "Mechanical retention and support, contact and controller state, isolation and voltage remain distinct. Reports constrain possible states only through justified observation mappings. Action assessment is separate from bounded recovery.",
+      "viewBox": "-36 -36 956 790.296875",
+      "error": false
+    },
+    {
+      "title": "Nine isolated research paths and a separate presentation contract",
+      "description": "Public sources and stated assumptions feed separate exchange, certificate, interface, observation, retention, RCA-1, ECA-1, ECA-2 and ECA-3 studies. Conventional references, checks and retained results support scoped research decisions. The visual laboratory consumes the unchanged synthetic v1 contract and has no adapter for the newer studies.",
+      "viewBox": "-36 -36 680 1080",
+      "error": false
+    },
+    {
+      "title": "The synthetic ambiguity survives but ordinary recovery succeeds",
+      "description": "After interrupted capture and controller restart, two feasible complete histories share the same operator observations. One retains the payload and one does not. External support remains secured. The same retry completes capture in three modeled ticks including attestation; supported park completes abort in two. Neither permits real disconnection.",
+      "viewBox": "-36 -36 472 880",
+      "error": false
+    },
+    {
+      "title": "Research constraints converge on a physical renewal comparison",
+      "description": "The spacecraft mission and retained studies lead to ADR-013's requirements-first investigation. Two complementary results constrain the next comparison: ADR-014 requires usable support and reference handover, while independent foundations reject renewable fraction and nominal workload as complete renewal classifiers. Inverse design adds a cumulative support-capacity exclusion and helper-renewal feedback. Compare physical interventions under joint service, timing, support and observation bounds against conventional migration and external support. The dimensioned support comparison rejects the selected long dry cooler and removes the apparent shared bulk saving with a competent compact comparator. Mathematical and numerical witnesses do not validate hardware. Physical work remains proposed.",
+      "viewBox": "-36 -36 473.84375 3312",
+      "error": false
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "github-comparison-1.png",
+      "scroll_y": 8313,
+      "sha256": "c01cae91159fefbb9830854b0cfd7b80a9f101cac936a0e0090452005143bef2"
+    },
+    {
+      "file": "github-comparison-2.png",
+      "scroll_y": 8733,
+      "sha256": "1e653277d090f89dafbf43951902b9dac65d89b8e02f229deadbfeabc0dbad7b"
+    },
+    {
+      "file": "github-foundations-1.png",
+      "scroll_y": 10308,
+      "sha256": "b074c10e713a06868b8a45cf3a81c7684630c314b10528a8de82fa0c2842ff8e"
+    },
+    {
+      "file": "github-foundations-2.png",
+      "scroll_y": 11128,
+      "sha256": "3b3da3c6643ae4f6fe255402a28b4509f7478cc307de3110fb262435f827bec9"
+    },
+    {
+      "file": "github-foundations-3.png",
+      "scroll_y": 11400,
+      "sha256": "6324ffb1778489d54d34638f05832c8c6636d338287f9ac763f143f2a22104cd"
+    },
+    {
+      "file": "github-progression-1.png",
+      "scroll_y": 23756,
+      "sha256": "55e40176926350f7912767310da8e9d4884fe00da58b6b66fd73d7dcb09af9ba"
+    },
+    {
+      "file": "github-progression-2.png",
+      "scroll_y": 24576,
+      "sha256": "a22baec457dc592e20bbb19b8c5af8d74b1f840adcef961d8d9dc5ab6275982b"
+    },
+    {
+      "file": "github-progression-3.png",
+      "scroll_y": 25396,
+      "sha256": "a30165a06957c6c7d9f76e53b5031be9a3145c0f3f7b0e7097963a867429c738"
+    },
+    {
+      "file": "github-progression-4.png",
+      "scroll_y": 26216,
+      "sha256": "778f4ec86c1c3d2fb608b5e0b109fd8720decd2efc3a26e7112ededda1152620"
+    },
+    {
+      "file": "github-progression-5.png",
+      "scroll_y": 26248,
+      "sha256": "59b6d083db71e83c2aeea6626ad4a961639b89f601141df932e48ed99ec43394"
+    },
+    {
+      "file": "github-readme.png",
+      "scroll_y": 1128,
+      "sha256": "ac3c20cfae90dda9483d75049d903b8867b50fe8f89063d36a17d097e883d360"
+    },
+    {
+      "file": "github-math-1.png",
+      "scroll_y": 1744,
+      "sha256": "8f33e9a199f782771e61937629693cc4a5f2d4b1d8cb9d28dd7c61af4510322f"
+    },
+    {
+      "file": "github-math-3.png",
+      "scroll_y": 1953,
+      "sha256": "96c882fa5c095d6c6d7bc872fa3ff430451d2ec514651ed364c1f2d1439086ff"
+    },
+    {
+      "file": "github-math-4.png",
+      "scroll_y": 2394,
+      "sha256": "4ecf6bf4ec9ef12ab23f41f19c66dcb9daf934911411678e018063eacf12071a"
+    },
+    {
+      "file": "github-math-6.png",
+      "scroll_y": 2669,
+      "sha256": "d998e268db004f56a12da2fea26d43c648d24fc4fe4e73aa849a5056516978d7"
+    }
+  ],
+  "visual_review": "diagrams pass; initial final inequality failed and is corrected in math-native-final.json",
+  "readme_url": "https://github.com/manfromnowhere143/cartan/tree/fad19fafe5e322f95181ae88e4c0a489bbfb6acf",
+  "http_status": 200,
+  "math_url": "https://github.com/manfromnowhere143/cartan/blob/fad19fafe5e322f95181ae88e4c0a489bbfb6acf/research/foundations/physical-support/RESULT.md",
+  "math_http_status": 200,
+  "equations": [
+    {
+      "index": 0,
+      "math_count": 1,
+      "error_count": 0,
+      "unsupported_labeled_rows": 0,
+      "width": 1012,
+      "math_width": 1012,
+      "height": 58.140625,
+      "text": "\n  \u0398\n  =\n  \n    \u222b\n    \n      \n        T\n        a\n      \n    \n    \n      \n        T\n        b\n      \n    \n  \n  k\n  (\n  T\n  )\n  \n    \n  \n  d\n  T\n  =\n  Q\n  \n    \u222b"
+    },
+    {
+      "index": 1,
+      "math_count": 1,
+      "error_count": 0,
+      "unsupported_labeled_rows": 0,
+      "width": 1012,
+      "math_width": 1012,
+      "height": 46.984375,
+      "text": "\n  m\n  \u2265\n  \n    \n      \u03c1\n      Q\n      \n        L\n        2\n      \n    \n    \u0398\n  \n  .\n"
+    },
+    {
+      "index": 2,
+      "math_count": 1,
+      "error_count": 0,
+      "unsupported_labeled_rows": 0,
+      "width": 1012,
+      "math_width": 1012,
+      "height": 50.578125,
+      "text": "\n  m\n  \u2265\n  \n    \n      \u03c1\n      Q\n      \n        L\n        2\n      \n    \n    \n      k\n      (\n      \u0394\n      T\n      \u2212\n      Q\n      \n        R\n        c\n      \n "
+    },
+    {
+      "index": 3,
+      "math_count": 1,
+      "error_count": 0,
+      "unsupported_labeled_rows": 0,
+      "width": 1012,
+      "math_width": 1012,
+      "height": 47.984375,
+      "text": "\n  A\n  =\n  \n    b\n    2\n  \n  \u2212\n  (\n  b\n  \u2212\n  2\n  t\n  \n    )\n    2\n  \n  ,\n  \n    \n  \n  I\n  =\n  \n    \n      \n        b\n        4\n      \n      \u2212\n      (\n      b\n  "
+    },
+    {
+      "index": 4,
+      "math_count": 1,
+      "error_count": 0,
+      "unsupported_labeled_rows": 0,
+      "width": 1012,
+      "math_width": 1012,
+      "height": 27.28125,
+      "text": "\n  \n    M\n    S\n  \n  =\n  \n    B\n    S\n  \n  +\n  G\n  (\n  l\n  )\n  +\n  \n    H\n    S\n  \n  ,\n  \n    \n  \n  \n    M\n    D\n  \n  =\n  N\n  [\n  \n    B\n    D\n  \n  +\n  G\n  (\n  "
+    },
+    {
+      "index": 5,
+      "math_count": 1,
+      "error_count": 0,
+      "unsupported_labeled_rows": 0,
+      "width": 1012,
+      "math_width": 1012,
+      "height": 26.015625,
+      "text": "\n  \n    M\n    S\n  \n"
+    }
+  ],
+  "dom_status": "pass",
+  "math_visual_status": "failed",
+  "diagram_visual_status": "pass: README opening and all overlapping sections of the three changed diagrams visually inspected"
+}

@@ -1,0 +1,20 @@
+{
+  "source": "408d2d4",
+  "byte_identical_artifacts": [
+    "memory/checkpoints/foundations-20261210-physical-support.md",
+    "research/foundations/physical-support/ARCHITECTURE-HANDOFF.md",
+    "research/foundations/physical-support/DECISION.md",
+    "research/foundations/physical-support/PHYSICAL-PROTOCOL.md",
+    "research/foundations/physical-support/README.md",
+    "research/foundations/physical-support/SOURCES.md",
+    "research/foundations/physical-support/compare.py",
+    "research/foundations/physical-support/geometry.svg",
+    "research/foundations/physical-support/overhead.svg",
+    "research/foundations/physical-support/results.json",
+    "research/foundations/physical-support/source-retrievals.json",
+    "research/foundations/physical-support/verification.json"
+  ],
+  "presentation_only_artifact": "research/foundations/physical-support/RESULT.md",
+  "mathematical_and_prose_equivalence_verified": true,
+  "new_qa_bytes": 3333592
+}
