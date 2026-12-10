@@ -1,0 +1,126 @@
+[
+  {
+    "name": "temporal-2608.02227v1.pdf",
+    "url": "https://arxiv.org/pdf/2608.02227v1",
+    "accessed_utc": "2026-12-10T12:45:05.796543+00:00",
+    "status": 200,
+    "bytes": 680706,
+    "sha256": "f608ad5cd7879b4d9e4c7d33466c274e491e138ae412c371a5a99b6698797d5a",
+    "text_exit_code": 0
+  },
+  {
+    "name": "connected-2510.15593v3.pdf",
+    "url": "https://arxiv.org/pdf/2510.15593v3",
+    "accessed_utc": "2026-12-10T12:45:06.389425+00:00",
+    "status": 200,
+    "bytes": 904420,
+    "sha256": "d6fd1cf1d761a2cb2d961032073c875dfd1df1d54a1aa7e498977321ea1c6ac4",
+    "text_exit_code": 0
+  },
+  {
+    "name": "iss-eva-20160003091.pdf",
+    "url": "https://ntrs.nasa.gov/api/citations/20160003091/downloads/20160003091.pdf",
+    "accessed_utc": "2026-12-10T12:45:07.135492+00:00",
+    "status": 200,
+    "bytes": 524834,
+    "sha256": "625daa74bace0bb6e1ce529fa9cf45d963d52e8139351ecf38cf9cf6b797b548",
+    "text_exit_code": 0
+  },
+  {
+    "name": "lm7480.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/lm7480.pdf",
+    "accessed_utc": "2026-12-10T12:45:10.067911+00:00",
+    "status": 200,
+    "bytes": 4534875,
+    "sha256": "ce71cb76e7c1374b23b07e7f15547ac74ec1f0b27e4d1a3bb5d553c05392c896",
+    "text_exit_code": 0
+  },
+  {
+    "name": "raft-2014.pdf",
+    "url": "https://raft.github.io/raft.pdf",
+    "accessed_utc": "2026-12-10T12:45:12.092453+00:00",
+    "status": 200,
+    "bytes": 567533,
+    "sha256": "5a5c679b6a7c88007faeff8c3eef19a77e9e5caa8bd7390922584fe8ecf0ce1f",
+    "text_exit_code": 0
+  },
+  {
+    "name": "amps-2026.pdf",
+    "url": "https://ntrs.nasa.gov/api/citations/20260007817/downloads/Thermal%20Analysis%20of%20the%20AMPS%20Electronics%20Modules.pdf",
+    "status": 200,
+    "bytes": 3009027,
+    "sha256": "6d12c938dd8716e8c852723d7325242103b23ac32607aa8c89d2458b50f53d3a"
+  },
+  {
+    "name": "ssr-2101.06512.pdf",
+    "url": "https://arxiv.org/pdf/2101.06512",
+    "status": 200,
+    "bytes": 2045496,
+    "sha256": "557442424bb65a4de83e9a21acb4897bd2895697c5fdd4441b1b530d90a8f2cc"
+  },
+  {
+    "name": "lm74800-cd-guide.pdf",
+    "url": "https://www.ti.com/lit/ug/snvu694a/snvu694a.pdf",
+    "status": 200,
+    "bytes": 1312493,
+    "sha256": "507407b26015c46c00f4002a6040729137e1d2c6544ed71126bb7d34231c8cc3",
+    "scope": "REJECTED: wrong document LM76005QEVM; not LM74800. Superseded by correctly linked SLVUBU3A."
+  },
+  {
+    "name": "iss-20170425.html",
+    "url": "https://www.nasa.gov/blogs/stationreport/2017/04/25/iss-daily-summary-report-4-25-2017/",
+    "status": 200,
+    "bytes": 274674,
+    "sha256": "2fabd5324f1570ca08a77485c7d641c1fd8d83d2e6ac853cac9fa847c951ac80"
+  },
+  {
+    "name": "iss-20170505.html",
+    "url": "https://www.nasa.gov/blogs/stationreport/2017/05/05/iss-daily-summary-report-5-05-2017/",
+    "status": 200,
+    "bytes": 272897,
+    "sha256": "66376594466867be7ce868bee50c114a171c2d057d0f5a6af2943c37256a35ee"
+  },
+  {
+    "name": "iss-20170508.html",
+    "url": "https://www.nasa.gov/blogs/stationreport/2017/05/08/iss-daily-summary-report-5-08-2017/",
+    "status": 200,
+    "bytes": 277196,
+    "sha256": "9a012b954bbea9f2eb653f417e9b62ef61df65203c48ec474135160ad4178f17"
+  },
+  {
+    "name": "iss-20190429.html",
+    "url": "https://www.nasa.gov/blogs/stationreport/2019/04/29/iss-daily-summary-report-4-29-2019/",
+    "status": 200,
+    "bytes": 276537,
+    "sha256": "505863aefbc4deb4519c069d7d22c9ff413ac8e2051e4a5d9e99adeac3e11b5e"
+  },
+  {
+    "name": "iss-20190430.html",
+    "url": "https://www.nasa.gov/blogs/stationreport/2019/04/30/iss-daily-summary-report-4-30-2019/",
+    "status": 200,
+    "bytes": 275192,
+    "sha256": "d0be8b7a61feedcdc269160dd680456fd65ae6d037e947f0b8a9feb8ef426a35"
+  },
+  {
+    "name": "iss-20190502.html",
+    "url": "https://www.nasa.gov/blogs/stationreport/2019/05/02/iss-daily-summary-report-5-02-2019/",
+    "status": 200,
+    "bytes": 273723,
+    "sha256": "ba3e1bacaa2a2f3da5ade8a10f94f1e618304b7cf68c84b53eb793e74c6bba56"
+  },
+  {
+    "name": "iss-20190503.html",
+    "url": "https://www.nasa.gov/blogs/stationreport/2019/05/03/iss-daily-summary-report-5-03-2019/",
+    "status": 200,
+    "bytes": 270756,
+    "sha256": "b788a97c04dc0149a2a9af147911cc91d425094db22f808317ac69d4bc22c8ce"
+  },
+  {
+    "name": "lm74800-cd-slvubu3a.pdf",
+    "url": "https://www.ti.com/lit/ug/slvubu3a/slvubu3a.pdf",
+    "status": 200,
+    "bytes": 3388278,
+    "sha256": "f7ca5c4979c6069c709da423bd050a8debea871a4deadba852a804c22d979901",
+    "accessed_date_utc": "2026-12-10"
+  }
+]

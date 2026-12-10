@@ -1,5 +1,15 @@
 # CARTAN research
 
+Active investigation: [minimum physical support](foundations/minimum-support/README.md),
+toward **ADR-014, pending**. ISS operations and two temporal-network method reviews
+constrain the next question. Upstream redundancy cannot bridge an absent common
+connection to an unbuffered load. [Conditional bounds](foundations/minimum-support/bounds.md)
+need further verification; the cassette instrument is optional. Daniel's latest
+instruction adds reliability, degradation, maintainability, causal logistics and
+lifecycle capability value across LEO, GEO, cislunar, lunar surface and large orbital
+construction. The demonstrator must emerge from that investigation.
+[Continue from the strict handoff](../docs/ADR-014-HANDOFF.md).
+
 Current decision: [ADR-013](decisions/ADR-013.md) investigates renewal requirements
 before choosing the physical organization. The [foundations](foundations/renewability/principles.md)
 span physical/exergy balances, explicit prerequisites, causal viability and a

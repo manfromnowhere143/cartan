@@ -1,0 +1,25 @@
+{
+  "checked_utc": "2026-12-10T12:54:24.957426+00:00",
+  "entry_files": 875,
+  "changed_entry_files": [
+    "README.md",
+    "docs/SESSION_HANDOFF.md",
+    "memory/INDEX.md",
+    "research/README.md",
+    "research/ROADMAP.md"
+  ],
+  "all_other_entry_hashes_preserved": true,
+  "setup_environment_sha256": "037f8df30fff64f1b300f6c59a7be5f80fbe45530b91f21b057e20c49acda8d1",
+  "local_links_checked": 318,
+  "missing_links": [],
+  "readme_mermaid_count": 8,
+  "changed_diagrams": [
+    1,
+    8
+  ],
+  "svg_titles_descriptions_present": true,
+  "diff_check": "passed",
+  "new_scientific_programs_executed": false,
+  "physical_tests": false,
+  "limitation": "Bounds and candidate are unfinished research; documentation checks do not validate physics."
+}

@@ -1,5 +1,13 @@
 # CARTAN memory
 
+Resume here: [10 December minimum-support and reliability handoff](checkpoints/research-20261210-minimum-support-handoff.md).
+Read [the strict continuation brief](../docs/ADR-014-HANDOFF.md).
+ADR-014 is unfinished. Retain ADR-009/013; verify support bounds and investigate
+reliability, degradation, logistics and lifecycle value across mission regimes
+before selecting a physical demonstrator. The cassette remains optional. Primary
+methods read and new discovery-only references are clearly separated. No new
+physical result or novelty claim. Publication is a handoff, not research completion.
+
 Resume here: [10 December renewal foundations](checkpoints/research-20261210-renewability.md).
 ADR-013 follows Daniel's instruction to let physical/mathematical requirements
 determine architecture. No permanent core or single-body organization is assumed.

@@ -21,6 +21,7 @@ is established by these artifacts.
 
 [Founding architecture](research/decisions/ADR-009.md) ·
 [Current decision](research/decisions/ADR-013.md) ·
+[ADR-014 work and handoff](docs/ADR-014-HANDOFF.md) ·
 [Renewal foundations](research/foundations/renewability/README.md) ·
 [Latest calculation](research/successor/eca3/README.md) ·
 [Research record](research/README.md) ·
@@ -52,8 +53,25 @@ experiment is an instrument for this research, not the limit of the architecture
 | Physical architecture, ADR-011 / ECA-3 | Sharing reduces area for uneven loads; its first-upgrade saving disappears after both loads increase. A conventional shared bypass also sustains the modeled renewal. | Retain renewable service domains conditionally; require sharing to earn its overhead. Close geometry, isolation, service and lifecycle budgets before choosing hardware. |
 | Renewal across generations, ADR-012 | Finite reserves cannot cover unbounded replenishment delays. Successive changes must preserve access and the reserves needed for the next obligation. | A four-part design packet specifies conditional physical bounds, lifecycle break-even, critical measurements and an unbuilt demonstrator. No numerical hardware or cost advantage is inferred. |
 | Renewal foundations, ADR-013 | Energy consistency alone does not establish an executable change. Missing prerequisites can prevent recovery; a restricted alternating-renewal model preserves service without retaining original provider identities. | Establish actual support operations before choosing a physical organization. These are scoped applications of established mathematics, not a new physical law or a hardware result. |
+| Minimum-support investigation, ADR-014 pending | ISS servicing records distinguish service preservation from recovery. A removable common power connection remains a cut despite additional upstream sources. | Audit physical support bounds; investigate reliability, degradation, logistics and lifecycle value across mission environments before selecting the demonstrator. No physical architecture or novelty is established. |
 | Earlier retention and RCA-1 | Ordinary recovery suffices in SYN-RC-1; some decisions need behavior, others absolute physical scale. No retention archive is admitted. | Preserve null findings and decision-specific calibration requirements. |
 | Visual laboratory | December 6 identity/research update and Escape correction released by the UI owner. | Integrated source is retained; the viewer still uses synthetic v1 and has no ECA adapter. This update publishes repository research, not a new site release. |
+
+The [current research packet](research/foundations/minimum-support/README.md)
+connects real ISS replacements to the physical support question. The two requested
+temporal-network papers have been read at method level; their connectivity results
+do not establish electrical or mechanical feasibility. A scoped cut argument shows
+why extra upstream providers cannot sustain an unbuffered load across its removed
+common connection. The derivation and candidate require further verification.
+
+**ADR-014 remains pending.** Daniel's latest instruction expands the investigation
+to reliability, degradation, maintainability, causal logistics and lifecycle
+capability value. Compare LEO, GEO, cislunar, lunar surface and large-construction
+regimes, including distributed support, structural growth, external servicing and
+functional handover. The [strict continuation brief](docs/ADR-014-HANDOFF.md)
+records the obligations and [new source queue](research/foundations/minimum-support/reliability-next.md).
+No failure distributions, hardware advantage or universal mission ranking are
+assumed. The first demonstrator must follow this investigation.
 
 The [foundations investigation](research/foundations/renewability/principles.md)
 now asks which usable resources, prerequisites, geometry, information and timed
@@ -144,7 +162,7 @@ config:
 ---
 flowchart TB
     accTitle: Physical obligations determine the candidate architecture
-    accDescr: Begin with useful service and future transformation obligations. Physical balances, actual transformation prerequisites and causal information constrain the feasible operations. Compare fixed, renewable, external and distributed organizations before selecting hardware. An accepted change must preserve the next obligation. This is a research formulation, not an implemented self-renewing system.
+    accDescr: Begin with useful service and future transformation obligations. Physical balances, actual transformation prerequisites and causal information constrain the feasible operations. Compare fixed, renewable, external and distributed organizations before selecting hardware. A shared removable power cut remains an obstruction despite upstream redundancy. Reliability, degradation, logistics and lifecycle value remain an open investigation. An accepted change must preserve the next obligation. This is a research formulation, not an implemented self-renewing system.
     M["Functional obligations<br/>Useful service · required future changes"] --> P["Physical limits<br/>Usable resources · geometry · transfer dynamics"]
     M --> H["Transformation prerequisites<br/>Support · access · tools · observations"]
     P --> A["Executable causal policies<br/>Service · deadlines · recovery · next change"]
@@ -153,6 +171,8 @@ flowchart TB
     X -->|"Supported candidate"| N["Measure and attempt falsification<br/>Include renewal of the support itself"]
     X -->|"Unresolved or refuted"| I["Revise the design or requirement<br/>Retain the result"]
     N -. "New evidence changes the feasible choices" .-> A
+    P --> C["Current analytical constraint<br/>A removed common power cut needs<br/>support beyond it or service migration"]
+    X --> L["ADR-014 pending investigation<br/>Reliability · degradation · logistics<br/>Mission regimes · lifecycle value"]
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
     classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
@@ -710,14 +730,16 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: Selected mission, renewal foundations and a physical discriminator
-    accDescr: ADR-009 retains the spacecraft mission. Earlier reference studies and conditional physical candidates inform ADR-013, which investigates physical and causal renewal requirements before selecting the organization. A candidate must establish its support operation and compare renewal of that support with conventional and external alternatives. All physical work remains proposed.
+    accTitle: Selected mission, renewal foundations and pending reliability investigation
+    accDescr: ADR-009 retains the spacecraft mission. Earlier reference studies and conditional physical candidates inform ADR-013, which investigates physical and causal renewal requirements before selecting the organization. A candidate must establish its support operation and compare renewal of that support with conventional and external alternatives. ADR-014 is pending: investigate minimum support, reliability, degradation, logistics and lifecycle value across mission regimes before choosing a demonstrator. All physical work remains proposed.
     M["Selected mission / ADR-009<br/>Cumulative spacecraft evolution"] --> R["Reference / ADR-008, ADR-010<br/>Imaging host · utility renewal"]
     R --> E["Analytical results<br/>ECA-1: conventional tie<br/>ECA-2: full service envelope<br/>ECA-3: conditional physical trade"]
     E --> T["ADR-011 / conditional direction<br/>Renewable domains · optional sharing<br/>Close geometry, service and overhead"]
     T --> J["ADR-012 / renewal across generations<br/>Physical and lifecycle bounds<br/>Preserve service and the next change"]
     J --> F["ADR-013 / foundations first<br/>Resources · prerequisites · causal feasibility<br/>No assumed permanent core or body boundary"]
-    F --> G["Establish actual support operations<br/>Requirements · geometry · metrology<br/>Transfer · recovery · remaining dependencies"]
+    F --> B["ADR-014 / pending<br/>ISS evidence · support bounds<br/>Reliability · degradation · causal logistics"]
+    B --> V["Compare mission regimes and organizations<br/>Lifecycle value · conventional alternatives<br/>No invented failure distributions"]
+    V --> G["Derive the physical discriminator<br/>Support · geometry · metrology<br/>Transfer · recovery · remaining anchors"]
     G -. "Required evidence established" .-> P["Proposed physical discriminator<br/>Renew previously relied-upon support<br/>Then complete another useful change"]
     P --> O["Retain all measured outcomes<br/>Benefit · tie · null · refuted"]
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
@@ -725,7 +747,7 @@ flowchart TB
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
     class M,R,E evidence;
-    class T,J,F,G open;
+    class T,J,F,B,V,G open;
     class P,O future;
 ```
 

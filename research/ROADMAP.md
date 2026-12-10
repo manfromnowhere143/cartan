@@ -1,5 +1,21 @@
 # CARTAN research priorities
 
+## Pending ADR-014: physical renewal, reliability and lifecycle value
+
+Follow [the latest operator brief](../docs/ADR-014-HANDOFF.md). Retain ADR-009/013;
+no pivot or permanent core is assumed. Read the [minimum-support packet](foundations/minimum-support/README.md)
+and distinguish its reviewed sources from the [new discovery queue](foundations/minimum-support/reliability-next.md).
+Audit common-cut, finite-reserve and independent-path assumptions. Investigate
+repairable-system reliability, degradation, common causes, imperfect repair,
+epistemic uncertainty, causal logistics and lifecycle capability value together.
+
+Study ISS ORU/MaRS, failure inference, component repair, physics of failure and
+current standards. Compare mission regimes and physical organizations beyond
+avionics cassettes. Preserve conventional winners and unresolved inputs. Select
+one consequential mathematical or physical discriminator before expanding software
+or choosing the demonstrator. No arbitrary numerical example, invented probability
+law, hardware selection or ADR-014 completion is authorized by publication alone.
+
 ## Foundations determine the architecture: 10 December 2026
 
 [ADR-013](decisions/ADR-013.md) follows Daniel's explicit broader research instruction.
