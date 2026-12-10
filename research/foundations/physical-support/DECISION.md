@@ -48,3 +48,20 @@ no model sessions, installations, paid jobs, equipment or physical operations.
 Scientific figures use deterministic vector/code artifacts with retained inputs.
 Publish the completed reviewed packet, navigation and diagrams through an isolated
 integration candidate and normal forward push, preserving concurrent work.
+
+## Mechanism selected after primary-method review
+
+Compare a removable 0.5 m structural fixture with either a co-routed 0.5 m
+solid conductor or a separately placed 0.1 m thermal shunt. The conventional
+comparator has short, fixed structural and thermal bypasses at each of four bays.
+Use aluminum and a correctly paired Panasonic graphite conductivity/density,
+not aluminum alone. Pumped cooling, heat pipes and whole-service migration remain
+strong competing mechanisms, outside the solid-conduction bound. This packet
+selects a comparison, not a spacecraft architecture.
+
+The useful result sought is a physical rejection or a measured-overhead boundary:
+how much complete additional deployment/renewal infrastructure can sharing afford?
+The chosen heat, temperature, geometry, load and deflection requirements are an
+explicit engineering benchmark, not CARTAN measurements or a flight design.
+`RESULT.md` derives the comparison before `compare.py` is implemented. No new
+physical law, universal optimum or empirical advantage will be claimed.
