@@ -64,8 +64,10 @@ the number of completed *required useful transformations*. Assume the following
 componentwise optimistic upper bound holds at their accounting endpoints for every
 admissible execution:
 
+**Equation (1).**
+
 $$
- 0\le q\le q_0+S n-gN+E,\qquad n\ge0.                 \tag{1}
+0\le q\le q_0+S n-gN+E,\qquad n\ge0.
 $$
 
 Column S_j bounds the net capacity created and consumed by the complete operation,
@@ -90,15 +92,19 @@ envelope is unavailable, this certificate is unavailable too.
 
 Suppose there is a nonzero weight vector w >= 0 with
 
+**Equation (2).**
+
 $$
- w^T S\le0,\qquad w^T g>0.                            \tag{2}
+w^T S\le0,\qquad w^T g>0.
 $$
 
 Weights convert each coordinate into the common units of this mathematical account;
 they are not asserted to be economic prices. If w^T E <= B for a finite B, then
 
+**Equation (3).**
+
 $$
- N\le {w^Tq_0+B\over w^Tg}.                           \tag{3}
+N\le {w^Tq_0+B\over w^Tg}.
 $$
 
 **Proof.** Multiply (1) by w. Its left side is nonnegative. Since n >= 0, the
@@ -161,8 +167,10 @@ Suppose restoring one unit of account j consumes A_ij units of account i, with
 A >= 0. Its net restoration matrix is `I-A`. Let b >= 0 be the required capacity
 consumption rate. A continuous, divisible, unlimited-rate **balance relaxation** is
 
+**Equation (4).**
+
 $$
- z\ge Az+b,\qquad z\ge0.                              \tag{4}
+z\ge Az+b,\qquad z\ge0.
 $$
 
 Restoration rates z are not automatically executable discrete operations. For an
@@ -209,9 +217,11 @@ on the original design. C is helper capacity consumed by primary restoration;
 B is primary capacity consumed by helper restoration; D is the helper's own
 internal consumption. For rho(D)<1, elimination of helper demand gives
 
+**Equation (5).**
+
 $$
- h=(I-D)^{-1}(b_h+Cp),\qquad
- p\ge [P+B(I-D)^{-1}C]p+b_p+B(I-D)^{-1}b_h.            \tag{5}
+h=(I-D)^{-1}(b_h+Cp),\qquad
+ p\ge [P+B(I-D)^{-1}C]p+b_p+B(I-D)^{-1}b_h.
 $$
 
 For any feasible inequalities, h is at least the displayed quantity, proving the
@@ -225,9 +235,11 @@ For one primary and one helper account, denote the four entries by alpha, beta, 
 and delta, and assume both are demand-activated. Then finite positive balance is
 possible precisely when
 
+**Equation (6).**
+
 $$
- \alpha<1,\quad\delta<1,\quad
- \beta\gamma<(1-\alpha)(1-\delta).                         \tag{6}
+\alpha<1,\quad\delta<1,\quad
+ \beta\gamma<(1-\alpha)(1-\delta).
 $$
 
 This follows by applying (5): `alpha + beta*gamma/(1-delta) < 1`.
