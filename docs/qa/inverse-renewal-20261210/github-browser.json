@@ -1,0 +1,233 @@
+{
+  "checked_utc": "2026-12-10T15:01:53.792Z",
+  "content_commit": "03950462b2938ebb96e252ab3960768c0b0c8d78",
+  "url": "https://github.com/manfromnowhere143/cartan/tree/03950462b2938ebb96e252ab3960768c0b0c8d78",
+  "browser": "Chrome/158.0.8127.108",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "mermaid_frames": [
+    {
+      "title": "Equal renewable fractions can have opposite renewal feasibility",
+      "description": "Mathematical witnesses assume one exclusive servicing resource, unit-duration operations and adequate external supplies. All three capabilities are locally renewable. Periods 2, 3 and 12 have no sustained schedule: any interior third action X forces A on both sides, leaving no B in that three-slot window. Periods 2, 4 and 6 admit the repeating schedule A B A C. Both have nominal load 11/12. This is an application of established scheduling theory, not physical validation.",
+      "viewBox": "-36 -36 472 704",
+      "parser_error": false
+    },
+    {
+      "title": "An intervention must change the limiting support balance",
+      "description": "Conditional physical balance result. Required useful changes consume a bounded support account that available renewal operations cannot replenish. Finite reserves permit only a finite number of changes. A candidate intervention changes restoration, necessary consumption or ongoing supply. Include the added support's own renewal, then prove access, reference quality, timing and causal continuation. This is an established duality-based exclusion, not a physically verified minimum-cost design.",
+      "viewBox": "-36 -36 472 1328",
+      "parser_error": false
+    },
+    {
+      "title": "Physical obligations determine the candidate architecture",
+      "description": "Useful service and future changes determine the physical limits, prerequisites and information needed for executable renewal. A removable common power cut requires support across the boundary. ADR-014 adds usable reference handover. Independent foundations show that renewable fractions and nominal maintenance load do not guarantee a recurring schedule. Compare physical interventions against these constraints, including the support capacity consumed by renewing added helpers. This is a research formulation, not an implemented self-renewing system.",
+      "viewBox": "-36 -36 680 1512",
+      "parser_error": false
+    },
+    {
+      "title": "A choice of first upgrades does not guarantee cumulative growth",
+      "description": "ECA-3 is a constructed thermal calculation. For either 160 and 80 watt load placement, ideal pooling needs at least 0.592 square metres and independent domains 0.789. After both loads reach 160 watts, every candidate needs at least 0.789 square metres under the same nominal boundaries. These are zero-margin constraints, not flight hardware performance or a complete architecture ranking.",
+      "viewBox": "-36 -36 472 1160",
+      "parser_error": false
+    },
+    {
+      "title": "Proposed renewal sequence preserves service and the next change",
+      "description": "This unbuilt demonstrator has a protected service and a mutable capability. An old or temporary utility sustains service while its successor is installed and established under load. Removal requires a feasible terminal state with reserve and access for the next admitted change. Unresolved commissioning preserves the return path. No physical result is claimed.",
+      "viewBox": "-36 -36 748.3125 1368",
+      "parser_error": false
+    },
+    {
+      "title": "Utility renewal includes commissioning and a reserved abort branch",
+      "description": "The ECA-2 reduced model budgets preparation, exchange and commissioning separately from the alternative abort branch. Both branches must fit thermal, energy and buffer constraints. A thermally survivable exchange can still exceed commissioning time. Constructed supported cases have zero abort buffer margin and do not authorize physical operation.",
+      "viewBox": "-36 -36 472 1368",
+      "parser_error": false
+    },
+    {
+      "title": "Evidence separates six physical propositions",
+      "description": "Mechanical retention and support, contact and controller state, isolation and voltage remain distinct. Reports constrain possible states only through justified observation mappings. Action assessment is separate from bounded recovery.",
+      "viewBox": "-36 -36 956 790.296875",
+      "parser_error": false
+    },
+    {
+      "title": "Nine isolated research paths and a separate presentation contract",
+      "description": "Public sources and stated assumptions feed separate exchange, certificate, interface, observation, retention, RCA-1, ECA-1, ECA-2 and ECA-3 studies. Conventional references, checks and retained results support scoped research decisions. The visual laboratory consumes the unchanged synthetic v1 contract and has no adapter for the newer studies.",
+      "viewBox": "-36 -36 680 1080",
+      "parser_error": false
+    },
+    {
+      "title": "The synthetic ambiguity survives but ordinary recovery succeeds",
+      "description": "After interrupted capture and controller restart, two feasible complete histories share the same operator observations. One retains the payload and one does not. External support remains secured. The same retry completes capture in three modeled ticks including attestation; supported park completes abort in two. Neither permits real disconnection.",
+      "viewBox": "-36 -36 472 880",
+      "parser_error": false
+    },
+    {
+      "title": "Research constraints converge on a physical renewal comparison",
+      "description": "The spacecraft mission and retained studies lead to ADR-013's requirements-first investigation. Two complementary results constrain the next comparison: ADR-014 requires usable support and reference handover, while independent foundations reject renewable fraction and nominal workload as complete renewal classifiers. Inverse design adds a cumulative support-capacity exclusion and helper-renewal feedback. Compare physical interventions under joint service, timing, support and observation bounds against conventional migration and external support. Mathematical witnesses do not validate hardware. Physical work remains proposed.",
+      "viewBox": "-36 -36 473.84375 3008",
+      "parser_error": false
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "github-intervention-1.png",
+      "scroll_y": 6054,
+      "sha256": "f3f0ed1d1e7763f4e60b69f62a521b23bfc9b47256bc736a7bf20d6e6c96144d"
+    },
+    {
+      "file": "github-intervention-2.png",
+      "scroll_y": 6562,
+      "sha256": "b1e44f35576ab073446025c8e319d0867d8940622526c922b9b8d407f0c1f544"
+    },
+    {
+      "file": "github-foundations-1.png",
+      "scroll_y": 8273,
+      "sha256": "b074c10e713a06868b8a45cf3a81c7684630c314b10528a8de82fa0c2842ff8e"
+    },
+    {
+      "file": "github-foundations-2.png",
+      "scroll_y": 8965,
+      "sha256": "50aa781356680aecc1f9622f142030433c2705885d807320f0cc9dfe2087ce82"
+    },
+    {
+      "file": "github-progression-1.png",
+      "scroll_y": 21321,
+      "sha256": "55e40176926350f7912767310da8e9d4884fe00da58b6b66fd73d7dcb09af9ba"
+    },
+    {
+      "file": "github-progression-2.png",
+      "scroll_y": 22141,
+      "sha256": "a22baec457dc592e20bbb19b8c5af8d74b1f840adcef961d8d9dc5ab6275982b"
+    },
+    {
+      "file": "github-progression-3.png",
+      "scroll_y": 22961,
+      "sha256": "4bd6898e6f53529332641bd38f0b0d14e85ff73c4ff2bf14cdfeae9901db9fcf"
+    },
+    {
+      "file": "github-progression-4.png",
+      "scroll_y": 23509,
+      "sha256": "fc6a590cf3e5a73f74337bfae91944b9ba9d9393ac02af8d238f02571111de8a"
+    },
+    {
+      "file": "github-readme.png",
+      "scroll_y": 1128,
+      "sha256": "342d4cae3f6a38f76434f43e13821238ab94de638e725bbcd8768e559da544ce"
+    },
+    {
+      "file": "github-math-inverse-renewal.png",
+      "scroll_y": 1992,
+      "sha256": "5703d1e23a264d8854139d73f99a5d0c0487a3c50f204aa86b8ed5d250ae252f"
+    },
+    {
+      "file": "github-math-renewal-boundaries.png",
+      "scroll_y": 1568,
+      "sha256": "71124f5bb764e40ab225e89f660f2aefbadb06bea5b6c90123cd648faa853f15"
+    }
+  ],
+  "scope": "Anonymous native GitHub rendering at published content commit; no website deployment",
+  "capture_note": "Direct CDP viewport capture after instant scrolling; tall diagrams use overlapping sections. No element screenshots are accepted as visual evidence.",
+  "http_status": 200,
+  "readme_foundations_text": true,
+  "dom_status": "pass",
+  "visual_review": {
+    "readme_opening": "pass",
+    "changed_mermaid_diagrams": "pass; all overlapping sections inspected for three changed diagrams",
+    "retained_mermaid_diagrams": "DOM and unchanged-source checks only",
+    "inverse_renewal_math": "failed; equation tags produce vertically stacked MathML in Chrome; corrected in subsequent commit",
+    "renewal_boundaries_math": "representative equation visually passed; all three have error-free MathML"
+  },
+  "math_pages": [
+    {
+      "packet": "inverse-renewal",
+      "url": "https://github.com/manfromnowhere143/cartan/blob/03950462b2938ebb96e252ab3960768c0b0c8d78/research/foundations/inverse-renewal/RESULT.md",
+      "equations": [
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  \u2203\n  (\n  d\n  ,\n  \u03c0\n  )\n  \u00a0\n  \u2200\n  w\n  :\n  \n    \n  \n  \n    x\n    \n      d\n      ,\n      \u03c0\n      ,\n  "
+        },
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  \n    \n      \n        (\n        1\n        )\n      \n      \n        0\n        \u2264\n        q\n        \u2264\n"
+        },
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  \n    \n      \n        (\n        2\n        )\n      \n      \n        \n          w\n          T\n       "
+        },
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  \n    \n      \n        (\n        3\n        )\n      \n      \n        N\n        \u2264\n        \n          \n"
+        },
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  \n    \n      \n        (\n        4\n        )\n      \n      \n        z\n        \u2265\n        A\n        z\n"
+        },
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  \n    A\n    d\n  \n  =\n  \n    (\n    \n      \n        \n          \n            P\n          \n          \n"
+        },
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  \n    \n      \n        (\n        5\n        )\n      \n      \n        h\n        =\n        (\n        I\n"
+        },
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  \n    \n      \n        (\n        6\n        )\n      \n      \n        \u03b1\n        <\n        1\n        ,\n"
+        }
+      ]
+    },
+    {
+      "packet": "renewal-boundaries",
+      "url": "https://github.com/manfromnowhere143/cartan/blob/03950462b2938ebb96e252ab3960768c0b0c8d78/research/foundations/renewal-boundaries/RESULT.md",
+      "equations": [
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  D\n  =\n  \n    \u2211\n    i\n  \n  1\n  /\n  \n    p\n    i\n  \n  \u2264\n  1.\n"
+        },
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  P\n  (\n  V\n  )\n  =\n  \n    x\n    \u2208\n    K\n    :\n    \u2203\n    a\n    ,\n    \u00a0\n    the complete action is a"
+        },
+        {
+          "svg_count": 0,
+          "math_count": 1,
+          "katex_count": 0,
+          "error_count": 0,
+          "text": "\n  P\n  (\n  \n    S\n    n\n  \n  )\n  \u2264\n  (\n  1\n  \u2212\n  p\n  \n    )\n    n\n  \n  \u27f6\n  0.\n"
+        }
+      ]
+    }
+  ],
+  "math_layout_diagnosis": "All six tagged equations contain mlabeledtr and render as narrow vertical stacks despite zero parser errors. The untagged matrix and equations do not have this defect."
+}

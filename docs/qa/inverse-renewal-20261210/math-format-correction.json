@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "diagnosis": [
+    "Equation tags produced mlabeledtr elements painted as vertical stacks in Chrome. Labels moved into ordinary text.",
+    "Dollar-delimited math passed through Markdown escaping: matrix row separators and escaped set braces changed before rendering. Fenced math preserves them."
+  ],
+  "comparison": "GitHub Markdown API inspected for identical matrix/set source using both dollar delimiters and fenced math; only fenced math preserves both row separators and set braces.",
+  "checks": [
+    {
+      "path": "research/foundations/inverse-renewal/RESULT.md",
+      "equations": 8,
+      "change": "Use fenced math to preserve literal LaTeX backslashes and braces; mathematical bodies unchanged",
+      "sha256": "e95b36087c788069f0f7d4de17e56c8902b6a720e25d8d7c57c51b8df902a82f"
+    },
+    {
+      "path": "research/foundations/renewal-boundaries/RESULT.md",
+      "equations": 3,
+      "change": "Use fenced math to preserve literal LaTeX backslashes and braces; mathematical bodies unchanged",
+      "sha256": "1b38400456a97279767879f1cba41dbca8cab63f002613518c0c265f7d9800a3"
+    }
+  ],
+  "native_verification": "pass; math-native-final.json"
+}

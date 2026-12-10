@@ -1,0 +1,63 @@
+{
+  "checked_utc": "2026-12-10T15:06:18.180462+00:00",
+  "content_commit": "7fc9a4e1e533f5d1a7bc652a7b2eac8bab833ef0",
+  "source": "5a9d2dc20449520fec829e09aada7c3df06b15b5",
+  "base": "3a57efa3528857bec202ab1c8963186deee33aaf",
+  "normalization": "Display math delimiters converted to one marker; six equation labels ignored where moved outside math; whitespace and original tag markers ignored inside equations only. All remaining prose and mathematical tokens compare exactly.",
+  "source_checks": [
+    {
+      "path": "memory/checkpoints/foundations-20261210T1457-inverse-renewal.md",
+      "byte_identical": true,
+      "scientific_content_identical_under_declared_presentation_normalization": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/ARCHITECTURE-HANDOFF.md",
+      "byte_identical": true,
+      "scientific_content_identical_under_declared_presentation_normalization": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/DECISION.md",
+      "byte_identical": true,
+      "scientific_content_identical_under_declared_presentation_normalization": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/README.md",
+      "byte_identical": true,
+      "scientific_content_identical_under_declared_presentation_normalization": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/RESULT.md",
+      "byte_identical": false,
+      "scientific_content_identical_under_declared_presentation_normalization": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/SOURCES.md",
+      "byte_identical": true,
+      "scientific_content_identical_under_declared_presentation_normalization": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/check.py",
+      "byte_identical": true,
+      "scientific_content_identical_under_declared_presentation_normalization": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/results.json",
+      "byte_identical": true,
+      "scientific_content_identical_under_declared_presentation_normalization": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/source-retrievals.json",
+      "byte_identical": true,
+      "scientific_content_identical_under_declared_presentation_normalization": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/verification.json",
+      "byte_identical": true,
+      "scientific_content_identical_under_declared_presentation_normalization": true
+    }
+  ],
+  "earlier_result_presentation_only": "research/foundations/renewal-boundaries/RESULT.md",
+  "equations_in_new_result": 8,
+  "equations_in_earlier_result": 3,
+  "diagram_readme_unchanged_since_native_review": true
+}

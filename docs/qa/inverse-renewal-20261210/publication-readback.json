@@ -1,0 +1,82 @@
+{
+  "checked_utc": "2026-12-10T15:07:19.372950+00:00",
+  "repository": "https://github.com/manfromnowhere143/cartan",
+  "effective_account": "manfromnowhere143",
+  "public": true,
+  "default_branch": "main",
+  "content_commit": "7fc9a4e1e533f5d1a7bc652a7b2eac8bab833ef0",
+  "integration_commit": "03950462b2938ebb96e252ab3960768c0b0c8d78",
+  "remote_main_matches": true,
+  "tree_sha": "7fc9a4e1e533f5d1a7bc652a7b2eac8bab833ef0",
+  "all_tree_entries_identical": true,
+  "file_entries": 973,
+  "selected_content_readback": [
+    {
+      "path": "README.md",
+      "bytes": 64637,
+      "sha256": "fa9b37cb57cee31f9ff19a0ed976e45cc5d00e06b7e3a551f852b477137f71e6",
+      "byte_identical": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/RESULT.md",
+      "bytes": 18272,
+      "sha256": "e95b36087c788069f0f7d4de17e56c8902b6a720e25d8d7c57c51b8df902a82f",
+      "byte_identical": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/DECISION.md",
+      "bytes": 2850,
+      "sha256": "84914089ac04acfc6b53f13edfdd83de05936367c449e22f39103bdfbbc2a3bc",
+      "byte_identical": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/SOURCES.md",
+      "bytes": 8586,
+      "sha256": "e3f46fdbf5a7393cb28eb6bfd37e9f9bf3a2e94c7dd1ec4dc9e223446f374451",
+      "byte_identical": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/ARCHITECTURE-HANDOFF.md",
+      "bytes": 2746,
+      "sha256": "0b9a8bd8474ecda1e4f3796a474a70930a8638f0a2b05329eea954970b86701c",
+      "byte_identical": true
+    },
+    {
+      "path": "research/foundations/inverse-renewal/results.json",
+      "bytes": 4255,
+      "sha256": "f654c055949a06eab4e44bb6805e4793ccbac528f8fa561cc0d91e47868f36db",
+      "byte_identical": true
+    },
+    {
+      "path": "research/foundations/renewal-boundaries/RESULT.md",
+      "bytes": 24027,
+      "sha256": "1b38400456a97279767879f1cba41dbca8cab63f002613518c0c265f7d9800a3",
+      "byte_identical": true
+    },
+    {
+      "path": "research/decisions/ADR-014.md",
+      "bytes": 5665,
+      "sha256": "e084b082450b339c9fb0ab669de77ef7910dd9dc8afbd05d8461166747880c1a",
+      "byte_identical": true
+    },
+    {
+      "path": "docs/qa/inverse-renewal-20261210/intervention.mmd",
+      "bytes": 1881,
+      "sha256": "2a53e20b89c936529a3bb31b35fd2fc4832334b131f17d331b035b1b4f91841a",
+      "byte_identical": true
+    },
+    {
+      "path": "docs/qa/inverse-renewal-20261210/foundations.mmd",
+      "bytes": 2628,
+      "sha256": "ea0fcbe84ac25f2be2358c2d55b98689754ab306e3ebd65d7445422069d025f2",
+      "byte_identical": true
+    },
+    {
+      "path": "docs/qa/inverse-renewal-20261210/progression.mmd",
+      "bytes": 3154,
+      "sha256": "d53aebef99c50a7821283c7b9ba14faf1f9c69ea4a3882b8789fa6467ad6e96e",
+      "byte_identical": true
+    }
+  ],
+  "scope": "Read-only GitHub API verification of the published content and formula presentation correction. Delivery evidence only, not scientific validation."
+}

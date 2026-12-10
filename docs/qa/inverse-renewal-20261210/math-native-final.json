@@ -1,0 +1,226 @@
+{
+  "checked_utc": "2026-12-10T15:05:54.493Z",
+  "content_commit": "7fc9a4e1e533f5d1a7bc652a7b2eac8bab833ef0",
+  "browser": "Chrome/158.0.8127.108",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "pages": [
+    {
+      "packet": "inverse-renewal",
+      "url": "https://github.com/manfromnowhere143/cartan/blob/7fc9a4e1e533f5d1a7bc652a7b2eac8bab833ef0/research/foundations/inverse-renewal/RESULT.md",
+      "http_status": 200,
+      "equations": [
+        {
+          "index": 0,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [],
+          "set_braces": [],
+          "width": 1012,
+          "height": 28.59375,
+          "text": "\n  \u2203\n  (\n  d\n  ,\n  \u03c0\n  )\n  \u00a0\n  \u2200\n  w\n  :\n  \n    \n  \n  \n    x\n    \n      d\n      ,\n      \u03c0\n      ,\n  "
+        },
+        {
+          "index": 1,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [],
+          "set_braces": [],
+          "width": 1012,
+          "height": 28.875,
+          "text": "\n  0\n  \u2264\n  q\n  \u2264\n  \n    q\n    0\n  \n  +\n  S\n  n\n  \u2212\n  g\n  N\n  +\n  E\n  ,\n  \n    \n  \n  n\n  \u2265\n  0.\n"
+        },
+        {
+          "index": 2,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [],
+          "set_braces": [],
+          "width": 1012,
+          "height": 28.84375,
+          "text": "\n  \n    w\n    T\n  \n  S\n  \u2264\n  0\n  ,\n  \n    \n  \n  \n    w\n    T\n  \n  g\n  >\n  0.\n"
+        },
+        {
+          "index": 3,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [],
+          "set_braces": [],
+          "width": 1012,
+          "height": 52.296875,
+          "text": "\n  N\n  \u2264\n  \n    \n      \n        \n          w\n          T\n        \n        \n          q\n          0\n "
+        },
+        {
+          "index": 4,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [],
+          "set_braces": [],
+          "width": 1012,
+          "height": 25.390625,
+          "text": "\n  z\n  \u2265\n  A\n  z\n  +\n  b\n  ,\n  \n    \n  \n  z\n  \u2265\n  0.\n"
+        },
+        {
+          "index": 5,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [
+            [
+              2,
+              2
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "set_braces": [],
+          "width": 1012,
+          "height": 61.578125,
+          "text": "\n  \n    A\n    d\n  \n  =\n  \n    (\n    \n      \n        \n          \n            P\n          \n          \n"
+        },
+        {
+          "index": 6,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [],
+          "set_braces": [],
+          "width": 1012,
+          "height": 33.0625,
+          "text": "\n  h\n  =\n  (\n  I\n  \u2212\n  D\n  \n    )\n    \n      \u2212\n      1\n    \n  \n  (\n  \n    b\n    h\n  \n  +\n  C\n  p\n  )"
+        },
+        {
+          "index": 7,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [],
+          "set_braces": [],
+          "width": 1012,
+          "height": 27.234375,
+          "text": "\n  \u03b1\n  <\n  1\n  ,\n  \n    \n  \n  \u03b4\n  <\n  1\n  ,\n  \n    \n  \n  \u03b2\n  \u03b3\n  <\n  (\n  1\n  \u2212\n  \u03b1\n  )\n  (\n  1\n  \u2212\n "
+        }
+      ]
+    },
+    {
+      "packet": "renewal-boundaries",
+      "url": "https://github.com/manfromnowhere143/cartan/blob/7fc9a4e1e533f5d1a7bc652a7b2eac8bab833ef0/research/foundations/renewal-boundaries/RESULT.md",
+      "http_status": 200,
+      "equations": [
+        {
+          "index": 0,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [],
+          "set_braces": [],
+          "width": 1012,
+          "height": 43.90625,
+          "text": "\n  D\n  =\n  \n    \u2211\n    i\n  \n  1\n  /\n  \n    p\n    i\n  \n  \u2264\n  1.\n"
+        },
+        {
+          "index": 1,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [],
+          "set_braces": [
+            "{",
+            "}"
+          ],
+          "width": 1012,
+          "height": 27.515625,
+          "text": "\n  P\n  (\n  V\n  )\n  =\n  {\n  x\n  \u2208\n  K\n  :\n  \u2203\n  a\n  ,\n  \u00a0\n  the complete action is admissible and sta"
+        },
+        {
+          "index": 2,
+          "math_count": 1,
+          "error_count": 0,
+          "unsupported_labeled_rows": 0,
+          "matrices": [],
+          "set_braces": [],
+          "width": 1012,
+          "height": 29.03125,
+          "text": "\n  P\n  (\n  \n    S\n    n\n  \n  )\n  \u2264\n  (\n  1\n  \u2212\n  p\n  \n    )\n    n\n  \n  \u27f6\n  0.\n"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "github-math-final-problem.png",
+      "packet": "inverse-renewal",
+      "equation_index": 0,
+      "sha256": "7d637ca68a5838509b6b072e10020f35a9f038d4078fe34a57fd9d598a5b4b9f"
+    },
+    {
+      "file": "github-math-final-balance.png",
+      "packet": "inverse-renewal",
+      "equation_index": 1,
+      "sha256": "0cd45a9c17012cbe011b4e5baddbce2e34e978440fcf20866e1e977fb3ef5089"
+    },
+    {
+      "file": "github-math-final-bound.png",
+      "packet": "inverse-renewal",
+      "equation_index": 3,
+      "sha256": "7b35da95424109b666fe6cdd901479ca634e2434977f5033ff6aeb923f1ff702"
+    },
+    {
+      "file": "github-math-final-rates.png",
+      "packet": "inverse-renewal",
+      "equation_index": 4,
+      "sha256": "7d8cfb57a5ae9450671b27cd78869d18e149d1d2448f94e88642446b589e6000"
+    },
+    {
+      "file": "github-math-final-matrix.png",
+      "packet": "inverse-renewal",
+      "equation_index": 5,
+      "sha256": "0191cd146d8366dc95d56e8ffed5610ed758efa960b9622564795f1ce7a601ec"
+    },
+    {
+      "file": "github-math-final-helper.png",
+      "packet": "inverse-renewal",
+      "equation_index": 6,
+      "sha256": "2aafb39856cda6eb2a8791bd5b451a8bfb9e5389e267c4618408f87ef4e0a1d8"
+    },
+    {
+      "file": "github-math-final-boundary.png",
+      "packet": "inverse-renewal",
+      "equation_index": 7,
+      "sha256": "e149d38004787b4059a335287c31ae38d69c59b72055575dcc1c5ea37d849ccc"
+    },
+    {
+      "file": "github-math-final-load.png",
+      "packet": "renewal-boundaries",
+      "equation_index": 0,
+      "sha256": "f64cb7cdf61e9ad9cbe5022515ba4c8bf7e1a87073ccb956df828a52e8355690"
+    },
+    {
+      "file": "github-math-final-predecessor.png",
+      "packet": "renewal-boundaries",
+      "equation_index": 1,
+      "sha256": "bacd24557fedc35cd02d42ae76b5239f6620b413e72997d2ed48f211ee3454e0"
+    },
+    {
+      "file": "github-math-final-survival.png",
+      "packet": "renewal-boundaries",
+      "equation_index": 2,
+      "sha256": "34b4dd451aee714d4ae9ac17d814ac1fd812682f98c258aea117238e1b0ea676"
+    }
+  ],
+  "visual_review": {
+    "status": "pass",
+    "scope": "All ten final screenshots inspected; together they show the eight inverse-renewal and three renewal-boundaries expressions. Matrix rows, set braces, labels, fractions and inequalities are legible.",
+    "prior_failures": "github-browser.json and math-native-recheck.json retain failed observations; this final receipt supersedes their math acceptance."
+  },
+  "dom_status": "pass"
+}

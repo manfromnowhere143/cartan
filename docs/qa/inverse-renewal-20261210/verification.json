@@ -23,5 +23,11 @@
   "results_sha256": "f654c055949a06eab4e44bb6805e4793ccbac528f8fa561cc0d91e47868f36db",
   "results_byte_identical": true,
   "whitespace_checks": "pass",
-  "math_markup_checks": "math-rendering.json"
+  "math_markup_checks": "math-rendering.json",
+  "scope_commit": "03950462b2938ebb96e252ab3960768c0b0c8d78",
+  "final_presentation_receipts": [
+    "final-preservation.json",
+    "math-format-correction.json",
+    "math-native-final.json"
+  ]
 }

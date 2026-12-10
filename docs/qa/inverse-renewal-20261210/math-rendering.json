@@ -16,5 +16,11 @@
       "github_math_renderers": 3,
       "rendered_html_sha256": "5d1c9fb5cc294610a17b0c75351410eb29b093b46485ec782e568b9363cfd158"
     }
+  ],
+  "scope_commit": "03950462b2938ebb96e252ab3960768c0b0c8d78",
+  "final_presentation_receipts": [
+    "final-preservation.json",
+    "math-format-correction.json",
+    "math-native-final.json"
   ]
 }
