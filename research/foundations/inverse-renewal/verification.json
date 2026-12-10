@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-10",
+  "command": "python3 -B research/foundations/inverse-renewal/check.py",
+  "runs": [
+    {
+      "repetition": 1,
+      "exit_code": 0,
+      "wall_seconds": 0.0345509999897331,
+      "stdout": "{\"status\": \"pass\", \"result_sha256\": \"f654c055949a06eab4e44bb6805e4793ccbac528f8fa561cc0d91e47868f36db\"}"
+    },
+    {
+      "repetition": 2,
+      "exit_code": 0,
+      "wall_seconds": 0.0330581670277752,
+      "stdout": "{\"status\": \"pass\", \"result_sha256\": \"f654c055949a06eab4e44bb6805e4793ccbac528f8fa561cc0d91e47868f36db\"}"
+    }
+  ],
+  "peak_child_rss_bytes": 18104320,
+  "results_reproduce_byte_for_byte": true,
+  "checker_sha256": "dc89cd6af2177b860b56f071cd73ddd35c93f2930362798f18455c5d8131c470",
+  "results_sha256": "f654c055949a06eab4e44bb6805e4793ccbac528f8fa561cc0d91e47868f36db",
+  "limitations": "Exact rational algebra controls only; no empirical evidence, hardware optimization, or sufficient causal viability test."
+}

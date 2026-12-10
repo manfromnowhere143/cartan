@@ -1,0 +1,244 @@
+{
+  "cases": [
+    {
+      "balance_feasible": true,
+      "consumption_matrix": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/4"
+        ]
+      ],
+      "demand": [
+        "1",
+        "1"
+      ],
+      "direct_equality_solution": [
+        "10",
+        "8"
+      ],
+      "full_balance_residual": [
+        "0",
+        "0"
+      ],
+      "name": "productive_helper",
+      "schur_solution": [
+        "10",
+        "8"
+      ]
+    },
+    {
+      "balance_feasible": false,
+      "consumption_matrix": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "demand": [
+        "1",
+        "1"
+      ],
+      "direct_equality_solution": null,
+      "dual_exclusion": {
+        "weighted_columns": [
+          "0",
+          "0"
+        ],
+        "weighted_demand": "1",
+        "weights": [
+          "1/2",
+          "1/2"
+        ]
+      },
+      "name": "critical_helper_feedback"
+    },
+    {
+      "balance_feasible": false,
+      "consumption_matrix": [
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "1/2"
+        ]
+      ],
+      "demand": [
+        "1",
+        "1"
+      ],
+      "direct_equality_solution": [
+        "-4",
+        "-4"
+      ],
+      "dual_exclusion": {
+        "weighted_columns": [
+          "0",
+          "-5/16"
+        ],
+        "weighted_demand": "5/4",
+        "weights": [
+          "3/4",
+          "1/2"
+        ]
+      },
+      "name": "supercritical_helper_feedback"
+    },
+    {
+      "balance_feasible": false,
+      "consumption_matrix": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "5/4"
+        ]
+      ],
+      "demand": [
+        "1",
+        "1"
+      ],
+      "direct_equality_solution": [
+        "0",
+        "-4"
+      ],
+      "dual_exclusion": {
+        "weighted_columns": [
+          "-1/4",
+          "-1/4"
+        ],
+        "weighted_demand": "1",
+        "weights": [
+          "0",
+          "1"
+        ]
+      },
+      "name": "helper_itself_unproductive"
+    },
+    {
+      "balance_feasible": false,
+      "consumption_matrix": [
+        [
+          "1",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "0"
+        ]
+      ],
+      "demand": [
+        "1",
+        "1"
+      ],
+      "direct_equality_solution": [
+        "-20",
+        "-4"
+      ],
+      "dual_exclusion": {
+        "weighted_columns": [
+          "0",
+          "-1/4"
+        ],
+        "weighted_demand": "1",
+        "weights": [
+          "1",
+          "0"
+        ]
+      },
+      "name": "primary_itself_unproductive"
+    },
+    {
+      "balance_feasible": true,
+      "consumption_matrix": [
+        [
+          "1/2",
+          "0"
+        ],
+        [
+          "1/2",
+          "1/4"
+        ]
+      ],
+      "demand": [
+        "1",
+        "1"
+      ],
+      "direct_equality_solution": [
+        "2",
+        "8/3"
+      ],
+      "full_balance_residual": [
+        "0",
+        "0"
+      ],
+      "name": "one_way_helper",
+      "schur_solution": [
+        "2",
+        "8/3"
+      ]
+    }
+  ],
+  "finite_reserve_control": {
+    "certificate": {
+      "weighted_columns": [
+        "0",
+        "0"
+      ],
+      "weighted_demand": "2",
+      "weights": [
+        "1",
+        "1"
+      ]
+    },
+    "extra_weighted_capacity": [
+      "0",
+      "2"
+    ],
+    "maximum_useful_changes_bound": [
+      "4",
+      "5"
+    ],
+    "q0": [
+      "3",
+      "5"
+    ]
+  },
+  "inactive_block_control": {
+    "demand": [
+      "1",
+      "0"
+    ],
+    "feasible_rates": [
+      "2",
+      "0"
+    ],
+    "matrix": [
+      [
+        "1/2",
+        "0"
+      ],
+      [
+        "0",
+        "3/2"
+      ]
+    ],
+    "reject_global_spectral_radius_rule_without_active_demand": true
+  },
+  "positive_restoration_breaks_old_certificate": true,
+  "rate_capacity_can_reject_productive_balance": true,
+  "retained_timing_counterexample": "../renewal-boundaries/RESULT.md, Proposition 1",
+  "scope": "Exact verification of analytical balance identities and exclusion controls; no physical parameters, optimal hardware or timed viability certificate",
+  "unit_scaling_invariant": true
+}
