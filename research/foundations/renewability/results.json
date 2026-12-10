@@ -1,0 +1,80 @@
+{
+  "capability_closure": {
+    "external_A": [
+      "A",
+      "B"
+    ],
+    "external_B": [
+      "A",
+      "B"
+    ],
+    "neither_tool": [],
+    "only_energy": [
+      "energy"
+    ]
+  },
+  "capacitor_energy_controls": [
+    {
+      "energy_converted_to_heat": "1/4",
+      "final_voltage": "1/2",
+      "normalized_inputs": [
+        "1",
+        "1",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "energy_converted_to_heat": "27/5",
+      "final_voltage": "4/5",
+      "normalized_inputs": [
+        "2",
+        "3",
+        "-1",
+        "2"
+      ]
+    },
+    {
+      "energy_converted_to_heat": "0",
+      "final_voltage": "2",
+      "normalized_inputs": [
+        "1",
+        "3",
+        "2",
+        "2"
+      ]
+    }
+  ],
+  "equality_case": {
+    "lifetime_margin": 0,
+    "model_supported": true
+  },
+  "graph_vs_derived_condition": {
+    "comparisons": 256,
+    "max_reachable_states": 9,
+    "mismatches": 0,
+    "supported": 100,
+    "unsupported": 156
+  },
+  "limits": [
+    "Known state, no faults, complete mutual-support primitives assumed",
+    "Fresh replacements and energy available; their cost is not evaluated",
+    "No geometry, sensing, hardware wear law or physical service verified",
+    "Finite checks support the stated derivation; they are not its proof",
+    "Algorithms and derivation share an author/session, not external review"
+  ],
+  "mode": "exact_mathematical_controls",
+  "normalized_duration_lifetime_grid": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "novelty_established": false,
+  "physical_validation": false,
+  "same_inventory_support_control": {
+    "independent_support": true,
+    "scope": "Different declared physical prerequisites; no hardware tested",
+    "shared_dependency_unavailable_during_renewal": false
+  }
+}

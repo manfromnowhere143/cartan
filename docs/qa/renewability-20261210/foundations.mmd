@@ -1,0 +1,39 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Physical obligations determine the candidate architecture
+    accDescr: Begin with useful service and future transformation obligations. Physical balances, actual transformation prerequisites and causal information constrain the feasible operations. Compare fixed, renewable, external and distributed organizations before selecting hardware. An accepted change must preserve the next obligation. This is a research formulation, not an implemented self-renewing system.
+    M["Functional obligations<br/>Useful service · required future changes"] --> P["Physical limits<br/>Usable resources · geometry · transfer dynamics"]
+    M --> H["Transformation prerequisites<br/>Support · access · tools · observations"]
+    P --> A["Executable causal policies<br/>Service · deadlines · recovery · next change"]
+    H --> A
+    A --> X["Compare physical organizations<br/>Fixed · renewable · external · distributed"]
+    X -->|"Supported candidate"| N["Measure and attempt falsification<br/>Include renewal of the support itself"]
+    X -->|"Unresolved or refuted"| I["Revise the design or requirement<br/>Retain the result"]
+    N -. "New evidence changes the feasible choices" .-> A
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class M,P,H,A,X,N model;
+    class I open;

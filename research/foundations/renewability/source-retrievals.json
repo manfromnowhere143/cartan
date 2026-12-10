@@ -1,0 +1,85 @@
+[
+  {
+    "name": "ph-1107.2006v2.pdf",
+    "url": "https://arxiv.org/pdf/1107.2006v2",
+    "accessed_utc": "2026-12-10T12:25:48.325144+00:00",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/pdf/1107.2006v2",
+    "bytes": 609765,
+    "sha256": "33f322cecda9268e494c1cd1195df6278b85e74b6c985fa3174bf25c825ef026",
+    "text_exit_code": 0
+  },
+  {
+    "name": "smith-icra-2024.pdf",
+    "url": "https://cba.mit.edu/docs/papers/24.05.ICRA.pdf",
+    "accessed_utc": "2026-12-10T12:25:49.069266+00:00",
+    "status": 200,
+    "resolved_url": "https://cba.mit.edu/docs/papers/24.05.ICRA.pdf",
+    "bytes": 3025572,
+    "sha256": "c313fc17a45bdcf946ccc02a06a09f0b72157898b2ac4d12c08c6dcee13f2f29",
+    "text_exit_code": 0
+  },
+  {
+    "name": "cubic-2405.15724.pdf",
+    "url": "https://arxiv.org/pdf/2405.15724",
+    "accessed_utc": "2026-12-10T12:25:52.340416+00:00",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/pdf/2405.15724",
+    "bytes": 15527559,
+    "sha256": "4c483721db2e78fa003348d5150f47f4871779c19174797bb253f5b1596fc4c4",
+    "text_exit_code": 0
+  },
+  {
+    "name": "mpc-2003.07598.pdf",
+    "url": "https://arxiv.org/pdf/2003.07598",
+    "accessed_utc": "2026-12-10T12:25:56.175988+00:00",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/pdf/2003.07598",
+    "bytes": 382024,
+    "sha256": "7631de8f1a6253ceedbf016c80694816d462c9f0f83bc757c452a8eb47b70292",
+    "text_exit_code": 0
+  },
+  {
+    "name": "england-1209.1179.pdf",
+    "url": "https://arxiv.org/pdf/1209.1179",
+    "accessed_utc": "2026-12-10T12:25:56.710338+00:00",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/pdf/1209.1179",
+    "bytes": 2751718,
+    "sha256": "ee43b219c742db84edf7f79048bbfa3b63810a165599c44ff112a71fa58de579",
+    "text_exit_code": 0
+  },
+  {
+    "name": "kolchinsky-2404.01130v3.pdf",
+    "url": "https://arxiv.org/pdf/2404.01130v3",
+    "accessed_utc": "2026-12-10T12:25:57.527080+00:00",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/pdf/2404.01130v3",
+    "bytes": 201412,
+    "sha256": "e075ac840683e2c2feb1d38a1871fc9d085155a3c92877fb682d8a529a558b3f",
+    "text_exit_code": 0
+  },
+  {
+    "name": "exergy-2402.17640.pdf",
+    "url": "https://arxiv.org/pdf/2402.17640",
+    "accessed_utc": "2026-12-10T12:25:58.042947+00:00",
+    "status": 200,
+    "resolved_url": "https://arxiv.org/pdf/2402.17640",
+    "bytes": 1326827,
+    "sha256": "d5eea40b9f6db876ed3772d623468e318886bcce7aec19fdbde30fb2c91530f6",
+    "text_exit_code": 0
+  },
+  {
+    "name": "swarm-2026.pdf",
+    "url": "https://iopscience.iop.org/article/10.1088/2631-7990/ae6bde/pdf",
+    "accessed_utc": "2026-12-10T12:25:58.734187+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "murata-1989.pdf",
+    "url": "https://www.dsc.ufcg.edu.br/~abrantes/CursosAnteriores/MVSRP/murata89.pdf",
+    "accessed_utc": "2026-12-10T12:27:21.291430+00:00",
+    "bytes": 3052489,
+    "sha256": "3c4a5106a739cb4c6eb9a4b278f7144998ede004f672979d04c6af735411be13"
+  }
+]

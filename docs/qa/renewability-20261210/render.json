@@ -1,0 +1,26 @@
+[
+  {
+    "file": "foundations.svg",
+    "elapsed_s": 1.9382691669743508,
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "file": "foundations.png",
+    "elapsed_s": 1.723398458037991,
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "file": "progression.svg",
+    "elapsed_s": 1.6664344579912722,
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "file": "progression.png",
+    "elapsed_s": 1.776308208995033,
+    "exit_code": 0,
+    "stderr": ""
+  }
+]

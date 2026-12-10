@@ -1,5 +1,27 @@
 # CARTAN research priorities
 
+## Foundations determine the architecture: 10 December 2026
+
+[ADR-013](decisions/ADR-013.md) follows Daniel's explicit broader research instruction.
+The [derivation](foundations/renewability/principles.md) does not assume a permanent
+core, single spacecraft body, temporary bridge or modular construction as the answer.
+Use physical balances, actual prerequisites and causal viability with service and
+renewal deadlines. Their established prior art is recorded; no universal law of
+renewability or mathematical novelty is established.
+
+The first exact discriminator supports an alternating-renewal construction under
+strong mutual-support assumptions and rejects it when a shared prerequisite is
+unavailable. Next reduce those assumptions: specify a physically realizable support
+operation, its geometry/transfer/evidence requirements and every remaining fixed
+dependency. Compare renewing that support with functional handover to conventional
+redundancy, an external provider or a different platform. Preserve useful service,
+future operation and complete resource/cost boundaries.
+
+The ADR-012 demonstrator remains a candidate instrument. Enlarge or replace it only
+where this broader question demands a different physical discriminator. Do not build
+a general factory, port-Hamiltonian language or planner because the literature uses
+those concepts. There is no physical execution or purchase authority in this step.
+
 ## Renewal across generations: 10 December 2026
 
 [ADR-012](decisions/ADR-012.md) advances the selected mission through four

@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-12-10T12:34:51.459582+00:00",
+  "entry_commit": "9df6674fbad8356c9135e4dbf549356bde4bf914",
+  "initial_files_checked": 854,
+  "changed_existing_files": [
+    "README.md",
+    "docs/SESSION_HANDOFF.md",
+    "memory/INDEX.md",
+    "research/README.md",
+    "research/ROADMAP.md"
+  ],
+  "missing_files": [],
+  "local_links_checked": 291,
+  "broken_local_links": [],
+  "readme_diagrams": 8,
+  "prior_diagram_sources_preserved": 6,
+  "setup_environment_sha256": "037f8df30fff64f1b300f6c59a7be5f80fbe45530b91f21b057e20c49acda8d1",
+  "source_pdf_bytes": 26877366,
+  "scratch_bytes": 29784234,
+  "scope": "Preservation, links and changed diagrams; exact mathematical execution recorded in research packet; no physical validation"
+}

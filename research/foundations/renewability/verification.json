@@ -1,0 +1,16 @@
+{
+  "checked_utc": "2026-12-10T12:32:13.050657+00:00",
+  "command": [
+    "python3",
+    "-B",
+    "research/foundations/renewability/check.py"
+  ],
+  "runs": 2,
+  "identical_output": true,
+  "sha256": "2007a372a325daa94814d24fa3b55e15ff81e43c5cae95cb0161376ee0b91d0d",
+  "checker_sha256": "7f59d51ca54d2faa22ceb785f2caeef4ed21e583d784f67de8f3cc45af52880d",
+  "elapsed_s": 0.06050170795060694,
+  "observed_child_max_rss_bytes": 13942784,
+  "physical_validation": false,
+  "scope": "Exact finite graph and rational algebra controls; one author/session, not independent external verification"
+}

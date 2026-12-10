@@ -1,6 +1,14 @@
 # CARTAN memory
 
-Resume here: [10 December renewal across generations](checkpoints/research-20261210-generations.md).
+Resume here: [10 December renewal foundations](checkpoints/research-20261210-renewability.md).
+ADR-013 follows Daniel's instruction to let physical/mathematical requirements
+determine architecture. No permanent core or single-body organization is assumed.
+The derivation, prior-art audit and exact controls distinguish functional continuity
+from permanent hardware identity, and energy bounds from executable support.
+Next: establish a physical mutual-support operation and challenge its own renewal.
+No new law, physical result or architecture winner is claimed.
+
+Earlier: [10 December renewal across generations](checkpoints/research-20261210-generations.md).
 ADR-012 requires service and the next required renewal to remain attainable.
 The physical/lifecycle envelopes, measurement budget and proposed demonstrator
 select temporary overlapping support as the first mechanism to compare. No

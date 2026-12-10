@@ -1,6 +1,17 @@
 # CARTAN research
 
-Current decision: [ADR-012](decisions/ADR-012.md) requires an accepted change to
+Current decision: [ADR-013](decisions/ADR-013.md) investigates renewal requirements
+before choosing the physical organization. The [foundations](foundations/renewability/principles.md)
+span physical/exergy balances, explicit prerequisites, causal viability and a
+restricted alternating-renewal construction. [Primary-method review](foundations/renewability/sources.md)
+identifies substantial existing theory and construction precedents; no new theorem
+or universal physical principle is claimed. [Exact controls](foundations/renewability/README.md)
+check the restricted condition and counterexamples without hardware parameters.
+Next: physically establish a candidate support operation, including renewal of its
+own dependencies, while comparing external and conventional alternatives. The
+spacecraft mission remains; the present layout does not determine the mathematics.
+
+Earlier decision: [ADR-012](decisions/ADR-012.md) requires an accepted change to
 preserve required services and the next feasible renewal under a declared future
 family. The new packet comprises a [physical envelope](successor/generations/physical-envelope.md),
 [lifecycle frontier](successor/generations/lifecycle-envelope.md),

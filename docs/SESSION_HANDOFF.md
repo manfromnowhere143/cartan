@@ -1,5 +1,32 @@
 # CARTAN session handoff
 
+## Renewal foundations before physical organization — 10 December 2026
+
+Start at [ADR-013](../research/decisions/ADR-013.md) and
+[the foundations checkpoint](../memory/checkpoints/research-20261210-renewability.md).
+Daniel explicitly expanded the investigation beyond the current spacecraft layout.
+Retain ADR-009's mission, but assume neither permanent core, single body nor
+renewable-domain organization. ADR-011/012 are conditional candidates.
+
+The [derivation](../research/foundations/renewability/principles.md) separates
+physical/exergy balances, executable prerequisites and causal viability with
+progress/deadlines. Changing graph energy models, empty-siphon impossibility and
+recursive feasibility have established prior art. No new law or theorem is claimed.
+A restricted alternating-renewal construction preserves function without permanent
+provider identity; actual mutual support and every shared dependency remain to prove.
+
+The exact finite-state/rational [check](../research/foundations/renewability/README.md)
+agrees with the derived condition, retains failures and a zero-margin boundary,
+and reproduces byte-for-byte. These are mathematical controls, not physical
+validation. No general simulator or hardware stack is added.
+
+Next identify a physically realizable support operation and test whether its own
+support can be renewed before another useful change. Compare ordinary redundancy,
+external servicing and distributed handover on equal terms. Broaden or redesign
+the demonstrator only if this discriminator requires it. See the checkpoint for
+GitHub readback. Setup, UI and earlier research remain preserved; no new deployment,
+physical action or model session is requested.
+
 ## Renewal across generations — 10 December 2026
 
 Start at [the generations checkpoint](../memory/checkpoints/research-20261210-generations.md)
