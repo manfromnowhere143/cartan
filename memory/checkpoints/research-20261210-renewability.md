@@ -61,3 +61,25 @@ do not expand it solely to illustrate the new vocabulary. Actual hardware, calib
 limits and economic inputs remain absent. No strategic approval question is pending.
 
 Publication is pending at checkpoint creation; append actual remote readback.
+
+## Verification and publication readback
+
+Published content `5c5fc362877414f947011113916d94db3db16ac3` to GitHub main under
+the existing authority, using verified CLI account `manfromnowhere143`. Author and
+committer remain Daniel's configured identity; no model/generated trailers. Main
+advanced without history rewrite or changing another worktree.
+
+[Local verification](../../docs/qa/renewability-20261210/verification.json) checks
+854 entry files: only the five intended README/navigation files differ. All 291
+checked local links resolve. Setup's environment hash remains
+`037f8df30fff64f1b300f6c59a7be5f80fbe45530b91f21b057e20c49acda8d1`;
+that preexisting edit stays pending and excluded. Both updated diagrams render
+and were visually reviewed; six earlier diagram sources remain exact.
+
+[Remote readback](../../docs/qa/renewability-20261210/publication-readback.json)
+matches all 872 content-tree blobs and six selected raw files, including the
+checker and results. [Anonymous Chrome verification](../../docs/qa/renewability-20261210/github-browser.json)
+confirms eight native Mermaid frames with title/description and no parser error.
+The actual README viewport was visually inspected. A receipt-only follow-up commit
+records delivery; it does not change the science or code. No site deployment,
+physical action, setup edit or new model session was performed.

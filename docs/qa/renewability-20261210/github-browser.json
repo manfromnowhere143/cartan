@@ -1,0 +1,69 @@
+{
+  "checked_utc": "2026-12-10T12:35:53.584Z",
+  "url": "https://github.com/manfromnowhere143/cartan/tree/5c5fc362877414f947011113916d94db3db16ac3",
+  "http_status": 200,
+  "browser": "Chrome/158.0.8127.108",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "mermaid_frames": [
+    {
+      "svgCount": 8,
+      "title": "Physical obligations determine the candidate architecture",
+      "description": "Begin with useful service and future transformation obligations. Physical balances, actual transformation prerequisites and causal information constrain the feasible operations. Compare fixed, renewable, external and distributed organizations before selecting hardware. An accepted change must preserve the next obligation. This is a research formulation, not an implemented self-renewing system.",
+      "viewBox": "-36 -36 603.5989990234375 1160",
+      "parserError": false
+    },
+    {
+      "svgCount": 8,
+      "title": "A choice of first upgrades does not guarantee cumulative growth",
+      "description": "ECA-3 is a constructed thermal calculation. For either 160 and 80 watt load placement, ideal pooling needs at least 0.592 square metres and independent domains 0.789. After both loads reach 160 watts, every candidate needs at least 0.789 square metres under the same nominal boundaries. These are zero-margin constraints, not flight hardware performance or a complete architecture ranking.",
+      "viewBox": "-36 -36 472 1160",
+      "parserError": false
+    },
+    {
+      "svgCount": 8,
+      "title": "Proposed renewal sequence preserves service and the next change",
+      "description": "This unbuilt demonstrator has a protected service and a mutable capability. An old or temporary utility sustains service while its successor is installed and established under load. Removal requires a feasible terminal state with reserve and access for the next admitted change. Unresolved commissioning preserves the return path. No physical result is claimed.",
+      "viewBox": "-36 -36 748.3125 1368",
+      "parserError": false
+    },
+    {
+      "svgCount": 8,
+      "title": "Utility renewal includes commissioning and a reserved abort branch",
+      "description": "The ECA-2 reduced model budgets preparation, exchange and commissioning separately from the alternative abort branch. Both branches must fit thermal, energy and buffer constraints. A thermally survivable exchange can still exceed commissioning time. Constructed supported cases have zero abort buffer margin and do not authorize physical operation.",
+      "viewBox": "-36 -36 472 1368",
+      "parserError": false
+    },
+    {
+      "svgCount": 8,
+      "title": "Evidence separates six physical propositions",
+      "description": "Mechanical retention and support, contact and controller state, isolation and voltage remain distinct. Reports constrain possible states only through justified observation mappings. Action assessment is separate from bounded recovery.",
+      "viewBox": "-36 -36 956 790.296875",
+      "parserError": false
+    },
+    {
+      "svgCount": 8,
+      "title": "Nine isolated research paths and a separate presentation contract",
+      "description": "Public sources and stated assumptions feed separate exchange, certificate, interface, observation, retention, RCA-1, ECA-1, ECA-2 and ECA-3 studies. Conventional references, checks and retained results support scoped research decisions. The visual laboratory consumes the unchanged synthetic v1 contract and has no adapter for the newer studies.",
+      "viewBox": "-36 -36 680 1080",
+      "parserError": false
+    },
+    {
+      "svgCount": 8,
+      "title": "The synthetic ambiguity survives but ordinary recovery succeeds",
+      "description": "After interrupted capture and controller restart, two feasible complete histories share the same operator observations. One retains the payload and one does not. External support remains secured. The same retry completes capture in three modeled ticks including attestation; supported park completes abort in two. Neither permits real disconnection.",
+      "viewBox": "-36 -36 472 880",
+      "parserError": false
+    },
+    {
+      "svgCount": 8,
+      "title": "Selected mission, renewal foundations and a physical discriminator",
+      "description": "ADR-009 retains the spacecraft mission. Earlier reference studies and conditional physical candidates inform ADR-013, which investigates physical and causal renewal requirements before selecting the organization. A candidate must establish its support operation and compare renewal of that support with conventional and external alternatives. All physical work remains proposed.",
+      "viewBox": "-36 -36 296 2448",
+      "parserError": false
+    }
+  ],
+  "scope": "Anonymous native GitHub README and all eight Mermaid frames at the published content commit; no website deployment"
+}

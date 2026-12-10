@@ -34,3 +34,13 @@ edit is excluded from publication. Local Markdown links resolve and
 
 GitHub publication/readback is recorded after delivery. No website deployment,
 physical actuation, purchase, new model session or global configuration change.
+
+## Published delivery
+
+Content commit `5c5fc362877414f947011113916d94db3db16ac3` is on GitHub main.
+[Readback](publication-readback.json) matches all 872 blobs and six selected raw
+files byte-for-byte. [The browser receipt](github-browser.json) checks all eight
+native Mermaid frames at that immutable commit, with accessible title/description
+and no parser error. The retained README screenshot was visually inspected and
+shows the current ADR-013 direction. Publication checks establish delivery and
+presentation, not independent mathematical review or hardware performance.

@@ -1,0 +1,46 @@
+{
+  "checked_utc": "2026-12-10T12:35:52.343501+00:00",
+  "content_commit": "5c5fc362877414f947011113916d94db3db16ac3",
+  "remote_main": "5c5fc362877414f947011113916d94db3db16ac3",
+  "tree_blob_count": 872,
+  "entire_tree_matches": true,
+  "raw_files": [
+    {
+      "path": "README.md",
+      "bytes": 50359,
+      "sha256": "8aa8e920d407a0cdfe355f81fa43baefb141faa41253ea1ead1c49f681d6cb40",
+      "match": true
+    },
+    {
+      "path": "research/decisions/ADR-013.md",
+      "bytes": 5095,
+      "sha256": "d8bdee455a6f27fa0d4db5ba2bf57160ce5aaf91d103d7c842400997cd052e0c",
+      "match": true
+    },
+    {
+      "path": "research/foundations/renewability/principles.md",
+      "bytes": 13736,
+      "sha256": "b317b2c6a4871f8a2256c835ed2115201e5a12f47c855965adbd4ab9f33a20ce",
+      "match": true
+    },
+    {
+      "path": "research/foundations/renewability/check.py",
+      "bytes": 5716,
+      "sha256": "7f59d51ca54d2faa22ceb785f2caeef4ed21e583d784f67de8f3cc45af52880d",
+      "match": true
+    },
+    {
+      "path": "research/foundations/renewability/results.json",
+      "bytes": 1774,
+      "sha256": "2007a372a325daa94814d24fa3b55e15ff81e43c5cae95cb0161376ee0b91d0d",
+      "match": true
+    },
+    {
+      "path": "research/foundations/renewability/sources.md",
+      "bytes": 9617,
+      "sha256": "c65e48eb0ec0dad1dfbf6294ea3a0018a444e55631d042d74ddebcb6220f5012",
+      "match": true
+    }
+  ],
+  "scope": "GitHub content readback, not physical validation or site deployment"
+}
