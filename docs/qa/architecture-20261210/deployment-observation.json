@@ -1,0 +1,15 @@
+{
+  "observed_utc": "2026-12-10T11:05:41.664263+00:00",
+  "method": "Vercel CLI 50.1.3, vercel inspect cartan.danielwahnich.dev",
+  "production_id": "dpl_3WfQhkmXmpXbbz6a8AM9AQ7sfUoa",
+  "url": "https://cartan-5tssv7qrv-daniels-projects-ca65133a.vercel.app",
+  "created_utc": "2026-12-10T11:00:05Z",
+  "status": "Ready",
+  "target": "production",
+  "earlier_receipt_production_id": "dpl_JED4uQjnwcKeKCsrqZ27CKhpoS5w",
+  "different_from_earlier_receipt": true,
+  "created_before_this_block_github_push": true,
+  "deployment_requested_by_this_session": false,
+  "source_and_owner": "not established by this read-only inspection",
+  "action": "preserved; no deployment, rollback or configuration change"
+}

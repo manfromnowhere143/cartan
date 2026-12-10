@@ -72,3 +72,24 @@ ratio, general planner or full spacecraft design before that comparison.
 Publication is pending at the creation of this checkpoint. Append the actual
 remote commit and verification outcome after delivery; do not treat an intended
 push as completed. No strategic or host-selection question is pending.
+
+## Publication readback
+
+Reviewed content is published on GitHub main at
+`0cd4f256ce256cbd27c1510fd1b82a5eb89a89f9`. The complete 830-blob tree matches;
+README, ADR-011, the derivation and ECA-3 results also match independently retrieved
+bytes. Anonymous Chrome verifies all seven native Mermaid frames, each with
+accessible title/description and no parser error. The README screenshot was
+visually inspected. [The readback](../../docs/qa/architecture-20261210/publication-readback.json)
+and [browser receipt](../../docs/qa/architecture-20261210/github-browser.json) retain
+the exact content commit. A follow-up receipt-only commit records this outcome;
+it does not change scientific code, findings or diagram sources. Setup's existing
+configuration remains excluded. No website deployment was requested.
+
+A read-only Vercel inspection observes production
+`dpl_3WfQhkmXmpXbbz6a8AM9AQ7sfUoa`, created December 10 at 11:00:05 UTC,
+before this block's GitHub push. It differs from the earlier publication receipt;
+do not repeat that older deployment ID as current. This session did not deploy,
+roll back or alter the site. Source/owner of the separate release were not
+established by inspection. [The observation](../../docs/qa/architecture-20261210/deployment-observation.json)
+is retained without incorporating mutable work from another lane.

@@ -20,3 +20,17 @@ No physical validation, external reviewer or NASA compliance assessment is impli
 
 Publication readback will be added only after the reviewed candidate is pushed.
 Local rendering is not itself a check of GitHub's native Mermaid renderer.
+
+The reviewed content is now on GitHub main at
+`0cd4f256ce256cbd27c1510fd1b82a5eb89a89f9`. The
+[remote readback](publication-readback.json) verifies the complete 830-blob tree
+and four independently fetched critical files. The
+[native browser check](github-browser.json) verifies all seven diagrams with no
+parser error and with accessible titles/descriptions. The
+[README screenshot](github-readme.png) was visually inspected. The receipt-only
+follow-up leaves README, diagram sources and scientific results unchanged.
+
+[Read-only deployment inspection](deployment-observation.json) finds a separate
+production release created at 11:00:05 UTC, before this research push. Its source
+and owner are not established here. This session preserves it and makes no site
+deployment or rollback; the older publication receipt's deployment ID is historical.

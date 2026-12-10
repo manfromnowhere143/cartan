@@ -1,0 +1,15 @@
+{
+  "checked_utc": "2026-12-10T11:04:19.951902+00:00",
+  "content_commit": "0cd4f256ce256cbd27c1510fd1b82a5eb89a89f9",
+  "remote_main": "0cd4f256ce256cbd27c1510fd1b82a5eb89a89f9",
+  "complete_blob_tree_matches": true,
+  "blob_count": 830,
+  "critical_raw_sha256": {
+    "README.md": "154068a5ba18fd958e3893e0976c35a0264ee878cf98a3d19ae784d896a212e1",
+    "research/decisions/ADR-011.md": "672db978678b65c5ed4f1065e49f2ff4ed33922eff394948c8bf04d5f2e59e0b",
+    "research/successor/eca3/results.json": "30b0ecfb4ef3ff9116fb9a9a25ba77aa6a1c79013cff7e4ba3b4414f21ca166a",
+    "research/successor/architecture-analysis-2026-12-10.md": "b9f2bd4ba9bf16fb2410eb5cb8c3e7c8db9db7339181538bc2667ef0e83e7125"
+  },
+  "publication_target": "https://github.com/manfromnowhere143/cartan",
+  "new_website_deployment_requested": false
+}
