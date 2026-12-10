@@ -134,8 +134,8 @@ M_D=N[B_D+G(l)]+H_D,
 ```
 
 ```math
-M_S<M_D\quad\Longleftrightarrow\quad
-H_S-H_D<(N-1)G(l)+NB_D-B_S.
+M_S\lt M_D\quad\Longleftrightarrow\quad
+H_S-H_D\lt (N-1)G(l)+NB_D-B_S.
 ```
 
 This comparison uses constructive ideal cross-sections on both sides. Comparing
