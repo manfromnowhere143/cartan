@@ -1,0 +1,208 @@
+{
+  "schema": "cartan.source-recovery.v1",
+  "source_kind": "retained authoring snapshot; not a recovered Git commit",
+  "snapshot": "cartan-handoff.iZRT8j/src/frontend",
+  "retained_release_manifest_sha256": "742a3358737bdffc99e35f7c15f3f317daa8c41e1ac04878c6eef2063aa3d5b4",
+  "public_base": "4fc3d1724b698cc6f529bf50982c89def6ead1ae",
+  "files": [
+    {
+      "path": "frontend/app.mjs",
+      "sha256": "dda6fd4de3dee29c3cf170a3e0c6788f2c7af6324b42a3c586ef41095c1ac41a",
+      "bytes": 24587,
+      "prior_sha256": "88b9e4d8229409b5a2c61eae551ce746b9b4845f4e507ee8577b2928424db65e"
+    },
+    {
+      "path": "frontend/assets/cartan-home-mark.png",
+      "sha256": "b6ba704e92489e5ad7f99e5d58c3bd550ae48247b6e1a19e8e3d29df19685cb4",
+      "bytes": 14106,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/docs/ADR-UI-017-upgrade-lab.md",
+      "sha256": "5837651b9a1c733c2f1744d611761790ecb30e4e4bc1635203b86ba1a3d8b06c",
+      "bytes": 2749,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/docs/ADR-UI-018-monochrome-release.md",
+      "sha256": "75740324a4d1ddfc1c12413394a6d03907078b81b13847bc8fc66621d7b5117e",
+      "bytes": 1451,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/docs/ADR-UI-019-research-publication.md",
+      "sha256": "8cd2f57ba54cafa089d94e488c4c893d444b75a8967c69df3b04b77a142c55e2",
+      "bytes": 933,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/home-refinement.css",
+      "sha256": "8950fb37408e5c8ba634da15fde716e80a55c33dc56cd497b5c252af1700fe03",
+      "bytes": 5085,
+      "prior_sha256": "12a1bed40863c6ca14915f111079f08287521ffd5bbe0a87a9a30093ea16d329"
+    },
+    {
+      "path": "frontend/index.html",
+      "sha256": "9477de8c1953ad69d52b81029ca798bc286c1b33f835001934335c21345a1ef5",
+      "bytes": 44132,
+      "prior_sha256": "32abf11329cb7bbbf099e9db24931306e37e51422ba13b785574bcd07693deb8"
+    },
+    {
+      "path": "frontend/release/build_site.py",
+      "sha256": "c37b9e6a99dafe040a2cc17b08cadb1fbbb5a7364e7b433513325991c104cbb5",
+      "bytes": 14310,
+      "prior_sha256": "bc9aeb5fcc7ef02af739eaeead1ea6f45a41aabaaff8e6fc118550fdd0d90ec6"
+    },
+    {
+      "path": "frontend/release/verify_package.py",
+      "sha256": "9f58e85fe8096f0717b0f7faf87e246cbda1f9a632063c6f57c4eb1017ffed15",
+      "bytes": 8993,
+      "prior_sha256": "f1b8e94733876a896f08955280a1f069d09d69b61cb4f1193da9c89e21c17abe"
+    },
+    {
+      "path": "frontend/release/verify_publication.py",
+      "sha256": "15b6920bced52b43c64c35a11f2e7369ae48acdac9f21e1c49c9b2db8e836422",
+      "bytes": 6029,
+      "prior_sha256": "d6f8ae777a9e930e2879348e994c711fcb5d637684979bb1aea21d5b90c82636"
+    },
+    {
+      "path": "frontend/research-page/index.html",
+      "sha256": "149efee8304e5bcab4f5d88927aa82bc6edeb6a98df1df6ef52e7634a9b42c5b",
+      "bytes": 12085,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/research-page/study.css",
+      "sha256": "99c30763a3dc5924d931d67d8b6fef08cacf5bb396def0825d7f721d349954c8",
+      "bytes": 21172,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/research-page/study.mjs",
+      "sha256": "c5157cc268b068efd07fa54ce7ff384558d79da70d4345da759faf4643ac12e5",
+      "bytes": 2412,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/routes.mjs",
+      "sha256": "c27c04ef9f73f62110d7e49348d40aa77c338adfb4766513970d1b0a585fdf42",
+      "bytes": 4783,
+      "prior_sha256": "ffaf732b7239d2af957871a3f2e041eacb1a6cc00bab79a143b9918116cc69c9"
+    },
+    {
+      "path": "frontend/seo.json",
+      "sha256": "117cd91f79811b4539b55798f8809c899c616cc8920dcbba365aa1bae6645bc7",
+      "bytes": 2657,
+      "prior_sha256": "55b8aeae40dc94c570cdcd43c015ca3745ca4a9091516fb39fc0627d13252666"
+    },
+    {
+      "path": "frontend/style.css",
+      "sha256": "4c1c2eed30e63d7bbaa46afacf5149284d2993393677e0aaa263d9b73ffa820b",
+      "bytes": 21905,
+      "prior_sha256": "bacbc8986d023ff2ddfdb5ef510258bbd03d5f50277bdbe1a81175fd365cd80a"
+    },
+    {
+      "path": "frontend/tests/tap-feedback.test.mjs",
+      "sha256": "ada8092cbae9dc9cabd947b267786fc87a63f65702d2d379996363baeb97b0bb",
+      "bytes": 1131,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/tests/upgrade-lab-case.test.mjs",
+      "sha256": "7ee15c30b2a9b4f06765774023497f400e90c9ba8c7def41473c98e8c30eecee",
+      "bytes": 2531,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/tests/upgrade-lab-model.test.mjs",
+      "sha256": "d40ad16b5da2dd0a14ce65694d60ed3b12b7a06d8fe67e78f206e911027a20f8",
+      "bytes": 1147,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/tests/upgrade-lab-pwa.test.mjs",
+      "sha256": "fa23ae31b90af180ef5828febb05466d082eb9e3da74bfe1af6040942e66ff38",
+      "bytes": 6114,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/case-data.mjs",
+      "sha256": "91dda72cbf39b992e50c56af6c338199a4deba0d34ae838ac92998a0e947773e",
+      "bytes": 3448,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/icons/apple-touch-icon.png",
+      "sha256": "852b293522e2ac577709f30ff5ade478836c36a98c6eb01402600f50a51a0d61",
+      "bytes": 3011,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/icons/icon-192.png",
+      "sha256": "555e2012bd02487110af4e8339c9b00004f5f00f11fef809875351d451863ca4",
+      "bytes": 5428,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/icons/icon-512.png",
+      "sha256": "473bc0b7e48cd6a1ed13d20bd9e461a3d6b8a85387e900526b9571994fff140a",
+      "bytes": 14779,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/icons/maskable-512.png",
+      "sha256": "33177f1d4e1fed33aff88daeca23732e734227e89a3ddb0c6c9dc8b60db12557",
+      "bytes": 7367,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/index.html",
+      "sha256": "71da6257702b2257d305189da2faff7b2ae54b27289261410c73bd255305720a",
+      "bytes": 10380,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/lab.css",
+      "sha256": "99c30763a3dc5924d931d67d8b6fef08cacf5bb396def0825d7f721d349954c8",
+      "bytes": 21172,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/lab.mjs",
+      "sha256": "c6ea9e318744c74a0c631397584842108ceb05f053a2a52cefe25a92772bc65f",
+      "bytes": 7186,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/manifest.webmanifest",
+      "sha256": "e196d592c7eb8954fa78506f82b2d7d5179c4cff6a4602f8637ac4dceb5345ed",
+      "bytes": 609,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/model.mjs",
+      "sha256": "e2d6c40b4ca782f60c6fe5cf29dced72c03c54739cb4b8a32b2b68d18462f849",
+      "bytes": 6618,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/public-entry.js",
+      "sha256": "e21e8a884211044100cb39ac11969de637e917f0e45cbf7bf3f4bbdc6107ca25",
+      "bytes": 401,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/pwa.mjs",
+      "sha256": "17d996bddccb397e52c9227dcb88111a4b1282f9d074393045ca3d00dbbdb8f4",
+      "bytes": 1245,
+      "prior_sha256": null
+    },
+    {
+      "path": "frontend/upgrade-lab/sw.js",
+      "sha256": "32925ff037402f7c06b5322f526d2341801d8451b095179dc0101428fe7efd3e",
+      "bytes": 2645,
+      "prior_sha256": null
+    }
+  ],
+  "scope": "Frontend authoring bytes, tests and historical decisions only; original authorship not independently authenticated"
+}

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" data-workspace="laboratory">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101012">
+  <meta name="description" content="Walk through one analytical spacecraft upgrade case. Inspect exchange, commissioning, recovery and the evidence behind the decision.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="apple-mobile-web-app-title" content="CARTAN Lab">
+  <title>One upgrade · CARTAN Laboratory</title>
+  <link rel="icon" href="./icons/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./lab.css">
+  <script type="module" src="./lab.mjs"></script>
+  <script type="module" src="./pwa.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#step-title">Skip to the upgrade</a>
+<div class="shell">
+ <header><a class="brand wordmark" href="/" aria-label="CARTAN home">CARTAN</a><nav class="surface" aria-label="Workspace"><a href="/research/">Research</a><a href="/laboratory/upgrade/" aria-current="page">Laboratory</a></nav><span class="edition">ANALYTICAL STUDY</span></header>
+ <main id="workspace" aria-labelledby="step-title">
+        <figure class="scene figure" data-scene="prepare" aria-labelledby="scene-name scene-caption">
+        <div class="frame-label"><span>SERVICE BAY</span><span class="model-sign">CONCEPT GEOMETRY</span></div>
+        <div class="optics" id="lab-figure"><svg data-model class="spacecraft model-live" viewBox="0 0 708 290" role="img" aria-labelledby="live-title live-description" xmlns="http://www.w3.org/2000/svg">
+          <title id="live-title">Spacecraft service-bay concept</title><desc id="live-description">Camera views of an illustrative host, removable cassette and arrays. The selected checkpoint changes the cassette position. This is not measured geometry or a motion trace.</desc>
+          <g fill="none" stroke="#777" stroke-width=".8">
+            <path opacity=".46" d="M30 37v-12h14m620 0h14v12M30 252v12h14m620 0h14v-12M354 25v9m0 221v9M30 145h12m624 0h12"/>
+            <ellipse cx="354" cy="177" rx="240" ry="78" opacity=".23"/><ellipse cx="354" cy="177" rx="174" ry="54" opacity=".17"/>
+            <path opacity=".13" d="M50 177h608m-304-131v226" stroke-dasharray="2 6"/>
+          </g>
+          <g data-mesh><!-- Opening overview, generated from model.mjs --></g>
+        </svg>
+        <div class="camera" data-view-controls hidden role="group" aria-label="Spacecraft camera">
+          <div class="camera-options">
+            <button type="button" data-camera="overview" aria-pressed="true">Overview</button>
+            <button type="button" data-camera="bay" aria-pressed="false">Bay</button>
+            <button type="button" data-camera="plan" aria-pressed="false">Plan</button>
+          </div><span data-model-view>ISOMETRIC</span>
+        </div>
+        </div><figcaption class="frame-note"><div><strong id="scene-name">Host and replacement module</strong><span id="scene-caption">The module changes. The host’s modeled essential heat load stays active.</span></div></figcaption>
+      </figure>
+
+  <section class="reading readout" data-stage="prepare" aria-labelledby="step-title">
+   <p class="kicker">ECA-2 / Analytical study <span class="visually-hidden" id="stage-label">01 / Prepare</span></p>
+   <h1 id="step-title" tabindex="-1">Can it upgrade and keep working?</h1>
+   <p id="summary"><span id="step-body">An essential heat load stays active while processing pauses. The model allows 80 seconds.</span></p>
+   <div class="metric"><strong id="reading-number">80.00</strong><span id="reading-unit">s</span><span id="reading-label">Allowed interruption</span></div>
+   <p class="boundary" id="step-conclusion">A budget is an assumption, not a measurement.</p>
+   <a id="primary" href="#case-evidence" data-evidence>Evidence and assumptions</a>
+   <a class="visually-hidden" data-next href="?step=exchange">Walk through the upgrade</a>
+  </section>
+ </main>
+ <nav class="dock timeline" aria-label="Upgrade checkpoints" data-timeline><a class="glass-key" href="?step=prepare" data-step="prepare" aria-current="step"><svg class="dock-glyph" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7V5h3m8 0h3v2m0 10v2h-3m-8 0H5v-2m4-5h6m-3-3v6"/></svg><span class="dock-copy"><span class="dock-label">Prepare</span><small>Set the limit</small></span></a><a class="glass-key" href="?step=exchange" data-step="exchange"><svg class="dock-glyph" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h17m-4-4 4 4-4 4M21 16H4m4-4-4 4 4 4"/></svg><span class="dock-copy"><span class="dock-label">Exchange</span><small>Replace the module</small></span></a><a class="glass-key" href="?step=commission" data-step="commission"><svg class="dock-glyph" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16M5 14h4l3-6 3 5 4-8"/></svg><span class="dock-copy"><span class="dock-label">Commission</span><small>Check the full operation</small></span></a><a class="glass-key" href="?step=abort" data-step="abort"><svg class="dock-glyph" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6h-5a6 6 0 0 0-6 6v4m-4-4 4 4 4-4M4 20h16"/></svg><span class="dock-copy"><span class="dock-label">Abort</span><small>Alternative path</small></span></a></nav>
+ <footer><span data-pwa-status>Offline not saved yet</span><button class="copy" type="button" data-copy hidden aria-label="Copy a link to this checkpoint">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 13a3.5 3.5 0 0 0 5 .1l4-4a3.5 3.5 0 0 0-5-5l-2 2m2 5a3.5 3.5 0 0 0-5-.1l-4 4a3.5 3.5 0 0 0 5 5l2-2" stroke-linecap="round"/></svg>
+      <span>Copy view</span></button><a href="/laboratory/?part=module">Module study</a></footer>
+</div>
+    <noscript>
+      <section class="no-script" aria-labelledby="static-path"><h2 id="static-path">The case at a glance</h2><ol>
+        <li>Preparation: the illustrative pause budget is 80 seconds.</li><li>Exchange: 60 seconds is stipulated.</li>
+        <li>Commissioning: completion is 68.62 seconds nominally and has a modeled upper bound of about 89.04 seconds with uncertainty. Abort stays at 80.00 seconds. Under uncertainty, staying within the modeled buffer limit is not established.</li>
+        <li>Alternate abort branch: the assumed allowance uses the remaining 20 seconds. This does not demonstrate a recovery path.</li>
+      </ol></section>
+    </noscript>
+
+<div class="record" id="lab-record">    <details id="case-evidence" class="evidence">
+      <summary><span><strong>Read the evidence</strong><small>Source, assumptions, and what was not tested</small></span></summary>
+      <div class="evidence-content">
+        <div><p class="index">ORIGIN / ECA-2</p><h3>What the calculation can say</h3><p>A reduced analytical model with constructed inputs, not a spacecraft simulation or physical test. The case selected here is the temporary-path row rated 0.4 W/K in the study. The 80-second budget, 60-second exchange and 20-second abort allowance are illustrative.</p></div>
+        <div><p class="index">BOUNDARY / UNTESTED</p><h3>What remains open</h3><p>The model assumes the alternative path is available. It does not establish physical recovery, useful output after activation, or flight suitability. The model’s upper bound crossing the limit does not prove that every realization fails.</p></div>
+        <div class="provenance"><span>Published Dec 10, 2026 · revision <code>cad6147</code></span>
+          <a href="https://github.com/manfromnowhere143/cartan/tree/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca2">Study and method</a>
+          <a href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca2/results.json">Exact results <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </details>
+        <div class="comparison" id="comparison" hidden>
+          <fieldset><legend>Assessment</legend><div class="mode-switch toggle">
+            <button type="button" data-mode="nominal" aria-pressed="false">Nominal</button>
+            <button type="button" data-mode="bounded" aria-pressed="true">With uncertainty</button>
+          </div></fieldset>
+          <div class="budget-chart" role="group" aria-label="Modeled alternatives and the 80 second limit">
+            <div class="chart-head" aria-hidden="true"><span>Branch</span><span>80 s limit</span></div>
+            <div class="branch-reading" data-branch="completion">
+              <div><span>Complete upgrade</span><strong id="duration-completion">89.04 s</strong></div>
+              <div class="branch-scale" aria-hidden="true"><span></span><i></i></div>
+            </div>
+            <div class="branch-reading" data-branch="abort">
+              <div><span>Abort and restore</span><strong>80.00 s</strong></div>
+              <div class="branch-scale" aria-hidden="true"><span></span><i></i></div>
+            </div>
+            <p id="chart-note">Cooldown sets the upper bound (89.04 s, rounded). Staying within the buffer limit is not established.</p>
+          </div>
+        </div>
+</div>
+<dialog id="card" aria-labelledby="card-title"><div class="card-head"><div><p class="kicker">ECA-2 / CONSTRUCTED ANALYSIS</p><h2 id="card-title" tabindex="-1">Checkpoint</h2></div><button id="close" type="button" aria-label="Close card"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div><div id="card-body" class="card-body"></div></dialog>
+<p id="notice" role="status" class="visually-hidden"></p>
+</body>
+</html>

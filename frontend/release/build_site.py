@@ -2,7 +2,9 @@
 from pathlib import Path
 import argparse,base64,hashlib,html,json,re,shutil,subprocess
 ROOT=Path(__file__).resolve().parents[1]
-def build(target):
+def build(target, upgrade_preview=False, laboratory_release=False, research_release=False):
+ laboratory_release = laboratory_release or research_release
+ upgrade_preview = upgrade_preview or laboratory_release
  target=target.resolve();target.mkdir(parents=True,exist_ok=True)
  assert not any(target.iterdir()),'Use an empty release directory; never replace an existing release'
  out=target/'.vercel/output';static=out/'static';static.mkdir(parents=True)
@@ -47,10 +49,62 @@ def build(target):
   text=re.sub(r'<title>.*?</title>|<meta name="description"[^>]*>|<link rel="icon"[^>]*>','',text)
   text=text.replace('</head>',metadata+'\n</head>')
   path=static/p['path'].lstrip('/')/'index.html';path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text)
- assets=['home-refinement.css','lab-refinement.css','scene-picking.mjs','workspace.css','workspace-shell.mjs','scene-annotation.mjs','style.css','interior.css','theme.css','theme.mjs','workspace-state.mjs','scene-geometry.mjs','spatial-scene.mjs','webgl-scene.mjs','app.mjs','adapter.mjs','contract-adapter.mjs','hero-controller.mjs','focus-presentation.mjs','routes.mjs','assets/cartan-logo.png','assets/scenes/assembly.png','assets/icons/favicon.svg','vendor/cartan/v1/fixture.json']
+  if research_release and view=='question':
+   (path.parent/'workspace.html').write_text(text)
+   research=(ROOT/'research-page'/'index.html').read_text()
+   assert research.count('</head>')==1
+   path.write_text(research.replace('</head>',metadata+'\n</head>'))
+   for asset in ['study.css','study.mjs']:
+    shutil.copyfile(ROOT/'research-page'/asset,path.parent/asset)
+ assets=['home-refinement.css','lab-refinement.css','scene-picking.mjs','workspace.css','workspace-shell.mjs','scene-annotation.mjs','style.css','interior.css','theme.css','theme.mjs','workspace-state.mjs','scene-geometry.mjs','spatial-scene.mjs','webgl-scene.mjs','app.mjs','adapter.mjs','contract-adapter.mjs','hero-controller.mjs','focus-presentation.mjs','routes.mjs','assets/cartan-logo.png','assets/cartan-home-mark.png','assets/scenes/assembly.png','assets/icons/favicon.svg','vendor/cartan/v1/fixture.json']
  assets += ['assets/cartan/'+n for n in ['cartan-hero-desktop-720p.mp4','cartan-hero-mobile-540p.mp4','cartan-hero-poster.jpg','cartan-hero-poster-mobile.jpg','cartan-hero-opening-720p.webp','cartan-hero-opening-540p.webp']]
  for rel in assets:
   dest=static/rel;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(ROOT/rel,dest)
+ if upgrade_preview:
+  # Stage the Laboratory slice without changing any existing page or asset.
+  lab_source=ROOT/'upgrade-lab'
+  lab_assets=['index.html','lab.css','lab.mjs','model.mjs','case-data.mjs','pwa.mjs','sw.js','manifest.webmanifest']
+  lab_assets.extend(str(p.relative_to(lab_source)) for p in sorted((lab_source/'icons').glob('*.png')))
+  lab_revision=hashlib.sha256()
+  for rel in sorted(lab_assets):
+   lab_revision.update(rel.encode()+b'\0'+hashlib.sha256((lab_source/rel).read_bytes()).digest())
+  # Inline the exact opening frame so the static response and the enhanced
+  # walkthrough do not paint different spacecraft on the first visit.
+  frame=subprocess.check_output(['node','--input-type=module','-e',
+    "import {frameMarkup} from "+json.dumps((lab_source/'model.mjs').as_uri())+";process.stdout.write(frameMarkup())"],text=True)
+  lab_revision.update(frame.encode())
+  lab_dest=static/'laboratory/upgrade'
+  for rel in lab_assets:
+   dest=lab_dest/rel;dest.parent.mkdir(parents=True,exist_ok=True)
+   if rel=='sw.js':
+    content=(lab_source/rel).read_text()
+    assert content.count('LAB_BUILD_REVISION')==1,'Offline shell revision marker changed'
+    dest.write_text(content.replace('LAB_BUILD_REVISION',lab_revision.hexdigest()[:20]))
+   elif rel=='index.html':
+    opening='<!-- Opening overview, generated from model.mjs -->'
+    text=(lab_source/rel).read_text()
+    assert text.count(opening)==1 and frame.startswith('<polygon ')
+    text=text.replace(opening,frame)
+    if laboratory_release:
+     text=text.replace('<meta name="robots" content="noindex,nofollow">','<meta name="robots" content="index,follow"><link rel="canonical" href="'+origin+'/laboratory/upgrade/">')
+    dest.write_text(text)
+   else:shutil.copyfile(lab_source/rel,dest)
+ if laboratory_release:
+  # Keep homepage HTML, appearance, and media byte-identical. Change only the
+  # two public Laboratory navigation destinations when the new route ships.
+  app=static/'app.mjs'
+  app_text=app.read_text()+"\n"+(ROOT/'upgrade-lab'/'public-entry.js').read_text()
+  if research_release:
+   # A standalone canonical Research document, not an old SPA view inserted
+   # on navigation. Workspace state and legacy links still work when addressed.
+   start="const view=linkedView(url);if(!routes[view])return;\n  event.preventDefault();"
+   assert app_text.count(start)==1
+   app_text=app_text.replace(start,start.replace("if(!routes[view])return;","if(!routes[view]||(view==='question'&&!url.search&&!url.hash))return;"))
+  app.write_text(app_text)
+  legacy=static/'laboratory'/'index.html'
+  document=legacy.read_text()
+  assert document.count('<main id="main"')==1,'Legacy Laboratory entry changed'
+  legacy.write_text(document.replace('<main id="main"','<noscript><p><a href="/laboratory/upgrade/">Open the upgrade Laboratory</a></p></noscript><main id="main"'))
  (static/'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: '+origin+'/sitemap.xml\n')
  (static/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('<url><loc>'+origin+p['path']+'</loc></url>\n' for p in pages.values())+'</urlset>\n')
  (static/'site.webmanifest').write_text(json.dumps({'id':'/','name':'CARTAN — Spacecraft serviceability research','short_name':'CARTAN','start_url':'/','scope':'/','display':'browser','background_color':'#ffffff','theme_color':'#ffffff','icons':[{'src':'/assets/icons/favicon.svg','sizes':'any','type':'image/svg+xml','purpose':'any'}]},indent=2)+'\n')
@@ -64,13 +118,26 @@ def build(target):
  for p in pages.values():
   path=p['path'];routes.append({'src':path+'index\\.html','status':308,'headers':{'Location':path}})
   if path!='/':routes.append({'src':path.rstrip('/'),'status':308,'headers':{'Location':path}})
+  if research_release and path=='/research/':
+   # Query-bearing links to the old workbench still render that state.
+   for key in ['part','panel','camera','az','el','layout','render','notes']:
+    routes.append({'src':path,'has':[{'type':'query','key':key}], 'dest':'/research/workspace.html','headers':{'X-Robots-Tag':'noindex, follow'}})
+   routes.append({'src':r'/research/workspace\.html','headers':{'X-Robots-Tag':'noindex, follow'},'continue':True})
   routes.append({'src':path,'dest':path+'index.html'})
+ if upgrade_preview:
+  lab_path='/laboratory/upgrade/'
+  lab_headers={'Content-Security-Policy':csp+"; worker-src 'self'"}
+  if not laboratory_release:lab_headers['X-Robots-Tag']='noindex, nofollow'
+  routes.extend([{'src':lab_path+'.*','headers':lab_headers,'continue':True},
+   {'src':lab_path.rstrip('/'),'status':308,'headers':{'Location':lab_path}},
+   {'src':lab_path+'index\\.html','status':308,'headers':{'Location':lab_path}},
+   {'src':lab_path,'dest':lab_path+'index.html'}])
  routes.extend([{'handle':'filesystem'},{'src':'/.*','status':404,'dest':'/404.html','headers':{'X-Robots-Tag':'noindex'}}])
  (out/'config.json').write_text(json.dumps({'version':3,'routes':routes},indent=2)+'\n')
  (target/'vercel.json').write_text('{"framework":null}\n')
  files={str(p.relative_to(static)):{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted(static.rglob('*')) if p.is_file()}
- receipt={'origin':origin,'pages':[p['path'] for p in pages.values()],'files':files,'bytes':sum(x['bytes'] for x in files.values()),'config_sha256':hashlib.sha256((out/'config.json').read_bytes()).hexdigest()}
+ receipt={'origin':origin,'pages':[p['path'] for p in pages.values()],'research_release':research_release,'files':files,'bytes':sum(x['bytes'] for x in files.values()),'config_sha256':hashlib.sha256((out/'config.json').read_bytes()).hexdigest()}
  (target/'release-manifest.json').write_text(json.dumps(receipt,indent=2)+'\n')
  print(json.dumps({'package':str(target),'pages':len(pages),'files':len(files),'bytes':receipt['bytes']},indent=2))
 if __name__=='__main__':
- parser=argparse.ArgumentParser();parser.add_argument('target',type=Path);build(parser.parse_args().target)
+ parser=argparse.ArgumentParser();parser.add_argument('target',type=Path);parser.add_argument('--upgrade-preview',action='store_true');parser.add_argument('--laboratory-release',action='store_true');parser.add_argument('--research-release',action='store_true');args=parser.parse_args();build(args.target,args.upgrade_preview,args.laboratory_release,args.research_release)

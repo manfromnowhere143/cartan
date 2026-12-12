@@ -52,16 +52,11 @@ html[data-view="home"][data-theme="dark"] .hero-picture::after{--ink-core:#03070
 html[data-view="home"] :is(.hero-poster img,.hero-picture>video){object-fit:cover;object-position:center}
 .hero-lockup{display:grid;justify-items:center;gap:clamp(20px,4.3vh,46px);width:min(100%,460px);text-align:center}
 .hero-lockup #hero-title{margin:0;width:fit-content;filter:drop-shadow(0 5px 28px #040910e0)}
+/* Use a real alpha channel so the mark composites directly over the film. */
 .home-brand-art{
-  position:relative;display:block;overflow:hidden;isolation:isolate;
-  width:clamp(142px,17vw,222px);aspect-ratio:1096/466;mix-blend-mode:screen;
+  display:block;width:clamp(142px,17vw,222px);aspect-ratio:1096/466;
 }
-.home-brand-image{
-  position:absolute;width:161.86%;height:auto;max-width:none;inset:-56.22% auto auto -30.93%;
-  filter:invert(1) contrast(1.25);
-}
-/* Blend at the h1 boundary so the original artwork’s white matte falls away. */
-.hero-lockup #hero-title{mix-blend-mode:screen}
+.home-brand-image{display:block;width:100%;height:auto}
 .home-brand-fallback{display:block;color:white;font:500 clamp(20px,4vw,31px)/1.2 var(--mono);letter-spacing:.46em;text-indent:.46em}
 .home-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:clamp(12px,2.1vw,25px)}
 .home-nav a{
@@ -74,13 +69,6 @@ html[data-view="home"] :is(.hero-poster img,.hero-picture>video){object-fit:cove
   transition:background-color 160ms ease,border-color 160ms ease;
 }
 @media(hover:hover){.home-nav a:hover{background-color:#1b2939;border-color:#e4f3ffad}}
-.home-disclosure{
-  position:absolute;left:50%;bottom:max(16px,env(safe-area-inset-bottom));
-  transform:translateX(-50%);width:calc(100% - 36px);text-align:center;
-  color:#f2f7fa;font:10px/1.55 var(--mono);letter-spacing:.045em;
-  text-shadow:0 1px 8px #000,0 1px 2px #000;
-}
-.home-disclosure span{margin-inline:.48em}
 html[data-view="home"] .workspace-footer{display:none}
 @media(max-width:767px){
   html[data-view="home"] .hero-picture::after{
@@ -94,8 +82,7 @@ html[data-view="home"] .workspace-footer{display:none}
 @media(forced-colors:active){
   html[data-view="home"] .floating-control,.floating-control,.home-nav a{border-color:ButtonText;color:ButtonText;background:ButtonFace;box-shadow:none}
   html[data-view="home"] .hero-picture{opacity:.13}
-  .hero-lockup #hero-title{mix-blend-mode:normal;filter:none}
+  .hero-lockup #hero-title{filter:none}
   .home-brand-art{display:none}
   .home-brand-fallback[hidden]{display:block!important;color:CanvasText}
-  .home-disclosure{color:CanvasText;text-shadow:none}
 }

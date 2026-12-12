@@ -30,7 +30,7 @@ def verify(package):
                 'exact_release_bytes':hashlib.sha256(data).hexdigest()==expected['sha256'],
                 'nosniff':headers.get('x-content-type-options')=='nosniff',
                 'https_policy':'max-age=' in headers.get('strict-transport-security','')}
-        if name.startswith('vendor/'):checks['fixture_not_indexed']='noindex' in headers.get('x-robots-tag','')
+        if name.startswith('vendor/') or name=='research/workspace.html':checks['retained_asset_not_indexed']='noindex' in headers.get('x-robots-tag','')
         else:checks['not_accidentally_noindexed']='noindex' not in headers.get('x-robots-tag','')
         if name.startswith('assets/'):checks['assets_revalidate']='must-revalidate' in headers.get('cache-control','')
         if name.endswith('.mjs'):checks['module_mime']='javascript' in headers.get('content-type','')
@@ -43,11 +43,12 @@ def verify(package):
         rows=list(pool.map(file_check,[(k,v) for k,v in manifest['files'].items() if k!='404.html']))
     for path in ['/laboratory/?camera=interface&layout=separated','/research/?part=isolation&camera=interface&layout=separated','/?utm_source=release-review','/evidence/?part=retention&from=interruption','/laboratory/?part=support&panel=view&camera=profile&layout=separated&render=drawing','/laboratory/?part=retention&panel=part']:
         route=urllib.parse.urlsplit(path).path;status,headers,data=fetch(path)
+        archived=route=='/research/' and manifest.get('research_release')
         rows.append({'path':path,'status':status,'checks':{
             'state_query_served':status==200,
             'canonical_ignores_presentation_query':('rel="canonical" href="'+ORIGIN+route+'"').encode() in data,
-            'exact_prerendered_view':data==(static/route.lstrip('/')/'index.html').read_bytes(),
-            'not_accidentally_noindexed':'noindex' not in headers.get('x-robots-tag','')}})
+            'exact_prerendered_view':data==(static/route.lstrip('/')/('workspace.html' if archived else 'index.html')).read_bytes(),
+            'index_policy_matches_route':('noindex' in headers.get('x-robots-tag',''))==bool(archived)}})
     for path in ['/not-a-cartan-page/','/.env.local','/qa/hero-review.html','/release-review.html','/docs/asset-registry.json','/qa/stability-review.html','/assets/vision.jpg','/assets/module.jpg','/assets/cartan/CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4']:
         status,headers,data=fetch(path)
         rows.append({'path':path,'status':status,'checks':{

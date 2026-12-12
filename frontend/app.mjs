@@ -197,7 +197,7 @@ window.addEventListener('pageshow',()=>heroMedia.sync());
 for (const img of document.images) {
   const handle=()=>{
     img.hidden=true;
-    if (img.id==='hero-poster') $('#hero-caption').firstChild.textContent='Concept artwork pending · static composition ';
+    if (img.id==='hero-poster') $('#hero-poster-status').textContent='Concept artwork unavailable.';
     else if (img.classList.contains('home-brand-image')) {img.parentElement.hidden=true;$('.home-brand-fallback').hidden=false;}
     else if (img.closest('.brand')) $('.brand-fallback').hidden=false;
     else if (img.closest('.study-art')) $('.study-art p').textContent='Concept artwork unavailable. The component descriptions remain available.';

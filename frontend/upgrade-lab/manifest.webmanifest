@@ -1,0 +1,17 @@
+{
+  "id": "/laboratory/upgrade/",
+  "name": "CARTAN Laboratory",
+  "short_name": "CARTAN",
+  "description": "An offline-capable walkthrough of a spacecraft upgrade study.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#101012",
+  "background_color": "#101012",
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icons/maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

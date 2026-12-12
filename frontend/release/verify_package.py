@@ -25,6 +25,17 @@ def verify(package):
   check(view+' indexable robots',metas('name','robots')==['index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'])
   check(view+' share identity',metas('property','og:url')==[url] and metas('property','og:title')==[p['title']] and metas('name','twitter:title')==[p['title']])
   check(view+' share image and truthful label',metas('property','og:image')==[meta['origin']+meta['image']] and metas('property','og:image:alt')==[meta['imageAlt']] and metas('name','twitter:image:alt')==[meta['imageAlt']])
+  if view=='question' and receipt.get('research_release'):
+   graph=re.search(r'<script id="structured-data" type="application/ld\+json">(.*?)</script>',raw,re.S)[1]
+   check('research identity and CSP',json.loads(graph)['@graph'][-1]['url']==url and 'sha256-'+base64.b64encode(hashlib.sha256(graph.encode()).digest()).decode() in config['routes'][0]['headers']['Content-Security-Policy'])
+   check('research is a standalone document with one h1',len(re.findall(r'<h1\b',raw))==1 and 'id="research"' in raw and '/research/study.css' in raw and '/app.mjs' not in raw)
+   links={a.get('href') for t,a in d.tags if t=='a'}
+   check('research links to laboratory case and own corpus',any((link or '').split('#',1)[0]=='/laboratory/upgrade/?step=commission' for link in links) and sum(bool(re.search('github.com/.+/cartan/(tree|blob)/[a-f0-9]{40}/',link or '')) for link in links)>=8)
+   check('research two native disclosures',sum(t=='details' for t,a in d.tags)==2)
+   check('research sources disclose physical limits','not measurements from hardware or flight' in raw and 'Hardware not acquired; study not run.' in raw)
+   check('research preserves old query routes',all(any(r.get('src')=='/research/' and r.get('dest')=='/research/workspace.html' and r.get('has')==[{'type':'query','key':key}] for r in config['routes']) for key in ['part','panel','camera','az','el','layout','render','notes']))
+   check('legacy research retains original workspace','data-view="question"' in (static/'research/workspace.html').read_text())
+   raw=(static/'research/workspace.html').read_text();d=Document(raw)
   check(view+' all routes have native crawlable links',{p['path'] for p in meta['pages'].values()}<={urlsplit(a.get('href','')).path for t,a in d.tags if t=='a'})
   check(view+' active static content',[a.get('data-view') for t,a in d.tags if t=='section' and 'surface' in a.get('class','') and 'hidden' not in a]==[view])
   check(view+' semantic heading',bool(re.search(r'<section[^>]*data-view="'+view+r'"[^>]*>.*?<h1\b',raw,re.S)))
@@ -67,7 +78,7 @@ def verify(package):
    for imported in re.findall(r'''(?:from\s+|import\s*\()\s*['"](\.[^'"]+)['"]''',(static/rel).read_text()):
     dependency=(static/rel).parent/imported
     check('published module dependency '+rel+' → '+imported,dependency.resolve().is_relative_to(static.resolve()) and dependency.is_file())
- for rel in ['vendor/cartan/v1/fixture.json','assets/cartan-logo.png','assets/scenes/assembly.png']+[str(p.relative_to(ROOT)) for p in (ROOT/'assets/cartan').glob('*') if p.name!='CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4']:check('source asset bytes '+rel,(ROOT/rel).read_bytes()==(static/rel).read_bytes())
+ for rel in ['vendor/cartan/v1/fixture.json','assets/cartan-logo.png','assets/cartan-home-mark.png','assets/scenes/assembly.png']+[str(p.relative_to(ROOT)) for p in (ROOT/'assets/cartan').glob('*') if p.name!='CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4']:check('source asset bytes '+rel,(ROOT/rel).read_bytes()==(static/rel).read_bytes())
  check('artifact bound',receipt['bytes']<31*1024**2)
  return checks
 if __name__=='__main__':
