@@ -1,10 +1,12 @@
 """Build only the public CARTAN surface, with static HTML for each real route."""
 from pathlib import Path
 import argparse,base64,hashlib,html,json,re,shutil,subprocess
+from source_identity import source_snapshot, seal
 ROOT=Path(__file__).resolve().parents[1]
 def build(target, upgrade_preview=False, laboratory_release=False, research_release=False):
  laboratory_release = laboratory_release or research_release
  upgrade_preview = upgrade_preview or laboratory_release
+ inputs=source_snapshot(ROOT)
  target=target.resolve();target.mkdir(parents=True,exist_ok=True)
  assert not any(target.iterdir()),'Use an empty release directory; never replace an existing release'
  out=target/'.vercel/output';static=out/'static';static.mkdir(parents=True)
@@ -137,6 +139,8 @@ def build(target, upgrade_preview=False, laboratory_release=False, research_rele
  (target/'vercel.json').write_text('{"framework":null}\n')
  files={str(p.relative_to(static)):{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted(static.rglob('*')) if p.is_file()}
  receipt={'origin':origin,'pages':[p['path'] for p in pages.values()],'research_release':research_release,'files':files,'bytes':sum(x['bytes'] for x in files.values()),'config_sha256':hashlib.sha256((out/'config.json').read_bytes()).hexdigest()}
+ if inputs != source_snapshot(ROOT):raise ValueError('Source changed during build')
+ receipt=seal(receipt,inputs,{'upgrade_preview':upgrade_preview,'laboratory_release':laboratory_release,'research_release':research_release})
  (target/'release-manifest.json').write_text(json.dumps(receipt,indent=2)+'\n')
  print(json.dumps({'package':str(target),'pages':len(pages),'files':len(files),'bytes':receipt['bytes']},indent=2))
 if __name__=='__main__':

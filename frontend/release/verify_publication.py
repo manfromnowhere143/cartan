@@ -9,6 +9,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):return None
 
 def verify(package):
+    package=package.resolve()
     manifest=json.loads((package/'release-manifest.json').read_text())
     assert manifest['origin']==ORIGIN
     static=package/'.vercel/output/static'
@@ -67,6 +68,8 @@ def verify(package):
             'partial_content':status==206,'content_range':headers.get('content-range','').startswith('bytes 0-1023/'),
             'original_range_bytes':data==(static/path.lstrip('/')).read_bytes()[:1024]}})
     return {'checked_at':datetime.now(timezone.utc).isoformat(),'origin':ORIGIN,
+            'candidate_build_id':manifest.get('build_id'),
+            'release_manifest_sha256':hashlib.sha256((package/'release-manifest.json').read_bytes()).hexdigest(),
             'authentication':'none','tls':'normal certificate and hostname validation; no bypass',
             'checks':sum(len(r['checks']) for r in rows),'pass':all(all(r['checks'].values()) for r in rows),'requests':rows}
 

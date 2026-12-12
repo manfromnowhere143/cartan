@@ -1,5 +1,13 @@
 # CARTAN session handoff
 
+## Local reviewer-path repair, 12 December 2026
+
+Read the [checkpoint](../memory/checkpoints/reviewer-path-20261212.md) and
+[site verification guide](../frontend/README.md). The isolated candidate on
+`repair/reviewer-path-2026-12-12` recovers the retained current site source and
+binds releases to exact inputs. Public files are unchanged; no push or deployment.
+The physical-support direction and earlier research entries below remain in force.
+
 ## Physical support comparison — 10 December 2026
 
 Daniel authorized a focused physical-machine investigation and normal publication.

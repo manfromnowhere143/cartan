@@ -2,16 +2,19 @@ from pathlib import Path
 from html.parser import HTMLParser
 import argparse,base64,hashlib,json,re,xml.etree.ElementTree as ET
 from urllib.parse import urlsplit
+from source_identity import verify_identity
 ROOT=Path(__file__).resolve().parents[1]
 class Document(HTMLParser):
  def __init__(self,text):
   super().__init__();self.tags=[];self.feed(text)
  def handle_starttag(self,tag,attrs):self.tags.append((tag,dict(attrs)))
 def verify(package):
+ package=package.resolve()
  meta=json.loads((ROOT/'seo.json').read_text());static=package/'.vercel/output/static';config=json.loads((package/'.vercel/output/config.json').read_text());receipt=json.loads((package/'release-manifest.json').read_text());checks=[]
  def check(name,condition):
   checks.append({'name':name,'pass':bool(condition)})
   if not condition:raise AssertionError(name)
+ check('source and deterministic release identity',verify_identity(receipt,ROOT))
  check('exact public file allowlist',set(receipt['files'])=={str(p.relative_to(static)) for p in static.rglob('*') if p.is_file()})
  check('sealed routing configuration',hashlib.sha256((package/'.vercel/output/config.json').read_bytes()).hexdigest()==receipt['config_sha256'])
  check('eight real routes',len(meta['pages'])==8)
@@ -72,7 +75,7 @@ def verify(package):
  check('404 shares default and saved appearance','data-theme="light"' in (static/'404.html').read_text() and theme in (static/'404.html').read_text() and '/theme.css' in (static/'404.html').read_text())
  check('preview noindex',any(r.get('missing') and r.get('headers',{}).get('X-Robots-Tag')=='noindex, nofollow' for r in config['routes']))
  check('no private/obsolete artifacts',not any(p in '/'.join(receipt['files']) for p in ['qa/','docs/','.env','memory/','hero-loop','film-review.mp4','validate.py']))
- for rel,value in receipt['files'].items():check('sealed bytes '+rel,hashlib.sha256((static/rel).read_bytes()).hexdigest()==value['sha256'])
+ for rel,value in receipt['files'].items():check('sealed bytes '+rel,hashlib.sha256((static/rel).read_bytes()).hexdigest()==value['sha256'] and (static/rel).stat().st_size==value['bytes'])
  for rel in receipt['files']:
   if rel.endswith('.mjs'):
    for imported in re.findall(r'''(?:from\s+|import\s*\()\s*['"](\.[^'"]+)['"]''',(static/rel).read_text()):

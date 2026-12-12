@@ -36,7 +36,7 @@ for path,destination in [('/index.html','/'),('/research','/research/'),('/resea
     status,h,data=fetch(path);rows.append({'path':path,'status':status,'checks':{'canonical_redirect':status==308 and h.get('location')==destination}})
 status,h,data=fetch('/assets/cartan/cartan-hero-desktop-720p.mp4')
 rows.append({'path':'/assets/cartan/cartan-hero-desktop-720p.mp4','checks':{'range_support':h.get('accept-ranges')=='bytes'}})
-receipt={'deployment':DEPLOYMENT,'access':'authenticated Vercel CLI; not evidence of public custom-domain availability','requests':rows,'checks':sum(len(r['checks']) for r in rows),'pass':all(all(r['checks'].values()) for r in rows)}
+receipt={'deployment':DEPLOYMENT,'candidate_build_id':manifest.get('build_id'),'release_manifest_sha256':hashlib.sha256((PACKAGE/'release-manifest.json').read_bytes()).hexdigest(),'access':'authenticated Vercel CLI; not evidence of public custom-domain availability','requests':rows,'checks':sum(len(r['checks']) for r in rows),'pass':all(all(r['checks'].values()) for r in rows)}
 (BASE/'candidate-http.json').write_text(json.dumps(receipt,indent=2)+'\n')
 print(json.dumps({k:receipt[k] for k in ['deployment','access','checks','pass']},indent=2))
 if not receipt['pass']:

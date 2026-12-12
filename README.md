@@ -29,6 +29,7 @@ is established by these artifacts.
 [Support/reference checks](research/foundations/minimum-support/verification.json) ·
 [Research record](research/README.md) ·
 [Visual laboratory](https://cartan.danielwahnich.dev/) ·
+[Verify the site source](frontend/README.md#build-and-verify-locally) ·
 [Continue the work](docs/SESSION_HANDOFF.md)
 
 ## Current position — 10 December 2026

@@ -1,0 +1,41 @@
+{
+  "schema": "cartan.reviewer-path-check.v1",
+  "date": "2026-12-12",
+  "base_commit": "4fc3d1724b698cc6f529bf50982c89def6ead1ae",
+  "source_recovery": "source-recovery-2026-12-12.json",
+  "checks": {
+    "frontend_unit_tests": 72,
+    "dom_tests": {
+      "passed": 70,
+      "node": "24.18.0",
+      "jsdom": "26.1.0"
+    },
+    "release_negative_controls": 7,
+    "package_assertions": 661,
+    "recovered_public_files_exact": 59,
+    "recovered_routing_exact": true,
+    "public_http": {
+      "checks": 419,
+      "passed": true,
+      "checked_at": "2026-12-12T08:05:44.878807+00:00",
+      "receipt_sha256": "343104a10aa9b38045cc4d7992d2ba3d7acc830ba7f75f12ece1a6c45d63242f"
+    },
+    "two_builds_byte_identical": true,
+    "build_toolchain": {
+      "python": "3.14.2",
+      "node": "v24.18.0"
+    },
+    "browser": "Local Chrome research disclosure, laboratory Commission result, 390x844 layout with no horizontal overflow; viewport reset afterward",
+    "physical_support_replay": {
+      "results.json": "byte_identical",
+      "verification.json": "byte_identical",
+      "overhead.svg": "byte_identical"
+    }
+  },
+  "scope": "Local source repair and read-only deployed-byte comparison; no deployment",
+  "limits": [
+    "No native handset, PWA installation or first-visit offline certification",
+    "No physical measurements, new hardware qualification or architecture superiority",
+    "Recovered authoring snapshot does not authenticate original authorship"
+  ]
+}

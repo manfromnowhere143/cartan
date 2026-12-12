@@ -5,21 +5,27 @@ prepared-module relationships, an interrupted exchange and a verified copy of a
 visibly synthetic evidence fixture. It does not represent validated geometry,
 measured recovery performance or flight hardware.
 
-## Source and production — 6 December 2026
+## Source and production
 
 The live site is [cartan.danielwahnich.dev](https://cartan.danielwahnich.dev/).
-Its December 1 refinement was missing from both approved worktrees. Integration
-preserved the UI 013 owner snapshot, then recovered the deployed source in
-`1b70e39`. All eight generated pages, 26 other non-media files and nine media
-assets matched public bytes. The original authoring checkout was not recovered.
-[UI 014](docs/ADR-UI-014-production-source-recovery.md) records that distinction.
+The 12 December source review recovered the retained December 10 authoring
+snapshot for the standalone Research page and upgrade Laboratory. All **59 public
+files** and the routing configuration rebuilt byte-for-byte; read-only public
+verification passed 419 checks. No deployment was made during this recovery.
+[UI 020](docs/ADR-UI-020-source-bound-review.md) and the
+[source inventory](docs/source-recovery-2026-12-12.json) record its provenance.
+The snapshot is retained authoring source, not a recovered original Git commit.
 
-**One fix is intentionally not deployed:** the Escape handler referenced the
-removed film dialog, breaking workspace return and some panel dismissal. The
-repository removes that obsolete reference. Daniel will decide when to deploy.
-No production deployment or hosting configuration change accompanies this update.
-See the [integration review](../docs/qa/publication-20261206/REVIEW.md) for checks,
-source receipts and the exact difference from production.
+The existing builder now records source-input digests, clean/dirty Git identity,
+Python/Node versions, build options, public routes and a deterministic build ID.
+Dirty inputs are explicitly identified and cannot claim a clean source commit.
+These receipts establish software provenance and package identity, not physical
+validity, independent authorship authentication or device acceptance.
+
+Earlier [UI 014](docs/ADR-UI-014-production-source-recovery.md) describes the
+December 1 reconstruction. [UI 016](docs/ADR-UI-016-authorized-identity-release.md)
+records the later authorized deployment, including the Escape correction. Its
+old production hold is historical; this review makes no new publication.
 
 ## Interface
 
@@ -38,8 +44,9 @@ excluded from the current public package.
 
 Engineering v1 is pinned to `2a4083ac15e64fbf3f6f57355827efd5d2ff0a7a`.
 The adapter verifies the canonical fixture's SHA-256 before presenting it.
-**SYNTHETIC FIXTURE — NOT EVIDENCE** remains the data boundary. RCA-1 and later
-research are not connected to the interface. Missing or unmeasured outcomes do
+**SYNTHETIC FIXTURE — NOT EVIDENCE** remains the data boundary. The separate upgrade Laboratory displays a constructed ECA-2 analytical case,
+with its original assumptions and source links. It does not execute the physical
+experiment or establish later architecture findings. Missing or unmeasured outcomes do
 not become successful results.
 
 ## Build and verify locally
@@ -49,9 +56,10 @@ repository root, use a new, empty output directory:
 
 ```sh
 cartan_package="$(mktemp -d)"
-python3 frontend/release/build_site.py "$cartan_package"
+python3 frontend/release/build_site.py "$cartan_package" --research-release
 python3 frontend/release/verify_package.py "$cartan_package"
 node --test frontend/tests/*.test.mjs
+python3 -B -m unittest discover -s frontend/tests -p test_release_identity.py -v
 python3 frontend/vendor/cartan/v1/validate.py \
   frontend/vendor/cartan/v1/fixture.json --self-test --manifest
 ```
@@ -69,7 +77,9 @@ requires the earlier aperture implementation, available at `4dacd8b`. It is not
 part of the current UI suite. Its recorded results remain unchanged. Current
 focus tests exercise the workspace inspector instead of the removed film dialog.
 
-The allowlisted package contains eight prerendered routes, canonical metadata,
+The allowlisted package contains eight primary routes and the upgrade Laboratory,
+including the standalone Research document and preserved legacy query view,
+canonical metadata,
 structured data, sitemap, robots, a manifest, favicon, 404, routing and response
 headers. QA, local credentials, source notes and research data are excluded.
 Build output is not deployment authorization. Native phone/pinch, assistive

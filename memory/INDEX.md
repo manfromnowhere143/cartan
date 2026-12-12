@@ -1,5 +1,8 @@
 # CARTAN memory
 
+Latest local verification: [source-bound reviewer path](checkpoints/reviewer-path-20261212.md).
+Recovered current site authoring source and repaired release provenance; no publication.
+
 Latest foundations: [physical support comparison](checkpoints/foundations-20261210-physical-support.md).
 The selected long dry cooling path is rejected. A stronger graphite/compact-local
 comparator removes the apparent shared bulk-mass saving. Complete hardware remains
