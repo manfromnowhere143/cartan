@@ -22,3 +22,25 @@ the locations above. Local requests for NIST, the commissioning paper and
 403. The separate long download was stopped after the web methods were
 available. No finding depends on the inaccessible quarterly report. No
 full-text patent, standards or novelty review is claimed.
+
+## A challenge to the member comparison
+
+Additional review after the first calculation, 15 December 2026. This evidence
+motivates the [reference check](REFERENCE.md).
+
+* [USGS, 17 December 2014](https://www.usgs.gov/landsat-missions/december-17-2014-landsat-8-processing-resumed)
+  describes the 9–13 December Landsat 8 TIRS operating-mode test. The scene
+  selector drifted. Updated calibration preserved measured geometric alignment
+  while radiometric accuracy declined slightly. A moving frame alone is poor
+  evidence of a failed image product. This report gives no worst-case bound.
+* Úbeda, Kozhurina-Platais and Bedin, [STScI ACS ISR 2013-03](https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/acs/documentation/instrument-science-reports-isrs/_documents/isr1303.pdf),
+  26 August 2013, §§1–2, Figure 3 and §6. The authors compared stellar
+  positions to a catalogue, fitted six transformation parameters and examined
+  drift before and after Hubble's fourth numbered servicing mission. Reassess
+  the calibration across changes. The chronology alone cannot identify a
+  cause. Their method and data do not validate a two-point Earth-image model.
+* [NIST DLMF §3.3(i), equations 3.3.4–5](https://dlmf.nist.gov/3.3#i)
+  gives the Lagrange interpolation remainder for real nodes including
+  extrapolation when the derivative exists and is continuous across the entire
+  interval. The two-point calculation below applies this established formula.
+  NIST supplies no field curvature or error bounds for CARTAN.
