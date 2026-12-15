@@ -1,6 +1,9 @@
 # CARTAN memory
 
-Latest research · [First usable image after renewal](checkpoints/research-20261215T1839Z-registration.md).
+Latest research · [Calibration transfer across a detector](checkpoints/research-20261215T1855Z-calibration.md).
+ADR-016, exact full-field bounds, reference loss and the independent exposure test.
+
+Earlier research · [First usable image after renewal](checkpoints/research-20261215T1839Z-registration.md).
 ADR-015, support sizing, conventional calibration and measurement priorities.
 
 UI integration · [Observatory and Research on main](checkpoints/research-20261215T1821Z-observatory.md).

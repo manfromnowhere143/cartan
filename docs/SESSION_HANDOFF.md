@@ -1,5 +1,15 @@
 # CARTAN session handoff
 
+## Calibration transfer · 15 December 2026
+
+[ADR-016](../research/decisions/ADR-016.md) and the [field comparison](../research/successor/calibration-transfer/README.md)
+test static Hubble distortion tables with simulated references. Placement
+and availability determine which fit is defensible. No exposure was scored.
+Next freeze an independent exposure and catalogue comparison before looking
+at residuals. The physical and service gates remain open.
+[Checkpoint](../memory/checkpoints/research-20261215T1855Z-calibration.md) ·
+[Replay and verification](qa/calibration-20261215/REVIEW.md)
+
 ## First usable image after renewal · 15 December 2026
 
 [ADR-015](../research/decisions/ADR-015.md) and the [engine study](../research/successor/image-registration/README.md)

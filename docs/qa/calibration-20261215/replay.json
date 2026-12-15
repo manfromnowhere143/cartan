@@ -1,0 +1,73 @@
+{
+  "host": "macOS, Apple silicon",
+  "python": "3.14.2 except FITS import and independent audit on 3.12.13",
+  "first_study": "b9570cb",
+  "verification_source": "b291e36",
+  "serial_runs": {
+    "import-check": {
+      "elapsed_s": 0.41,
+      "peak_rss_bytes": 55050240,
+      "stdout_sha256": "4e8bf415d8c93868446d35d41a287946e26c43161276f69e2fb787cf1d1e63cd"
+    },
+    "independent": {
+      "elapsed_s": 0.59,
+      "peak_rss_bytes": 59850752,
+      "stdout_sha256": "a7a1f68f29c9f586c8110b1391fece4e27517f7b1aa1ee0070958b8f6fe53bcf"
+    },
+    "search-confirm": {
+      "elapsed_s": 1.84,
+      "peak_rss_bytes": 116359168,
+      "stdout_sha256": "6f7904c826a805b34bf01ff59b6a5487ca942332e71ea2b68becc6f1d9a2b605"
+    },
+    "exchange-confirm": {
+      "elapsed_s": 0.64,
+      "peak_rss_bytes": 93847552,
+      "stdout_sha256": "6b9634ab6fffbef98e63d5c2d2006f18632cb1fba512a7fd85c03257616e3e0f"
+    },
+    "study-pure": {
+      "elapsed_s": 0.41,
+      "peak_rss_bytes": 19677184,
+      "stdout_sha256": "8d9d16866799ba7b124aa8e946504223838f1801c47ff931c488f5264f2763d0"
+    },
+    "study-opt": {
+      "elapsed_s": 0.44,
+      "peak_rss_bytes": 21004288,
+      "stdout_sha256": "8d9d16866799ba7b124aa8e946504223838f1801c47ff931c488f5264f2763d0"
+    },
+    "challenge-pure": {
+      "elapsed_s": 0.28,
+      "peak_rss_bytes": 19759104,
+      "stdout_sha256": "41f828288b38829b0bffa7ff4773c75e1ba910c31fe07f12436ec38e3782a1b3"
+    },
+    "challenge-opt": {
+      "elapsed_s": 0.29,
+      "peak_rss_bytes": 19267584,
+      "stdout_sha256": "41f828288b38829b0bffa7ff4773c75e1ba910c31fe07f12436ec38e3782a1b3"
+    },
+    "fig-confirm": {
+      "elapsed_s": 0.7,
+      "peak_rss_bytes": 26001408,
+      "stdout_sha256": "8c94cb617886a8ddf98fe2d1050b2c905f4e78b9cc707a3e0e9b1d4f0883da92"
+    },
+    "full-backend": {
+      "elapsed_s": 0.84,
+      "peak_rss_bytes": 27131904,
+      "tests_passed": 51
+    },
+    "certificates": {
+      "elapsed_s": 0.05,
+      "peak_rss_bytes": 21889024,
+      "tests_passed": 12
+    },
+    "interface": {
+      "elapsed_s": 0.06,
+      "peak_rss_bytes": 23805952,
+      "tests_passed": 11
+    },
+    "observation": {
+      "elapsed_s": 0.05,
+      "peak_rss_bytes": 20447232,
+      "tests_passed": 11
+    }
+  }
+}

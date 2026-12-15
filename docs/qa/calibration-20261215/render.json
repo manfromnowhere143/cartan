@@ -1,0 +1,21 @@
+{
+  "revision": "b291e36e067cdc71d6171a544f15e9bed7ed9743",
+  "chrome": "Chrome/159.0.8154.59",
+  "mermaid_frames_with_title_and_description": 12,
+  "progression": {
+    "title": "From spacecraft evolution to a calibration that survives renewal",
+    "desc": "Imaging, physical support and renewal deadlines lead to an equal-mass comparison. ADR-016 checks how the surviving reference geometry limits calibration. Actual images and a timed trial of recovery and further capability gain remain open.",
+    "viewBox": "-36 -36 680 1600",
+    "error": false
+  },
+  "math_by_file": {
+    "PROTOCOL.md": 3,
+    "CHALLENGE.md": 1,
+    "README.md": 1
+  },
+  "math_errors": 0,
+  "map_natural_size": [
+    1080,
+    706
+  ]
+}

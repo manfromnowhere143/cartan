@@ -1,0 +1,9 @@
+{
+  "diagnostic_tolerance_px": 1e-09,
+  "field_comparisons": 4096,
+  "independent_rank_checks": 1536,
+  "least_squares_axis_fits_checked": 52,
+  "max_difference_from_outward_rounded_witness_px": 9.970027962935557e-10,
+  "max_raw_difference_px": 1.545347183551371e-12,
+  "science_images_scored": 0
+}

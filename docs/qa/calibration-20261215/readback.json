@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-15T18:53:58.902946+00:00",
+  "main": "b291e36e067cdc71d6171a544f15e9bed7ed9743",
+  "tree": "24302c744f802b4e31b0c6f33e1844235b3f7a16",
+  "matched_git_files": 1324,
+  "raw_sha256": {
+    "README.md": "8895853b0b299baf254a157f6cd80f92f09e78806ce59ac801332fa56e896c06",
+    "research/decisions/ADR-016.md": "d7443284878ae4815f4e4501858357081bc9c9f9720b8a23d8347917ac29fb4e",
+    "research/successor/calibration-transfer/README.md": "26053e02478c5fbb1e6cc3e5f00b88cd659f743c46f5c1139723d9d9d1f53c93",
+    "research/successor/calibration-transfer/results.json": "8d9d16866799ba7b124aa8e946504223838f1801c47ff931c488f5264f2763d0",
+    "research/successor/calibration-transfer/challenge.json": "41f828288b38829b0bffa7ff4773c75e1ba910c31fe07f12436ec38e3782a1b3",
+    "research/successor/calibration-transfer/spacing.svg": "8c94cb617886a8ddf98fe2d1050b2c905f4e78b9cc707a3e0e9b1d4f0883da92",
+    "research/successor/calibration-transfer/coefficients.json": "4e8bf415d8c93868446d35d41a287946e26c43161276f69e2fb787cf1d1e63cd",
+    "research/successor/calibration-transfer/witnesses.json": "6f7904c826a805b34bf01ff59b6a5487ca942332e71ea2b68becc6f1d9a2b605",
+    "research/successor/calibration-transfer/exchange.json": "6b9634ab6fffbef98e63d5c2d2006f18632cb1fba512a7fd85c03257616e3e0f",
+    "backend/calibration/verify.py": "1531b379b2605e6e525969ecfc1a744456c0c648d5e53290edaff4730ff7c51c"
+  }
+}
