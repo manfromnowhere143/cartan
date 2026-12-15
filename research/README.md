@@ -1,5 +1,14 @@
 # CARTAN research
 
+[ADR-015](decisions/ADR-015.md) · 15 December 2026 ·
+[The first usable image after renewal](successor/image-registration/README.md)
+
+A support that moves less at the tip can move the image more. Comparing
+equal masses changes which design is preferable. A separate
+[reference check](successor/image-registration/REFERENCE.md) shows when
+ordinary processing alone can meet the proposed one-coordinate requirement.
+The comparison is analytical. Actual motion and scene quality are unknown.
+
 Latest foundations: [physical support comparison](foundations/physical-support/README.md).
 A dimensioned carrier-renewal study rejects the selected long dry cooling path.
 Graphite and compact conventional brackets remove the separate-shunt candidate's

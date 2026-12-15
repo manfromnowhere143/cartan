@@ -1,5 +1,10 @@
 # Continue CARTAN after ADR-014
 
+15 December 2026 · [ADR-015](../research/decisions/ADR-015.md) now defines
+a first image product and a [bounded comparison](../research/successor/image-registration/README.md).
+The full timed support, transfer, recovery and logistics comparison below
+remains open.
+
 10 December 2026. Daniel explicitly requested continuing this session rather than
 stopping at its earlier context estimate. [ADR-014](../research/decisions/ADR-014.md)
 now accepts an analytical design constraint and the next architectural comparison.

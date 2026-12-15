@@ -1,5 +1,21 @@
 # CARTAN research priorities
 
+## Image service after renewal · 15 December 2026
+
+[ADR-015](decisions/ADR-015.md) fixes one necessary product test and exposes
+two reversals in the [member comparison](successor/image-registration/README.md).
+First ask whether ordinary registration suffices with a feature withheld from
+the fit, an independently bounded distortion field and the actual product
+deadline. If it does, compare the designs on common field, blur, access,
+recovery, availability and complete burden. If it does not, measure the joint
+and optical response that sets the remaining margin. Keep the 40 mm local
+comparator until its clearance or stability is contradicted.
+
+[The measurement sequence](successor/image-registration/README.md#the-next-decision)
+retains the failed commissioning attempt, helper renewal and subsequent useful
+change. The one-dimensional calculation does not establish that sequence.
+The December 10 work below supplies the remaining constraints.
+
 ## Physical support comparison: 10 December 2026
 
 The [dimensioned packet](foundations/physical-support/README.md) rejects a selected

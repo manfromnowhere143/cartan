@@ -1,12 +1,21 @@
 # CARTAN offline research
 
-Five independent research paths share explicit assumptions and separate checks:
-[abstract exchange](#bounded-abstract-verification),
+The six offline studies cover [abstract exchange](#bounded-abstract-verification),
 [report certificates](certificates/README.md),
 [interface evidence](interface_evidence/README.md),
-[physical observation calculations](../research/block-4/specification.md) and
-[synthetic retention](retention_case/README.md). They do not form an operational
-controller. Read the [current research index](../research/README.md) for results.
+[physical observation calculations](../research/block-4/specification.md),
+[synthetic retention](retention_case/README.md) and
+[image registration](../research/successor/image-registration/README.md).
+Read the [current research index](../research/README.md) for results.
+
+## Image registration after a support change
+
+From the repository root, follow the [replay](../research/successor/image-registration/README.md#reproduce-from-the-repository-root).
+The [mechanics](registration/beam.py) and [section comparison](registration/envelope.py)
+use a pinned [study](registration/study.py). The separate
+[reference check](registration/reference.py) works on qualified measurements
+and returns the feasible shift interval. Missing evidence can leave the shift
+unbounded. Disjoint evidence raises an explicit error. This is offline analysis.
 
 ## Bounded abstract verification
 

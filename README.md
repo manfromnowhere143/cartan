@@ -20,7 +20,9 @@ advantage remain research questions. No physical prototype or flight capability
 is established by these artifacts.
 
 [Founding architecture](research/decisions/ADR-009.md) ·
-[Current decision](research/decisions/ADR-014.md) ·
+[Current decision](research/decisions/ADR-015.md) ·
+[First usable image](research/successor/image-registration/README.md) ·
+[Service requirements](research/decisions/ADR-014.md) ·
 [Support and reference transfer](research/foundations/minimum-support/README.md) ·
 [Renewal foundations](research/foundations/renewability/README.md) ·
 [Executable renewal](research/foundations/renewal-boundaries/README.md) ·
@@ -57,6 +59,7 @@ experiment is an instrument for this research, not the limit of the architecture
 
 | Work | Finding or decision | Engineering consequence |
 |---|---|---|
+| [First usable image after renewal](research/successor/image-registration/README.md) | A local support moves less at its tip yet can point less accurately. Changing the wall thickness or correcting against other features can reverse the choice or make it irrelevant. | Test ordinary image correction and joint rotation before choosing hardware. The comparison covers one coordinate of one feature. |
 | Physical support comparison | The selected long aluminum support cannot provide the declared continuous thermal service. Graphite and compact conventional brackets remove the separated shared design's apparent bulk-mass saving. | Separate mechanical reach from thermal transport; measure complete fittings, deployment, recovery and support renewal before selecting sharing. This is a conditional design rejection, not physical validation or a new mechanism. |
 | Independent foundations: inverse design | A finite support-capacity bound survives any intervention that leaves its limiting restoration and consumption relations unchanged. Added support must include its own renewal demand. | Compare physical changes to the limiting account. Established duality supplies an exclusion test; it does not establish a minimum-cost viable architecture. |
 | Independent foundations: executable renewal | Equal renewable fractions and equal nominal maintenance load can have opposite sustained-renewal feasibility. | Require an executable schedule for renewing the support itself. The counterexample applies established scheduling theory; it is not a new theorem or a hardware result. |
@@ -71,6 +74,15 @@ experiment is an instrument for this research, not the limit of the architecture
 | Earlier minimum-support investigation, retained in ADR-014 | ISS servicing records distinguish service preservation from recovery. A removable common power connection remains a cut despite additional upstream sources. | Retain the shared-cut constraint while accounting for induced failures, capability gains and finite logistics. The support/reference decision extends this result without establishing a hardware winner. |
 | Earlier retention and RCA-1 | Ordinary recovery suffices in SYN-RC-1; some decisions need behavior, others absolute physical scale. No retention archive is admitted. | Preserve null findings and decision-specific calibration requirements. |
 | [Visual laboratory](#visual-laboratory) | The Observatory connects the assembly to three worked questions about time, heat and alignment. Research links each finding to its assumptions and sources. | The build checks the study inputs against a fixed research revision. The earlier exchange viewer keeps its separate synthetic fixture. |
+
+[ADR-015](research/decisions/ADR-015.md) asks whether two channels can locate
+the same feature on the first scheduled pass after a change. A 22 mm local
+bracket gives less projected error than the 60 mm shared support for a pure
+force. A small uncertain turning load reverses that result. The boundary moves
+again when both designs can redistribute the same mass. The
+[comparison](research/successor/image-registration/README.md) retains all three
+cases and the [ordinary calibration alternative](research/successor/image-registration/REFERENCE.md).
+No joint or image residual has been measured.
 
 The [physical design screen](research/foundations/physical-support/RESULT.md)
 compares dimensioned support and heat paths against ordinary local bypasses.
@@ -974,32 +986,35 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: Research constraints converge on a physical renewal comparison
-    accDescr: The spacecraft mission and retained studies lead to ADR-013's requirements-first investigation. Two complementary results constrain the next comparison: ADR-014 requires usable support and reference handover, while independent foundations reject renewable fraction and nominal workload as complete renewal classifiers. Inverse design adds a cumulative support-capacity exclusion and helper-renewal feedback. Compare physical interventions under joint service, timing, support and observation bounds against conventional migration and external support. The dimensioned support comparison rejects the selected long dry cooler and removes the apparent shared bulk saving with a competent compact comparator. Mathematical and numerical witnesses do not validate hardware. Physical work remains proposed.
-    M["Selected mission / ADR-009<br/>Cumulative spacecraft evolution"] --> R["Reference / ADR-008, ADR-010<br/>Imaging host · utility renewal"]
-    R --> E["Analytical results<br/>ECA-1: conventional tie<br/>ECA-2: full service envelope<br/>ECA-3: conditional physical trade"]
-    E --> T["ADR-011 / conditional direction<br/>Renewable domains · optional sharing<br/>Close geometry, service and overhead"]
-    T --> J["ADR-012 / renewal across generations<br/>Physical and lifecycle bounds<br/>Preserve service and the next change"]
-    J --> F["ADR-013 / foundations first<br/>Resources · prerequisites · causal feasibility<br/>No assumed permanent core or body boundary"]
-    F --> B["ADR-014 / design constraint<br/>Physical support · reference overlap<br/>Usable service · next transformation"]
-    F --> D["Independent foundations / analytical<br/>Deadline counterexample<br/>Renewable fraction is insufficient"]
-    B --> V["Exact analytical counterexamples<br/>Task ambiguity · shared losses<br/>Full rank with inadequate accuracy"]
-    V --> G["Next physical comparison<br/>Joint service, timing and support envelope<br/>Migration · external support · full cost"]
-    D --> I["Inverse design / analytical exclusion<br/>Change the limiting support balance<br/>Count helper renewal feedback"]
-    I --> G
-    G --> H["Dimensioned physical comparison<br/>Selected long dry cooler rejected<br/>No shared bulk advantage over compact bypasses"]
-    H -. "Complete physical envelope established" .-> P["Proposed physical discriminator<br/>Renew previously relied-upon support<br/>Then complete another useful change"]
-    P --> O["Retain all measured outcomes<br/>Benefit · tie · null · refuted"]
+    accTitle: From spacecraft evolution to the first usable image after renewal
+    accDescr: Three questions about imaging, physical support and renewal deadlines lead to the ADR-015 comparison. Measure image registration at equal mass and check whether ordinary correction can locate a withheld feature. Physical recovery and further capability gain remain proposed tests.
+    M["ADR-009 · Mission<br/>Gain useful capabilities<br/>after launch"]
+    M --> R["Imaging · 008 and 010<br/>What must the next<br/>image deliver?"]
+    M --> J["Renewal · 011 and 012<br/>Can the next change<br/>still be completed?"]
+    M --> F["Foundations · 013<br/>Which resources must<br/>survive each change?"]
+    R --> B["ADR-014 · Reference<br/>Power alone cannot<br/>preserve calibration"]
+    J --> H["Heat and structure<br/>The long tube carries<br/>1.43 W of 100 W needed"]
+    F --> I["Time and supplies<br/>Count the work to<br/>renew the helper"]
+    B --> A["ADR-015 · Pointing<br/>Resize both supports<br/>at equal mass"]
+    H --> A
+    I --> A
+    A --> C["Can ordinary correction<br/>locate a feature kept<br/>out of the fit?"]
+    C --> Y["If sufficient<br/>Compare field coverage,<br/>blur and full cost"]
+    C --> N["If insufficient<br/>Measure joint rotation<br/>and optical drift"]
+    Y -.-> P["Proposed service trial<br/>Renew support, recover<br/>and deliver an upgrade"]
+    N -.-> P
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
     classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
-    class M,R,E evidence;
-    class T,J,F,B,D,V,G,I,H open;
-    class P,O future;
+    class M,R,J,F model;
+    class B,H,I evidence;
+    class A,C open;
+    class Y,N,P future;
 ```
 
-[Full-size diagram](docs/qa/physical-support-20261210/progression.svg) · [PNG](docs/qa/physical-support-20261210/progression.png)
+[Full-size diagram](docs/qa/registration-20261215/progression.svg) · [PNG](docs/qa/registration-20261215/progression.png) ·
+[Earlier progression through ECA-1–3 and the support study](docs/qa/physical-support-20261210/progression.svg)
 
 The retention track can reopen if a record meets
 [REA-1](research/experiments/retention-evidence-admission.md). Its
@@ -1014,6 +1029,12 @@ successful software check. Recovery, safety, mass, power, engineering effort and
 economic benefit remain unmeasured.
 
 ## Reproduction
+
+The [registration replay](research/successor/image-registration/README.md#reproduce-from-the-repository-root)
+checks the numerical result and figure byte for byte and runs the member and
+reference tests. The [crossover figure](research/successor/image-registration/crossover.svg)
+compares design assumptions. The live illustration remains tied to its own
+versioned inputs.
 
 The backend runs with Python 3.11+ and the standard library, without a service or
 package installation. From the research checkout, use a new directory for each run.
@@ -1084,6 +1105,7 @@ Architecture decisions [001](research/decisions/ADR-001.md),
 [012](research/decisions/ADR-012.md) requires service and the next renewal to remain attainable;
 [013](research/decisions/ADR-013.md) derives renewal requirements before selecting physical organization;
 [014](research/decisions/ADR-014.md) constrains usable support and reference handover.
+[015](research/decisions/ADR-015.md) tests image registration and the role of ordinary calibration.
 The independent [foundations decision](research/foundations/renewal-boundaries/DECISION.md)
 defines the deadline investigation without selecting a new physical architecture.
 The [inverse-design decision](research/foundations/inverse-renewal/DECISION.md)

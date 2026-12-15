@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 564"
+width="1120" height="564" role="img" aria-labelledby="title desc">
+<title id="title">When does shared support give smaller image error?</title>
+<desc id="desc">At equal bulk mass compare four local supports with one shared
+support. Read each row from local on the left to shared on the right. The shaded
+interval changes winner with mass. The accompanying table lists the boundaries.</desc>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+<rect width="7" height="7" fill="#e4ebf1"/>
+<path d="M-1 1L1 -1M0 7L7 0M6 8L8 6" stroke="#718ba1" stroke-width="1.5"/>
+</pattern></defs>
+<rect width="1120" height="564" fill="#f9fbfc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36.00" y="46" font-size="30" font-weight="700" text-anchor="start" fill="#142f43">When does shared support give smaller image error?</text>
+<text x="36.00" y="80" font-size="19" font-weight="400" text-anchor="start" fill="#3e596e">Each comparison counts four local supports and shunts against one shared support and shunt.</text>
+<rect x="36.00" y="108" width="28.00" height="18" fill="#087868"/>
+<text x="76.00" y="123" font-size="18" font-weight="600" text-anchor="start" fill="#142f43">Local gives smaller error</text>
+<rect x="389.00" y="108" width="28.00" height="18" fill="url(#hatch)"/>
+<text x="429.00" y="123" font-size="18" font-weight="600" text-anchor="start" fill="#142f43">Choice depends on mass</text>
+<rect x="750.00" y="108" width="28.00" height="18" fill="#a04b26"/>
+<text x="790.00" y="123" font-size="18" font-weight="600" text-anchor="start" fill="#142f43">Shared gives smaller error</text>
+<path d="M236.00 205V305 M236.00 375V472" stroke="#bbcbd6" stroke-dasharray="4 4"/>
+<text x="236.00" y="497" font-size="18" font-weight="400" text-anchor="middle" fill="#142f43">1</text>
+<path d="M442.00 205V305 M442.00 375V472" stroke="#bbcbd6" stroke-dasharray="4 4"/>
+<text x="442.00" y="497" font-size="18" font-weight="400" text-anchor="middle" fill="#142f43">10</text>
+<path d="M648.00 205V305 M648.00 375V472" stroke="#bbcbd6" stroke-dasharray="4 4"/>
+<text x="648.00" y="497" font-size="18" font-weight="400" text-anchor="middle" fill="#142f43">100</text>
+<path d="M854.00 205V305 M854.00 375V472" stroke="#bbcbd6" stroke-dasharray="4 4"/>
+<text x="854.00" y="497" font-size="18" font-weight="400" text-anchor="middle" fill="#142f43">1,000</text>
+<path d="M1060.00 205V305 M1060.00 375V472" stroke="#bbcbd6" stroke-dasharray="4 4"/>
+<text x="1060.00" y="497" font-size="18" font-weight="400" text-anchor="middle" fill="#142f43">10,000</text>
+<text x="36.00" y="169" font-size="19" font-weight="700" text-anchor="start" fill="#142f43">Uniform 2 mm walls</text>
+<text x="36.00" y="339" font-size="19" font-weight="700" text-anchor="start" fill="#142f43">Walls resized</text>
+<text x="249.00" y="169" font-size="17" font-weight="400" text-anchor="start" fill="#3e596e">Equal mass at the original shared section</text>
+<text x="249.00" y="339" font-size="17" font-weight="400" text-anchor="start" fill="#3e596e">Equal mass from the handling limit to the original shared section</text>
+<text x="36.00" y="226" font-size="18" font-weight="400" text-anchor="start" fill="#142f43">25 µm graphite</text>
+<rect x="236.00" y="211" width="225.26" height="18" fill="#087868"/>
+<rect x="461.26" y="211" width="598.74" height="18" fill="#a04b26"/>
+<path d="M461.26 207v26" stroke="#142f43" stroke-width="2.5"/>
+<text x="461.26" y="201" font-size="18" font-weight="600" text-anchor="middle" fill="#142f43">12.4</text>
+<text x="36.00" y="396" font-size="18" font-weight="400" text-anchor="start" fill="#142f43">25 µm graphite</text>
+<rect x="236.00" y="381" width="496.98" height="18" fill="#087868"/>
+<rect x="732.98" y="381" width="103.45" height="18" fill="url(#hatch)"/>
+<rect x="836.43" y="381" width="223.57" height="18" fill="#a04b26"/>
+<path d="M732.98 377v26" stroke="#142f43" stroke-width="2.5"/>
+<text x="732.98" y="371" font-size="18" font-weight="600" text-anchor="middle" fill="#142f43">258.5</text>
+<path d="M836.43 377v26" stroke="#142f43" stroke-width="2.5"/>
+<text x="836.43" y="371" font-size="18" font-weight="600" text-anchor="middle" fill="#142f43">821.7</text>
+<text x="36.00" y="286" font-size="18" font-weight="400" text-anchor="start" fill="#142f43">10 µm graphite</text>
+<rect x="236.00" y="271" width="399.75" height="18" fill="#087868"/>
+<rect x="635.75" y="271" width="424.25" height="18" fill="#a04b26"/>
+<path d="M635.75 267v26" stroke="#142f43" stroke-width="2.5"/>
+<text x="635.75" y="261" font-size="18" font-weight="600" text-anchor="middle" fill="#142f43">87.2</text>
+<text x="36.00" y="456" font-size="18" font-weight="400" text-anchor="start" fill="#142f43">10 µm graphite</text>
+<rect x="236.00" y="441" width="579.50" height="18" fill="#087868"/>
+<rect x="815.50" y="441" width="185.48" height="18" fill="url(#hatch)"/>
+<rect x="1000.98" y="441" width="59.02" height="18" fill="#a04b26"/>
+<path d="M815.50 437v26" stroke="#142f43" stroke-width="2.5"/>
+<text x="815.50" y="431" font-size="18" font-weight="600" text-anchor="middle" fill="#142f43">650.3</text>
+<path d="M1000.98 437v26" stroke="#142f43" stroke-width="2.5"/>
+<text x="1000.98" y="431" font-size="18" font-weight="600" text-anchor="middle" fill="#142f43">5,169.9</text>
+<text x="648.00" y="530" font-size="19" font-weight="600" text-anchor="middle" fill="#142f43">Residual moment bound ÷ force bound  (mm, logarithmic scale)</text>
+<text x="36.00" y="530" font-size="17" font-weight="400" text-anchor="start" fill="#3e596e">Ideal tubes only</text>
+</g></svg>
