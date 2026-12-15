@@ -54,6 +54,23 @@ export function createScene(canvas, handlers) {
   key.shadow.normalBias=.012;
   key.shadow.bias=-.00015;
   key.shadow.radius=2;
+  // Shadow depth depends on the light and the casters, never the eye.
+  // The before/after wipe needs two distinct maps while both sides are in use.
+  const proposed=key.shadow;
+  proposed.autoUpdate=false;
+  let original, lastPose;
+  function lightFor(pose) {
+    key.shadow=proposed;
+    if (!lastPose || pose.t!==lastPose.t || pose.split!==lastPose.split ||
+        pose.tilt!==lastPose.tilt || pose.only!==lastPose.only) {
+      proposed.needsUpdate=true;
+      lastPose=pose;
+    }
+  }
+  function releaseOriginal() {
+    original?.dispose();
+    original=null;
+  }
   scene.add(key);
   const rim = new T.DirectionalLight(0xe8eeff,2.65);
   rim.position.set(2,4,-6);
@@ -73,7 +90,7 @@ export function createScene(canvas, handlers) {
   const events = new AbortController();
   const on = (event,fn,settings) => canvas.addEventListener(event,fn,{...settings,signal:events.signal});
   let width=0, height=0, frame=0, lost=false, spinning=false, last=0;
-  let [az,el]=cameras.oblique, preset="oblique";
+  let [az,el]=cameras.oblique, framing=1;
   let zoom=1, state={t:0, split:0, selected:null, isolation:false};
   const active = new Map();
   let drag=null, flight=null;
@@ -90,6 +107,7 @@ export function createScene(canvas, handlers) {
     az=flight.az+q*flight.turn;
     el=flight.el+q*(flight.elevation-flight.el);
     zoom=flight.zoom+q*(1-flight.zoom);
+    framing=flight.framing+q*(flight.target-flight.framing);
     if(t===1)flight=null;
   }
 
@@ -121,8 +139,10 @@ export function createScene(canvas, handlers) {
     root.position.set(0,-.9*Math.sin(tiltAngle),.9*Math.cos(tiltAngle)-.9);
     root.updateMatrixWorld();
     const target = vec(0,0,-.46);
-    const compact=compactView(width,height) && !state.alignment && preset==="oblique";
-    const angle = (az+(compact?10:0))*rad, tilt=(el+(compact?5:0))*rad;
+    // Interpolate the phone offset as part of the camera move. Applying
+    // the destination offset up front would create a 10° cut on the first tap.
+    const compact=compactView(width,height) && !state.alignment ? framing : 0;
+    const angle = (az+10*compact)*rad, tilt=(el+5*compact)*rad;
     const direction=vec(Math.sin(angle)*Math.cos(tilt), Math.sin(tilt), Math.cos(angle)*Math.cos(tilt));
     if (isolation && selected) {
       const bounds=new T.Box3();
@@ -168,23 +188,34 @@ export function createScene(canvas, handlers) {
     }
     camera.zoom = .93*zoom/Math.max(range,.08);
     camera.updateProjectionMatrix();
+    lightFor({t,split,tilt:tiltAngle,only:isolation?selected:''});
     if(state.compare!=null){
       // The two configurations use the very same projection, including user orbit
       // and zoom. Clip in buffer pixels so the DOM handle stays registered at 2x.
       const edge=Math.round(state.compare*pw/100);
       renderer.setScissorTest(true);
       if(edge>0){
+        if(!original){
+          original=proposed.clone();
+          original.autoUpdate=false;
+          original.needsUpdate=true;
+        }
+        key.shadow=original;
         observatory.update(0,0,null,false);
         renderer.setScissor(0,0,edge,ph);
         renderer.render(scene,camera);
       }
+      key.shadow=proposed;
       observatory.update(t,split,selected,isolation);
       if(edge<pw){
         renderer.setScissor(edge,0,pw-edge,ph);
         renderer.render(scene,camera);
       }
       renderer.setScissorTest(false);
-    } else renderer.render(scene,camera);
+    } else {
+      if(original)releaseOriginal();
+      renderer.render(scene,camera);
+    }
     const projected={};
     for(const part of parts) if(part.visible && !(part.name in projected)) {
       const pt=part.userData.anchor.clone().applyMatrix4(part.matrixWorld).project(camera);
@@ -280,16 +311,18 @@ export function createScene(canvas, handlers) {
     spin(false);
     const [heading,elevation]=cameras[name] || cameras.oblique;
     const turn=((heading-az)%360+540)%360-180;
-    preset=name;
+    const target=name==='oblique'?1:0;
     handlers.view?.(name);
-    if(motion.matches || (Math.abs(turn)<.01 && Math.abs(el-elevation)<.01 && zoom===1)){
-      flight=null;az=heading;el=elevation;zoom=1;
+    if(motion.matches || (Math.abs(turn)<.01 && Math.abs(el-elevation)<.01 && zoom===1 && framing===target)){
+      flight=null;az=heading;el=elevation;zoom=1;framing=target;
     } else {
-      flight={start:performance.now(),az,el,zoom,turn,elevation};
+      flight={start:performance.now(),az,el,zoom,turn,elevation,framing,target};
     }
     request();
   }
-  const observer=new ResizeObserver(request);
+  const observer=new ResizeObserver(()=>{
+    if(width!==canvas.clientWidth || height!==canvas.clientHeight)request();
+  });
   observer.observe(canvas);
   document.addEventListener('visibilitychange',()=>{last=0;request()},{signal:events.signal});
   request();
@@ -301,7 +334,7 @@ export function createScene(canvas, handlers) {
       const materials=new Set([...subdued.keys(),...subdued.values()]);
       root.traverse(m=>{if(m.isMesh){m.geometry.dispose();materials.add(m.material)}});
       for (const m of materials) {m.map?.dispose();m.dispose()}
-      key.shadow.dispose(); env.dispose(); renderer.dispose();
+      releaseOriginal(); proposed.dispose(); env.dispose(); renderer.dispose();
     }
   };
 }

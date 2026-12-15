@@ -50,6 +50,27 @@ function plate() {
   return new T.MeshBasicMaterial({map, transparent:true, depthWrite:false});
 }
 
+// RoundedBoxGeometry emits triangle corners in BoxGeometry face order.
+// Reuse the original face grid, leaving hard normals at separate vertices.
+// All other primitives already arrive indexed. Never weld across a UV seam.
+const bevelSegments=2, divisions=2*bevelSegments+1;
+const grid=new T.BoxGeometry(1,1,1,divisions,divisions,divisions);
+function indexedBevel(size,radius) {
+  const shape=new RoundedBoxGeometry(...size,bevelSegments,radius);
+  const index=grid.index;
+  const count=grid.attributes.position.count;
+  for(const name of ['position','normal']){
+    const src=shape.attributes[name].array, dst=new Float32Array(count*3);
+    for(let i=0;i<index.count;i++){
+      const at=index.array[i]*3;
+      dst[at]=src[3*i];dst[at+1]=src[3*i+1];dst[at+2]=src[3*i+2];
+    }
+    shape.setAttribute(name,new T.BufferAttribute(dst,3));
+  }
+  shape.deleteAttribute('uv');
+  return shape.setIndex(index);
+}
+
 // Bake repeated trim, struts, cells and fasteners into batches per moving assembly.
 // This keeps the pick target at component level instead of one draw per screw.
 function assembly(parent, id, anchor, offset, build) {
@@ -58,8 +79,8 @@ function assembly(parent, id, anchor, offset, build) {
   g.userData.anchor = vec(...anchor);
   g.userData.offset = vec(...offset);
   const batches = new Map();
-  function add(mat, geo, pos = [0, 0, 0], rotation = [0, 0, 0]) {
-    const geom = geo.index ? geo.toNonIndexed() : geo;
+  function add(mat, geom, pos = [0, 0, 0], rotation = [0, 0, 0]) {
+    if (!mat.map) geom.deleteAttribute('uv');
     geom.clearGroups();
     if (rotation.isQuaternion) geom.applyQuaternion(rotation);
     else geom.applyMatrix4(new T.Matrix4().makeRotationFromEuler(new T.Euler(...rotation)));
@@ -68,7 +89,7 @@ function assembly(parent, id, anchor, offset, build) {
     batches.get(mat).push(geom);
   }
   function box(mat, size, pos, r = 0, rot) {
-    add(mat, r ? new RoundedBoxGeometry(...size, 2, r) : new T.BoxGeometry(...size), pos, rot);
+    add(mat, r ? indexedBevel(size,r) : new T.BoxGeometry(...size), pos, rot);
   }
   function rod(mat, start, end, radius, sides = 10) {
     const a = vec(...start), b = vec(...end), d = b.clone().sub(a);
