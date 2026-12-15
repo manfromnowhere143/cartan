@@ -1,0 +1,3 @@
+Local comparison passed both releases, four views and eight captures at 1440 875
+Local comparison passed both releases, four views and eight captures at 390 844
+Local comparison passed both releases, four views and eight captures at 320 568

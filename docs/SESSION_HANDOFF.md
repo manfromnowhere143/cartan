@@ -1,8 +1,15 @@
 # CARTAN session handoff
 
-## Observatory entry in production, 15 December 2026
+## Spacecraft inspection in production, 15 December 2026
 
-Live source `f0aaa0b` matches the preview to the 3D camera on entry from
+Live source `d1b9da2` refines the 3D assembly, camera and component controls.
+See the [checkpoint](../memory/checkpoints/ui-20261215T1559Z-inspection.md)
+and [release evidence](../frontend/qa/inspection-20261215/README.md) for
+paired renders, draw counts, public verification and rollback.
+
+## Earlier Observatory entry release, 15 December 2026
+
+Earlier source `f0aaa0b` matches the preview to the 3D camera on entry from
 Research. See the [checkpoint](../memory/checkpoints/ui-20261215T1528Z-entry.md)
 and [release evidence](../frontend/qa/entry-20261215/README.md) for the
 recording measurements, live checks, offline update and rollback.

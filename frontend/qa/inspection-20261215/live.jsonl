@@ -1,0 +1,4 @@
+{"engine":"chromium","width":440,"height":956,"dpr":2,"both":0,"gap":0,"overlap":false,"still":"compact","model":true,"held":true,"viewTransition":true,"correlation":0.9994,"meanDelta":0.67,"contrast":48.8}
+{"engine":"chromium","width":1440,"height":900,"dpr":1,"both":0,"gap":0,"overlap":false,"still":"wide","model":true,"held":true,"viewTransition":true,"correlation":0.9953,"meanDelta":1.67,"contrast":49.7}
+{"engine":"webkit","width":440,"height":956,"dpr":2,"both":0,"gap":0,"overlap":false,"still":"compact","model":true,"held":true,"viewTransition":true,"correlation":0.9955,"meanDelta":1.59,"contrast":50.9}
+{"engine":"webkit","width":1440,"height":900,"dpr":1,"both":0,"gap":0,"overlap":false,"still":"wide","model":true,"held":true,"viewTransition":true,"correlation":0.9941,"meanDelta":1.75,"contrast":52.7}

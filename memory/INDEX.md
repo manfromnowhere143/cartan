@@ -1,6 +1,9 @@
 # CARTAN memory
 
-Latest UI publication · [Observatory entry](checkpoints/ui-20261215T1528Z-entry.md).
+Latest UI publication · [Spacecraft inspection](checkpoints/ui-20261215T1559Z-inspection.md).
+Graphics measurements, paired renders, component navigation, offline update and rollback.
+
+Earlier UI publication · [Observatory entry](checkpoints/ui-20261215T1528Z-entry.md).
 Phone recording, matched camera, frame checks, offline update and rollback.
 
 Earlier UI publication · [Research, film focus and search](checkpoints/ui-20261215T1514Z-research.md).

@@ -6,6 +6,16 @@ The drawing is an illustration in arbitrary units. The three calculations read
 a separate, immutable research projection. See [UI 021](../docs/ADR-UI-021-evolution.md)
 and [UI 022](../docs/ADR-UI-022-release.md). Earlier cases and deep links remain.
 
+## Component inspection
+
+Select a leader or step through the available components with the arrows
+beside the selector. Isolation stays active between parts. Research opens
+the selected component in the associated configuration. See the
+[entry decision](../docs/ADR-UI-025-observatory-entry.md) and
+[rendering decision](../docs/ADR-UI-026-inspection.md) for the matched
+preview, reusable shadow maps and projection limits. The
+[comparison](../qa/inspection-20261215/README.md) includes replay commands.
+
 ## Reproduce from the project root
 
 ```sh
@@ -43,7 +53,7 @@ Desktop and mobile emulation do not establish native Home Screen behavior.
 
 ## Portable review copy
 
-The [production record](../qa/entry-20261215/README.md) identifies the
+The [production record](../qa/inspection-20261215/README.md) identifies the
 exact package source. From a verified package, the review tool writes a new
 file outside that package. A copy includes the film and works without a server.
 Navigation to other documents uses canonical online addresses.
