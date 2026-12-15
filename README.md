@@ -20,7 +20,9 @@ advantage remain research questions. No physical prototype or flight capability
 is established by these artifacts.
 
 [Founding architecture](research/decisions/ADR-009.md) ·
-[Current decision](research/decisions/ADR-016.md) ·
+[Current decision](research/decisions/ADR-018.md) ·
+[Missing and unreliable references](research/successor/reference-loss/README.md) ·
+[Hubble image comparison](research/successor/exposure-replay/README.md) ·
 [Calibration transfer](research/successor/calibration-transfer/README.md) ·
 [First usable image](research/successor/image-registration/README.md) ·
 [Service requirements](research/decisions/ADR-014.md) ·
@@ -60,7 +62,9 @@ experiment is an instrument for this research, not the limit of the architecture
 
 | Work | Finding or decision | Engineering consequence |
 |---|---|---|
-| [Calibration across a change](research/successor/calibration-transfer/README.md) | With two published Hubble calibration models, spreading the same nine simulated references farther apart reduced the worst quadratic fit discrepancy by 38.4%. Losing a row left six points and no unique quadratic. | Check the geometry, uncertainty and availability of references before relying on an image correction. Actual exposure performance remains open. |
+| [Individual Hubble images](research/successor/exposure-replay/README.md) | Wider reference spacing improved the worst prediction in 19 of 21 model comparisons and only 9 of the same 21 image comparisons. Another 39 cases lacked the required evidence. | Keep both layouts available. Record which stars can actually be used and where the correction can be checked. |
+| [Missing and unreliable references](research/successor/reference-loss/README.md) | One missing reference and one wrong report can leave a regular nine-point grid with no uniform quadratic error bound. An irregular design restores a finite bound at high sensitivity to error. | Check both whether the field can be identified and how much ordinary error can grow. A single correction cannot authorize the handover. |
+| [Calibration across a change](research/successor/calibration-transfer/README.md) | With two published Hubble calibration models, spreading the same nine simulated references farther apart reduced the worst quadratic fit discrepancy by 38.4%. Losing a row left six points and no unique quadratic. | Check the geometry, uncertainty and availability of references before relying on an image correction. The model comparison alone cannot establish exposure accuracy. |
 | [First usable image after renewal](research/successor/image-registration/README.md) | A local support moves less at its tip yet can point less accurately. Changing the wall thickness or correcting against other features can reverse the choice or make it irrelevant. | Test ordinary image correction and joint rotation before choosing hardware. The comparison covers one coordinate of one feature. |
 | Physical support comparison | The selected long aluminum support cannot provide the declared continuous thermal service. Graphite and compact conventional brackets remove the separated shared design's apparent bulk-mass saving. | Separate mechanical reach from thermal transport; measure complete fittings, deployment, recovery and support renewal before selecting sharing. This is a conditional design rejection, not physical validation or a new mechanism. |
 | Independent foundations: inverse design | A finite support-capacity bound survives any intervention that leaves its limiting restoration and consumption relations unchanged. Added support must include its own renewal demand. | Compare physical changes to the limiting account. Established duality supplies an exclusion test; it does not establish a minimum-cost viable architecture. |
@@ -77,13 +81,33 @@ experiment is an instrument for this research, not the limit of the architecture
 | Earlier retention and RCA-1 | Ordinary recovery suffices in SYN-RC-1; some decisions need behavior, others absolute physical scale. No retention archive is admitted. | Preserve null findings and decision-specific calibration requirements. |
 | [Visual laboratory](#visual-laboratory) | The Observatory connects the assembly to three worked questions about time, heat and alignment. Research links each finding to its assumptions and sources. | The build checks the study inputs against a fixed research revision. The earlier exchange viewer keeps its separate synthetic fixture. |
 
+[ADR-017](research/decisions/ADR-017.md) takes the calibration question
+to **individual Hubble images**. Six exposures were set aside for engineering
+checks. On the remaining 30, each camera chip had to supply nine reference
+stars for both layouts and enough other stars to test the correction near
+the edges. Only 21 of 60 cases met every condition. In those cases the
+wider layout helped much more often on the simulated displacement field
+than on the measurements. The [image record](research/successor/exposure-replay/README.md)
+keeps the failed associations and incomplete coverage visible.
+
+[![On the same star positions, wider spacing helped 19 times on the model and nine times on measured image offsets. The other 39 planned comparisons are marked incomplete.](research/successor/exposure-replay/positions.svg)](research/successor/exposure-replay/README.md)
+
+[ADR-018](research/decisions/ADR-018.md) asks what a fit can conceal.
+A missing report leaves a known gap. A wrong report can make two different
+corrections look equally consistent with the readings.
+[An exact example](research/successor/reference-loss/README.md) shows
+how much uncertainty remains even if every other reading is perfect.
+The next physical question is whether an independent reference can bound
+that uncertainty before the next image is due.
+
 [ADR-016](research/decisions/ADR-016.md) asks how much of a calibration
 can survive a change. A [two-dimensional comparison](research/successor/calibration-transfer/README.md)
 uses fitted Hubble camera models from before and after Servicing Mission 4.
 Changing where the same nine references lie moves an ordinary quadratic fit
 from above to below the best possible affine error. The [proof](research/successor/calibration-transfer/PROTOCOL.md)
 covers the full detector between samples. These are simulated readings of
-published models. The next test needs independent images.
+published models. The [exposure comparison](research/successor/exposure-replay/README.md)
+checks what happens when the available positions and readings come from images.
 
 [![Nine simulated reference features on Hubble calibration fields. Increasing their separation reduces the largest discrepancy from 0.02757 to 0.01699 nominal pixels.](research/successor/calibration-transfer/spacing.svg)](research/successor/calibration-transfer/README.md)
 
@@ -998,8 +1022,8 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: From spacecraft evolution to a calibration that survives renewal
-    accDescr: Imaging, physical support and renewal deadlines lead to an equal-mass comparison. ADR-016 checks how the surviving reference geometry limits calibration. Actual images and a timed trial of recovery and further capability gain remain open.
+    accTitle: From spacecraft renewal to image calibration with incomplete references
+    accDescr: The service question leads from physical support to calibration models, Hubble image measurements and bounds on unreliable references. A timed observation after an actual change remains open.
     M["ADR-009 · Mission<br/>Gain useful capabilities<br/>after launch"]
     M --> R["Imaging · 008 and 010<br/>What must the next<br/>image deliver?"]
     M --> J["Renewal · 011 and 012<br/>Can the next change<br/>still be completed?"]
@@ -1011,7 +1035,10 @@ flowchart TB
     H --> A
     I --> A
     A --> K["ADR-016 · Calibration<br/>Which references<br/>remain usable?"]
-    K --> C["Test on held-out images<br/>Does the correction<br/>meet the requirement?"]
+    K --> E["ADR-017 · Images<br/>Predict the positions<br/>of withheld stars"]
+    K --> G["ADR-018 · Recovery<br/>One reference missing<br/>and another wrong"]
+    E --> C["Independent field trial<br/>Does the image meet<br/>its deadline and error limit?"]
+    G --> C
     C --> Y["If sufficient<br/>Compare field coverage,<br/>blur and full cost"]
     C --> N["If insufficient<br/>Measure joint rotation<br/>and optical drift"]
     Y -.-> P["Proposed service trial<br/>Renew support, recover<br/>and deliver an upgrade"]
@@ -1021,12 +1048,13 @@ flowchart TB
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
     class M,R,J,F model;
-    class B,H,I evidence;
+    class B,H,I,E,G evidence;
     class A,K,C open;
     class Y,N,P future;
 ```
 
-[Full-size diagram](docs/qa/calibration-20261215/progression.svg) · [PNG](docs/qa/calibration-20261215/progression.png) ·
+[Full-size diagram](docs/qa/exposures-20261215/progression.svg) · [PNG](docs/qa/exposures-20261215/progression.png) ·
+[ADR-016 progression](docs/qa/calibration-20261215/progression.svg) ·
 [ADR-015 progression](docs/qa/registration-20261215/progression.svg) ·
 [Earlier progression through ECA-1–3 and the support study](docs/qa/physical-support-20261210/progression.svg)
 
@@ -1043,6 +1071,11 @@ successful software check. Recovery, safety, mass, power, engineering effort and
 economic benefit remain unmeasured.
 
 ## Reproduction
+
+The [image replay](backend/exposures/README.md) checks the withheld-star
+comparison from derived positions. The [reference-loss verification](backend/reference_loss/README.md)
+reproduces the exact bounds and two calibrations compatible with
+the same observation record. Both can run without a new archive query.
 
 The [calibration replay](research/successor/calibration-transfer/REPLAY.md)
 verifies the continuous bounds and the reference-loss study using the Python
@@ -1125,6 +1158,8 @@ Architecture decisions [001](research/decisions/ADR-001.md),
 [014](research/decisions/ADR-014.md) constrains usable support and reference handover.
 [015](research/decisions/ADR-015.md) tests image registration and the role of ordinary calibration.
 [016](research/decisions/ADR-016.md) asks which corrections and reference layouts can transfer a calibration across the detector.
+[017](research/decisions/ADR-017.md) tests those choices on withheld stars in later Hubble images.
+[018](research/decisions/ADR-018.md) distinguishes known losses from undetected errors and bounds the ambiguity they leave.
 The independent [foundations decision](research/foundations/renewal-boundaries/DECISION.md)
 defines the deadline investigation without selecting a new physical architecture.
 The [inverse-design decision](research/foundations/inverse-renewal/DECISION.md)

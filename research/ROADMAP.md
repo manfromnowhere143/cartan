@@ -1,10 +1,35 @@
 # CARTAN research priorities
 
+## Qualify the first image independently · 15 December 2026
+
+The [exposure replay](successor/exposure-replay/README.md) tested later
+observations in the same field. Its availability failures and mixed
+result leave a new field and independent measurement chain decisive.
+The [loss study](successor/reference-loss/README.md) gives conditional
+bounds. It does not supply limits on reference error or residual curvature.
+
+1. Specify the change, the first required observation, its field and
+   resolution, the registration tolerance and the time available to
+   reject commissioning and restore service. Keep the incumbent usable.
+2. Seek a separate field with independently measured positions and a
+   documented change. Establish the reference catalogue, acquisition and
+   calibration provenance. A reference used for fitting cannot also
+   certify the delivered image. Measure unmatched and late cases.
+3. Compare ordinary affine correction, more features, renewed calibration,
+   a separate optical reference and retaining the original instrument at
+   the same information and time budget. Measure residual curvature,
+   ordinary reference error and common bias independently. Distinguish
+   a known missing report from a plausible wrong match.
+4. If the time or uncertainty budget is unverified, leave commissioning
+   unresolved. Only a separately authorized physical trial could connect
+   those optical bounds to actual support rotation, thermal drift, access,
+   recovery and a further useful upgrade.
+
 ## Calibration transfer · 15 December 2026
 
 [ADR-016](decisions/ADR-016.md) closes a model comparison under known geometry.
-The [next test](successor/calibration-transfer/README.md#what-this-changes-for-cartan)
-needs observations withheld from calibration. Freeze exposure selection, time
+Its [follow-up question](successor/calibration-transfer/README.md#what-this-changes-for-cartan)
+requires observations withheld from calibration. Freeze exposure selection, time
 of availability, matching, field coverage, rejection rules, scoring and a
 credible ordinary pipeline before looking at the scored exposures. Compare
 full replacement and sparse correction. Preserve unmatched, unavailable and

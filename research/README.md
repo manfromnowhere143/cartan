@@ -1,5 +1,22 @@
 # CARTAN research
 
+[ADR-018](decisions/ADR-018.md) · 15 December 2026 ·
+[What if one reference is missing and another is wrong?](successor/reference-loss/README.md)
+
+Two fields can agree with the same available record while predicting
+different corrections. An exact interval estimator and full-field bounds
+distinguish that ambiguity from ordinary noise. The study tests ideal
+layouts, available reference positions and one possible substitution.
+
+[ADR-017](decisions/ADR-017.md) · 15 December 2026 ·
+[Does a model result survive actual images?](successor/exposure-replay/README.md)
+
+Thirty later Hubble exposures give 60 detector cases. In the 21 meeting
+all coverage rules, wider spacing helped in 19 model comparisons but
+only nine measured ones. Keep the 39 incomplete cases in the record.
+This field shares calibration history. It cannot establish performance
+on a new instrument after a physical change.
+
 [ADR-016](decisions/ADR-016.md) · 15 December 2026 ·
 [Calibration transfer across a detector](successor/calibration-transfer/README.md)
 

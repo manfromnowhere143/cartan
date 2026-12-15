@@ -1,13 +1,23 @@
 # CARTAN offline research
 
-The seven offline studies cover [abstract exchange](#bounded-abstract-verification),
+The nine offline studies cover [abstract exchange](#bounded-abstract-verification),
 [report certificates](certificates/README.md),
 [interface evidence](interface_evidence/README.md),
 [physical observation calculations](../research/block-4/specification.md),
 [synthetic retention](retention_case/README.md),
-[image registration](../research/successor/image-registration/README.md) and
-[calibration transfer](../research/successor/calibration-transfer/README.md).
+[image registration](../research/successor/image-registration/README.md),
+[calibration transfer](../research/successor/calibration-transfer/README.md),
+[exposure replay](exposures/README.md) and
+[reference loss](reference_loss/README.md).
 Read the [current research index](../research/README.md) for results.
+
+## Individual images and missing references
+
+[Recompute the image comparison](exposures/README.md) from matched positions,
+or verify a new extraction against the public archive. [Check the exact
+error bounds](reference_loss/README.md) with the standard library. The
+latter calculation includes a conditional estimator and synthetic failures.
+The observation study supplies no universal error bound for that estimator.
 
 ## Calibration transfer
 
