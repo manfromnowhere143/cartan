@@ -1,0 +1,1046 @@
+{
+  "deployment": "https://cartan-mexfjnz95-daniels-projects-ca65133a.vercel.app",
+  "candidate_build_id": "2f8cc9783fdacca1b9d7a25c44861ea532bdd067df39789433073fd7611c4467",
+  "release_manifest_sha256": "e80a26f2af8b78709f28490be53739ec188c77dafb45a93920c7d2606b293cdc",
+  "access": "authenticated Vercel CLI; not evidence of public custom-domain availability",
+  "requests": [
+    {
+      "path": "/adapter.mjs",
+      "status": 200,
+      "bytes": 2975,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/app.mjs",
+      "status": 200,
+      "bytes": 25153,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-desktop-720p.mp4",
+      "status": 200,
+      "bytes": 4039148,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-mobile-540p.mp4",
+      "status": 200,
+      "bytes": 1834726,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-opening-540p.webp",
+      "status": 200,
+      "bytes": 103756,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-opening-720p.webp",
+      "status": 200,
+      "bytes": 170212,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-poster-mobile.jpg",
+      "status": 200,
+      "bytes": 137698,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-poster.jpg",
+      "status": 200,
+      "bytes": 218870,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/cartan-home-mark.png",
+      "status": 200,
+      "bytes": 14106,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/cartan-logo.png",
+      "status": 200,
+      "bytes": 603552,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/icons/apple-touch-icon.png",
+      "status": 200,
+      "bytes": 3011,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/icons/cartan-192.png",
+      "status": 200,
+      "bytes": 5428,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/icons/cartan-512.png",
+      "status": 200,
+      "bytes": 14779,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/icons/cartan-maskable.png",
+      "status": 200,
+      "bytes": 7367,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/icons/favicon.svg",
+      "status": 200,
+      "bytes": 401,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/assets/scenes/assembly.png",
+      "status": 200,
+      "bytes": 2459429,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/cartan-sw.js",
+      "status": 200,
+      "bytes": 7341,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/comparison/",
+      "status": 200,
+      "bytes": 47894,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "csp": true,
+        "canonical_origin": true
+      }
+    },
+    {
+      "path": "/contract-adapter.mjs",
+      "status": 200,
+      "bytes": 3300,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evidence/",
+      "status": 200,
+      "bytes": 47981,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "csp": true,
+        "canonical_origin": true
+      }
+    },
+    {
+      "path": "/evolution/BufferGeometryUtils.js",
+      "status": 200,
+      "bytes": 37724,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/RoundedBoxGeometry.js",
+      "status": 200,
+      "bytes": 6482,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/THREE-LICENSE.txt",
+      "status": 200,
+      "bytes": 1081,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/",
+      "status": 200,
+      "bytes": 19638,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "csp": true,
+        "canonical_origin": true
+      }
+    },
+    {
+      "path": "/evolution/limb.webp",
+      "status": 200,
+      "bytes": 117230,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/observatory.jpg",
+      "status": 200,
+      "bytes": 137956,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/observatory.mjs",
+      "status": 200,
+      "bytes": 13655,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/orbit-1.webp",
+      "status": 200,
+      "bytes": 120318,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/orbit-2.webp",
+      "status": 200,
+      "bytes": 130678,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/orbit-3.webp",
+      "status": 200,
+      "bytes": 132114,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/orbit-sky.webp",
+      "status": 200,
+      "bytes": 74820,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/orbit.webp",
+      "status": 200,
+      "bytes": 120858,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/pwa.mjs",
+      "status": 200,
+      "bytes": 1794,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/results.mjs",
+      "status": 200,
+      "bytes": 1595,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/scene.mjs",
+      "status": 200,
+      "bytes": 12296,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/state.mjs",
+      "status": 200,
+      "bytes": 4431,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/static.css",
+      "status": 200,
+      "bytes": 206,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/study.css",
+      "status": 200,
+      "bytes": 36481,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/study.mjs",
+      "status": 200,
+      "bytes": 27084,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/three.core.js",
+      "status": 200,
+      "bytes": 1458113,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/evolution/three.module.js",
+      "status": 200,
+      "bytes": 662772,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/focus-presentation.mjs",
+      "status": 200,
+      "bytes": 3946,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/hero-controller.mjs",
+      "status": 200,
+      "bytes": 4772,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/home-refinement.css",
+      "status": 200,
+      "bytes": 6032,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 48365,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "csp": true,
+        "canonical_origin": true
+      }
+    },
+    {
+      "path": "/interior.css",
+      "status": 200,
+      "bytes": 11628,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/interruption/",
+      "status": 200,
+      "bytes": 48011,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "csp": true,
+        "canonical_origin": true
+      }
+    },
+    {
+      "path": "/lab-refinement.css",
+      "status": 200,
+      "bytes": 6813,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/laboratory/",
+      "status": 200,
+      "bytes": 48023,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "csp": true,
+        "canonical_origin": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/case-data.mjs",
+      "status": 200,
+      "bytes": 3448,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/icons/apple-touch-icon.png",
+      "status": 200,
+      "bytes": 3011,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/icons/icon-192.png",
+      "status": 200,
+      "bytes": 5428,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/icons/icon-512.png",
+      "status": 200,
+      "bytes": 14779,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/icons/maskable-512.png",
+      "status": 200,
+      "bytes": 7367,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/",
+      "status": 200,
+      "bytes": 49136,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "csp": true,
+        "canonical_origin": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/lab.css",
+      "status": 200,
+      "bytes": 21172,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/lab.mjs",
+      "status": 200,
+      "bytes": 7186,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/manifest.webmanifest",
+      "status": 200,
+      "bytes": 609,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/model.mjs",
+      "status": 200,
+      "bytes": 6618,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/pwa.mjs",
+      "status": 200,
+      "bytes": 1245,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/sw.js",
+      "status": 200,
+      "bytes": 2647,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/llms.txt",
+      "status": 200,
+      "bytes": 2930,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/research/",
+      "status": 200,
+      "bytes": 16060,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "csp": true,
+        "canonical_origin": true
+      }
+    },
+    {
+      "path": "/research/study.css",
+      "status": 200,
+      "bytes": 21172,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/research/study.mjs",
+      "status": 200,
+      "bytes": 2412,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/research/workspace.html",
+      "status": 200,
+      "bytes": 47981,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "bytes": 78,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/routes.mjs",
+      "status": 200,
+      "bytes": 4925,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/scene-annotation.mjs",
+      "status": 200,
+      "bytes": 2106,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/scene-geometry.mjs",
+      "status": 200,
+      "bytes": 6417,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/scene-picking.mjs",
+      "status": 200,
+      "bytes": 1289,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/site.webmanifest",
+      "status": 200,
+      "bytes": 988,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "bytes": 883,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/sources/",
+      "status": 200,
+      "bytes": 47916,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "csp": true,
+        "canonical_origin": true
+      }
+    },
+    {
+      "path": "/spatial-scene.mjs",
+      "status": 200,
+      "bytes": 9979,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/style.css",
+      "status": 200,
+      "bytes": 21905,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/theme.css",
+      "status": 200,
+      "bytes": 3869,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/theme.mjs",
+      "status": 200,
+      "bytes": 1723,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/vendor/cartan/v1/fixture.json",
+      "status": 200,
+      "bytes": 10094,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/vision/",
+      "status": 200,
+      "bytes": 48006,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "csp": true,
+        "canonical_origin": true
+      }
+    },
+    {
+      "path": "/webgl-scene.mjs",
+      "status": 200,
+      "bytes": 5389,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/workspace-shell.mjs",
+      "status": 200,
+      "bytes": 12561,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/workspace-state.mjs",
+      "status": 200,
+      "bytes": 3774,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/workspace.css",
+      "status": 200,
+      "bytes": 14290,
+      "checks": {
+        "status": true,
+        "sha256": true,
+        "mime_not_sniffed": true,
+        "noindex_alternate_host": true
+      }
+    },
+    {
+      "path": "/not-a-cartan-page/",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true
+      }
+    },
+    {
+      "path": "/.env.local",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true
+      }
+    },
+    {
+      "path": "/qa/hero-review.html",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true
+      }
+    },
+    {
+      "path": "/release-review.html",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true
+      }
+    },
+    {
+      "path": "/docs/asset-registry.json",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true
+      }
+    },
+    {
+      "path": "/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/research",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/research/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-desktop-720p.mp4",
+      "checks": {
+        "range_support": true
+      }
+    }
+  ],
+  "checks": 395,
+  "pass": true
+}

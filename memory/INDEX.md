@@ -1,6 +1,9 @@
 # CARTAN memory
 
-Latest UI publication · [15 December observatory](checkpoints/ui-20261215T1415Z-production.md).
+Latest UI publication · [Floating controls and load fixes](checkpoints/ui-20261215T1432Z-controls.md).
+The film remains the entrance. The handoff includes the update and rollback.
+
+Earlier UI publication · [15 December observatory](checkpoints/ui-20261215T1415Z-production.md).
 Production, mobile checks, search status and the separate portfolio patch.
 
 Earlier local verification: [source-bound reviewer path](checkpoints/reviewer-path-20261212.md).

@@ -1,0 +1,28 @@
+Passed the film entrance, pause, Laboratory handoff, return and reduced motion
+Passed controls, rendering on demand, model selection, lab cases, history and film
+Layout passed at 320 × 568
+Layout passed at 390 × 844
+Layout passed at 667 × 375
+Layout passed at 844 × 390
+Layout passed at 768 × 1024
+Layout passed at 1024 × 680
+Layout passed at 1440 × 900
+Passed context loss and retry
+Passed static comparisons and live 2D reference diagram without WebGL. No page errors or third-party requests.
+chromium mobile 3D true
+Chromium installability []
+Passed two-contact pinch, one-contact orbit and reset
+chromium offline emulation passed taps, layout, white type, CSP, 53 cached assets, offline reopen and nested app
+webkit mobile 3D true
+webkit origin unavailable passed taps, layout, white type, CSP, 53 cached assets, offline reopen and nested app
+Confirmed a waiting update, consistent old version, offline adoption and cache rollover. ee7f4be627f180b73e54c381 -> 3b79feaf087a8605d9ae8422
+webkit film samples 138 tints [] color transitions []
+webkit first entry samples 1154 tints [] color transitions []
+webkit heat and framing samples 2609 tints [] color transitions []
+webkit cold laboratory link samples 455 tints [] color transitions []
+webkit passed transparent controls, delayed CSS, focus, comparison, camera, analysis and return
+chromium film samples 121 tints [] color transitions []
+chromium first entry samples 873 tints [] color transitions []
+chromium heat and framing samples 1943 tints [] color transitions []
+chromium cold laboratory link samples 555 tints [] color transitions []
+chromium passed transparent controls, delayed CSS, focus, comparison, camera, analysis and return

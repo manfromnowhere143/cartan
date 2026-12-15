@@ -1,0 +1,15 @@
+webkit film samples 241 tints [] color transitions []
+webkit first entry samples 736 tints [] color transitions []
+webkit heat and framing samples 2066 tints [] color transitions []
+webkit cold laboratory link samples 519 tints [] color transitions []
+webkit passed transparent controls, delayed CSS, focus, comparison, camera, analysis and return
+chromium film samples 117 tints [] color transitions []
+chromium first entry samples 775 tints [] color transitions []
+chromium heat and framing samples 1774 tints [] color transitions []
+chromium cold laboratory link samples 876 tints [] color transitions []
+chromium passed transparent controls, delayed CSS, focus, comparison, camera, analysis and return
+chromium mobile 3D true
+Chromium installability []
+Passed two-contact pinch, one-contact orbit and reset
+chromium offline emulation passed taps, layout, white type, CSP, 53 cached assets, offline reopen and nested app
+WebKit production passed mobile film playback, Laboratory, 3D, worker, cooling, graphite sign and Research

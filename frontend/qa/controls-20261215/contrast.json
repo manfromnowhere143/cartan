@@ -1,0 +1,453 @@
+[
+  {
+    "width": 320,
+    "height": 568,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.19
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 6.19
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 6.9
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 8.46
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 5.83
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 6.17
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.49
+      }
+    ]
+  },
+  {
+    "width": 360,
+    "height": 740,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.19
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 6.01
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 8.08
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 9.76
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 5.89
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 5.92
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.56
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.26
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 5.98
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 8.73
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 10.42
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 6.09
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 5.91
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.66
+      }
+    ]
+  },
+  {
+    "width": 430,
+    "height": 932,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.29
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 5.83
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 9.3
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 10.88
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 6.19
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 5.74
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.76
+      }
+    ]
+  },
+  {
+    "width": 667,
+    "height": 375,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.19
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 5.57
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 5.66
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 6.79
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 5.92
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 5.47
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.56
+      }
+    ]
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.19
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 5.57
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 6.08
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 7.04
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 5.83
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 5.41
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.49
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.36
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 5.66
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 8.63
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 9.76
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 6.26
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 5.66
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.78
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "height": 680,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.01
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 5.47
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 7.83
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 8.87
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 5.41
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 5.33
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.28
+      }
+    ]
+  },
+  {
+    "width": 1360,
+    "height": 808,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.17
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 5.8
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 8.46
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 9.3
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 5.49
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 5.66
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.28
+      }
+    ]
+  },
+  {
+    "width": 1728,
+    "height": 885,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.19
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 5.83
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 8.73
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 9.44
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 5.72
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 5.8
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.38
+      }
+    ]
+  },
+  {
+    "width": 2048,
+    "height": 1220,
+    "readings": [
+      {
+        "name": "Research",
+        "limit": 4.5,
+        "ratio": 6.29
+      },
+      {
+        "name": "Laboratory",
+        "limit": 4.5,
+        "ratio": 6.01
+      },
+      {
+        "name": "control-5",
+        "limit": 3,
+        "ratio": 10.37
+      },
+      {
+        "name": "theme-toggle",
+        "limit": 3,
+        "ratio": 11.04
+      },
+      {
+        "name": "graphic",
+        "limit": 3,
+        "ratio": 6.01
+      },
+      {
+        "name": "control-8",
+        "limit": 3,
+        "ratio": 6.01
+      },
+      {
+        "name": "control-9",
+        "limit": 3,
+        "ratio": 6.58
+      }
+    ]
+  }
+]

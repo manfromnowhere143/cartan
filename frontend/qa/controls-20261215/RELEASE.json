@@ -1,0 +1,53 @@
+{
+  "release_source": "6badbd6a3afb5a3acfe9fe7da3779d72f14219d8",
+  "build_id": "2f8cc9783fdacca1b9d7a25c44861ea532bdd067df39789433073fd7611c4467",
+  "deployment": "dpl_enzJgAHADrd2CUxpJoPH4MQHKKbY",
+  "rollback": "dpl_9gV9SEUzm7muE767J1y7zFdx2J8R",
+  "public_origin": "https://cartan.danielwahnich.dev",
+  "public_checked_at": "2026-12-15T14:32:39.943543+00:00",
+  "public_bytes": 13452384,
+  "public_files": 85,
+  "canonical_routes": [
+    "/",
+    "/research/",
+    "/laboratory/",
+    "/interruption/",
+    "/evidence/",
+    "/comparison/",
+    "/sources/",
+    "/vision/",
+    "/laboratory/upgrade/",
+    "/evolution/"
+  ],
+  "worker_revision": "3b79feaf087a8605d9ae8422",
+  "checks_passed": {
+    "node": 79,
+    "release_identity": 7,
+    "fixture_negatives": 16,
+    "package": 748,
+    "protected": 395,
+    "public": 566
+  },
+  "minimum_white_frame_text_contrast": 5.47,
+  "viewports": 11,
+  "standalone": {
+    "name": "CARTAN-Observatory.html",
+    "sha256": "d572fbf88efe2888e6c1dc744fbf9324ad3b2199ce927adbb466d6338e4a857a",
+    "bytes": 9906016
+  },
+  "receipts": {
+    "candidate-http.json": "2128d8c0137f6d84defde302fc332f68a529707ec5236641f0115784a85dfc73",
+    "chromium-320.jpg": "3ff47fdfda0cf5958b746bcaae2b3f698fc538b0912c93fa8f9fc8b15a41bd73",
+    "chromium-compare.jpg": "7f3d747e6546ea5b038624051d807d38e09c25d476956b604796d3ed0b44b060",
+    "chromium-expanded.jpg": "8022bb0ccf5dc654915df6989bfd8c8945474dc58e9d391b7f12cf746b1e7168",
+    "chromium-film.jpg": "26f520623b7e7c6bd93338f69b87d7c9294f3705cb5710fd0e98338c237d1726",
+    "contrast.json": "74e27782f8deeed50849ba006b7266f4ee4dae8e676fa0682f5dcdff44c53162",
+    "cold-and-mobile.txt": "9707f96746d7a10462ea246eb83017d80dbe80d70b8db49966344fbbdb4b509e",
+    "live-paint.txt": "7a7300da20f1ab09236878f3f977201b9fc9ac0f4e1d4513c0f56b5aefcead3c",
+    "package-verification.json": "7f5126f02673894048740490d52a7a1c385b0af8f05f0c4c88888a1f01312ad0",
+    "public-http.json": "1b66ad8b4f780430d0dda5cfa52909afb63f4a2e44ee299c0c645c72cae441f5",
+    "release-manifest.json": "e80a26f2af8b78709f28490be53739ec188c77dafb45a93920c7d2606b293cdc",
+    "webkit-analysis.jpg": "2efea8e0ee4d620b081a53e6e8814b4544f88c25c5c52d5158ec6a274e998ecc",
+    "webkit-orbit.jpg": "6478d2e745ed657114f98f38070d4ad32e11389e2eba73434e8b5d252527856d"
+  }
+}

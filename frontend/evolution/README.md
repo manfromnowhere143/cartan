@@ -43,7 +43,7 @@ Desktop and mobile emulation do not establish native Home Screen behavior.
 
 ## Portable review copy
 
-The [production record](../qa/evolution-20261215/README.md) identifies the
+The [production record](../qa/controls-20261215/README.md) identifies the
 exact package source. From a verified package, the review tool writes a new
 file outside that package. A copy includes the film and works without a server.
 Navigation to other documents uses canonical online addresses.

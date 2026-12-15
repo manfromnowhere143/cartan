@@ -1,5 +1,12 @@
 # CARTAN session handoff
 
+## Floating controls in production, 15 December 2026
+
+The live UI source is now `6badbd6`. [Checkpoint](../memory/checkpoints/ui-20261215T1432Z-controls.md)
+and [release evidence](../frontend/qa/controls-20261215/README.md) cover the
+WebKit load fix, WebGL redraw, lighter controls and worker update. The
+preceding search and research findings remain in force.
+
 ## Observatory production release, 15 December 2026
 
 [Checkpoint](../memory/checkpoints/ui-20261215T1415Z-production.md) and
