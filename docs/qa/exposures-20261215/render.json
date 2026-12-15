@@ -1,0 +1,63 @@
+{
+  "browser": "Chrome/159.0.8154.59",
+  "mermaid_with_titles_and_descriptions": 12,
+  "pages": [
+    {
+      "bounds": [
+        [
+          1012,
+          43.296875
+        ]
+      ],
+      "equations": 1,
+      "images": [],
+      "math_errors": false,
+      "url": "https://github.com/manfromnowhere143/cartan/blob/111cf8ab9625c82b99c675f1f05f57efa56a5ea2/research/successor/reference-loss/PROTOCOL.md"
+    },
+    {
+      "bounds": [
+        [
+          1012,
+          28.703125
+        ]
+      ],
+      "equations": 1,
+      "images": [],
+      "math_errors": false,
+      "url": "https://github.com/manfromnowhere143/cartan/blob/111cf8ab9625c82b99c675f1f05f57efa56a5ea2/research/successor/reference-loss/SUBSTITUTION.md"
+    },
+    {
+      "bounds": [],
+      "equations": 0,
+      "images": [
+        [
+          "Synthetic square with a missing corner and seven nines plus one reported one. Two compatible fields predict nine and twelve at the target.",
+          1120,
+          668
+        ]
+      ],
+      "math_errors": false,
+      "url": "https://github.com/manfromnowhere143/cartan/blob/111cf8ab9625c82b99c675f1f05f57efa56a5ea2/research/successor/reference-loss/README.md"
+    },
+    {
+      "bounds": [],
+      "equations": 0,
+      "images": [
+        [
+          "On the same real star positions, wider spacing helps in 19 simulated comparisons but only nine measured ones. Crosses show all 39 incomplete cases.",
+          1120,
+          760
+        ]
+      ],
+      "math_errors": false,
+      "url": "https://github.com/manfromnowhere143/cartan/blob/111cf8ab9625c82b99c675f1f05f57efa56a5ea2/research/successor/exposure-replay/README.md"
+    }
+  ],
+  "revision": "111cf8ab9625c82b99c675f1f05f57efa56a5ea2",
+  "updated_progression": {
+    "desc": "The service question leads from physical support to calibration models, Hubble image measurements and bounds on unreliable references. A timed observation after an actual change remains open.",
+    "error": false,
+    "title": "From spacecraft renewal to image calibration with incomplete references",
+    "viewBox": "-36 -36 680 1808"
+  }
+}

@@ -1,5 +1,16 @@
 # CARTAN session handoff
 
+## Individual images and unreliable references · 15 December 2026
+
+[ADR-017](../research/decisions/ADR-017.md) carried the [calibration test](../research/successor/exposure-replay/README.md)
+into 36 Hubble exposures. Wider spacing helped in nine of 21 complete
+measured comparisons. Keep placement open. [ADR-018](../research/decisions/ADR-018.md)
+shows [why nine reports can be insufficient](../research/successor/reference-loss/README.md).
+Next seek a separately calibrated field with a known physical change,
+measured error limits and a delivery deadline. Keep the incumbent available.
+[Checkpoint](../memory/checkpoints/research-20261215T2120Z-exposures.md) ·
+[Verification and publication](qa/exposures-20261215/REVIEW.md)
+
 ## Calibration transfer · 15 December 2026
 
 [ADR-016](../research/decisions/ADR-016.md) and the [field comparison](../research/successor/calibration-transfer/README.md)

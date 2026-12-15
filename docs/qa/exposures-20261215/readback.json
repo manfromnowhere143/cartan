@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-15T21:16:54.516783+00:00",
+  "main": "111cf8ab9625c82b99c675f1f05f57efa56a5ea2",
+  "tree": "ab38a167859a05e2dcfbd9ccfd57b551be0923fb",
+  "matched_git_files": 1472,
+  "raw_sha256": {
+    "README.md": "26bee1bbb07c803ed2683d9fe4f01b73c5167c0583edba3e42d6a99870f98351",
+    "backend/README.md": "4e01ce095791977d1e7d80543052228086bd782314aa7641e7d4fa75263f1b73",
+    "research/decisions/ADR-017.md": "9ef0e05a54ed64ecdb4c21f81093a7c703150a6a9c0182fe47b8e8150667341f",
+    "research/decisions/ADR-018.md": "b7715290943dc29e0a803cf03f40139636ffc929808dfad0182d7705daa71ab4",
+    "research/successor/exposure-replay/README.md": "ee325055dc3b1c490524debc8d5dcc5605efd0a2f6ef890de956d76540bdaf76",
+    "research/successor/exposure-replay/later-results.json": "d453acb588668ed02e9fb7ed599ec73d504f546b085cb196abfc43df79c0984c",
+    "research/successor/exposure-replay/measurements/manifest.json": "348680500eec2fa8413833d221d216a44b1c1be0f110a53a219fed777dffc731",
+    "research/successor/exposure-replay/positions.svg": "a58eb25f7aee9b254300f3a9816ebf5b88b8ac7ac92ac555f54a65fadb536fb8",
+    "research/successor/reference-loss/README.md": "5512f7405f595ba2cf1ab419b8cbefbf7a51337cb2244fc6df7add3f92e9c692",
+    "research/successor/reference-loss/nominal.json": "f7a0cb74c55c9e3db14bb654b075849c3796c7f830c347d313ed3faef1834de8",
+    "research/successor/reference-loss/later.json": "3381bcb2ec4dcb9974f97dfeb797e1055177b6610474bcd2da13def9a4032b8b",
+    "research/successor/reference-loss/later-exchange.json": "89c5dac970227f736625d80097712027a8950e44cae84cbe5dfad18308824edd",
+    "research/successor/reference-loss/ambiguity.svg": "ff5fd7798ed7b9d4d719e9d8579a1f8095b2dd1c9da392c9bcdc417bc1ecd645",
+    "docs/qa/exposures-20261215/progression.svg": "daeacc42ee345c57863ef2340f2996c921e6880c8bea0559b231befdaf3cf14b"
+  }
+}
