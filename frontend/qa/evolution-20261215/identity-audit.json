@@ -1,0 +1,640 @@
+{
+  "checked_at": "2026-12-15T14:08:04.417984+00:00",
+  "rows": [
+    {
+      "url": "https://cartan.danielwahnich.dev/",
+      "title": [
+        "CARTAN | Spacecraft that evolve after launch"
+      ],
+      "description": [
+        "Daniel Wahnich investigates how spacecraft could gain capabilities in orbit. Explore an observatory concept, upgrade studies and their engineering limits."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true,
+        "creator_and_project": true
+      }
+    },
+    {
+      "url": "https://cartan.danielwahnich.dev/research/",
+      "title": [
+        "A longer life for spacecraft | CARTAN Research"
+      ],
+      "description": [
+        "The studies and evidence behind CARTAN’s research into spacecraft that can acquire new capabilities after launch. See what the models show and what remains to be tested."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true,
+        "creator_and_project": true,
+        "portfolio": true
+      }
+    },
+    {
+      "url": "https://cartan.danielwahnich.dev/laboratory/",
+      "title": [
+        "Module exchange concepts — CARTAN Laboratory"
+      ],
+      "description": [
+        "Explore the proposed module, retention, electrical isolation and transfer support in CARTAN’s component study. Concept geometry is not validated hardware."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://cartan.danielwahnich.dev/interruption/",
+      "title": [
+        "Interrupted exchange and uncertain state — CARTAN"
+      ],
+      "description": [
+        "Inspect physical state, observations, commands and belief in an explicitly synthetic CARTAN fixture. The example is not a measured experiment or hardware result."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://cartan.danielwahnich.dev/evidence/",
+      "title": [
+        "Evidence and explicit unknowns — CARTAN"
+      ],
+      "description": [
+        "CARTAN’s RCA-1 analytical results, their assumptions and limitations, alongside the separate synthetic module-exchange viewer. No physical or flight qualification is claimed."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://cartan.danielwahnich.dev/comparison/",
+      "title": [
+        "Baseline comparison protocol — CARTAN"
+      ],
+      "description": [
+        "CARTAN’s proposed comparison considers conventional control, additional sensing and passive interlocks. No comparative performance result is claimed."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://cartan.danielwahnich.dev/sources/",
+      "title": [
+        "Primary research sources — CARTAN"
+      ],
+      "description": [
+        "Follow the primary sources informing CARTAN’s spacecraft serviceability research, with explicit distinctions between published methods and CARTAN’s own evidence."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://cartan.danielwahnich.dev/vision/",
+      "title": [
+        "Spacecraft that can change — CARTAN vision"
+      ],
+      "description": [
+        "Explore CARTAN’s proposal for cumulative changes to instruments and the services they rely on throughout the life of a spacecraft."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://cartan.danielwahnich.dev/evolution/",
+      "title": [
+        "Spacecraft that evolve | CARTAN Observatory"
+      ],
+      "description": [
+        "Explore a proposed orbital observatory through successive upgrades. Examine the engineering limits of changing a spacecraft in service."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true,
+        "creator_and_project": true,
+        "portfolio": true
+      }
+    },
+    {
+      "url": "https://cartan.danielwahnich.dev/laboratory/upgrade/",
+      "title": [
+        "One upgrade · CARTAN Laboratory"
+      ],
+      "description": [
+        "Walk through one analytical spacecraft upgrade case. Inspect exchange, commissioning, recovery and the evidence behind the decision."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/work/cartan",
+      "title": [
+        "CARTAN - Spacecraft Reconfiguration Research"
+      ],
+      "description": [
+        "CARTAN investigates repeated spacecraft reconfiguration and physical architecture and evidence co-design. RCA-1 is conditional analysis, not flight qualification."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true,
+        "project_link": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/studio",
+      "title": [
+        "Studio — Daniel Wahnich"
+      ],
+      "description": [
+        "Moving image and identity by Daniel Wahnich."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/stories",
+      "title": [
+        "Stories"
+      ],
+      "description": [
+        "Daniel Wahnich — twenty short films and stories in a full-viewport vertical viewer."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev",
+      "title": [
+        "Daniel Wahnich"
+      ],
+      "description": [
+        "AI Systems Engineer"
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true,
+        "locked_presentation": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/story",
+      "title": [
+        "Story - Daniel Wahnich"
+      ],
+      "description": [
+        "Daniel Wahnich's public story: a nontraditional path into software and AI systems."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/books",
+      "title": [
+        "Books — Daniel Wahnich"
+      ],
+      "description": [
+        "Books by Daniel Wahnich, beginning with MĒNIS: The Achilles Cycle."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/books/menis-achilles-cycle",
+      "title": [
+        "MĒNIS — The Achilles Cycle — Daniel Wahnich"
+      ],
+      "description": [
+        "Thirteen works on mortality, captivity, wrath, and memory, with an original bilingual poem answering Homer."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/work/sentinel",
+      "title": [
+        "Sentinel by Daniel Wahnich - Runtime assurance for frozen driving planners"
+      ],
+      "description": [
+        "Sentinel studies whether a geometric monitor around a frozen driving planner can improve outcomes. Inspect the system, recorded decisions, benchmark gains, transfer nulls and failed recovery experiments."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/work/telos",
+      "title": [
+        "Telos by Daniel Wahnich - Completion verification for agentic software"
+      ],
+      "description": [
+        "Visible tests can pass while the real task is still broken. Telos treats completion as something that must execute, hash, and survive inspection."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/work/inbar",
+      "title": [
+        "Inbar by Daniel Wahnich - Active causal mission assurance"
+      ],
+      "description": [
+        "Independent causal mission-assurance research by Daniel Wahnich. Admission is blocked; no diagnosis, recovery, safety, transfer, or readiness result is claimed."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/work/reiyah",
+      "title": [
+        "Reiyah by Daniel Wahnich - Decision assurance under uncertain reference evidence"
+      ],
+      "description": [
+        "Reiyah by Daniel Wahnich: an offline research engine for perception comparisons, decision bounds, and checked certificates under uncertain reference evidence."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/research/nisayon",
+      "title": [
+        "Nisayon by Daniel Wahnich | Physical AI experiments"
+      ],
+      "description": [
+        "Daniel Wahnich founded Nisayon to test changes to robot software. Compare two G1 trials, reproduce a wrong-sign failure and inspect the recorded evidence."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/work/odeya",
+      "title": [
+        "Odeya by Daniel Wahnich - Proposed scientific operating system architecture"
+      ],
+      "description": [
+        "Odeya is Daniel Wahnich's proposed evidence-native scientific operating system. Gate A is blocked; no engine, runtime, ledger, or verified result exists."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://danielwahnich.dev/research",
+      "title": [
+        "Research - Daniel Wahnich"
+      ],
+      "description": [
+        "Research by Daniel Wahnich: Sentinel, Telos, Inbar, Reiyah and Nisayon. Experiments, implementations and evidence for decisions about AI systems."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://nisayon.danielwahnich.dev/",
+      "title": [
+        "Nisayon — An experiment engine for physical AI"
+      ],
+      "description": [
+        "Nisayon is an experiment engine for physical AI. Inspect robot experiments, qualify software changes with native checks, and review portable evidence."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://nisayon.danielwahnich.dev/about/",
+      "title": [
+        "About Nisayon — Robot-policy experiments and retained evidence"
+      ],
+      "description": [
+        "How Nisayon records robot-policy experiments, compares candidate corrections, and separates task outcomes from valid evidence and fresh confirmation."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://nisayon.danielwahnich.dev/sdk/",
+      "title": [
+        "Nisayon SDK — Native software qualification for physical AI"
+      ],
+      "description": [
+        "Freeze a deployment change, run native Python checks, retain failures, and carry the evidence into a software decision with the Nisayon SDK."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://nisayon.danielwahnich.dev/portable-review/",
+      "title": [
+        "Portable review — Nisayon evidence packages"
+      ],
+      "description": [
+        "Export retained Nisayon evidence, verify the package, and review its saved software assessment while keeping deployment acceptance separate."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://nisayon.danielwahnich.dev/research/g1-drive/",
+      "title": [
+        "Unitree G1 in simulation — One held command, two outcomes | Nisayon"
+      ],
+      "description": [
+        "In a retained simulation, two G1 runs held one command and lost five drive steps. Daniel Wahnich compares the timing, the measured fall and the successful transfer."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://reiyah.danielwahnich.dev/",
+      "title": [
+        "Reiyah | Decisions under imperfect evidence"
+      ],
+      "description": [
+        "Reiyah studies perception decisions under imperfect evidence: conditional loss bounds, shared reference alternatives, exact arithmetic and separately checked certificates."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://reiyah.danielwahnich.dev/research/",
+      "title": [
+        "Reiyah research | Decisions under imperfect evidence"
+      ],
+      "description": [
+        "Conditional mathematics, retained perception results and limitations of Reiyah, with original evidence and reproducible source by Daniel Wahnich."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://sentinel.danielwahnich.dev/",
+      "title": [
+        "Sentinel | Runtime Assurance Research | Daniel Wahnich"
+      ],
+      "description": [
+        "Sentinel is Daniel Wahnich's evidence-bounded runtime-assurance research for frozen driving planners, with NeuroNCAP evidence and an explicit transfer null."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    },
+    {
+      "url": "https://telos.danielwahnich.dev/",
+      "title": [
+        "Telos | Agent Completion Verification | Daniel Wahnich"
+      ],
+      "description": [
+        "Telos is Daniel Wahnich's evidence-bounded research into completion verification for autonomous software work, with execution evidence and reward-hack boundaries."
+      ],
+      "checks": {
+        "200": true,
+        "no_redirect": true,
+        "html": true,
+        "self_canonical": true,
+        "indexable": true,
+        "crawlable": true,
+        "single_title": true,
+        "single_description": true
+      }
+    }
+  ],
+  "issues": []
+}

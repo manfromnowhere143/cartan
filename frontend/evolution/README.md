@@ -40,3 +40,15 @@ references and older pages require connectivity. The original upgrade
 walkthrough retains its own installation. The app respects data saving, has
 a no-WebGL comparison and diagram, and never requests push permissions.
 Desktop and mobile emulation do not establish native Home Screen behavior.
+
+## Portable review copy
+
+The [production record](../qa/evolution-20261215/README.md) identifies the
+exact package source. From a verified package, the review tool writes a new
+file outside that package. A copy includes the film and works without a server.
+Navigation to other documents uses canonical online addresses.
+
+```sh
+python3 -B frontend/qa/evolution-portable.py "$package" output/CARTAN-Observatory.html
+node frontend/qa/evolution-portable.cjs output/CARTAN-Observatory.html
+```

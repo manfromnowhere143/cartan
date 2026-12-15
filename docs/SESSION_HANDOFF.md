@@ -1,5 +1,13 @@
 # CARTAN session handoff
 
+## Observatory production release, 15 December 2026
+
+[Checkpoint](../memory/checkpoints/ui-20261215T1415Z-production.md) and
+[release record](../frontend/qa/evolution-20261215/README.md). The deployed
+source is `9c63761`. The film entrance opens the new laboratory through
+/evolution/. Existing research links and evidence limits remain unchanged.
+The December 12 no-publication status below describes the earlier recovery.
+
 ## Local reviewer-path repair, 12 December 2026
 
 Read the [checkpoint](../memory/checkpoints/reviewer-path-20261212.md) and

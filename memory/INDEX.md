@@ -1,6 +1,9 @@
 # CARTAN memory
 
-Latest local verification: [source-bound reviewer path](checkpoints/reviewer-path-20261212.md).
+Latest UI publication · [15 December observatory](checkpoints/ui-20261215T1415Z-production.md).
+Production, mobile checks, search status and the separate portfolio patch.
+
+Earlier local verification: [source-bound reviewer path](checkpoints/reviewer-path-20261212.md).
 Recovered current site authoring source and repaired release provenance; no publication.
 
 Latest foundations: [physical support comparison](checkpoints/foundations-20261210-physical-support.md).

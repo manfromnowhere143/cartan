@@ -1,0 +1,1390 @@
+{
+  "checked_at": "2026-12-15T14:07:29.435139+00:00",
+  "origin": "https://cartan.danielwahnich.dev",
+  "candidate_build_id": "0f564e580b085d5480e28e00bdd62c47217901be6f16fcfad9e754dae8a05d4b",
+  "release_manifest_sha256": "e8708cec15340af00b6c94f501176926127c9bf145c27498d48e1bed5cc5ff40",
+  "authentication": "none",
+  "tls": "normal certificate and hostname validation; no bypass",
+  "checks": 566,
+  "pass": true,
+  "requests": [
+    {
+      "path": "/adapter.mjs",
+      "status": 200,
+      "bytes": 2975,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/app.mjs",
+      "status": 200,
+      "bytes": 25153,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-desktop-720p.mp4",
+      "status": 200,
+      "bytes": 4039148,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-mobile-540p.mp4",
+      "status": 200,
+      "bytes": 1834726,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-opening-540p.webp",
+      "status": 200,
+      "bytes": 103756,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-opening-720p.webp",
+      "status": 200,
+      "bytes": 170212,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-poster-mobile.jpg",
+      "status": 200,
+      "bytes": 137698,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-poster.jpg",
+      "status": 200,
+      "bytes": 218870,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/cartan-home-mark.png",
+      "status": 200,
+      "bytes": 14106,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/cartan-logo.png",
+      "status": 200,
+      "bytes": 603552,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/icons/apple-touch-icon.png",
+      "status": 200,
+      "bytes": 3011,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/icons/cartan-192.png",
+      "status": 200,
+      "bytes": 5428,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/icons/cartan-512.png",
+      "status": 200,
+      "bytes": 14779,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/icons/cartan-maskable.png",
+      "status": 200,
+      "bytes": 7367,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/icons/favicon.svg",
+      "status": 200,
+      "bytes": 401,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/assets/scenes/assembly.png",
+      "status": 200,
+      "bytes": 2459429,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "assets_revalidate": true
+      }
+    },
+    {
+      "path": "/cartan-sw.js",
+      "status": 200,
+      "bytes": 7341,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/comparison/",
+      "status": 200,
+      "bytes": 47462,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "canonical": true,
+        "content_security_policy": true,
+        "html_revalidates": true
+      }
+    },
+    {
+      "path": "/contract-adapter.mjs",
+      "status": 200,
+      "bytes": 3300,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evidence/",
+      "status": 200,
+      "bytes": 47549,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "canonical": true,
+        "content_security_policy": true,
+        "html_revalidates": true
+      }
+    },
+    {
+      "path": "/evolution/BufferGeometryUtils.js",
+      "status": 200,
+      "bytes": 37724,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/RoundedBoxGeometry.js",
+      "status": 200,
+      "bytes": 6482,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/THREE-LICENSE.txt",
+      "status": 200,
+      "bytes": 1081,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/",
+      "status": 200,
+      "bytes": 16304,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "canonical": true,
+        "content_security_policy": true,
+        "html_revalidates": true
+      }
+    },
+    {
+      "path": "/evolution/limb.webp",
+      "status": 200,
+      "bytes": 117230,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/observatory.jpg",
+      "status": 200,
+      "bytes": 137956,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/observatory.mjs",
+      "status": 200,
+      "bytes": 13655,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/orbit-1.webp",
+      "status": 200,
+      "bytes": 120318,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/orbit-2.webp",
+      "status": 200,
+      "bytes": 130678,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/orbit-3.webp",
+      "status": 200,
+      "bytes": 132114,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/orbit-sky.webp",
+      "status": 200,
+      "bytes": 74820,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/orbit.webp",
+      "status": 200,
+      "bytes": 120858,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/pwa.mjs",
+      "status": 200,
+      "bytes": 1794,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/results.mjs",
+      "status": 200,
+      "bytes": 1595,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/scene.mjs",
+      "status": 200,
+      "bytes": 12199,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/state.mjs",
+      "status": 200,
+      "bytes": 4431,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/static.css",
+      "status": 200,
+      "bytes": 206,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/study.css",
+      "status": 200,
+      "bytes": 32233,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/study.mjs",
+      "status": 200,
+      "bytes": 25882,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/evolution/three.core.js",
+      "status": 200,
+      "bytes": 1458113,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/evolution/three.module.js",
+      "status": 200,
+      "bytes": 662772,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/focus-presentation.mjs",
+      "status": 200,
+      "bytes": 3946,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/hero-controller.mjs",
+      "status": 200,
+      "bytes": 4772,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/home-refinement.css",
+      "status": 200,
+      "bytes": 5085,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 47933,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "canonical": true,
+        "content_security_policy": true,
+        "html_revalidates": true
+      }
+    },
+    {
+      "path": "/interior.css",
+      "status": 200,
+      "bytes": 11628,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/interruption/",
+      "status": 200,
+      "bytes": 47579,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "canonical": true,
+        "content_security_policy": true,
+        "html_revalidates": true
+      }
+    },
+    {
+      "path": "/lab-refinement.css",
+      "status": 200,
+      "bytes": 6813,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/laboratory/",
+      "status": 200,
+      "bytes": 47591,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "canonical": true,
+        "content_security_policy": true,
+        "html_revalidates": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/case-data.mjs",
+      "status": 200,
+      "bytes": 3448,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/icons/apple-touch-icon.png",
+      "status": 200,
+      "bytes": 3011,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/icons/icon-192.png",
+      "status": 200,
+      "bytes": 5428,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/icons/icon-512.png",
+      "status": 200,
+      "bytes": 14779,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/icons/maskable-512.png",
+      "status": 200,
+      "bytes": 7367,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/",
+      "status": 200,
+      "bytes": 49136,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "canonical": true,
+        "content_security_policy": true,
+        "html_revalidates": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/lab.css",
+      "status": 200,
+      "bytes": 21172,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/lab.mjs",
+      "status": 200,
+      "bytes": 7186,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/manifest.webmanifest",
+      "status": 200,
+      "bytes": 609,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/model.mjs",
+      "status": 200,
+      "bytes": 6618,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/pwa.mjs",
+      "status": 200,
+      "bytes": 1245,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/sw.js",
+      "status": 200,
+      "bytes": 2647,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/llms.txt",
+      "status": 200,
+      "bytes": 2930,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/research/",
+      "status": 200,
+      "bytes": 16060,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "canonical": true,
+        "content_security_policy": true,
+        "html_revalidates": true
+      }
+    },
+    {
+      "path": "/research/study.css",
+      "status": 200,
+      "bytes": 21172,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/research/study.mjs",
+      "status": 200,
+      "bytes": 2412,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/research/workspace.html",
+      "status": 200,
+      "bytes": 47549,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "retained_asset_not_indexed": true
+      }
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "bytes": 78,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/routes.mjs",
+      "status": 200,
+      "bytes": 4925,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/scene-annotation.mjs",
+      "status": 200,
+      "bytes": 2106,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/scene-geometry.mjs",
+      "status": 200,
+      "bytes": 6417,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/scene-picking.mjs",
+      "status": 200,
+      "bytes": 1289,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/site.webmanifest",
+      "status": 200,
+      "bytes": 988,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "bytes": 883,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/sources/",
+      "status": 200,
+      "bytes": 47484,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "canonical": true,
+        "content_security_policy": true,
+        "html_revalidates": true
+      }
+    },
+    {
+      "path": "/spatial-scene.mjs",
+      "status": 200,
+      "bytes": 9979,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/style.css",
+      "status": 200,
+      "bytes": 21905,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/theme.css",
+      "status": 200,
+      "bytes": 3869,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/theme.mjs",
+      "status": 200,
+      "bytes": 1723,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/vendor/cartan/v1/fixture.json",
+      "status": 200,
+      "bytes": 10094,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "retained_asset_not_indexed": true
+      }
+    },
+    {
+      "path": "/vision/",
+      "status": 200,
+      "bytes": 47574,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "canonical": true,
+        "content_security_policy": true,
+        "html_revalidates": true
+      }
+    },
+    {
+      "path": "/webgl-scene.mjs",
+      "status": 200,
+      "bytes": 5389,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/workspace-shell.mjs",
+      "status": 200,
+      "bytes": 12561,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/workspace-state.mjs",
+      "status": 200,
+      "bytes": 3774,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true,
+        "module_mime": true
+      }
+    },
+    {
+      "path": "/workspace.css",
+      "status": 200,
+      "bytes": 14290,
+      "checks": {
+        "public_200": true,
+        "exact_release_bytes": true,
+        "nosniff": true,
+        "https_policy": true,
+        "not_accidentally_noindexed": true
+      }
+    },
+    {
+      "path": "/laboratory/?camera=interface&layout=separated",
+      "status": 200,
+      "checks": {
+        "state_query_served": true,
+        "canonical_ignores_presentation_query": true,
+        "exact_prerendered_view": true,
+        "index_policy_matches_route": true
+      }
+    },
+    {
+      "path": "/research/?part=isolation&camera=interface&layout=separated",
+      "status": 200,
+      "checks": {
+        "state_query_served": true,
+        "canonical_ignores_presentation_query": true,
+        "exact_prerendered_view": true,
+        "index_policy_matches_route": true
+      }
+    },
+    {
+      "path": "/?utm_source=release-review",
+      "status": 200,
+      "checks": {
+        "state_query_served": true,
+        "canonical_ignores_presentation_query": true,
+        "exact_prerendered_view": true,
+        "index_policy_matches_route": true
+      }
+    },
+    {
+      "path": "/evidence/?part=retention&from=interruption",
+      "status": 200,
+      "checks": {
+        "state_query_served": true,
+        "canonical_ignores_presentation_query": true,
+        "exact_prerendered_view": true,
+        "index_policy_matches_route": true
+      }
+    },
+    {
+      "path": "/laboratory/?part=support&panel=view&camera=profile&layout=separated&render=drawing",
+      "status": 200,
+      "checks": {
+        "state_query_served": true,
+        "canonical_ignores_presentation_query": true,
+        "exact_prerendered_view": true,
+        "index_policy_matches_route": true
+      }
+    },
+    {
+      "path": "/laboratory/?part=retention&panel=part",
+      "status": 200,
+      "checks": {
+        "state_query_served": true,
+        "canonical_ignores_presentation_query": true,
+        "exact_prerendered_view": true,
+        "index_policy_matches_route": true
+      }
+    },
+    {
+      "path": "/not-a-cartan-page/",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true,
+        "reviewed_error_page": true
+      }
+    },
+    {
+      "path": "/.env.local",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true,
+        "reviewed_error_page": true
+      }
+    },
+    {
+      "path": "/qa/hero-review.html",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true,
+        "reviewed_error_page": true
+      }
+    },
+    {
+      "path": "/release-review.html",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true,
+        "reviewed_error_page": true
+      }
+    },
+    {
+      "path": "/docs/asset-registry.json",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true,
+        "reviewed_error_page": true
+      }
+    },
+    {
+      "path": "/qa/stability-review.html",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true,
+        "reviewed_error_page": true
+      }
+    },
+    {
+      "path": "/assets/vision.jpg",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true,
+        "reviewed_error_page": true
+      }
+    },
+    {
+      "path": "/assets/module.jpg",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true,
+        "reviewed_error_page": true
+      }
+    },
+    {
+      "path": "/assets/cartan/CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4",
+      "status": 404,
+      "checks": {
+        "real_404": true,
+        "noindex": true,
+        "reviewed_error_page": true
+      }
+    },
+    {
+      "path": "/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/research/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/research",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/laboratory/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/laboratory",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/interruption/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/interruption",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/evidence/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/evidence",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/comparison/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/comparison",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/sources/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/sources",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/vision/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/vision",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/laboratory/upgrade",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/evolution/index.html",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "/evolution",
+      "status": 308,
+      "checks": {
+        "canonical_redirect": true
+      }
+    },
+    {
+      "path": "http://cartan.danielwahnich.dev/",
+      "status": 308,
+      "checks": {
+        "redirect_to_https": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-desktop-720p.mp4",
+      "range": "bytes=0-1023",
+      "status": 206,
+      "checks": {
+        "partial_content": true,
+        "content_range": true,
+        "original_range_bytes": true
+      }
+    },
+    {
+      "path": "/assets/cartan/cartan-hero-mobile-540p.mp4",
+      "range": "bytes=0-1023",
+      "status": 206,
+      "checks": {
+        "partial_content": true,
+        "content_range": true,
+        "original_range_bytes": true
+      }
+    }
+  ]
+}

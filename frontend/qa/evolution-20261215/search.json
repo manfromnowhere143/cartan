@@ -1,0 +1,104 @@
+{
+  "submitted": [
+    {
+      "property": "sc-domain:danielwahnich.dev",
+      "sitemap": "https://cartan.danielwahnich.dev/sitemap.xml",
+      "status": 204
+    },
+    {
+      "property": "https://cartan.danielwahnich.dev/",
+      "sitemap": "https://cartan.danielwahnich.dev/sitemap.xml",
+      "status": 204
+    }
+  ],
+  "processed": [
+    {
+      "property": "sc-domain:danielwahnich.dev",
+      "path": "https://cartan.danielwahnich.dev/sitemap.xml",
+      "lastDownloaded": "2026-12-15T14:09:08.368Z",
+      "isPending": false,
+      "warnings": "0",
+      "errors": "0",
+      "urls": 10
+    },
+    {
+      "property": "https://cartan.danielwahnich.dev/",
+      "path": "https://cartan.danielwahnich.dev/sitemap.xml",
+      "lastDownloaded": "2026-12-15T14:09:08.368Z",
+      "isPending": false,
+      "warnings": "0",
+      "errors": "0",
+      "urls": 10
+    }
+  ],
+  "inspection_api": {
+    "checked_at": "2026-12-15T14:11:35.899072+00:00",
+    "routes": {
+      "/": {
+        "coverageState": "Submitted and indexed",
+        "verdict": "PASS",
+        "lastCrawlTime": "2026-11-23T23:17:54Z",
+        "googleCanonical": "https://cartan.danielwahnich.dev/"
+      },
+      "/research/": {
+        "coverageState": "Submitted and indexed",
+        "verdict": "PASS",
+        "lastCrawlTime": "2026-12-14T15:04:14Z",
+        "googleCanonical": "https://cartan.danielwahnich.dev/research/"
+      },
+      "/evolution/": {
+        "coverageState": "URL is unknown to Google",
+        "verdict": "NEUTRAL"
+      },
+      "/laboratory/upgrade/": {
+        "coverageState": "Submitted and indexed",
+        "verdict": "PASS",
+        "lastCrawlTime": "2026-12-15T00:02:45Z",
+        "googleCanonical": "https://cartan.danielwahnich.dev/laboratory/upgrade/"
+      },
+      "/laboratory/": {
+        "coverageState": "URL is unknown to Google",
+        "verdict": "NEUTRAL"
+      },
+      "/interruption/": {
+        "coverageState": "URL is unknown to Google",
+        "verdict": "NEUTRAL"
+      },
+      "/evidence/": {
+        "coverageState": "Submitted and indexed",
+        "verdict": "PASS",
+        "lastCrawlTime": "2026-12-14T15:05:25Z",
+        "googleCanonical": "https://cartan.danielwahnich.dev/evidence/"
+      },
+      "/comparison/": {
+        "coverageState": "URL is unknown to Google",
+        "verdict": "NEUTRAL"
+      },
+      "/sources/": {
+        "coverageState": "URL is unknown to Google",
+        "verdict": "NEUTRAL"
+      },
+      "/vision/": {
+        "coverageState": "URL is unknown to Google",
+        "verdict": "NEUTRAL"
+      }
+    }
+  },
+  "evolution_api_followup": {
+    "checked_at": "2026-12-15T14:13:48.820824+00:00",
+    "routes": {
+      "/evolution/": {
+        "coverageState": "URL is unknown to Google",
+        "verdict": "NEUTRAL"
+      }
+    }
+  },
+  "search_console_ui": {
+    "date": "2026-12-15",
+    "path": "/evolution/",
+    "coverage": "Discovered - currently not indexed",
+    "discovery": "https://cartan.danielwahnich.dev/sitemap.xml",
+    "individual_request": "Quota Exceeded",
+    "accepted": false
+  }
+}

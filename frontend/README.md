@@ -5,7 +5,16 @@ prepared-module relationships, an interrupted exchange and a verified copy of a
 visibly synthetic evidence fixture. It does not represent validated geometry,
 measured recovery performance or flight hardware.
 
-## Source and production
+## Current production · 15 December 2026
+
+The original film is the entrance. Laboratory opens the new
+[observatory](https://cartan.danielwahnich.dev/evolution/). Follow the
+[current build and mobile checks](evolution/README.md) with
+`--evolution-release` to include the root PWA, the new study and all
+previous routes. See the [release record](qa/evolution-20261215/README.md)
+for exact source, verification, search results and rollback.
+
+## Retained December 10 baseline and December 12 recovery
 
 The live site is [cartan.danielwahnich.dev](https://cartan.danielwahnich.dev/).
 The 12 December source review recovered the retained December 10 authoring
@@ -27,7 +36,7 @@ December 1 reconstruction. [UI 016](docs/ADR-UI-016-authorized-identity-release.
 records the later authorized deployment, including the Escape correction. Its
 old production hold is historical; this review makes no new publication.
 
-## Interface
+## Earlier workspace interface
 
 The opening links to research and the laboratory. The interior maintains one
 spatial workspace with contextual reading, eight destinations, a saved light/dark
@@ -49,7 +58,7 @@ with its original assumptions and source links. It does not execute the physical
 experiment or establish later architecture findings. Missing or unmeasured outcomes do
 not become successful results.
 
-## Build and verify locally
+## Reproduce the earlier Research release
 
 No application package installation or backend service is required. From the
 repository root, use a new, empty output directory:

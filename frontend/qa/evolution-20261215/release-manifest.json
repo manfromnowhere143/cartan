@@ -1,0 +1,745 @@
+{
+  "origin": "https://cartan.danielwahnich.dev",
+  "pages": [
+    "/",
+    "/research/",
+    "/laboratory/",
+    "/interruption/",
+    "/evidence/",
+    "/comparison/",
+    "/sources/",
+    "/vision/"
+  ],
+  "research_release": true,
+  "files": {
+    "404.html": {
+      "bytes": 948,
+      "sha256": "acd60d3c4f541106394740f926eacf5249541ef164b275c688fc689b94fdd515"
+    },
+    "adapter.mjs": {
+      "bytes": 2975,
+      "sha256": "bd64a260009b7b453b00a6cf76e8f5ab43e39e1775da7fdaac3270ce7952cc89"
+    },
+    "app.mjs": {
+      "bytes": 25153,
+      "sha256": "732df62bece8556731f0a61d081513f5e54b09298301c566daf0742896142c54"
+    },
+    "assets/cartan/cartan-hero-desktop-720p.mp4": {
+      "bytes": 4039148,
+      "sha256": "e4d4b16548381a29aa0d6805091a8b43f55d3c9855e3a30a8fe5de7dddc0f113"
+    },
+    "assets/cartan/cartan-hero-mobile-540p.mp4": {
+      "bytes": 1834726,
+      "sha256": "41ca5105e4f70751c4371ff52d8e90d89db6ba42993d0b7c47748bb812cb6625"
+    },
+    "assets/cartan/cartan-hero-opening-540p.webp": {
+      "bytes": 103756,
+      "sha256": "d5d2dc31999c8c8c87160735561d9c85d4a1b2ba94f15a0e54c39eae2d2d0e44"
+    },
+    "assets/cartan/cartan-hero-opening-720p.webp": {
+      "bytes": 170212,
+      "sha256": "1ab8fd2dc4a5ede1081c823d210a9ad118d28c6d36229b7c3cea46da212cb7fa"
+    },
+    "assets/cartan/cartan-hero-poster-mobile.jpg": {
+      "bytes": 137698,
+      "sha256": "2e836745e1c3c5c99fe937dc9e78c7ead8d080e3dd2c160896e6b6f70b0844b0"
+    },
+    "assets/cartan/cartan-hero-poster.jpg": {
+      "bytes": 218870,
+      "sha256": "5b31a39ac5844fc77d649fd3cb74905e1dfe2fd27615091d1907274873afd7d1"
+    },
+    "assets/cartan-home-mark.png": {
+      "bytes": 14106,
+      "sha256": "b6ba704e92489e5ad7f99e5d58c3bd550ae48247b6e1a19e8e3d29df19685cb4"
+    },
+    "assets/cartan-logo.png": {
+      "bytes": 603552,
+      "sha256": "7f3b27e6dae623358c0761793d96af5eee1310e9177ab711c4cf3afc1b3ca3ee"
+    },
+    "assets/icons/apple-touch-icon.png": {
+      "bytes": 3011,
+      "sha256": "852b293522e2ac577709f30ff5ade478836c36a98c6eb01402600f50a51a0d61"
+    },
+    "assets/icons/cartan-192.png": {
+      "bytes": 5428,
+      "sha256": "555e2012bd02487110af4e8339c9b00004f5f00f11fef809875351d451863ca4"
+    },
+    "assets/icons/cartan-512.png": {
+      "bytes": 14779,
+      "sha256": "473bc0b7e48cd6a1ed13d20bd9e461a3d6b8a85387e900526b9571994fff140a"
+    },
+    "assets/icons/cartan-maskable.png": {
+      "bytes": 7367,
+      "sha256": "33177f1d4e1fed33aff88daeca23732e734227e89a3ddb0c6c9dc8b60db12557"
+    },
+    "assets/icons/favicon.svg": {
+      "bytes": 401,
+      "sha256": "10f78a157f8edfa4e0d14a3ba51cfd5fdbbf81987388a275e3457919df526069"
+    },
+    "assets/scenes/assembly.png": {
+      "bytes": 2459429,
+      "sha256": "da669be21c8fbeded42e8b76e4cf7b553f804a1e9228f7d7f7fa832c0ded9246"
+    },
+    "cartan-sw.js": {
+      "bytes": 7341,
+      "sha256": "811c72b61b30c121d29a06d2c9747f84392b9a0b8e70cae249d6a088d02dfa41"
+    },
+    "comparison/index.html": {
+      "bytes": 47462,
+      "sha256": "e5babbb0a819d3d38dc22baf053c58095a9d8d5aeecf41f3da517ca0b3ec9a92"
+    },
+    "contract-adapter.mjs": {
+      "bytes": 3300,
+      "sha256": "3efec8a902592de163489726e84f6a560364644f55d8ea84ef41bf6c3f30084d"
+    },
+    "evidence/index.html": {
+      "bytes": 47549,
+      "sha256": "7cd39c6d6583318e0691fcd8a1d0325bcdfece207f79117685893fc19eccc2e9"
+    },
+    "evolution/BufferGeometryUtils.js": {
+      "bytes": 37724,
+      "sha256": "6d4f4f989a5f7e810522aaa36292205e3674878eed9810563417bd13ab9ba4f2"
+    },
+    "evolution/RoundedBoxGeometry.js": {
+      "bytes": 6482,
+      "sha256": "8b982e6cf69d31b81b41b4b314c1d198f02eb13528b0973993309ab76226df1a"
+    },
+    "evolution/THREE-LICENSE.txt": {
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    "evolution/index.html": {
+      "bytes": 16304,
+      "sha256": "0c63ab28c50d86b068ae1e4789c32533c4f8313fe5813c81aba759c5ca593dae"
+    },
+    "evolution/limb.webp": {
+      "bytes": 117230,
+      "sha256": "264ff8546048ceaa4b60145ae988ffe1e58ab2558461b7446e5fc737fb2b70f2"
+    },
+    "evolution/observatory.jpg": {
+      "bytes": 137956,
+      "sha256": "dae09ef8a702e98343949243375169eb51ce0591c4e027d088c4b204dfb65e64"
+    },
+    "evolution/observatory.mjs": {
+      "bytes": 13655,
+      "sha256": "a573ddb7f299c8b6b99caae027e9d1b7667e7f57f7ba7b96e3d2f74af8c6fcd2"
+    },
+    "evolution/orbit-1.webp": {
+      "bytes": 120318,
+      "sha256": "a57ceadde38ccd78b244794e75079ca7f0124b94ea146594967efeec897723eb"
+    },
+    "evolution/orbit-2.webp": {
+      "bytes": 130678,
+      "sha256": "f937444f49369ae7539a7ab0df38b98a4e4be3b938db55476ae0af40b1e387d7"
+    },
+    "evolution/orbit-3.webp": {
+      "bytes": 132114,
+      "sha256": "ac3436d0015cec5c105bdb2a266a430d124d8b7d464f89bebad937fde300fce2"
+    },
+    "evolution/orbit-sky.webp": {
+      "bytes": 74820,
+      "sha256": "16252ee3526eec788ef0b12dc5aa9b1e3f596ac65496f54820a8edf958f8b7e3"
+    },
+    "evolution/orbit.webp": {
+      "bytes": 120858,
+      "sha256": "dfd8bd2de36a5a010bd4c1d85c03c981b7e992f45a22588f576653a9c5b1892c"
+    },
+    "evolution/pwa.mjs": {
+      "bytes": 1794,
+      "sha256": "636feeaa417a721fffa61fd005be915a38e4de575f27327767a79c54f3006627"
+    },
+    "evolution/results.mjs": {
+      "bytes": 1595,
+      "sha256": "4ff296928b5d827f787a3b428f5e3379a5bfef549b3c6592b7f49cf1b20191b2"
+    },
+    "evolution/scene.mjs": {
+      "bytes": 12199,
+      "sha256": "571a4eb9b225f64341e261582297ffec6a9e077cee1fad50f2ecbd050fbad828"
+    },
+    "evolution/state.mjs": {
+      "bytes": 4431,
+      "sha256": "d9d73aff3169fcf25a0ac7aedbe0811f4431ea0bf64fcae9f2392c33b6c93ec4"
+    },
+    "evolution/static.css": {
+      "bytes": 206,
+      "sha256": "cd131b269b6f044f1224c8bebac0ff83dc844e10e9193661c671614f08c42e43"
+    },
+    "evolution/study.css": {
+      "bytes": 32233,
+      "sha256": "23adea10b5e189d49cc638a5656dc71405e06e137ae5812b03f66af10d91fda9"
+    },
+    "evolution/study.mjs": {
+      "bytes": 25882,
+      "sha256": "ebb16c7fd510124d6e2ed5f6afb738db40cc9f71b12cd200f1944bab7725cc61"
+    },
+    "evolution/three.core.js": {
+      "bytes": 1458113,
+      "sha256": "9edde002b066a9a05676a6127f67735b62baf399bdea529f2f7e31657da769e6"
+    },
+    "evolution/three.module.js": {
+      "bytes": 662772,
+      "sha256": "9052042d676cb0fdc1ddfefe193053f34b7ac0513a616fdac4535d49987812ea"
+    },
+    "focus-presentation.mjs": {
+      "bytes": 3946,
+      "sha256": "3e36b95d1d3900d1b2c9ed09ddd6c4e57c8e40f0cdb66d0d9a162f46122f86a1"
+    },
+    "hero-controller.mjs": {
+      "bytes": 4772,
+      "sha256": "e6cead992a887c6a9afab0ee5bb20c6c5f0c32a63a7f12a8e0a7354e791e3022"
+    },
+    "home-refinement.css": {
+      "bytes": 5085,
+      "sha256": "8950fb37408e5c8ba634da15fde716e80a55c33dc56cd497b5c252af1700fe03"
+    },
+    "index.html": {
+      "bytes": 47933,
+      "sha256": "b73660021bedf1d3b55c4b9c4ddb1c947ee0e9524a4b4fb447ee4336890c7445"
+    },
+    "interior.css": {
+      "bytes": 11628,
+      "sha256": "18da63c284c8a0e1293c4377d8e878e530d1c93aa5b79d6f31c293278326dc43"
+    },
+    "interruption/index.html": {
+      "bytes": 47579,
+      "sha256": "9c2132048a5194674adfa7ff6cd3d76cb8a8fd7dec0c1a98ce459046a28b9556"
+    },
+    "lab-refinement.css": {
+      "bytes": 6813,
+      "sha256": "ad6480ba8d054b0b8c4688704e11d71f87a52b26e78e5d9fa381bda278a2d481"
+    },
+    "laboratory/index.html": {
+      "bytes": 47591,
+      "sha256": "2836d1007ba8f99b1eb2510ee965d2682aa5d2591c4fcc7c2dd237579ef91327"
+    },
+    "laboratory/upgrade/case-data.mjs": {
+      "bytes": 3448,
+      "sha256": "91dda72cbf39b992e50c56af6c338199a4deba0d34ae838ac92998a0e947773e"
+    },
+    "laboratory/upgrade/icons/apple-touch-icon.png": {
+      "bytes": 3011,
+      "sha256": "852b293522e2ac577709f30ff5ade478836c36a98c6eb01402600f50a51a0d61"
+    },
+    "laboratory/upgrade/icons/icon-192.png": {
+      "bytes": 5428,
+      "sha256": "555e2012bd02487110af4e8339c9b00004f5f00f11fef809875351d451863ca4"
+    },
+    "laboratory/upgrade/icons/icon-512.png": {
+      "bytes": 14779,
+      "sha256": "473bc0b7e48cd6a1ed13d20bd9e461a3d6b8a85387e900526b9571994fff140a"
+    },
+    "laboratory/upgrade/icons/maskable-512.png": {
+      "bytes": 7367,
+      "sha256": "33177f1d4e1fed33aff88daeca23732e734227e89a3ddb0c6c9dc8b60db12557"
+    },
+    "laboratory/upgrade/index.html": {
+      "bytes": 49136,
+      "sha256": "84976876747c87366c802f37ca1e665481e1e482ce6f39604fb5aa95124a3f84"
+    },
+    "laboratory/upgrade/lab.css": {
+      "bytes": 21172,
+      "sha256": "99c30763a3dc5924d931d67d8b6fef08cacf5bb396def0825d7f721d349954c8"
+    },
+    "laboratory/upgrade/lab.mjs": {
+      "bytes": 7186,
+      "sha256": "c6ea9e318744c74a0c631397584842108ceb05f053a2a52cefe25a92772bc65f"
+    },
+    "laboratory/upgrade/manifest.webmanifest": {
+      "bytes": 609,
+      "sha256": "e196d592c7eb8954fa78506f82b2d7d5179c4cff6a4602f8637ac4dceb5345ed"
+    },
+    "laboratory/upgrade/model.mjs": {
+      "bytes": 6618,
+      "sha256": "e2d6c40b4ca782f60c6fe5cf29dced72c03c54739cb4b8a32b2b68d18462f849"
+    },
+    "laboratory/upgrade/pwa.mjs": {
+      "bytes": 1245,
+      "sha256": "17d996bddccb397e52c9227dcb88111a4b1282f9d074393045ca3d00dbbdb8f4"
+    },
+    "laboratory/upgrade/sw.js": {
+      "bytes": 2647,
+      "sha256": "d5798a0864649c1954793199403ae612d90883dbd341f2b6875d8d2c1a3aafaf"
+    },
+    "llms.txt": {
+      "bytes": 2930,
+      "sha256": "99bcf0d674f442d62836919087928231eefdae5da6dd030f02e7d77abb5da843"
+    },
+    "research/index.html": {
+      "bytes": 16060,
+      "sha256": "bf658c1171e4c5776cc6f510a6c772459995032047a47c34c054a95616373bc6"
+    },
+    "research/study.css": {
+      "bytes": 21172,
+      "sha256": "99c30763a3dc5924d931d67d8b6fef08cacf5bb396def0825d7f721d349954c8"
+    },
+    "research/study.mjs": {
+      "bytes": 2412,
+      "sha256": "c5157cc268b068efd07fa54ce7ff384558d79da70d4345da759faf4643ac12e5"
+    },
+    "research/workspace.html": {
+      "bytes": 47549,
+      "sha256": "d066a70f349a7e23cf72e14a626c0808bbdc07c4097e25780a7bebd4ec19ed3c"
+    },
+    "robots.txt": {
+      "bytes": 78,
+      "sha256": "1914e8e5e0a3eb6ed12ddde084341dcff63526fd8066b8c2e32e9fe732769bf1"
+    },
+    "routes.mjs": {
+      "bytes": 4925,
+      "sha256": "86210ca39ab5c546c3aa44d5120d567c4bfd65373d4fc397ae790fd75dc1d3fe"
+    },
+    "scene-annotation.mjs": {
+      "bytes": 2106,
+      "sha256": "03241ff5f1d363cdd6bbde9dffa95912c02c0a6e885f1636cf6ec19b4edd135e"
+    },
+    "scene-geometry.mjs": {
+      "bytes": 6417,
+      "sha256": "d53e6c61fc4f20ecd967cecf9fa332d738e6be46acbe0813befd290d790b1e98"
+    },
+    "scene-picking.mjs": {
+      "bytes": 1289,
+      "sha256": "d4fbdf0af9ded297004f8fe66d414ccb9172938165309367411c76a61ea5dd88"
+    },
+    "site.webmanifest": {
+      "bytes": 988,
+      "sha256": "4bfb8904a6e88c24dd34c6287b4d14976d75a501c477a5f389e0910226861045"
+    },
+    "sitemap.xml": {
+      "bytes": 883,
+      "sha256": "80908cf8309632739370bc11440d79900c31230aa8592a516fd2b7ad0b8a6554"
+    },
+    "sources/index.html": {
+      "bytes": 47484,
+      "sha256": "2fd0c2163b97574b725e4e9e6d82abd78b77952116adfc7e85c86a23a8c9e7b0"
+    },
+    "spatial-scene.mjs": {
+      "bytes": 9979,
+      "sha256": "a2e1fde70338cc3c66a5e058226087d990d4f7ce27fde181bd3a1f24733e8498"
+    },
+    "style.css": {
+      "bytes": 21905,
+      "sha256": "4c1c2eed30e63d7bbaa46afacf5149284d2993393677e0aaa263d9b73ffa820b"
+    },
+    "theme.css": {
+      "bytes": 3869,
+      "sha256": "4841794be68cfdae149ddf671179131ec9c15337f24f23fc363e35c6ef0c6ca0"
+    },
+    "theme.mjs": {
+      "bytes": 1723,
+      "sha256": "a922938ca497323ff0ad95435777acfc12564bb8f5b49b5c015221db80dae4f9"
+    },
+    "vendor/cartan/v1/fixture.json": {
+      "bytes": 10094,
+      "sha256": "b231fa24f057ce647dbf282ed8233fc88d0bbbed579995213306edac30e65d44"
+    },
+    "vision/index.html": {
+      "bytes": 47574,
+      "sha256": "048a1689957f8f741f43fca58ed72d40fa9eacfc7facca308ba239252dfa7042"
+    },
+    "webgl-scene.mjs": {
+      "bytes": 5389,
+      "sha256": "a3c8d237d109b3595a7dbec22813c42dfbf24f8f523f28b446cc118968dce13f"
+    },
+    "workspace-shell.mjs": {
+      "bytes": 12561,
+      "sha256": "37964ad5dbfc7f1e5a5bedfcde09563f5b29a95dfc298720a1848e659fd155e4"
+    },
+    "workspace-state.mjs": {
+      "bytes": 3774,
+      "sha256": "6dbec373d5cdd0a54af9f1377920bccdfc79a5c085435bfe1811120fea933149"
+    },
+    "workspace.css": {
+      "bytes": 14290,
+      "sha256": "98aa176d823d82d00ddfab36c5406400b09163c1d5b43f1a368f079514c46564"
+    }
+  },
+  "bytes": 13439100,
+  "config_sha256": "0142a87bcf7ac34a2fd427d850e9fc885b6bc59003f4e6c010a30385932010bb",
+  "evolution_release": true,
+  "schema": "cartan.release.v2",
+  "source": {
+    "base_commit": "9c63761cae9a0d2fb45d000467f90e91698a396f",
+    "source_commit": "9c63761cae9a0d2fb45d000467f90e91698a396f",
+    "worktree_state": "clean",
+    "input_scope": "frontend build/runtime/assets; excludes docs, tests and QA",
+    "inputs": {
+      "frontend/adapter.mjs": {
+        "sha256": "bd64a260009b7b453b00a6cf76e8f5ab43e39e1775da7fdaac3270ce7952cc89",
+        "bytes": 2975
+      },
+      "frontend/app.mjs": {
+        "sha256": "82860d7ad3048359d21d26428a8feac235fc132d58993b7e6b8c2c2ff966afb9",
+        "bytes": 24715
+      },
+      "frontend/assets/cartan/CARTAN-Built-to-Change-Revised-Silent-21s-1080p.mp4": {
+        "sha256": "d4d00b3a4bd62e166396828d89e9eb9d3fb6056f31ebe960b89b2b2df7030ec0",
+        "bytes": 19481715
+      },
+      "frontend/assets/cartan/cartan-hero-desktop-720p.mp4": {
+        "sha256": "e4d4b16548381a29aa0d6805091a8b43f55d3c9855e3a30a8fe5de7dddc0f113",
+        "bytes": 4039148
+      },
+      "frontend/assets/cartan/cartan-hero-mobile-540p.mp4": {
+        "sha256": "41ca5105e4f70751c4371ff52d8e90d89db6ba42993d0b7c47748bb812cb6625",
+        "bytes": 1834726
+      },
+      "frontend/assets/cartan/cartan-hero-opening-540p.webp": {
+        "sha256": "d5d2dc31999c8c8c87160735561d9c85d4a1b2ba94f15a0e54c39eae2d2d0e44",
+        "bytes": 103756
+      },
+      "frontend/assets/cartan/cartan-hero-opening-720p.webp": {
+        "sha256": "1ab8fd2dc4a5ede1081c823d210a9ad118d28c6d36229b7c3cea46da212cb7fa",
+        "bytes": 170212
+      },
+      "frontend/assets/cartan/cartan-hero-poster-mobile.jpg": {
+        "sha256": "2e836745e1c3c5c99fe937dc9e78c7ead8d080e3dd2c160896e6b6f70b0844b0",
+        "bytes": 137698
+      },
+      "frontend/assets/cartan/cartan-hero-poster.jpg": {
+        "sha256": "5b31a39ac5844fc77d649fd3cb74905e1dfe2fd27615091d1907274873afd7d1",
+        "bytes": 218870
+      },
+      "frontend/assets/cartan-home-mark.png": {
+        "sha256": "b6ba704e92489e5ad7f99e5d58c3bd550ae48247b6e1a19e8e3d29df19685cb4",
+        "bytes": 14106
+      },
+      "frontend/assets/cartan-logo.png": {
+        "sha256": "7f3b27e6dae623358c0761793d96af5eee1310e9177ab711c4cf3afc1b3ca3ee",
+        "bytes": 603552
+      },
+      "frontend/assets/film-review.mp4": {
+        "sha256": "22d4bce9d5489a488daec8bb76be942e109c6cab042c1fea04fb41858b25a416",
+        "bytes": 4375571
+      },
+      "frontend/assets/hero-loop.mp4": {
+        "sha256": "bc323738390b18cb42e610d08ec8e962d5c20c54719113cfa0d2736b22153312",
+        "bytes": 3047614
+      },
+      "frontend/assets/hero.jpg": {
+        "sha256": "c5ac63b0758406418e1f9627df4f3aad6af525d9827876e5b8d2b6dcd40cc816",
+        "bytes": 220752
+      },
+      "frontend/assets/icons/favicon.svg": {
+        "sha256": "10f78a157f8edfa4e0d14a3ba51cfd5fdbbf81987388a275e3457919df526069",
+        "bytes": 401
+      },
+      "frontend/assets/module.jpg": {
+        "sha256": "1c824515427acaf88093a527c47ab914845fabc3da9135657c7cadeb3ea7d9fc",
+        "bytes": 168913
+      },
+      "frontend/assets/scenes/assembly.png": {
+        "sha256": "da669be21c8fbeded42e8b76e4cf7b553f804a1e9228f7d7f7fa832c0ded9246",
+        "bytes": 2459429
+      },
+      "frontend/assets/vision.jpg": {
+        "sha256": "c8e3e4724494b91320115039b63e263da3c6fb8ac4e36f5fe6d9cb7117c6753c",
+        "bytes": 194676
+      },
+      "frontend/contract-adapter.mjs": {
+        "sha256": "3efec8a902592de163489726e84f6a560364644f55d8ea84ef41bf6c3f30084d",
+        "bytes": 3300
+      },
+      "frontend/data/contract-pin.json": {
+        "sha256": "27e8ba3691a10370ac89362c62ca4e367a25612f5f9e9087b3dcabf2ceecc6f6",
+        "bytes": 388
+      },
+      "frontend/data/fixture.json": {
+        "sha256": "77d9cb7d23763e1c3fbfa7ce5d7e905da6cf85cf2b713fe55816344ac225656e",
+        "bytes": 1123
+      },
+      "frontend/evidence-aperture.css": {
+        "sha256": "fec76913dc47159906654e9dcb1566455fd13eab7cb0d3184dc1e72bfbb534c2",
+        "bytes": 9061
+      },
+      "frontend/evidence-aperture.mjs": {
+        "sha256": "9ce75a70121ed3f53952b4705b8c17522717ccf553a6feb5048e141dc1cc4510",
+        "bytes": 11293
+      },
+      "frontend/evolution/index.html": {
+        "sha256": "d5c003f5ab34fa693788ca377394714e48a3c7405b9fd4751582ffc37c2e24fc",
+        "bytes": 12896
+      },
+      "frontend/evolution/limb.webp": {
+        "sha256": "264ff8546048ceaa4b60145ae988ffe1e58ab2558461b7446e5fc737fb2b70f2",
+        "bytes": 117230
+      },
+      "frontend/evolution/observatory.jpg": {
+        "sha256": "dae09ef8a702e98343949243375169eb51ce0591c4e027d088c4b204dfb65e64",
+        "bytes": 137956
+      },
+      "frontend/evolution/observatory.mjs": {
+        "sha256": "9c647e9603b34ded4f1347a1b904a8027df3b8f855de610a5274531491a304fb",
+        "bytes": 13643
+      },
+      "frontend/evolution/orbit-1.webp": {
+        "sha256": "a57ceadde38ccd78b244794e75079ca7f0124b94ea146594967efeec897723eb",
+        "bytes": 120318
+      },
+      "frontend/evolution/orbit-2.webp": {
+        "sha256": "f937444f49369ae7539a7ab0df38b98a4e4be3b938db55476ae0af40b1e387d7",
+        "bytes": 130678
+      },
+      "frontend/evolution/orbit-3.webp": {
+        "sha256": "ac3436d0015cec5c105bdb2a266a430d124d8b7d464f89bebad937fde300fce2",
+        "bytes": 132114
+      },
+      "frontend/evolution/orbit-sky.webp": {
+        "sha256": "16252ee3526eec788ef0b12dc5aa9b1e3f596ac65496f54820a8edf958f8b7e3",
+        "bytes": 74820
+      },
+      "frontend/evolution/orbit.webp": {
+        "sha256": "dfd8bd2de36a5a010bd4c1d85c03c981b7e992f45a22588f576653a9c5b1892c",
+        "bytes": 120858
+      },
+      "frontend/evolution/package-lock.json": {
+        "sha256": "9533d96adcd4d480c6fa1840d58c62d1dff8337e5f4105bafcf3ca7beaad21cd",
+        "bytes": 542
+      },
+      "frontend/evolution/package.json": {
+        "sha256": "e3eb373f88c60d8f64aeffcea4599f345431697ccba146b068f82e92abbbcf75",
+        "bytes": 144
+      },
+      "frontend/evolution/pwa.mjs": {
+        "sha256": "636feeaa417a721fffa61fd005be915a38e4de575f27327767a79c54f3006627",
+        "bytes": 1794
+      },
+      "frontend/evolution/scene.mjs": {
+        "sha256": "768f0fa48d1840581dedf37702a0c639f1035f42632d0aa6b1fabfe9d2495d50",
+        "bytes": 12187
+      },
+      "frontend/evolution/site.webmanifest": {
+        "sha256": "4bfb8904a6e88c24dd34c6287b4d14976d75a501c477a5f389e0910226861045",
+        "bytes": 988
+      },
+      "frontend/evolution/state.mjs": {
+        "sha256": "d9d73aff3169fcf25a0ac7aedbe0811f4431ea0bf64fcae9f2392c33b6c93ec4",
+        "bytes": 4431
+      },
+      "frontend/evolution/static.css": {
+        "sha256": "cd131b269b6f044f1224c8bebac0ff83dc844e10e9193661c671614f08c42e43",
+        "bytes": 206
+      },
+      "frontend/evolution/study.css": {
+        "sha256": "23adea10b5e189d49cc638a5656dc71405e06e137ae5812b03f66af10d91fda9",
+        "bytes": 32233
+      },
+      "frontend/evolution/study.mjs": {
+        "sha256": "ebb16c7fd510124d6e2ed5f6afb738db40cc9f71b12cd200f1944bab7725cc61",
+        "bytes": 25882
+      },
+      "frontend/evolution/sw.js": {
+        "sha256": "de498b6050e5d5d16b847f2452e6567729a75f531e9aaa790b4e21f440baf54a",
+        "bytes": 2543
+      },
+      "frontend/focus-presentation.mjs": {
+        "sha256": "3e36b95d1d3900d1b2c9ed09ddd6c4e57c8e40f0cdb66d0d9a162f46122f86a1",
+        "bytes": 3946
+      },
+      "frontend/hero-controller.mjs": {
+        "sha256": "e6cead992a887c6a9afab0ee5bb20c6c5f0c32a63a7f12a8e0a7354e791e3022",
+        "bytes": 4772
+      },
+      "frontend/home-refinement.css": {
+        "sha256": "8950fb37408e5c8ba634da15fde716e80a55c33dc56cd497b5c252af1700fe03",
+        "bytes": 5085
+      },
+      "frontend/index.html": {
+        "sha256": "9477de8c1953ad69d52b81029ca798bc286c1b33f835001934335c21345a1ef5",
+        "bytes": 44132
+      },
+      "frontend/interior.css": {
+        "sha256": "18da63c284c8a0e1293c4377d8e878e530d1c93aa5b79d6f31c293278326dc43",
+        "bytes": 11628
+      },
+      "frontend/lab-refinement.css": {
+        "sha256": "ad6480ba8d054b0b8c4688704e11d71f87a52b26e78e5d9fa381bda278a2d481",
+        "bytes": 6813
+      },
+      "frontend/release/build_site.py": {
+        "sha256": "e150f52ce0949107ec24c4be10f086cd07194580012de719c6c483d5b1bebdbc",
+        "bytes": 15134
+      },
+      "frontend/release/evolution.py": {
+        "sha256": "61205a6aed916f0aef2b9a6e66dbb53e3f8a958395878ce9f122a35e0e6863ec",
+        "bytes": 13717
+      },
+      "frontend/release/search_console.py": {
+        "sha256": "21e97398009f92cc46507c898486541d56d208da326eeeaf39d11b9598d870e5",
+        "bytes": 6492
+      },
+      "frontend/release/source_identity.py": {
+        "sha256": "4cb220ec8df05a90bd412ec47d9cd2e5b9bb25ba29d0dc3f03006450f7bce57e",
+        "bytes": 3926
+      },
+      "frontend/release/verify_deployment.py": {
+        "sha256": "42d2cf0dee35b2744b70ee9e973ed3fb7261dc6852f9a1306f38e185683e0a6e",
+        "bytes": 3986
+      },
+      "frontend/release/verify_package.py": {
+        "sha256": "9c68f8466edebbbe55f75f3e6e08384c932461f2118c098680355ba3142561f8",
+        "bytes": 9830
+      },
+      "frontend/release/verify_publication.py": {
+        "sha256": "bdd78d92dc516accd54e6c45cf11342656cabf889ccda965d5de2e3ce3a0fdf7",
+        "bytes": 6262
+      },
+      "frontend/research-page/index.html": {
+        "sha256": "652fe705e7e0c247414f541536a1220048b1e5443885539bb15e2147754d6624",
+        "bytes": 12168
+      },
+      "frontend/research-page/study.css": {
+        "sha256": "99c30763a3dc5924d931d67d8b6fef08cacf5bb396def0825d7f721d349954c8",
+        "bytes": 21172
+      },
+      "frontend/research-page/study.mjs": {
+        "sha256": "c5157cc268b068efd07fa54ce7ff384558d79da70d4345da759faf4643ac12e5",
+        "bytes": 2412
+      },
+      "frontend/routes.mjs": {
+        "sha256": "86210ca39ab5c546c3aa44d5120d567c4bfd65373d4fc397ae790fd75dc1d3fe",
+        "bytes": 4925
+      },
+      "frontend/scene-annotation.mjs": {
+        "sha256": "03241ff5f1d363cdd6bbde9dffa95912c02c0a6e885f1636cf6ec19b4edd135e",
+        "bytes": 2106
+      },
+      "frontend/scene-geometry.mjs": {
+        "sha256": "d53e6c61fc4f20ecd967cecf9fa332d738e6be46acbe0813befd290d790b1e98",
+        "bytes": 6417
+      },
+      "frontend/scene-picking.mjs": {
+        "sha256": "d4fbdf0af9ded297004f8fe66d414ccb9172938165309367411c76a61ea5dd88",
+        "bytes": 1289
+      },
+      "frontend/seo.json": {
+        "sha256": "853c3e105d95bb08d886dafa35566eae1143c2d1228482c7a2529f6b292b29aa",
+        "bytes": 2623
+      },
+      "frontend/spatial-scene.mjs": {
+        "sha256": "a2e1fde70338cc3c66a5e058226087d990d4f7ce27fde181bd3a1f24733e8498",
+        "bytes": 9979
+      },
+      "frontend/style.css": {
+        "sha256": "4c1c2eed30e63d7bbaa46afacf5149284d2993393677e0aaa263d9b73ffa820b",
+        "bytes": 21905
+      },
+      "frontend/theme.css": {
+        "sha256": "4841794be68cfdae149ddf671179131ec9c15337f24f23fc363e35c6ef0c6ca0",
+        "bytes": 3869
+      },
+      "frontend/theme.mjs": {
+        "sha256": "a922938ca497323ff0ad95435777acfc12564bb8f5b49b5c015221db80dae4f9",
+        "bytes": 1723
+      },
+      "frontend/upgrade-lab/case-data.mjs": {
+        "sha256": "91dda72cbf39b992e50c56af6c338199a4deba0d34ae838ac92998a0e947773e",
+        "bytes": 3448
+      },
+      "frontend/upgrade-lab/icons/apple-touch-icon.png": {
+        "sha256": "852b293522e2ac577709f30ff5ade478836c36a98c6eb01402600f50a51a0d61",
+        "bytes": 3011
+      },
+      "frontend/upgrade-lab/icons/icon-192.png": {
+        "sha256": "555e2012bd02487110af4e8339c9b00004f5f00f11fef809875351d451863ca4",
+        "bytes": 5428
+      },
+      "frontend/upgrade-lab/icons/icon-512.png": {
+        "sha256": "473bc0b7e48cd6a1ed13d20bd9e461a3d6b8a85387e900526b9571994fff140a",
+        "bytes": 14779
+      },
+      "frontend/upgrade-lab/icons/maskable-512.png": {
+        "sha256": "33177f1d4e1fed33aff88daeca23732e734227e89a3ddb0c6c9dc8b60db12557",
+        "bytes": 7367
+      },
+      "frontend/upgrade-lab/index.html": {
+        "sha256": "71da6257702b2257d305189da2faff7b2ae54b27289261410c73bd255305720a",
+        "bytes": 10380
+      },
+      "frontend/upgrade-lab/lab.css": {
+        "sha256": "99c30763a3dc5924d931d67d8b6fef08cacf5bb396def0825d7f721d349954c8",
+        "bytes": 21172
+      },
+      "frontend/upgrade-lab/lab.mjs": {
+        "sha256": "c6ea9e318744c74a0c631397584842108ceb05f053a2a52cefe25a92772bc65f",
+        "bytes": 7186
+      },
+      "frontend/upgrade-lab/manifest.webmanifest": {
+        "sha256": "e196d592c7eb8954fa78506f82b2d7d5179c4cff6a4602f8637ac4dceb5345ed",
+        "bytes": 609
+      },
+      "frontend/upgrade-lab/model.mjs": {
+        "sha256": "e2d6c40b4ca782f60c6fe5cf29dced72c03c54739cb4b8a32b2b68d18462f849",
+        "bytes": 6618
+      },
+      "frontend/upgrade-lab/public-entry.js": {
+        "sha256": "e21e8a884211044100cb39ac11969de637e917f0e45cbf7bf3f4bbdc6107ca25",
+        "bytes": 401
+      },
+      "frontend/upgrade-lab/pwa.mjs": {
+        "sha256": "17d996bddccb397e52c9227dcb88111a4b1282f9d074393045ca3d00dbbdb8f4",
+        "bytes": 1245
+      },
+      "frontend/upgrade-lab/sw.js": {
+        "sha256": "32925ff037402f7c06b5322f526d2341801d8451b095179dc0101428fe7efd3e",
+        "bytes": 2645
+      },
+      "frontend/vendor/cartan/v1/SHA256SUMS.json": {
+        "sha256": "6a20a83c78b8f763a4bc83d7f01e819191b1af162f8a484683841962dcf63697",
+        "bytes": 342
+      },
+      "frontend/vendor/cartan/v1/fixture.json": {
+        "sha256": "b231fa24f057ce647dbf282ed8233fc88d0bbbed579995213306edac30e65d44",
+        "bytes": 10094
+      },
+      "frontend/vendor/cartan/v1/schema.json": {
+        "sha256": "a3b80883a7ce92bea4dcac44ff50103b8acdd66018f9cbe2105237c9ff7e01fd",
+        "bytes": 22910
+      },
+      "frontend/vendor/cartan/v1/validate.py": {
+        "sha256": "76cad93c36725d8358d2b9373702d29f1fcc175178ddb2ca78125691f85ba7a2",
+        "bytes": 7405
+      },
+      "frontend/webgl-scene.mjs": {
+        "sha256": "a3c8d237d109b3595a7dbec22813c42dfbf24f8f523f28b446cc118968dce13f",
+        "bytes": 5389
+      },
+      "frontend/workspace-shell.mjs": {
+        "sha256": "37964ad5dbfc7f1e5a5bedfcde09563f5b29a95dfc298720a1848e659fd155e4",
+        "bytes": 12561
+      },
+      "frontend/workspace-state.mjs": {
+        "sha256": "6dbec373d5cdd0a54af9f1377920bccdfc79a5c085435bfe1811120fea933149",
+        "bytes": 3774
+      },
+      "frontend/workspace.css": {
+        "sha256": "98aa176d823d82d00ddfab36c5406400b09163c1d5b43f1a368f079514c46564",
+        "bytes": 14290
+      }
+    },
+    "inputs_sha256": "62738abced395a21d9ddbe4ecf5605053cb5dbbad88f810c5d47154e7f29a6b8"
+  },
+  "build_options": {
+    "upgrade_preview": true,
+    "laboratory_release": true,
+    "research_release": true,
+    "evolution_release": true
+  },
+  "toolchain": {
+    "python": "3.14.2",
+    "node": "v24.18.0"
+  },
+  "public_routes": [
+    "/",
+    "/research/",
+    "/laboratory/",
+    "/interruption/",
+    "/evidence/",
+    "/comparison/",
+    "/sources/",
+    "/vision/",
+    "/laboratory/upgrade/",
+    "/evolution/"
+  ],
+  "route_manifest_sha256": "1e081f00e1e14747d6a9b76b2d27d7c90a150f27a45481f4ab30eef690e3c674",
+  "build_id": "0f564e580b085d5480e28e00bdd62c47217901be6f16fcfad9e754dae8a05d4b"
+}

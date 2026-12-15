@@ -1,0 +1,44 @@
+{
+  "source": "9c63761cae9a0d2fb45d000467f90e91698a396f",
+  "build_id": "0f564e580b085d5480e28e00bdd62c47217901be6f16fcfad9e754dae8a05d4b",
+  "origin": "https://cartan.danielwahnich.dev",
+  "deployment": "dpl_9gV9SEUzm7muE767J1y7zFdx2J8R",
+  "rollback": "dpl_DCQAtZ2bwqqSHDDS2XgRiQo9h8ZX",
+  "static_files": 85,
+  "static_bytes": 13439100,
+  "canonical_pages": 10,
+  "offline_files": 53,
+  "offline_bytes": 4132484,
+  "local_artifacts": [
+    {
+      "name": "CARTAN-Observatory.html",
+      "bytes": 9896702,
+      "sha256": "225ed50badc548ae8560aa3b268bfc0a26acc93691f5438d4eeae79c6de9e09a"
+    },
+    {
+      "name": "Daniel-portfolio-CARTAN.patch",
+      "bytes": 8454,
+      "sha256": "ee12057c782022997eeac7c9407cc3a622a43b26bae6fb7dac3bc2dc934a1965"
+    }
+  ],
+  "checks_passed": {
+    "node": 79,
+    "release_identity": 7,
+    "negative_fixtures_rejected": 16,
+    "package": 748,
+    "protected_candidate": 395,
+    "public": 566,
+    "search_audit": 271
+  },
+  "records_sha256": {
+    "candidate-http.json": "dea3ee5471b2e73f3f8c859afa0afa6d855afdbf852b205b60f9aa1b5bbe5090",
+    "chromium-compare.jpg": "c7d3e37b4d694103d6cbc25e478fa539857974dbd65f811dd374221c7f9390e2",
+    "chromium-mobile.jpg": "534b1a32e1b92d65fff6aaa4e2c56e85fc83b29a376db92d0fa40a5d9ce3d7e6",
+    "identity-audit.json": "3e81c2c3dbe313cd50ff263b8941d51a76adb075bcca525cfbcda1db7c7e74cd",
+    "package-verification.json": "7f5126f02673894048740490d52a7a1c385b0af8f05f0c4c88888a1f01312ad0",
+    "public-http.json": "eb1f36d82e975314ba102f6f012ac7f241ce604684aa621b7142251a8b45769d",
+    "release-manifest.json": "e8708cec15340af00b6c94f501176926127c9bf145c27498d48e1bed5cc5ff40",
+    "search.json": "c2b35dadf20ab997bbe04915e1ae38e3b308795b0c2929c7296b9e6daaf13458",
+    "webkit-844.jpg": "33190ec42a83c6b693d9875a4f02155e191c0c0a11857158701e247aaac0090a"
+  }
+}
