@@ -1,0 +1,41 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: How research results reach the Observatory
+    accDescr: Earlier exchange models, the RCA and ECA series, and the foundations studies retain separate assumptions and checks. The Observatory build verifies three records against one research revision. The earlier exchange viewer reads a separate synthetic fixture. The concept drawing supplies no measurements.
+    P["Research inputs and assumptions"]
+    P --> B["Exchange and retention<br/>Five offline models"]
+    P --> E["RCA-1 and ECA-1 to 3<br/>Calibration and resources"]
+    P --> S["Foundations<br/>Renewal and support"]
+    B --> V["Retained results and checks<br/>Each study keeps its limits"]
+    E --> V
+    S --> V
+    V --> T["Three records verified at build time<br/>ECA-2 · heat paths · reference geometry"]
+    T --> U["Observatory calculations<br/>Time · heat · alignment"]
+    F["Frozen v1 fixture<br/>Synthetic data"] --> L["Earlier exchange viewer<br/>Illustrative replay"]
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    class P,B,E,S model;
+    class V,T,U evidence;
+    class F,L open;

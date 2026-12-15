@@ -28,11 +28,18 @@ is established by these artifacts.
 [Physical support comparison](research/foundations/physical-support/README.md) ·
 [Support/reference checks](research/foundations/minimum-support/verification.json) ·
 [Research record](research/README.md) ·
-[Visual laboratory](https://cartan.danielwahnich.dev/) ·
-[Verify the site source](frontend/README.md#build-and-verify-locally) ·
+[Inspect the observatory](https://cartan.danielwahnich.dev/evolution/) ·
+[Read the illustrated research](https://cartan.danielwahnich.dev/research/) ·
+[Reproduce the site](frontend/evolution/README.md#reproduce-from-the-project-root) ·
 [Continue the work](docs/SESSION_HANDOFF.md)
 
-## Current position — 10 December 2026
+[![Exploded concept illustration of the observatory, with the second imager, processor, reference frame and heat rejection assembly labeled.](frontend/qa/inspection-20261215/pairs/current-assembly.jpg)](https://cartan.danielwahnich.dev/evolution/?view=assembly&step=3)
+
+*Proposed observatory, shown after the second imager is added.* [Isolate the imager](https://cartan.danielwahnich.dev/evolution/?view=assembly&step=3&part=sensor)
+and [test what the reference points can reveal](https://cartan.danielwahnich.dev/evolution/?view=laboratory&study=alignment).
+The drawing illustrates the question. The calculation uses an independent geometric model.
+
+## Current position — 15 December 2026
 
 [ADR-009](research/decisions/ADR-009.md) establishes cumulative physical capability
 evolution as the founding mission. [ADR-008](research/decisions/ADR-008.md) selects
@@ -63,7 +70,7 @@ experiment is an instrument for this research, not the limit of the architecture
 | Renewal foundations, ADR-013 | Energy consistency alone does not establish an executable change. Missing prerequisites can prevent recovery; a restricted alternating-renewal model preserves service without retaining original provider identities. | Establish actual support operations before choosing a physical organization. These are scoped applications of established mathematics, not a new physical law or a hardware result. |
 | Earlier minimum-support investigation, retained in ADR-014 | ISS servicing records distinguish service preservation from recovery. A removable common power connection remains a cut despite additional upstream sources. | Retain the shared-cut constraint while accounting for induced failures, capability gains and finite logistics. The support/reference decision extends this result without establishing a hardware winner. |
 | Earlier retention and RCA-1 | Ordinary recovery suffices in SYN-RC-1; some decisions need behavior, others absolute physical scale. No retention archive is admitted. | Preserve null findings and decision-specific calibration requirements. |
-| Visual laboratory | December 6 identity/research update and Escape correction released by the UI owner. | Integrated source is retained; the viewer still uses synthetic v1 and has no ECA adapter. This update publishes repository research, not a new site release. |
+| [Visual laboratory](#visual-laboratory) | The Observatory connects the assembly to three worked questions about time, heat and alignment. Research links each finding to its assumptions and sources. | The build checks the study inputs against a fixed research revision. The earlier exchange viewer keeps its separate synthetic fixture. |
 
 The [physical design screen](research/foundations/physical-support/RESULT.md)
 compares dimensioned support and heat paths against ordinary local bypasses.
@@ -734,7 +741,7 @@ Missing, unknown, unmeasured and null values remain distinct from known zero or
 false. Each study records its assumptions and keeps the attempted cases, including
 contradictions and failures.
 
-Eight offline research paths address separate questions. The abstract exchange model
+The offline studies address separate questions. The abstract exchange model
 exercises guarded transitions and separate truth scoring. The certificate module
 examines bounded report errors, set intersections and a scalar electrical envelope.
 The interface evaluator checks declared actions over possible logical worlds.
@@ -742,9 +749,10 @@ The observation module calculates conditional voltage bounds and source
 connectivity. The retention fixture constructs complete histories and checks
 bounded recovery with a distinct enumerator. RCA-1 checks decision-specific
 identifiability and exact inertia bounds under declared calibration assumptions.
-ECA-1 examines successive changes and information selection; ECA-2 derives
-resource bounds through utility exchange and recovery. They remain separate
-studies; there is no combined runtime controller or actuator connection.
+ECA-1 examines successive changes and information selection. ECA-2 derives
+resource bounds through utility exchange and recovery. ECA-3 compares radiator
+architectures. Later studies test support, scheduling and reference requirements.
+The site reads selected results from this work. It has no actuator connection.
 
 ```mermaid
 ---
@@ -770,24 +778,27 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: Nine isolated research paths and a separate presentation contract
-    accDescr: Public sources and stated assumptions feed separate exchange, certificate, interface, observation, retention, RCA-1, ECA-1, ECA-2 and ECA-3 studies. Conventional references, checks and retained results support scoped research decisions. The visual laboratory consumes the unchanged synthetic v1 contract and has no adapter for the newer studies.
-    A["Sources · assumptions<br/>Retained inputs"]
-    A --> B["Earlier models<br/>Exchange · certificates · interface<br/>Observation · retention"]
-    A --> E["Successor studies<br/>RCA-1: decision information<br/>ECA-1: history and measurement<br/>ECA-2: resource continuity<br/>ECA-3: radiative architecture"]
-    B --> V["Conventional references<br/>Separate numerical checks<br/>Retained outcomes and hashes"]
+    accTitle: How research results reach the Observatory
+    accDescr: Earlier exchange models, the RCA and ECA series, and the foundations studies retain separate assumptions and checks. The Observatory build verifies three records against one research revision. The earlier exchange viewer reads a separate synthetic fixture. The concept drawing supplies no measurements.
+    P["Research inputs and assumptions"]
+    P --> B["Exchange and retention<br/>Five offline models"]
+    P --> E["RCA-1 and ECA-1 to 3<br/>Calibration and resources"]
+    P --> S["Foundations<br/>Renewal and support"]
+    B --> V["Retained results and checks<br/>Each study keeps its limits"]
     E --> V
-    V --> D["Scoped research decision<br/>Claim · limitation · next evidence"]
-    F["Frozen presentation v1<br/>Synthetic fixture · pinned hashes"] --> U["Visual laboratory<br/>Concept illustration"]
+    S --> V
+    V --> T["Three records verified at build time<br/>ECA-2 · heat paths · reference geometry"]
+    T --> U["Observatory calculations<br/>Time · heat · alignment"]
+    F["Frozen v1 fixture<br/>Synthetic data"] --> L["Earlier exchange viewer<br/>Illustrative replay"]
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
     classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
-    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
-    class A,B,E,F,U model;
-    class V,D evidence;
+    class P,B,E,S model;
+    class V,T,U evidence;
+    class F,L open;
 ```
 
-[Full-size diagram](docs/qa/architecture-20261210/paths.svg) · [PNG](docs/qa/architecture-20261210/paths.png)
+[Full-size diagram](docs/qa/observatory-20261215/paths.svg) · [PNG](docs/qa/observatory-20261215/paths.png)
 
 The interface evaluator returns admissible when every remaining world satisfies
 an action's declared predicate, refuted when none does, and unresolved when both
@@ -1097,38 +1108,89 @@ it is not independent evidence.
 
 ## Visual laboratory
 
-The [live laboratory](https://cartan.danielwahnich.dev/) presents the concept,
-prepared-module relationships and a visibly synthetic evidence record. The
-[frontend](frontend/README.md) consumes [frozen contract v1](contracts/cartan/v1/README.md),
-pinned at `2a4083a`. New research outputs have no presentation or control adapter.
-Geometry, images, rendering materials and fixture states are illustrations.
+The [opening film](https://cartan.danielwahnich.dev/) leads to two views of
+the same proposed mission. [Research](https://cartan.danielwahnich.dev/research/#mission)
+follows the engineering argument. In the [Observatory](https://cartan.danielwahnich.dev/evolution/),
+compare the original spacecraft with a processor change, renewed cooling and
+a second imager. Open Assembly to inspect a part in its configuration.
 
-The integrated workspace includes light/dark appearance, persistent spatial
-context, contextual inspection, non-modal view controls, two-axis touch rotation,
-keyboard alternatives and an SVG fallback. The December 1 production refinement
-adds the current opening, laboratory presentation and an exposed exploded-view
-control. [UI 014](frontend/docs/ADR-UI-014-production-source-recovery.md) records
-its source recovery; [the integration review](docs/qa/publication-20261206/REVIEW.md)
-records fresh tests and exact public-file comparisons. Original authoring provenance
-for that refinement remains unavailable; recovered bytes are identified as such.
+```mermaid
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Follow a component from the research article to a worked question
+    accDescr: The opening film leads to Research and the Observatory. Research can pass a selected component into Assembly. The processor opens the time budget, cooling opens the heat comparison, and the second imager opens the alignment study. Each question links to assumptions and original records.
+    O["Opening film"]
+    O --> R["Research<br/>Mission and findings"]
+    O --> E["Laboratory<br/>Four configurations"]
+    R --> A["Assembly<br/>Inspect a selected part"]
+    E --> A
+    A --> C["Processor<br/>Time budget"]
+    A --> H["Heat rejection<br/>Heat paths"]
+    A --> I["Second imager<br/>Alignment"]
+    C --> X["Assumptions and sources<br/>Method and original values"]
+    H --> X
+    I --> X
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    class O,R,E,A model;
+    class C,H,I open;
+    class X evidence;
+```
 
-[UI 016](frontend/docs/ADR-UI-016-authorized-identity-release.md) records the
-separately authorized December 6 release of the Escape correction and unified
-research/authorship presentation. Its recorded public checks supersede the earlier
-release hold for that finite release. The newer ADR-008–013 and ECA studies are
-published here; this update does not deploy the site. Native phone/pinch,
-assistive technology and representative performance acceptance remain open. Earlier
-[spatial](frontend/docs/ADR-UI-007-spatial-instrument.md),
-[aperture](frontend/qa/REVIEW-APERTURE-2026-11-23.md) and
-[mobile](frontend/qa/RELEASE-MOBILE-2026-11-23.md) decisions and QA are retained
-as dated records, not fresh acceptance of the current design.
+[Full-size diagram](docs/qa/observatory-20261215/inspection.svg) · [PNG](docs/qa/observatory-20261215/inspection.png)
 
-Research and UI use separate worktrees; setup owns launch configuration. The
-[handoff](docs/SESSION_HANDOFF.md) and [coordination record](docs/COORDINATION.md)
-identify current ownership. The [current integration review](docs/qa/physical-support-20261210/REVIEW.md)
-records the physical comparison and updated architecture/progression diagrams,
-with accessible Mermaid sources and SVG/PNG exports. The
-[earlier diagram review](docs/qa/readme-20261210/REVIEW.md) retains its original scope.
+| Open a study | What to try | Check the original record |
+|---|---|---|
+| [Time budget](https://cartan.danielwahnich.dev/evolution/?view=laboratory) | Switch from nominal completion to the uncertainty bound. The 60 s exchange fits, but the 89.04 s completion bound exceeds the 80 s allowance. Aborting instead uses the full allowance. | [ECA-2](research/successor/eca2/README.md) |
+| [Heat paths](https://cartan.danielwahnich.dev/evolution/?view=laboratory&study=heat) | Replace aluminum with graphite in the comparison. The shared design loses its ideal bulk mass advantage. Complete hardware mass remains unknown. | [Physical comparison](research/foundations/physical-support/RESULT.md) |
+| [Alignment](https://cartan.danielwahnich.dev/evolution/?view=laboratory&study=alignment) | Turn the reference frame, then move a reference off the axis. A rotation that was invisible becomes observable under exact position measurements. | [Support and reference transfer](research/foundations/minimum-support/service-overlap.md) |
+
+The [build](frontend/release/evolution.py) compares all three input records
+with Git revision [4fc3d17](https://github.com/manfromnowhere143/cartan/tree/4fc3d1724b698cc6f529bf50982c89def6ead1ae)
+before extracting values. The [interactive calculations](frontend/evolution/state.mjs)
+use those values and normalized geometry. The illustrated spacecraft supplies
+no dimensions, temperature readings or evidence of a successful operation.
+
+The [commissioning walkthrough](https://cartan.danielwahnich.dev/laboratory/upgrade/?step=commission)
+keeps its separate ECA-2 case. The [earlier module study](https://cartan.danielwahnich.dev/laboratory/)
+and [synthetic record](https://cartan.danielwahnich.dev/evidence/) retain the
+[frozen v1 fixture](contracts/cartan/v1/README.md) from `2a4083a`.
+
+[Reproduce the site](frontend/evolution/README.md#reproduce-from-the-project-root)
+with the lockfile and `--evolution-release`. The [15 December release](frontend/qa/inspection-20261215/README.md)
+records the deployed source, matched views and limits of browser emulation.
+The [integration review](docs/qa/observatory-20261215/REVIEW.md) checks the
+rebuild against production. Native phone performance and assistive technology
+still need evaluation.
+
+[Source recovery](frontend/docs/ADR-UI-014-production-source-recovery.md),
+[the December 6 release](frontend/docs/ADR-UI-016-authorized-identity-release.md)
+and [the December 12 reconstruction](frontend/docs/ADR-UI-020-source-bound-review.md)
+retain the provenance of earlier versions. The [physical support review](docs/qa/physical-support-20261210/REVIEW.md)
+records the earlier research diagrams. The [handoff](docs/SESSION_HANDOFF.md)
+and [coordination record](docs/COORDINATION.md) identify current ownership.
 
 ## Local operation
 

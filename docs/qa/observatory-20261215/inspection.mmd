@@ -1,0 +1,42 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: Follow a component from the research article to a worked question
+    accDescr: The opening film leads to Research and the Observatory. Research can pass a selected component into Assembly. The processor opens the time budget, cooling opens the heat comparison, and the second imager opens the alignment study. Each question links to assumptions and original records.
+    O["Opening film"]
+    O --> R["Research<br/>Mission and findings"]
+    O --> E["Laboratory<br/>Four configurations"]
+    R --> A["Assembly<br/>Inspect a selected part"]
+    E --> A
+    A --> C["Processor<br/>Time budget"]
+    A --> H["Heat rejection<br/>Heat paths"]
+    A --> I["Second imager<br/>Alignment"]
+    C --> X["Assumptions and sources<br/>Method and original values"]
+    H --> X
+    I --> X
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    class O,R,E,A model;
+    class C,H,I open;
+    class X evidence;
