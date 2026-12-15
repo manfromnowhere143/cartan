@@ -1,5 +1,15 @@
 # CARTAN research
 
+[ADR-016](decisions/ADR-016.md) · 15 December 2026 ·
+[Calibration transfer across a detector](successor/calibration-transfer/README.md)
+
+An exact comparison on published Hubble distortion tables separates limits
+of the correction family from limits of the available references. Spreading
+nine simulated points improves both the worst quadratic discrepancy and
+noise sensitivity. Losing an entire row leaves the quadratic unidentified.
+The [independent replay](successor/calibration-transfer/REPLAY.md) includes
+the first search's missed peak and a separately specified follow-up.
+
 [ADR-015](decisions/ADR-015.md) · 15 December 2026 ·
 [The first usable image after renewal](successor/image-registration/README.md)
 

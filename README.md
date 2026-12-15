@@ -20,7 +20,8 @@ advantage remain research questions. No physical prototype or flight capability
 is established by these artifacts.
 
 [Founding architecture](research/decisions/ADR-009.md) ·
-[Current decision](research/decisions/ADR-015.md) ·
+[Current decision](research/decisions/ADR-016.md) ·
+[Calibration transfer](research/successor/calibration-transfer/README.md) ·
 [First usable image](research/successor/image-registration/README.md) ·
 [Service requirements](research/decisions/ADR-014.md) ·
 [Support and reference transfer](research/foundations/minimum-support/README.md) ·
@@ -59,6 +60,7 @@ experiment is an instrument for this research, not the limit of the architecture
 
 | Work | Finding or decision | Engineering consequence |
 |---|---|---|
+| [Calibration across a change](research/successor/calibration-transfer/README.md) | With two published Hubble calibration models, spreading the same nine simulated references farther apart reduced the worst quadratic fit discrepancy by 38.4%. Losing a row left six points and no unique quadratic. | Check the geometry, uncertainty and availability of references before relying on an image correction. Actual exposure performance remains open. |
 | [First usable image after renewal](research/successor/image-registration/README.md) | A local support moves less at its tip yet can point less accurately. Changing the wall thickness or correcting against other features can reverse the choice or make it irrelevant. | Test ordinary image correction and joint rotation before choosing hardware. The comparison covers one coordinate of one feature. |
 | Physical support comparison | The selected long aluminum support cannot provide the declared continuous thermal service. Graphite and compact conventional brackets remove the separated shared design's apparent bulk-mass saving. | Separate mechanical reach from thermal transport; measure complete fittings, deployment, recovery and support renewal before selecting sharing. This is a conditional design rejection, not physical validation or a new mechanism. |
 | Independent foundations: inverse design | A finite support-capacity bound survives any intervention that leaves its limiting restoration and consumption relations unchanged. Added support must include its own renewal demand. | Compare physical changes to the limiting account. Established duality supplies an exclusion test; it does not establish a minimum-cost viable architecture. |
@@ -74,6 +76,16 @@ experiment is an instrument for this research, not the limit of the architecture
 | Earlier minimum-support investigation, retained in ADR-014 | ISS servicing records distinguish service preservation from recovery. A removable common power connection remains a cut despite additional upstream sources. | Retain the shared-cut constraint while accounting for induced failures, capability gains and finite logistics. The support/reference decision extends this result without establishing a hardware winner. |
 | Earlier retention and RCA-1 | Ordinary recovery suffices in SYN-RC-1; some decisions need behavior, others absolute physical scale. No retention archive is admitted. | Preserve null findings and decision-specific calibration requirements. |
 | [Visual laboratory](#visual-laboratory) | The Observatory connects the assembly to three worked questions about time, heat and alignment. Research links each finding to its assumptions and sources. | The build checks the study inputs against a fixed research revision. The earlier exchange viewer keeps its separate synthetic fixture. |
+
+[ADR-016](research/decisions/ADR-016.md) asks how much of a calibration
+can survive a change. A [two-dimensional comparison](research/successor/calibration-transfer/README.md)
+uses fitted Hubble camera models from before and after Servicing Mission 4.
+Changing where the same nine references lie moves an ordinary quadratic fit
+from above to below the best possible affine error. The [proof](research/successor/calibration-transfer/PROTOCOL.md)
+covers the full detector between samples. These are simulated readings of
+published models. The next test needs independent images.
+
+[![Nine simulated reference features on Hubble calibration fields. Increasing their separation reduces the largest discrepancy from 0.02757 to 0.01699 nominal pixels.](research/successor/calibration-transfer/spacing.svg)](research/successor/calibration-transfer/README.md)
 
 [ADR-015](research/decisions/ADR-015.md) asks whether two channels can locate
 the same feature on the first scheduled pass after a change. A 22 mm local
@@ -986,8 +998,8 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: From spacecraft evolution to the first usable image after renewal
-    accDescr: Three questions about imaging, physical support and renewal deadlines lead to the ADR-015 comparison. Measure image registration at equal mass and check whether ordinary correction can locate a withheld feature. Physical recovery and further capability gain remain proposed tests.
+    accTitle: From spacecraft evolution to a calibration that survives renewal
+    accDescr: Imaging, physical support and renewal deadlines lead to an equal-mass comparison. ADR-016 checks how the surviving reference geometry limits calibration. Actual images and a timed trial of recovery and further capability gain remain open.
     M["ADR-009 · Mission<br/>Gain useful capabilities<br/>after launch"]
     M --> R["Imaging · 008 and 010<br/>What must the next<br/>image deliver?"]
     M --> J["Renewal · 011 and 012<br/>Can the next change<br/>still be completed?"]
@@ -998,7 +1010,8 @@ flowchart TB
     B --> A["ADR-015 · Pointing<br/>Resize both supports<br/>at equal mass"]
     H --> A
     I --> A
-    A --> C["Can ordinary correction<br/>locate a feature kept<br/>out of the fit?"]
+    A --> K["ADR-016 · Calibration<br/>Which references<br/>remain usable?"]
+    K --> C["Test on held-out images<br/>Does the correction<br/>meet the requirement?"]
     C --> Y["If sufficient<br/>Compare field coverage,<br/>blur and full cost"]
     C --> N["If insufficient<br/>Measure joint rotation<br/>and optical drift"]
     Y -.-> P["Proposed service trial<br/>Renew support, recover<br/>and deliver an upgrade"]
@@ -1009,11 +1022,12 @@ flowchart TB
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
     class M,R,J,F model;
     class B,H,I evidence;
-    class A,C open;
+    class A,K,C open;
     class Y,N,P future;
 ```
 
-[Full-size diagram](docs/qa/registration-20261215/progression.svg) · [PNG](docs/qa/registration-20261215/progression.png) ·
+[Full-size diagram](docs/qa/calibration-20261215/progression.svg) · [PNG](docs/qa/calibration-20261215/progression.png) ·
+[ADR-015 progression](docs/qa/registration-20261215/progression.svg) ·
 [Earlier progression through ECA-1–3 and the support study](docs/qa/physical-support-20261210/progression.svg)
 
 The retention track can reopen if a record meets
@@ -1029,6 +1043,10 @@ successful software check. Recovery, safety, mass, power, engineering effort and
 economic benefit remain unmeasured.
 
 ## Reproduction
+
+The [calibration replay](research/successor/calibration-transfer/REPLAY.md)
+verifies the continuous bounds and the reference-loss study using the Python
+standard library. The optional FITS audit reads the original archive tables.
 
 The [registration replay](research/successor/image-registration/README.md#reproduce-from-the-repository-root)
 checks the numerical result and figure byte for byte and runs the member and
@@ -1106,6 +1124,7 @@ Architecture decisions [001](research/decisions/ADR-001.md),
 [013](research/decisions/ADR-013.md) derives renewal requirements before selecting physical organization;
 [014](research/decisions/ADR-014.md) constrains usable support and reference handover.
 [015](research/decisions/ADR-015.md) tests image registration and the role of ordinary calibration.
+[016](research/decisions/ADR-016.md) asks which corrections and reference layouts can transfer a calibration across the detector.
 The independent [foundations decision](research/foundations/renewal-boundaries/DECISION.md)
 defines the deadline investigation without selecting a new physical architecture.
 The [inverse-design decision](research/foundations/inverse-renewal/DECISION.md)

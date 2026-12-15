@@ -1,5 +1,16 @@
 # CARTAN research priorities
 
+## Calibration transfer · 15 December 2026
+
+[ADR-016](decisions/ADR-016.md) closes a model comparison under known geometry.
+The [next test](successor/calibration-transfer/README.md#what-this-changes-for-cartan)
+needs observations withheld from calibration. Freeze exposure selection, time
+of availability, matching, field coverage, rejection rules, scoring and a
+credible ordinary pipeline before looking at the scored exposures. Compare
+full replacement and sparse correction. Preserve unmatched, unavailable and
+late products. A reference table is insufficient evidence for a flight error
+bound. The physical and timing questions below remain open.
+
 ## Image service after renewal · 15 December 2026
 
 [ADR-015](decisions/ADR-015.md) fixes one necessary product test and exposes

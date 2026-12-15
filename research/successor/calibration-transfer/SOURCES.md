@@ -57,3 +57,13 @@ registration is inferred.
   objective, inequality constraints and marginals, for candidate discovery.
   [Astropy FITS tables](https://docs.astropy.org/en/stable/io/fits/usage/table.html)
   for source extraction. Neither adapter supplies the mathematical verdict.
+
+## Reading the numerical scale
+
+In §4.1, Figure 3 and the accompanying text of [ACS ISR 2020-09](https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/acs/documentation/instrument-science-reports-isrs/_documents/isr2009.pdf),
+the authors express the change in **average plate-scale residual** across
+2,048 pixels as an improvement from 0.11 to 0.03 pixel. Their comparison
+changed pipeline reference versions on real images and used a catalogue.
+The newer solution still had a time trend in relative skew. Neither statistic
+bounds the error of one matched point, establishes our reference placement,
+or measures the difference between the two static fields used here.

@@ -1,12 +1,22 @@
 # CARTAN offline research
 
-The six offline studies cover [abstract exchange](#bounded-abstract-verification),
+The seven offline studies cover [abstract exchange](#bounded-abstract-verification),
 [report certificates](certificates/README.md),
 [interface evidence](interface_evidence/README.md),
 [physical observation calculations](../research/block-4/specification.md),
-[synthetic retention](retention_case/README.md) and
-[image registration](../research/successor/image-registration/README.md).
+[synthetic retention](retention_case/README.md),
+[image registration](../research/successor/image-registration/README.md) and
+[calibration transfer](../research/successor/calibration-transfer/README.md).
 Read the [current research index](../research/README.md) for results.
+
+## Calibration transfer
+
+The [verifier](calibration/verify.py) checks signed point evaluations and
+[continuous bounds](calibration/enclosure.py) independently of the numerical
+search. The [reference geometry](calibration/geometry.py) determines which
+corrections are identifiable. [Run the proof](../research/successor/calibration-transfer/REPLAY.md)
+with the standard library. Optional adapters read HST FITS data and propose
+candidate fits. The calculation never ingests commands or controls hardware.
 
 ## Image registration after a support change
 
