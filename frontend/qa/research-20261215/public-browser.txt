@@ -1,0 +1,13 @@
+chromium cold film → Research, delayed CSS, white controls, globe rotation, keyboard, film and pause passed. 1116 samples
+chromium component views, four time readings, disclosure keyboard, thermal dials, routes and history passed
+chromium 11 viewports, no overflow, tap bounds, no panel backing, legacy Commission, Notes, destination switch, no runtime CSP errors
+chromium native article and original fragments passed with WebGL unavailable and with scripting off
+webkit cold film → Research, delayed CSS, white controls, globe rotation, keyboard, film and pause passed. 768 samples
+webkit component views, four time readings, disclosure keyboard, thermal dials, routes and history passed
+webkit 11 viewports, no overflow, tap bounds, no panel backing, legacy Commission, Notes, destination switch, no runtime CSP errors
+webkit native article and original fragments passed with WebGL unavailable and with scripting off
+chromium mobile 3D true
+Chromium installability []
+Passed two-contact pinch, one-contact orbit and reset
+chromium separate upgrade application reopened offline on Abort with the evidence dialog and pointer handling
+chromium offline emulation passed taps, layout, white type, CSP, 56 cached assets, offline reopen and nested app

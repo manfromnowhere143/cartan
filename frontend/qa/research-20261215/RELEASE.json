@@ -1,0 +1,74 @@
+{
+  "release_source": "081a2e20604399ae6fd96dfb8bf034f595a58c2f",
+  "build_id": "b1ded330964e893a62d5b3aa144a7762c1796e1da77511e35afabffd25ec029b",
+  "deployment": "dpl_5QmwhiSqY3eXcoWXt4Likqv1FUzU",
+  "rollback": "dpl_enzJgAHADrd2CUxpJoPH4MQHKKbY",
+  "public_origin": "https://cartan.danielwahnich.dev",
+  "public_checked_at": "2026-12-15T15:11:09.142390+00:00",
+  "public_bytes": 13724732,
+  "public_files": 90,
+  "canonical_routes": [
+    "/",
+    "/research/",
+    "/laboratory/",
+    "/interruption/",
+    "/evidence/",
+    "/comparison/",
+    "/sources/",
+    "/vision/",
+    "/laboratory/upgrade/",
+    "/evolution/"
+  ],
+  "worker_revision": "9ffbeed7ae6bac9655635d50",
+  "root_worker_entries": 56,
+  "root_worker_bytes": 4214664,
+  "checks_passed": {
+    "node": 83,
+    "release_identity": 7,
+    "fixture_negatives": 16,
+    "package": 826,
+    "protected": 418,
+    "public": 594
+  },
+  "viewports_per_engine": 11,
+  "standalone": [
+    {
+      "name": "CARTAN-Research.html",
+      "bytes": 9253109,
+      "sha256": "5d116e8f553e562747d5e0f054b848224843e6f5956ace159f9724d9729e28cb"
+    },
+    {
+      "name": "CARTAN-Observatory.html",
+      "bytes": 9914797,
+      "sha256": "21aca49e5cf34ad362cafd2f86acf0abad3aa3006f7e11ec69fcda25edd7989a"
+    }
+  ],
+  "receipts": {
+    "candidate-http.json": "2f6d0a05c671a3d58f1a7e2436c27e1b226f049abcdeae195e6168f4182976a7",
+    "changes.json": "306f6d570ac4f8fdb96d27984664abe5eede391f07fb79084a4cab716dd8832e",
+    "desktop-eca-1.jpg": "f2b55bc64b7d028c5e96e53a2efc3a36a769843384ab8d29d160416790cf1aae",
+    "desktop-findings.jpg": "69f1f270cbe553384ac6b13ff26a28a0d1ca1fb089c32a68469b558801b1b207",
+    "desktop-ground-test.jpg": "98f2cb09eab898c97079cda48ef8933482f586c4e4e0cba81d9322ce2c3bc465",
+    "desktop-mission.jpg": "541d7094ff96ab55f6cb4aefa8ffd62b0ac69827035f353f01defde3fc813aca",
+    "desktop-research-sources.jpg": "674f7cbe24b8adb79fb0fb51e0f71ba83712e56fcf30ad69dafcc7a5c482b53d",
+    "desktop-top.jpg": "98f787fcf31ffb6896bbb90ebd05917c8a30ef3b90ac463c63d1b00828193d80",
+    "dial-detail.jpg": "ba331a574eff196c9d4c20d9e84cb1743ec6243b778bd190027e68e74bd4d67f",
+    "final-focus.txt": "7377528dadc6843a2a2dbbd04e95a89aa6189bab77feeda84c41c811dbfe692c",
+    "focus-before.txt": "fba55b3a073c69d8d6434bc0b5890762a615643bfdd9c8611215f611793d97fb",
+    "live-focus.txt": "7377528dadc6843a2a2dbbd04e95a89aa6189bab77feeda84c41c811dbfe692c",
+    "loopback.txt": "dcab7f5c062f146b185f805bcd8ebdb70fcf1d923ee6c1972c92bd159ebba93e",
+    "mobile-eca-1.jpg": "cfe9cd33589c492f4c1ea8f6f41079e0f1bd674d4bae574f8e2af19028dc5dc5",
+    "mobile-findings.jpg": "011519f03330a416b9858a9721da984cfea5269b4d7bcc7920fedb4447a6beb4",
+    "mobile-ground-test.jpg": "394e7f018b0dc80152303b141ca9621a50596982cd377edc8c5d16b67729996d",
+    "mobile-mission.jpg": "f873bde0c52fc31fc31e47db3a4ac288680e0b9a8251e5efb5a54a4908d4e926",
+    "mobile-research-sources.jpg": "0a78b9e1b96a1178629b18d361618db0190527e995e5380b063bff1da3308cb4",
+    "mobile-top.jpg": "07b986e92c7e720ef9b43bdbdcc30b920d5eb00ea876d03872df24414a0cdcde",
+    "package-verification.json": "0cb37a58a77bd9b31c10ea98a84bd798da815773d527af321932be2e69b0d9df",
+    "public-browser.txt": "de4e82e8cfaed2dee9f05425cd79520be2efc946db56f780622388dc93fc1951",
+    "public-http.json": "de948a0cc8d1d967360b29a9ed6b8f7c6d619ffb20adc4465afcba06402666c0",
+    "release-manifest.json": "3d90882684e76ecbbb7fe40bcf06c07e1e3968a1a31889f762015344aa5535ac",
+    "search.json": "ff90df4fb765168800767efb04d4e6c87b781f45054a566f7592833c68309290",
+    "test-summary.txt": "8adab8359c89cd2a6e72b38630ff1be049a523b8605f4767c151cff858a0bd31",
+    "webkit-offline.txt": "7fcd92bc7ec39194846e85bef958382728ef0698e792e49f7dbb36f7493fda83"
+  }
+}

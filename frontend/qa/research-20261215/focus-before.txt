@@ -1,0 +1,8 @@
+chromium mouse research/ true / false / 3px none rgb(255, 255, 255) / unmarked
+chromium mouse evolution/ true / false / 3px none rgb(255, 255, 255) / unmarked
+chromium touch research/ true / false / 3px none rgb(255, 255, 255) / unmarked
+chromium touch evolution/ true / false / 3px none rgb(255, 255, 255) / unmarked
+webkit mouse research/ true / true / 2px solid rgb(255, 255, 255) / unmarked
+webkit mouse evolution/ true / true / 2px solid rgb(255, 255, 255) / unmarked
+webkit touch research/ true / true / 2px solid rgb(255, 255, 255) / unmarked
+webkit touch evolution/ true / true / 2px solid rgb(255, 255, 255) / unmarked

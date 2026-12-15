@@ -1,0 +1,7 @@
+Public HTTPS WebKit installed both applications [ 11, 56 ]
+Confirmed loss of network access using an uncached request. Opening a fresh tab.
+Served with network disconnected /evolution/?view=laboratory&study=alignment&angle=90&layout=triangle
+Served with network disconnected /
+Offline Research navigation, globe, 3D component and original time reading passed
+Served with network disconnected /laboratory/upgrade/?step=abort
+Passed public WebKit offline reopening and interaction in both scopes with all connections closed

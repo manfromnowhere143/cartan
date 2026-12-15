@@ -1,0 +1,14 @@
+ℹ tests 83
+ℹ suites 0
+ℹ pass 83
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3025.93775
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.973s
+
+OK
+{"valid": true, "negative_controls_rejected": 16, "scientific_validation": false}

@@ -1,0 +1,87 @@
+{
+  "previous_build": "2f8cc9783fdacca1b9d7a25c44861ea532bdd067df39789433073fd7611c4467",
+  "build": "b1ded330964e893a62d5b3aa144a7762c1796e1da77511e35afabffd25ec029b",
+  "same_routes_and_policy_except_script_hashes": true,
+  "changed_files_sha256_before_after": {
+    "app.mjs": [
+      "732df62bece8556731f0a61d081513f5e54b09298301c566daf0742896142c54",
+      "41328b2a9611c3ebb15f01772970da14238b124aa08e7bc90b926076b4c2be32"
+    ],
+    "cartan-sw.js": [
+      "b2811c55dc519cfe61a907e53fe81bfcf739b3d1c1f554d61a8bb889f4161d96",
+      "5a71afdddfec2ed03acfec6bc3118c8c865fb99e8db18030f1281797fcdea2ef"
+    ],
+    "evolution/index.html": [
+      "ae08f9902af97740d61e334f05ac2212dd982674c921864cdf663de52a8c15fc",
+      "48916004cdebca15a4194b718065bd93b18beb1dd688c976e08e1665c5aa3844"
+    ],
+    "evolution/study.css": [
+      "c5161d310c3c3a98ca9c47eceffd1c3e5ff424109183d953df29012cd296414f",
+      "1beba03ef68269d7b9cc4e5556929b7680d1883a65c0fc6ef10eedd847390d4d"
+    ],
+    "evolution/study.mjs": [
+      "a718de8bd6b60dec332b4ded7ca36c6d94337223768d30089d51546c4bd9fd75",
+      "db77c3685926801ded31adfc0753f7ddd9b8fd6c21d1c63e0d4e019752846e23"
+    ],
+    "lab-refinement.css": [
+      "ad6480ba8d054b0b8c4688704e11d71f87a52b26e78e5d9fa381bda278a2d481",
+      "12875a52f75a173519add761dbf06a44ffe3e2652c8c7a2a3c050691531e712e"
+    ],
+    "laboratory/upgrade/index.html": [
+      "84976876747c87366c802f37ca1e665481e1e482ce6f39604fb5aa95124a3f84",
+      "57d703a71021a23d9b7594f62adb812e30feada628bf8bee1825b81e561316b0"
+    ],
+    "laboratory/upgrade/lab.css": [
+      "99c30763a3dc5924d931d67d8b6fef08cacf5bb396def0825d7f721d349954c8",
+      "0e588451f22dd3037d983125b4347f80aa21af47f66d241ed41b140cfbbe4d0e"
+    ],
+    "laboratory/upgrade/lab.mjs": [
+      "c6ea9e318744c74a0c631397584842108ceb05f053a2a52cefe25a92772bc65f",
+      "b35cf507b7ec6e5d0b78dedc8f3e74e2ef377430258d13c5b1b86032188ee49d"
+    ],
+    "laboratory/upgrade/sw.js": [
+      "d5798a0864649c1954793199403ae612d90883dbd341f2b6875d8d2c1a3aafaf",
+      "6a68ec92014c51a096201d473ffcdb3e63034c7c7fd8070c386335d8b9394364"
+    ],
+    "llms.txt": [
+      "99bcf0d674f442d62836919087928231eefdae5da6dd030f02e7d77abb5da843",
+      "e2b506b44e1821a5606b9508df4d4c86d2723fa51978253148da12972f83f18b"
+    ],
+    "research/exchange.jpg": [
+      null,
+      "9c88bc36bf363123f79e2c3cd5817ad50300492cb040413522dadb4e7ed14c51"
+    ],
+    "research/globe.mjs": [
+      null,
+      "a2c1e9dec91d53fe86114578667ae14958a2a642860441abd9466cf3172d8bdf"
+    ],
+    "research/index.html": [
+      "bf658c1171e4c5776cc6f510a6c772459995032047a47c34c054a95616373bc6",
+      "b59fa2a2d370eba3b92c19f16e9857685016e26182f4ca69f3c5d811104ad350"
+    ],
+    "research/inspect.mjs": [
+      null,
+      "c77a79986ecf6f4a3777aa030b534965a01a733f1477171a37123010979d8853"
+    ],
+    "research/land.mjs": [
+      null,
+      "6305f9c9757fefcfce364a85d78c773a64ee0de54de25dfea0843d5dcf646f00"
+    ],
+    "research/orbit.jpg": [
+      null,
+      "f65f34a31b3e000d4775d87011b17f4a37fc2b1ae2202a6273da3e201b7cbed1"
+    ],
+    "research/study.css": [
+      "99c30763a3dc5924d931d67d8b6fef08cacf5bb396def0825d7f721d349954c8",
+      "7fcb1c1fbe8548bdfd3399ba166245c0d36f3b91431ee8cef7ecff8e2bbf64df"
+    ],
+    "research/study.mjs": [
+      "c5157cc268b068efd07fa54ce7ff384558d79da70d4345da759faf4643ac12e5",
+      "d4fed965079217b1b9f39eb0337c051a136637f36240307223952d8f249f7976"
+    ],
+    "sitemap.xml": [
+      "80908cf8309632739370bc11440d79900c31230aa8592a516fd2b7ad0b8a6554",
+      "22c14d60458645201d811841c546a24f356a4388a00ffe9c2560ce35c7fb4718"
+    ]
+  }
+}

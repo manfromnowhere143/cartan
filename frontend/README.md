@@ -11,7 +11,9 @@ The original film is the entrance. Laboratory opens the new
 [observatory](https://cartan.danielwahnich.dev/evolution/). Follow the
 [current build and mobile checks](evolution/README.md) with
 `--evolution-release` to include the root PWA, the new study and all
-previous routes. See the [release record](qa/controls-20261215/README.md)
+previous routes. The [Research article](https://cartan.danielwahnich.dev/research/)
+opens the mission, findings, proposed test and original sources. See the
+[release record](qa/research-20261215/README.md)
 for exact source, verification, search results and rollback.
 
 ## Retained December 10 baseline and December 12 recovery

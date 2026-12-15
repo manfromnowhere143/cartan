@@ -1,8 +1,16 @@
 # CARTAN session handoff
 
-## Floating controls in production, 15 December 2026
+## Research in production, 15 December 2026
 
-The live UI source is now `6badbd6`. [Checkpoint](../memory/checkpoints/ui-20261215T1432Z-controls.md)
+Live source `081a2e2`. [Checkpoint](../memory/checkpoints/ui-20261215T1514Z-research.md)
+and [release evidence](../frontend/qa/research-20261215/README.md) cover the
+new Research page, film focus regression, mobile offline checks, search
+and rollback. The opening film and scientific record remain unchanged.
+Search Console processed ten URLs. Recrawl of the new versions remains open.
+
+## Earlier floating controls release, 15 December 2026
+
+This release used `6badbd6`. [Checkpoint](../memory/checkpoints/ui-20261215T1432Z-controls.md)
 and [release evidence](../frontend/qa/controls-20261215/README.md) cover the
 WebKit load fix, WebGL redraw, lighter controls and worker update. The
 preceding search and research findings remain in force.

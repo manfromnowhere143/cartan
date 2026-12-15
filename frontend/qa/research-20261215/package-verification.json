@@ -1,0 +1,3306 @@
+[
+  {
+    "name": "source and deterministic release identity",
+    "pass": true
+  },
+  {
+    "name": "exact public file allowlist",
+    "pass": true
+  },
+  {
+    "name": "sealed routing configuration",
+    "pass": true
+  },
+  {
+    "name": "eight real routes",
+    "pass": true
+  },
+  {
+    "name": "home canonical",
+    "pass": true
+  },
+  {
+    "name": "home exact title",
+    "pass": true
+  },
+  {
+    "name": "home exact description",
+    "pass": true
+  },
+  {
+    "name": "home indexable robots",
+    "pass": true
+  },
+  {
+    "name": "home share identity",
+    "pass": true
+  },
+  {
+    "name": "home share image and truthful label",
+    "pass": true
+  },
+  {
+    "name": "home all routes have native crawlable links",
+    "pass": true
+  },
+  {
+    "name": "home active static content",
+    "pass": true
+  },
+  {
+    "name": "home semantic heading",
+    "pass": true
+  },
+  {
+    "name": "home graph identity",
+    "pass": true
+  },
+  {
+    "name": "home primary image matches visible content",
+    "pass": true
+  },
+  {
+    "name": "home CSP covers structured data",
+    "pass": true
+  },
+  {
+    "name": "home CSP covers theme without unsafe-inline",
+    "pass": true
+  },
+  {
+    "name": "home light default before scripts",
+    "pass": true
+  },
+  {
+    "name": "home stable native appearance switch",
+    "pass": true
+  },
+  {
+    "name": "home scene uses shared focus policy",
+    "pass": true
+  },
+  {
+    "name": "home theme resolves before styles",
+    "pass": true
+  },
+  {
+    "name": "home one theme-color metadata",
+    "pass": true
+  },
+  {
+    "name": "home no filesystem URLs",
+    "pass": true
+  },
+  {
+    "name": "home deferred hero source",
+    "pass": true
+  },
+  {
+    "name": "home local reference /style.css",
+    "pass": true
+  },
+  {
+    "name": "home local reference /interior.css",
+    "pass": true
+  },
+  {
+    "name": "home local reference /theme.css",
+    "pass": true
+  },
+  {
+    "name": "home local reference /workspace.css",
+    "pass": true
+  },
+  {
+    "name": "home local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "home local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "home local reference /app.mjs",
+    "pass": true
+  },
+  {
+    "name": "home local reference /home-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "home local reference /lab-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "home local reference /assets/icons/favicon.svg",
+    "pass": true
+  },
+  {
+    "name": "home local reference /site.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "home local reference /assets/icons/apple-touch-icon.png",
+    "pass": true
+  },
+  {
+    "name": "home local reference /evolution/pwa.mjs",
+    "pass": true
+  },
+  {
+    "name": "home local reference /",
+    "pass": true
+  },
+  {
+    "name": "home local reference /assets/cartan-logo.png",
+    "pass": true
+  },
+  {
+    "name": "home local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "home local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "home local reference /assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "home local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /evolution/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "home local reference /",
+    "pass": true
+  },
+  {
+    "name": "home local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /laboratory/?part=retention&detail=interface",
+    "pass": true
+  },
+  {
+    "name": "home local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "home local reference /laboratory/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "home local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "home local reference /evidence/?part=retention&from=interruption",
+    "pass": true
+  },
+  {
+    "name": "home local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "home local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "home local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "home local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /assets/scenes/assembly.png",
+    "pass": true
+  },
+  {
+    "name": "home local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "home local reference /",
+    "pass": true
+  },
+  {
+    "name": "question canonical",
+    "pass": true
+  },
+  {
+    "name": "question exact title",
+    "pass": true
+  },
+  {
+    "name": "question exact description",
+    "pass": true
+  },
+  {
+    "name": "question indexable robots",
+    "pass": true
+  },
+  {
+    "name": "question share identity",
+    "pass": true
+  },
+  {
+    "name": "question share image and truthful label",
+    "pass": true
+  },
+  {
+    "name": "research identity and CSP",
+    "pass": true
+  },
+  {
+    "name": "research is a standalone document with one h1",
+    "pass": true
+  },
+  {
+    "name": "research links to laboratory case and own corpus",
+    "pass": true
+  },
+  {
+    "name": "research two native disclosures",
+    "pass": true
+  },
+  {
+    "name": "research sources disclose physical limits",
+    "pass": true
+  },
+  {
+    "name": "research preserves old query routes",
+    "pass": true
+  },
+  {
+    "name": "legacy research retains original workspace",
+    "pass": true
+  },
+  {
+    "name": "question all routes have native crawlable links",
+    "pass": true
+  },
+  {
+    "name": "question active static content",
+    "pass": true
+  },
+  {
+    "name": "question semantic heading",
+    "pass": true
+  },
+  {
+    "name": "question static return path",
+    "pass": true
+  },
+  {
+    "name": "question graph identity",
+    "pass": true
+  },
+  {
+    "name": "question primary image matches visible content",
+    "pass": true
+  },
+  {
+    "name": "question CSP covers structured data",
+    "pass": true
+  },
+  {
+    "name": "question CSP covers theme without unsafe-inline",
+    "pass": true
+  },
+  {
+    "name": "question light default before scripts",
+    "pass": true
+  },
+  {
+    "name": "question stable native appearance switch",
+    "pass": true
+  },
+  {
+    "name": "question scene uses shared focus policy",
+    "pass": true
+  },
+  {
+    "name": "question theme resolves before styles",
+    "pass": true
+  },
+  {
+    "name": "question one theme-color metadata",
+    "pass": true
+  },
+  {
+    "name": "question no filesystem URLs",
+    "pass": true
+  },
+  {
+    "name": "question deferred hero source",
+    "pass": true
+  },
+  {
+    "name": "question local reference /style.css",
+    "pass": true
+  },
+  {
+    "name": "question local reference /interior.css",
+    "pass": true
+  },
+  {
+    "name": "question local reference /theme.css",
+    "pass": true
+  },
+  {
+    "name": "question local reference /workspace.css",
+    "pass": true
+  },
+  {
+    "name": "question local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "question local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "question local reference /app.mjs",
+    "pass": true
+  },
+  {
+    "name": "question local reference /home-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "question local reference /lab-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "question local reference /assets/icons/favicon.svg",
+    "pass": true
+  },
+  {
+    "name": "question local reference /site.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "question local reference /",
+    "pass": true
+  },
+  {
+    "name": "question local reference /assets/cartan-logo.png",
+    "pass": true
+  },
+  {
+    "name": "question local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "question local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "question local reference /assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "question local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /evolution/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "question local reference /",
+    "pass": true
+  },
+  {
+    "name": "question local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /laboratory/?part=retention&detail=interface",
+    "pass": true
+  },
+  {
+    "name": "question local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "question local reference /laboratory/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "question local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "question local reference /evidence/?part=retention&from=interruption",
+    "pass": true
+  },
+  {
+    "name": "question local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "question local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "question local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "question local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /assets/scenes/assembly.png",
+    "pass": true
+  },
+  {
+    "name": "question local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "question local reference /",
+    "pass": true
+  },
+  {
+    "name": "laboratory canonical",
+    "pass": true
+  },
+  {
+    "name": "laboratory exact title",
+    "pass": true
+  },
+  {
+    "name": "laboratory exact description",
+    "pass": true
+  },
+  {
+    "name": "laboratory indexable robots",
+    "pass": true
+  },
+  {
+    "name": "laboratory share identity",
+    "pass": true
+  },
+  {
+    "name": "laboratory share image and truthful label",
+    "pass": true
+  },
+  {
+    "name": "laboratory all routes have native crawlable links",
+    "pass": true
+  },
+  {
+    "name": "laboratory active static content",
+    "pass": true
+  },
+  {
+    "name": "laboratory semantic heading",
+    "pass": true
+  },
+  {
+    "name": "laboratory static return path",
+    "pass": true
+  },
+  {
+    "name": "laboratory graph identity",
+    "pass": true
+  },
+  {
+    "name": "laboratory primary image matches visible content",
+    "pass": true
+  },
+  {
+    "name": "laboratory CSP covers structured data",
+    "pass": true
+  },
+  {
+    "name": "laboratory CSP covers theme without unsafe-inline",
+    "pass": true
+  },
+  {
+    "name": "laboratory light default before scripts",
+    "pass": true
+  },
+  {
+    "name": "laboratory stable native appearance switch",
+    "pass": true
+  },
+  {
+    "name": "laboratory scene uses shared focus policy",
+    "pass": true
+  },
+  {
+    "name": "laboratory theme resolves before styles",
+    "pass": true
+  },
+  {
+    "name": "laboratory one theme-color metadata",
+    "pass": true
+  },
+  {
+    "name": "laboratory no filesystem URLs",
+    "pass": true
+  },
+  {
+    "name": "laboratory deferred hero source",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /style.css",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /interior.css",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /theme.css",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /workspace.css",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /app.mjs",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /home-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /lab-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /assets/icons/favicon.svg",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /site.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /assets/cartan-logo.png",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /laboratory/upgrade/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /evolution/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /laboratory/?part=retention&detail=interface",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /laboratory/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /evidence/?part=retention&from=interruption",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /assets/scenes/assembly.png",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "laboratory local reference /",
+    "pass": true
+  },
+  {
+    "name": "interruption canonical",
+    "pass": true
+  },
+  {
+    "name": "interruption exact title",
+    "pass": true
+  },
+  {
+    "name": "interruption exact description",
+    "pass": true
+  },
+  {
+    "name": "interruption indexable robots",
+    "pass": true
+  },
+  {
+    "name": "interruption share identity",
+    "pass": true
+  },
+  {
+    "name": "interruption share image and truthful label",
+    "pass": true
+  },
+  {
+    "name": "interruption all routes have native crawlable links",
+    "pass": true
+  },
+  {
+    "name": "interruption active static content",
+    "pass": true
+  },
+  {
+    "name": "interruption semantic heading",
+    "pass": true
+  },
+  {
+    "name": "interruption static return path",
+    "pass": true
+  },
+  {
+    "name": "interruption graph identity",
+    "pass": true
+  },
+  {
+    "name": "interruption primary image matches visible content",
+    "pass": true
+  },
+  {
+    "name": "interruption CSP covers structured data",
+    "pass": true
+  },
+  {
+    "name": "interruption CSP covers theme without unsafe-inline",
+    "pass": true
+  },
+  {
+    "name": "interruption light default before scripts",
+    "pass": true
+  },
+  {
+    "name": "interruption stable native appearance switch",
+    "pass": true
+  },
+  {
+    "name": "interruption scene uses shared focus policy",
+    "pass": true
+  },
+  {
+    "name": "interruption theme resolves before styles",
+    "pass": true
+  },
+  {
+    "name": "interruption one theme-color metadata",
+    "pass": true
+  },
+  {
+    "name": "interruption no filesystem URLs",
+    "pass": true
+  },
+  {
+    "name": "interruption deferred hero source",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /style.css",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /interior.css",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /theme.css",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /workspace.css",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /app.mjs",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /home-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /lab-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /assets/icons/favicon.svg",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /site.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /assets/cartan-logo.png",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /evolution/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /laboratory/?part=retention&detail=interface",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /laboratory/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /evidence/?part=retention&from=interruption",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /assets/scenes/assembly.png",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "interruption local reference /laboratory/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "evidence canonical",
+    "pass": true
+  },
+  {
+    "name": "evidence exact title",
+    "pass": true
+  },
+  {
+    "name": "evidence exact description",
+    "pass": true
+  },
+  {
+    "name": "evidence indexable robots",
+    "pass": true
+  },
+  {
+    "name": "evidence share identity",
+    "pass": true
+  },
+  {
+    "name": "evidence share image and truthful label",
+    "pass": true
+  },
+  {
+    "name": "evidence all routes have native crawlable links",
+    "pass": true
+  },
+  {
+    "name": "evidence active static content",
+    "pass": true
+  },
+  {
+    "name": "evidence semantic heading",
+    "pass": true
+  },
+  {
+    "name": "evidence static return path",
+    "pass": true
+  },
+  {
+    "name": "evidence graph identity",
+    "pass": true
+  },
+  {
+    "name": "evidence primary image matches visible content",
+    "pass": true
+  },
+  {
+    "name": "evidence CSP covers structured data",
+    "pass": true
+  },
+  {
+    "name": "evidence CSP covers theme without unsafe-inline",
+    "pass": true
+  },
+  {
+    "name": "evidence light default before scripts",
+    "pass": true
+  },
+  {
+    "name": "evidence stable native appearance switch",
+    "pass": true
+  },
+  {
+    "name": "evidence scene uses shared focus policy",
+    "pass": true
+  },
+  {
+    "name": "evidence theme resolves before styles",
+    "pass": true
+  },
+  {
+    "name": "evidence one theme-color metadata",
+    "pass": true
+  },
+  {
+    "name": "evidence no filesystem URLs",
+    "pass": true
+  },
+  {
+    "name": "evidence deferred hero source",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /style.css",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /interior.css",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /theme.css",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /workspace.css",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /app.mjs",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /home-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /lab-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /assets/icons/favicon.svg",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /site.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /assets/cartan-logo.png",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /evolution/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /laboratory/?part=retention&detail=interface",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /laboratory/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /evidence/?part=retention&from=interruption",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /assets/scenes/assembly.png",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "evidence local reference /",
+    "pass": true
+  },
+  {
+    "name": "comparison canonical",
+    "pass": true
+  },
+  {
+    "name": "comparison exact title",
+    "pass": true
+  },
+  {
+    "name": "comparison exact description",
+    "pass": true
+  },
+  {
+    "name": "comparison indexable robots",
+    "pass": true
+  },
+  {
+    "name": "comparison share identity",
+    "pass": true
+  },
+  {
+    "name": "comparison share image and truthful label",
+    "pass": true
+  },
+  {
+    "name": "comparison all routes have native crawlable links",
+    "pass": true
+  },
+  {
+    "name": "comparison active static content",
+    "pass": true
+  },
+  {
+    "name": "comparison semantic heading",
+    "pass": true
+  },
+  {
+    "name": "comparison static return path",
+    "pass": true
+  },
+  {
+    "name": "comparison graph identity",
+    "pass": true
+  },
+  {
+    "name": "comparison primary image matches visible content",
+    "pass": true
+  },
+  {
+    "name": "comparison CSP covers structured data",
+    "pass": true
+  },
+  {
+    "name": "comparison CSP covers theme without unsafe-inline",
+    "pass": true
+  },
+  {
+    "name": "comparison light default before scripts",
+    "pass": true
+  },
+  {
+    "name": "comparison stable native appearance switch",
+    "pass": true
+  },
+  {
+    "name": "comparison scene uses shared focus policy",
+    "pass": true
+  },
+  {
+    "name": "comparison theme resolves before styles",
+    "pass": true
+  },
+  {
+    "name": "comparison one theme-color metadata",
+    "pass": true
+  },
+  {
+    "name": "comparison no filesystem URLs",
+    "pass": true
+  },
+  {
+    "name": "comparison deferred hero source",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /style.css",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /interior.css",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /theme.css",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /workspace.css",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /app.mjs",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /home-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /lab-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /assets/icons/favicon.svg",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /site.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /assets/cartan-logo.png",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /evolution/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /laboratory/?part=retention&detail=interface",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /laboratory/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /evidence/?part=retention&from=interruption",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /assets/scenes/assembly.png",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "comparison local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "sources canonical",
+    "pass": true
+  },
+  {
+    "name": "sources exact title",
+    "pass": true
+  },
+  {
+    "name": "sources exact description",
+    "pass": true
+  },
+  {
+    "name": "sources indexable robots",
+    "pass": true
+  },
+  {
+    "name": "sources share identity",
+    "pass": true
+  },
+  {
+    "name": "sources share image and truthful label",
+    "pass": true
+  },
+  {
+    "name": "sources all routes have native crawlable links",
+    "pass": true
+  },
+  {
+    "name": "sources active static content",
+    "pass": true
+  },
+  {
+    "name": "sources semantic heading",
+    "pass": true
+  },
+  {
+    "name": "sources static return path",
+    "pass": true
+  },
+  {
+    "name": "sources graph identity",
+    "pass": true
+  },
+  {
+    "name": "sources primary image matches visible content",
+    "pass": true
+  },
+  {
+    "name": "sources CSP covers structured data",
+    "pass": true
+  },
+  {
+    "name": "sources CSP covers theme without unsafe-inline",
+    "pass": true
+  },
+  {
+    "name": "sources light default before scripts",
+    "pass": true
+  },
+  {
+    "name": "sources stable native appearance switch",
+    "pass": true
+  },
+  {
+    "name": "sources scene uses shared focus policy",
+    "pass": true
+  },
+  {
+    "name": "sources theme resolves before styles",
+    "pass": true
+  },
+  {
+    "name": "sources one theme-color metadata",
+    "pass": true
+  },
+  {
+    "name": "sources no filesystem URLs",
+    "pass": true
+  },
+  {
+    "name": "sources deferred hero source",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /style.css",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /interior.css",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /theme.css",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /workspace.css",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /app.mjs",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /home-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /lab-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /assets/icons/favicon.svg",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /site.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /assets/cartan-logo.png",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /evolution/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /laboratory/?part=retention&detail=interface",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /laboratory/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /evidence/?part=retention&from=interruption",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /assets/scenes/assembly.png",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "sources local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "vision canonical",
+    "pass": true
+  },
+  {
+    "name": "vision exact title",
+    "pass": true
+  },
+  {
+    "name": "vision exact description",
+    "pass": true
+  },
+  {
+    "name": "vision indexable robots",
+    "pass": true
+  },
+  {
+    "name": "vision share identity",
+    "pass": true
+  },
+  {
+    "name": "vision share image and truthful label",
+    "pass": true
+  },
+  {
+    "name": "vision all routes have native crawlable links",
+    "pass": true
+  },
+  {
+    "name": "vision active static content",
+    "pass": true
+  },
+  {
+    "name": "vision semantic heading",
+    "pass": true
+  },
+  {
+    "name": "vision static return path",
+    "pass": true
+  },
+  {
+    "name": "vision graph identity",
+    "pass": true
+  },
+  {
+    "name": "vision primary image matches visible content",
+    "pass": true
+  },
+  {
+    "name": "vision CSP covers structured data",
+    "pass": true
+  },
+  {
+    "name": "vision CSP covers theme without unsafe-inline",
+    "pass": true
+  },
+  {
+    "name": "vision light default before scripts",
+    "pass": true
+  },
+  {
+    "name": "vision stable native appearance switch",
+    "pass": true
+  },
+  {
+    "name": "vision scene uses shared focus policy",
+    "pass": true
+  },
+  {
+    "name": "vision theme resolves before styles",
+    "pass": true
+  },
+  {
+    "name": "vision one theme-color metadata",
+    "pass": true
+  },
+  {
+    "name": "vision no filesystem URLs",
+    "pass": true
+  },
+  {
+    "name": "vision deferred hero source",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /style.css",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /interior.css",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /theme.css",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /workspace.css",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /app.mjs",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /home-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /lab-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /assets/icons/favicon.svg",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /site.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /assets/cartan-logo.png",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /evolution/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /laboratory/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /vision/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /sources/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /laboratory/?part=retention&detail=interface",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /laboratory/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /interruption/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /evidence/?part=retention&from=interruption",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /interruption/?part=retention",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /comparison/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /assets/scenes/assembly.png",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /research/",
+    "pass": true
+  },
+  {
+    "name": "vision local reference /",
+    "pass": true
+  },
+  {
+    "name": "unique titles/descriptions",
+    "pass": true
+  },
+  {
+    "name": "Unique scientific UI controls",
+    "pass": true
+  },
+  {
+    "name": "One evolution canonical",
+    "pass": true
+  },
+  {
+    "name": "One visible study at startup",
+    "pass": true
+  },
+  {
+    "name": "Evolution indexable",
+    "pass": true
+  },
+  {
+    "name": "Crawlable study link",
+    "pass": true
+  },
+  {
+    "name": "Preserved film front door",
+    "pass": true
+  },
+  {
+    "name": "Creator work linked",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /site.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /assets/icons/favicon.svg",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/study.css",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/static.css",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/study.mjs",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /assets/icons/apple-touch-icon.png",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/pwa.mjs",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/?view=assembly",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/?view=research",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /research/",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/?view=laboratory",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/orbit.webp",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/orbit.webp",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/?view=assembly",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/?view=laboratory",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /research/",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/?view=laboratory&study=alignment",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/?view=laboratory",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evolution/?view=laboratory&study=heat",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /laboratory/?part=module",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /evidence/",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /research/",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /laboratory/upgrade/",
+    "pass": true
+  },
+  {
+    "name": "Local study reference /",
+    "pass": true
+  },
+  {
+    "name": "Study scientific identity",
+    "pass": true
+  },
+  {
+    "name": "Shared Daniel identity",
+    "pass": true
+  },
+  {
+    "name": "CSP allows only own workers",
+    "pass": true
+  },
+  {
+    "name": "Authorized structured data",
+    "pass": true
+  },
+  {
+    "name": "Exact scientific values",
+    "pass": true
+  },
+  {
+    "name": "Runtime attribution",
+    "pass": true
+  },
+  {
+    "name": "Root application",
+    "pass": true
+  },
+  {
+    "name": "Maskable icon",
+    "pass": true
+  },
+  {
+    "name": "Native icon size /assets/icons/cartan-192.png",
+    "pass": true
+  },
+  {
+    "name": "Native icon size /assets/icons/cartan-512.png",
+    "pass": true
+  },
+  {
+    "name": "Native icon size /assets/icons/cartan-maskable.png",
+    "pass": true
+  },
+  {
+    "name": "Exact worker generation",
+    "pass": true
+  },
+  {
+    "name": "Offline pages",
+    "pass": true
+  },
+  {
+    "name": "Independent installed study and media",
+    "pass": true
+  },
+  {
+    "name": "Offline cache bound",
+    "pass": true
+  },
+  {
+    "name": "Ten distinct public routes",
+    "pass": true
+  },
+  {
+    "name": "No source path leaks",
+    "pass": true
+  },
+  {
+    "name": "crawler sitemap location",
+    "pass": true
+  },
+  {
+    "name": "/ discoverable canonical URL",
+    "pass": true
+  },
+  {
+    "name": "/ single descriptive title",
+    "pass": true
+  },
+  {
+    "name": "/ single description",
+    "pass": true
+  },
+  {
+    "name": "/ permits large previews",
+    "pass": true
+  },
+  {
+    "name": "/ one authorized graph",
+    "pass": true
+  },
+  {
+    "name": "/ author and project",
+    "pass": true
+  },
+  {
+    "name": "/research/ discoverable canonical URL",
+    "pass": true
+  },
+  {
+    "name": "/research/ single descriptive title",
+    "pass": true
+  },
+  {
+    "name": "/research/ single description",
+    "pass": true
+  },
+  {
+    "name": "/research/ permits large previews",
+    "pass": true
+  },
+  {
+    "name": "/research/ one authorized graph",
+    "pass": true
+  },
+  {
+    "name": "/research/ author and project",
+    "pass": true
+  },
+  {
+    "name": "/research/ 1200 by 630 preview",
+    "pass": true
+  },
+  {
+    "name": "/research/ same illustration and label",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/ discoverable canonical URL",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/ single descriptive title",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/ single description",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/ permits large previews",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/ one authorized graph",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/ author and project",
+    "pass": true
+  },
+  {
+    "name": "/interruption/ discoverable canonical URL",
+    "pass": true
+  },
+  {
+    "name": "/interruption/ single descriptive title",
+    "pass": true
+  },
+  {
+    "name": "/interruption/ single description",
+    "pass": true
+  },
+  {
+    "name": "/interruption/ permits large previews",
+    "pass": true
+  },
+  {
+    "name": "/interruption/ one authorized graph",
+    "pass": true
+  },
+  {
+    "name": "/interruption/ author and project",
+    "pass": true
+  },
+  {
+    "name": "/evidence/ discoverable canonical URL",
+    "pass": true
+  },
+  {
+    "name": "/evidence/ single descriptive title",
+    "pass": true
+  },
+  {
+    "name": "/evidence/ single description",
+    "pass": true
+  },
+  {
+    "name": "/evidence/ permits large previews",
+    "pass": true
+  },
+  {
+    "name": "/evidence/ one authorized graph",
+    "pass": true
+  },
+  {
+    "name": "/evidence/ author and project",
+    "pass": true
+  },
+  {
+    "name": "/comparison/ discoverable canonical URL",
+    "pass": true
+  },
+  {
+    "name": "/comparison/ single descriptive title",
+    "pass": true
+  },
+  {
+    "name": "/comparison/ single description",
+    "pass": true
+  },
+  {
+    "name": "/comparison/ permits large previews",
+    "pass": true
+  },
+  {
+    "name": "/comparison/ one authorized graph",
+    "pass": true
+  },
+  {
+    "name": "/comparison/ author and project",
+    "pass": true
+  },
+  {
+    "name": "/sources/ discoverable canonical URL",
+    "pass": true
+  },
+  {
+    "name": "/sources/ single descriptive title",
+    "pass": true
+  },
+  {
+    "name": "/sources/ single description",
+    "pass": true
+  },
+  {
+    "name": "/sources/ permits large previews",
+    "pass": true
+  },
+  {
+    "name": "/sources/ one authorized graph",
+    "pass": true
+  },
+  {
+    "name": "/sources/ author and project",
+    "pass": true
+  },
+  {
+    "name": "/vision/ discoverable canonical URL",
+    "pass": true
+  },
+  {
+    "name": "/vision/ single descriptive title",
+    "pass": true
+  },
+  {
+    "name": "/vision/ single description",
+    "pass": true
+  },
+  {
+    "name": "/vision/ permits large previews",
+    "pass": true
+  },
+  {
+    "name": "/vision/ one authorized graph",
+    "pass": true
+  },
+  {
+    "name": "/vision/ author and project",
+    "pass": true
+  },
+  {
+    "name": "/evolution/ discoverable canonical URL",
+    "pass": true
+  },
+  {
+    "name": "/evolution/ single descriptive title",
+    "pass": true
+  },
+  {
+    "name": "/evolution/ single description",
+    "pass": true
+  },
+  {
+    "name": "/evolution/ permits large previews",
+    "pass": true
+  },
+  {
+    "name": "/evolution/ one authorized graph",
+    "pass": true
+  },
+  {
+    "name": "/evolution/ author and project",
+    "pass": true
+  },
+  {
+    "name": "/evolution/ 1200 by 630 preview",
+    "pass": true
+  },
+  {
+    "name": "/evolution/ same illustration and label",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/upgrade/ discoverable canonical URL",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/upgrade/ single descriptive title",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/upgrade/ single description",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/upgrade/ permits large previews",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/upgrade/ one authorized graph",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/upgrade/ author and project",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/upgrade/ 1200 by 630 preview",
+    "pass": true
+  },
+  {
+    "name": "/laboratory/upgrade/ same illustration and label",
+    "pass": true
+  },
+  {
+    "name": "exact sitemap scope",
+    "pass": true
+  },
+  {
+    "name": "robots permits render resources",
+    "pass": true
+  },
+  {
+    "name": "dates limited to material edits",
+    "pass": true
+  },
+  {
+    "name": "404 noindex",
+    "pass": true
+  },
+  {
+    "name": "404 shares default and saved appearance",
+    "pass": true
+  },
+  {
+    "name": "preview noindex",
+    "pass": true
+  },
+  {
+    "name": "no private/obsolete artifacts",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes 404.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes adapter.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes app.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/cartan/cartan-hero-desktop-720p.mp4",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/cartan/cartan-hero-mobile-540p.mp4",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/cartan/cartan-hero-poster-mobile.jpg",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/cartan/cartan-hero-poster.jpg",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/cartan-logo.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/icons/apple-touch-icon.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/icons/cartan-192.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/icons/cartan-512.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/icons/cartan-maskable.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/icons/favicon.svg",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes assets/scenes/assembly.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes cartan-sw.js",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes comparison/index.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes contract-adapter.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evidence/index.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/BufferGeometryUtils.js",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/RoundedBoxGeometry.js",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/THREE-LICENSE.txt",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/index.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/limb.webp",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/observatory.jpg",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/observatory.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/orbit-1.webp",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/orbit-2.webp",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/orbit-3.webp",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/orbit-sky.webp",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/orbit.webp",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/pwa.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/results.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/scene.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/state.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/static.css",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/study.css",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/study.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/three.core.js",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes evolution/three.module.js",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes focus-presentation.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes hero-controller.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes home-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes index.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes interior.css",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes interruption/index.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes lab-refinement.css",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/index.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/case-data.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/icons/apple-touch-icon.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/icons/icon-192.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/icons/icon-512.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/icons/maskable-512.png",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/index.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/lab.css",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/lab.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/manifest.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/model.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/pwa.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes laboratory/upgrade/sw.js",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes llms.txt",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes research/exchange.jpg",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes research/globe.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes research/index.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes research/inspect.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes research/land.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes research/orbit.jpg",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes research/study.css",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes research/study.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes research/workspace.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes robots.txt",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes routes.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes scene-annotation.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes scene-geometry.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes scene-picking.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes site.webmanifest",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes sitemap.xml",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes sources/index.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes spatial-scene.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes style.css",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes theme.css",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes theme.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes vision/index.html",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes webgl-scene.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes workspace-shell.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes workspace-state.mjs",
+    "pass": true
+  },
+  {
+    "name": "sealed bytes workspace.css",
+    "pass": true
+  },
+  {
+    "name": "published module dependency app.mjs \u2192 ./routes.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency app.mjs \u2192 ./workspace-state.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency app.mjs \u2192 ./adapter.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency app.mjs \u2192 ./contract-adapter.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency app.mjs \u2192 ./hero-controller.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency app.mjs \u2192 ./focus-presentation.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency app.mjs \u2192 ./theme.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency app.mjs \u2192 ./workspace-shell.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency app.mjs \u2192 ./spatial-scene.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency evolution/observatory.mjs \u2192 ./three.module.js",
+    "pass": true
+  },
+  {
+    "name": "published module dependency evolution/observatory.mjs \u2192 ./RoundedBoxGeometry.js",
+    "pass": true
+  },
+  {
+    "name": "published module dependency evolution/observatory.mjs \u2192 ./BufferGeometryUtils.js",
+    "pass": true
+  },
+  {
+    "name": "published module dependency evolution/scene.mjs \u2192 ./three.module.js",
+    "pass": true
+  },
+  {
+    "name": "published module dependency evolution/scene.mjs \u2192 ./observatory.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency evolution/study.mjs \u2192 ../focus-presentation.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency evolution/study.mjs \u2192 ./state.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency evolution/study.mjs \u2192 ./results.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency evolution/study.mjs \u2192 ./scene.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency laboratory/upgrade/lab.mjs \u2192 ./case-data.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency laboratory/upgrade/lab.mjs \u2192 ./model.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency research/globe.mjs \u2192 ./land.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency research/inspect.mjs \u2192 ../evolution/scene.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency research/study.mjs \u2192 ../focus-presentation.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency research/study.mjs \u2192 ./globe.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency scene-annotation.mjs \u2192 ./scene-geometry.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency scene-picking.mjs \u2192 ./scene-geometry.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency spatial-scene.mjs \u2192 ./scene-annotation.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency spatial-scene.mjs \u2192 ./scene-geometry.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency spatial-scene.mjs \u2192 ./scene-picking.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency spatial-scene.mjs \u2192 ./webgl-scene.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency webgl-scene.mjs \u2192 ./scene-geometry.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency workspace-shell.mjs \u2192 ./workspace-state.mjs",
+    "pass": true
+  },
+  {
+    "name": "published module dependency workspace-state.mjs \u2192 ./routes.mjs",
+    "pass": true
+  },
+  {
+    "name": "source asset bytes vendor/cartan/v1/fixture.json",
+    "pass": true
+  },
+  {
+    "name": "source asset bytes assets/cartan-logo.png",
+    "pass": true
+  },
+  {
+    "name": "source asset bytes assets/cartan-home-mark.png",
+    "pass": true
+  },
+  {
+    "name": "source asset bytes assets/scenes/assembly.png",
+    "pass": true
+  },
+  {
+    "name": "source asset bytes assets/cartan/cartan-hero-mobile-540p.mp4",
+    "pass": true
+  },
+  {
+    "name": "source asset bytes assets/cartan/cartan-hero-opening-540p.webp",
+    "pass": true
+  },
+  {
+    "name": "source asset bytes assets/cartan/cartan-hero-opening-720p.webp",
+    "pass": true
+  },
+  {
+    "name": "source asset bytes assets/cartan/cartan-hero-poster-mobile.jpg",
+    "pass": true
+  },
+  {
+    "name": "source asset bytes assets/cartan/cartan-hero-poster.jpg",
+    "pass": true
+  },
+  {
+    "name": "source asset bytes assets/cartan/cartan-hero-desktop-720p.mp4",
+    "pass": true
+  },
+  {
+    "name": "artifact bound",
+    "pass": true
+  }
+]

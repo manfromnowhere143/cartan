@@ -1,0 +1,17 @@
+chromium mouse research/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium mouse evolution/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium mouse evolution/?view=laboratory #source-dialog passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium mouse independent upgrade dialog and keyboard handoff passed
+chromium touch research/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium touch evolution/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium touch evolution/?view=laboratory #source-dialog passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium touch independent upgrade dialog and keyboard handoff passed
+Chromium forced colors retain the close button indicator
+webkit mouse research/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit mouse evolution/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit mouse evolution/?view=laboratory #source-dialog passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit mouse independent upgrade dialog and keyboard handoff passed
+webkit touch research/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit touch evolution/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit touch evolution/?view=laboratory #source-dialog passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit touch independent upgrade dialog and keyboard handoff passed
