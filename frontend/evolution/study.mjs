@@ -111,7 +111,25 @@ function measureCaption(){
   const bottom=$('.intro').getBoundingClientRect().bottom-$('#main').getBoundingClientRect().top;
   ui.stage.style.setProperty('--caption-end',Math.ceil(bottom)+'px');
 }
+// A temporary framing preference. Never change the shared study URL, camera
+// or analytical inputs just to make room for the geometry.
+const framing=$('#focus-view');
+let returnScroll=0;
+function expandView(on,restoreScroll=true) {
+  if(ui.body.classList.contains('expanded')===on)return;
+  if(on)returnScroll=window.scrollY;
+  ui.body.classList.toggle('expanded',on);
+  pressed(framing,on);
+  const label=on?'Restore controls':'Expand view';
+  framing.title=label;
+  framing.setAttribute('aria-label',label);
+  framing.querySelector('use').setAttribute('href',on?'#icon-contract':'#icon-expand');
+  if(on||restoreScroll)window.scrollTo(0,on?0:returnScroll);
+  if(!on)measureCaption();
+}
+framing.addEventListener('click',()=>expandView(!ui.body.classList.contains('expanded')));
 function still() {
+  expandView(false);
   ui.body.dataset.ready='false';
   $('#unavailable').hidden=false;
   showWipe();
@@ -137,7 +155,7 @@ async function mount() {
     $('#poster').hidden=false;
     delete ui.body.dataset.ready;
     $('#unavailable').hidden=true;showWipe();
-    $('#figure-status').textContent=s.view==='laboratory'?'Concept geometry · analytical values':'Concept geometry';ui.split.disabled=isolated;
+    $('#figure-status').textContent=studyLabel();ui.split.disabled=isolated;
     canvas.tabIndex=0;
     ui.lines.style.visibility=ui.labels.style.visibility='';
     $('#angle').disabled=$('#isolate').disabled=false;
@@ -205,7 +223,7 @@ function showStep(step) {
   showWipe();
   const c=chapters[step];
   const [line,last]=c.title.split('|');
-  $('#intro-title').replaceChildren(line,document.createElement('br'),last);
+  $('#intro-title').replaceChildren(line+' ',document.createElement('br'),last);
   $('#intro-text').textContent=c.description;
   $('#count').textContent=pad(step+1);
   $('#explore').href=encode({...s,view:'assembly',split:100,selected:step?c.part:''});
@@ -257,6 +275,7 @@ function spread(target,animate) {
 
 function selectPart(name,focus) {
   if(s.view==='laboratory')return;
+  expandView(false);
   if(s.view!=='assembly')navigate({view:'assembly',selected:name,split:0});
   else {
     s.selected=name;
@@ -315,6 +334,9 @@ function bar(label, value, full, units, branch, limit) {
   $('#bars').append(b);
 }
 const materialNames=['Aluminum','Graphite 25 µm','Graphite 10 µm'];
+function studyLabel(){
+  return s.view==='laboratory' ? 'Concept geometry · '+({time:'ECA-2 analysis',heat:'Thermal analysis',alignment:'ADR-014 geometry'})[s.study] : 'Concept geometry';
+}
 function updateLab() {
   const clock=s.study==='time', alignment=s.study==='alignment';
   $('#deflection').hidden=!alignment;
@@ -346,8 +368,8 @@ function updateLab() {
     const time=data.time;
     const v=timeCase(time,s.mode,s.branch);
     txt('#case-type','ECA-2  /  Analytical study');
-    txt('#case-title','The exchange takes 60 seconds.');
-    txt('#case-body','Processing can pause for 80 seconds. Is there time to bring the replacement into service or to abort?');
+    txt('#case-title','Can cooling finish in time?');
+    txt('#case-body','The exchange takes 60 of the 80 seconds available. Can the instrument cool down in time, or is there time to abort?');
     txt('#value',v.active.toFixed(2));txt('#unit','s');
     txt('#interpretation',s.branch==='abort'?'No margin':s.mode==='nominal'?'Nominal completion':'Completion bound');
     bar('Commission',v.complete,100,'s','complete',time.limit);
@@ -360,7 +382,7 @@ function updateLab() {
     const row=data.heat[s.material], v=compareMass(row);
     txt('#case-type','Thermal support  /  Analytical study');
     txt('#case-title','Is sharing lighter?');
-    txt('#case-body','Compare a shared support and short heat path with four compact local bypasses. Change the conductor material.');
+    txt('#case-body','Compare one shared support and a short heat path with four local bypasses. Try a different conductor.');
     txt('#value',Math.abs(v.grams)>1000?(Math.abs(v.grams)/1000).toFixed(3):Math.abs(v.grams).toFixed(1));
     txt('#unit',Math.abs(v.grams)>1000?'kg':'g');
     txt('#interpretation','Shared is '+v.word);
@@ -371,6 +393,7 @@ function updateLab() {
     txt('#finding',s.material?'Compact supports with graphite reverse the comparison. Real fittings, joints and deployment hardware could change it again.':'Aluminum makes sharing look attractive. Try graphite before deciding which design to pursue.');
   }
   $('#bars').append(note);
+  if(ui.body.dataset.ready!=='false')txt('#figure-status',studyLabel());
   fallback();syncScene();
 }
 function sources() {
@@ -401,6 +424,7 @@ function sources() {
   $('#source-dialog').showModal();
 }
 function render(animate=false) {
+  expandView(false,false);
   stop(); isolated=false;model?.spin(false);
   ui.body.dataset.view=s.view;
   for(const v of views)$('#'+v).hidden=v!==s.view;
@@ -409,7 +433,7 @@ function render(animate=false) {
     laboratory:'Laboratory | CARTAN',research:'Research record | CARTAN'})[s.view];
   cancelAnimationFrame(tween);
   if(s.view==='research')return;
-  const screenText=s.view==='laboratory'?'Concept geometry · analytical values':'Concept geometry';
+  const screenText=studyLabel();
   if(!model&&!loading && ui.body.dataset.ready!=='false')mount();
   showStep(s.step);setPosition(s.step);
   updatePart();
@@ -490,12 +514,18 @@ let feedback;
 $('#share').addEventListener('click',async()=>{
   try{
     await navigator.clipboard.writeText(location.href);txt('#share span','Copied');
-    clearTimeout(feedback);feedback=setTimeout(()=>txt('#share span','Copy link'),1700);
+    $('#share').classList.add('copied');
+    clearTimeout(feedback);feedback=setTimeout(()=>{
+      $('#share').classList.remove('copied');txt('#share span','Copy link');
+    },1700);
   }catch{window.prompt('Copy this study link',location.href)}
 });
 addEventListener('popstate',()=>{s=decode(location.search);render()});
 addEventListener('keydown',ev=>{
   if(ev.key==='Escape'&&!$('dialog[open]')) {
+    if(ui.body.classList.contains('expanded')){
+      expandView(false);framing.focus({preventScroll:true});return;
+    }
     stop();model?.spin(false);
     if(s.selected)selectPart('',true);
     if(s.compare!=null){s.compare=null;showWipe();syncScene();write();$('#compare').focus()}

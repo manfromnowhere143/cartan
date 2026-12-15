@@ -92,18 +92,18 @@ export function createScene(canvas, handlers) {
     if(t===1)flight=null;
   }
 
-  function resize() {
-    const w=canvas.clientWidth, h=canvas.clientHeight;
-    if (!w || !h || (w===width && h===height)) return;
-    width=w; height=h;
-    const ratio=Math.min(window.devicePixelRatio||1, 2, Math.sqrt(2900000/(w*h)));
-    renderer.setSize(Math.floor(w*ratio), Math.floor(h*ratio), false);
-    camera.aspect=w/h;
-    request();
-  }
+  // Changing the drawing buffer discards its contents. Let the observer
+  // request a frame and only size the buffer inside the draw that fills it.
   function draw(now) {
     frame=0;
-    if (lost || !width || !height || document.hidden) return;
+    if (lost || document.hidden) return;
+    const w=canvas.clientWidth, h=canvas.clientHeight;
+    if (!w || !h) return;
+    const ratio=Math.min(window.devicePixelRatio||1, 2, Math.sqrt(2900000/(w*h)));
+    const pw=Math.floor(w*ratio), ph=Math.floor(h*ratio);
+    if(canvas.width!==pw || canvas.height!==ph)renderer.setSize(pw,ph,false);
+    width=w; height=h;
+    camera.aspect=w/h;
     advanceCamera(now);
     if (spinning) {
       if (last) az+=Math.min(60,now-last)*.012;
@@ -170,7 +170,7 @@ export function createScene(canvas, handlers) {
     if(state.compare!=null){
       // The two configurations use the very same projection, including user orbit
       // and zoom. Clip in buffer pixels so the DOM handle stays registered at 2x.
-      const {width:pw,height:ph}=canvas, edge=Math.round(state.compare*pw/100);
+      const edge=Math.round(state.compare*pw/100);
       renderer.setScissorTest(true);
       if(edge>0){
         observatory.update(0,0,null,false);
@@ -288,10 +288,10 @@ export function createScene(canvas, handlers) {
     }
     request();
   }
-  const observer=new ResizeObserver(resize);
+  const observer=new ResizeObserver(request);
   observer.observe(canvas);
   document.addEventListener('visibilitychange',()=>{last=0;request()},{signal:events.signal});
-  resize();
+  request();
   return {
     show(next){state=next; request()},
     setCamera, spin, changeZoom, orbit,

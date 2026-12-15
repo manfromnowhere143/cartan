@@ -52,3 +52,19 @@ Navigation to other documents uses canonical online addresses.
 python3 -B frontend/qa/evolution-portable.py "$package" output/CARTAN-Observatory.html
 node frontend/qa/evolution-portable.cjs output/CARTAN-Observatory.html
 ```
+
+## Floating controls
+
+[UI 023](../docs/ADR-UI-023-floating-controls.md) keeps the film and adds
+unboxed controls. Use the four corners in the camera tools to expand the
+view. Select the same control again or press Escape to return. Framing stays
+local to this view. The selected study, camera and comparison stay in place.
+
+For a cold navigation test, run `frontend/qa/evolution-paint.cjs` with Node
+and each of `ENGINE=chromium` and `ENGINE=webkit` against the loopback site.
+The test delays the stylesheet and samples actual paint transitions. The
+companion `evolution-film-contrast.cjs` uses pngjs to check white controls over
+a white test frame with the shipped shading. Run `evolution-upgrade.cjs` with
+two package directories, first the 9c63761 release and then the new candidate,
+to check waiting, activation, cache replacement and offline return. All three
+tools use the same separate Playwright installation as the mobile suite.

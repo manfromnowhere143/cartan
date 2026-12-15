@@ -16,6 +16,18 @@ if(base.origin!=='http://127.0.0.1:'+base.port)throw Error('A loopback preview i
     p.on('request',r=>{if(new URL(r.url()).origin!==base.origin)failures.push(r.url())});
     await p.addInitScript(()=>{
       window.calls=0;
+      window.unpaintedResizes=0;
+      // Setting either canvas dimension clears its bitmap. Once the poster is
+      // gone the model must redraw in that same task, before the next paint.
+      for(const name of ['width','height']){
+        const desc=Object.getOwnPropertyDescriptor(HTMLCanvasElement.prototype,name);
+        Object.defineProperty(HTMLCanvasElement.prototype,name,{...desc,set(value){
+          desc.set.call(this,value);
+          if(this.id!=='model'||document.body.dataset.ready!=='true')return;
+          const start=window.calls;
+          queueMicrotask(()=>{if(window.calls===start)window.unpaintedResizes++});
+        }});
+      }
       for(const method of ['drawElements','drawArrays']){
         const original=WebGL2RenderingContext.prototype[method];
         WebGL2RenderingContext.prototype[method]=function(...args){
@@ -84,6 +96,8 @@ if(base.origin!=='http://127.0.0.1:'+base.port)throw Error('A loopback preview i
     assert.ok(await p.evaluate(()=>window.calls)>before);
     await click('#reset');
     await click('#compare');assert.equal(await at('#wipe-position').inputValue(),'31');
+    await paint();
+    assert.equal(await p.evaluate(()=>window.unpaintedResizes),0,'a resize cleared a displayed WebGL frame');
     await at('#wipe-position').press('End');assert.match(p.url(),/reveal=100/);
     await p.keyboard.press('Escape');assert.equal(await at('#wipe').isVisible(),false);
     await at('#progress').press('Home');assert.equal(await read('#count'),'01');
