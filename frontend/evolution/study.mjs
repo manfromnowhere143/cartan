@@ -22,15 +22,21 @@ const svgNS='http://www.w3.org/2000/svg';
 const pointers={};
 for(const [id,[name]] of Object.entries(parts)){
   const btn=document.createElement('button'), path=document.createElementNS(svgNS,'path');
-  const point=document.createElementNS(svgNS,'circle');
-  point.setAttribute('r',3);point.setAttribute('fill','white');point.setAttribute('stroke','#08090a');
-  path.setAttribute('stroke','#ffffff99');path.setAttribute('fill','none');
+  const group=document.createElementNS(svgNS,'g'), point=document.createElementNS(svgNS,'circle');
+  const ring=document.createElementNS(svgNS,'circle');
+  group.classList.add('leader');
+  group.style.display='none';
+  point.setAttribute('r','2.6');ring.setAttribute('r','7');
+  group.append(path,ring,point);
+  for(const event of ['pointerenter','pointerleave','focus','blur']){
+    btn.addEventListener(event,()=>group.classList.toggle('active',btn.matches(':hover,:focus-visible')));
+  }
   btn.type='button';btn.textContent=name;btn.hidden=true;
   btn.addEventListener('click',()=>selectPart(id,true));
-  ui.labels.append(btn);ui.lines.append(path,point);pointers[id]={btn,path,point};
+  ui.labels.append(btn);ui.lines.append(group);pointers[id]={btn,path,point,ring,group};
 }
 
-const overlay=document.createElementNS(svgNS,'g');
+const overlay=document.createElementNS(svgNS,'g');overlay.id='alignment-diagram';
 ui.lines.append(overlay);
 function referenceDiagram(points) {
   overlay.replaceChildren();
@@ -67,20 +73,25 @@ function project(pts,w,h,az,el,zoom,landmarks) {
   // Label coordinates are tied to mesh landmarks. Suppress the layout when it
   // cannot stay readable. The same parts are always available in the selector.
   const seats = phone ?
-    {array:[0,.17],sensor:[0,.33],frame:[0,.48],optics:[0,.82],
-    cooling:[1,.12],bus:[1,.27],compute:[1,.42]} : {array:[0,.18],sensor:[0,.35],frame:[0,.52],optics:[0,.78],
-    cooling:[1,.15],bus:[1,.34],compute:[1,.535]};
-  for(const [id,{btn,path,point}] of Object.entries(pointers)){
+    {array:[0,.115],sensor:[0,.31],frame:[0,.47],optics:[0,.84],
+    cooling:[1,.09],bus:[1,.26],compute:[1,.895]} : {array:[0,.17],sensor:[0,.337],frame:[0,.475],optics:[0,.79],
+    cooling:[1,.127],bus:[1,.321],compute:[1,.875]};
+  for(const [id,{btn,path,point,ring,group}] of Object.entries(pointers)){
     const place = annotate && pts[id];
     btn.hidden=!place;
-    path.style.display=point.style.display=place?'':'none';
+    group.style.display=place?'':'none';
     if(!place)continue;
     const [right,fraction]=seats[id], [x,y]=place;
     const name=phone?({array:'Solar',optics:'Optics',compute:'Processor',bus:'Bus',frame:'Frame',sensor:'Imager',cooling:'Cooling'})[id]:parts[id][0];
     if(btn.textContent!==name)btn.textContent=name;
-    const dx=phone?(right?w-btn.offsetWidth-23:btn.offsetWidth+23):(right?w*.977:w*.023), dy=h*fraction;
-    path.setAttribute('d','M'+x+' '+y+' L'+(x+(right?1:-1)*Math.min(62,Math.abs(x-dx)*.5))+' '+dy+' H'+dx);
-    point.setAttribute('cx',x);point.setAttribute('cy',y);
+    const dx=phone?(right?w-btn.offsetWidth-23:btn.offsetWidth+23):(right?w*.977:w*.023);
+    // Route through the gap above the tube, clear of the second imager.
+    const dy=id==='frame'&&pts.sensor ? (pts.sensor[1]+y)/2+.047*Math.min(w,h) : h*fraction;
+    const run=Math.min(Math.abs(dx-x)*.7,Math.abs(y-dy)*(id==='compute' ? .52 : .85));
+    path.setAttribute('d','M'+x+' '+y+' L'+(x+Math.sign(dx-x)*run)+' '+dy+' H'+dx);
+    for(const node of [point,ring]){
+      node.setAttribute('cx',x);node.setAttribute('cy',y);
+    }
     btn.className=right?'':'left';
     btn.style.left=(dx+(right?10:-10))+'px';
     btn.style.top=dy+'px';
@@ -98,7 +109,7 @@ function fallback() {
   if(poster.getAttribute('src')!==source)poster.src=source;
   poster.alt='Concept observatory, '+chapters[step].name.toLowerCase()+'.';
   ui.lines.style.visibility=diagram?'visible':'hidden';
-  for(const {path,point} of Object.values(pointers))path.style.display=point.style.display='none';
+  for(const {group,btn} of Object.values(pointers)){group.style.display='none';btn.hidden=true}
   $('#figure-status').textContent=diagram?'Analytical diagram':'Concept illustration · still';
   $('#unavailable span').textContent=diagram?'Diagram':'Still view';
   if(!diagram)return;
@@ -291,13 +302,13 @@ function spread(target,animate) {
   render(start);
 }
 
-function selectPart(name,focus) {
+function selectPart(name,focus,keepIsolation=false) {
   if(s.view==='laboratory')return;
   expandView(false);
   if(s.view!=='assembly')navigate({view:'assembly',selected:name,split:0});
   else {
     s.selected=name;
-    isolated=false;
+    isolated=Boolean(name && keepIsolation && isolated);
     updatePart();
     write();
     syncScene();
@@ -508,7 +519,17 @@ $('#wipe-position').addEventListener('input',ev=>{s.compare=+ev.target.value;sho
 $('#rotation').addEventListener('input',ev=>{s.angle=+ev.target.value;updateLab();write()});
 ui.run.addEventListener('click',runSequence);
 ui.split.addEventListener('input',()=>{s.split=+ui.split.value;spread(s.split/100,false);write()});
-ui.parts.addEventListener('change',()=>selectPart(ui.parts.value,false));
+ui.parts.addEventListener('change',()=>selectPart(ui.parts.value,false,true));
+// Walk the options actually available at this step. Stay in inspection when
+// comparing isolated parts. The blank option still returns to the full craft.
+function adjacentPart(direction) {
+  const count=ui.parts.options.length-1;
+  const index=ui.parts.selectedIndex;
+  const next=index===0?(direction===1?1:count):1+(index-1+direction+count)%count;
+  selectPart(ui.parts.options[next].value,false,true);
+}
+$('#previous-part').addEventListener('click',()=>adjacentPart(-1));
+$('#next-part').addEventListener('click',()=>adjacentPart(1));
 $('#configuration').addEventListener('click',()=>navigate({view:'evolution'}));
 $('#dismiss').addEventListener('click',()=>selectPart('',true));
 $('#isolate').addEventListener('click',()=>{

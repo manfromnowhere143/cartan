@@ -13,10 +13,18 @@ async function inspect(){
     cooling:'The new radiator needs a path for heat during the handover as well as after it.'
   };
   const buttons=Array.from(controls.querySelectorAll('button'));
+  const destination=figure.querySelector('.assembly-link');
+  const assembly=new URL(destination.href);
+  function linkTo(part){
+    const url=new URL(assembly);
+    if(part)url.searchParams.set('part',part);
+    destination.href=url.href;
+    destination.querySelector('span').textContent=part?'View in assembly':'Inspect the assembly';
+  }
   let scene;
   function fallback(){
     figure.classList.remove('interactive');
-    controls.hidden=true;
+    controls.hidden=true;linkTo('');
     model.tabIndex=-1;
     note.textContent='A second imager shares the observatory’s power, data and cooling.';
   }
@@ -25,7 +33,7 @@ async function inspect(){
     for(const button of buttons)button.setAttribute('aria-pressed',String(button.dataset.part===part));
     scene.show({t:3,split:part?0:1,selected:part,isolation:Boolean(part)});
     scene.setCamera(part==='sensor'?'aperture':'oblique');
-    note.textContent=captions[part];
+    note.textContent=captions[part];linkTo(part);
     if(!reduced.matches)model.animate([{opacity:.55},{opacity:1}],{duration:340});
   }
   try{

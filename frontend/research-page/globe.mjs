@@ -54,11 +54,37 @@ function lighting(size){
   return surface;
 }
 
+// The circles of latitude do not move when the globe turns about its
+// tilted axis. Keep their paths and the unit meridian outside the frame loop.
+function graticule(){
+  const parallels=new Path2D(), arc=[];
+  function project(path,x,y,z,first){
+    const height=cp*y-sp*z;
+    if(!first && z*cp+y*sp>=0)path.lineTo(x,height);
+    else path.moveTo(x,height);
+  }
+  for(let lat=-75;lat<=75;lat+=15){
+    const radius=Math.cos(lat*rad), y=Math.sin(lat*rad);
+    for(let a=-180;a<=180;a+=2){
+      project(parallels,radius*Math.sin(a*rad),y,radius*Math.cos(a*rad),a===-180);
+    }
+  }
+  for(let a=-90;a<=90;a+=2)arc.push(Math.cos(a*rad),Math.sin(a*rad));
+  return angle=>{
+    const path=new Path2D(parallels);
+    for(let lon=0;lon<360;lon+=15){
+      const meridian=(lon-angle)*rad, x=Math.sin(meridian), z=Math.cos(meridian);
+      for(let i=0;i<arc.length;i+=2)project(path,arc[i]*x,arc[i+1],arc[i]*z,i===0);
+    }
+    return path;
+  };
+}
+
 export function globe(figure){
   const sphere=figure.querySelector('canvas');
   const g=sphere.getContext('2d');
   if(!g)return;
-  const points=continentPoints();
+  const points=continentPoints(), grid=graticule();
   const button=figure.querySelector('button');
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let size=0, base, frame=0, previous=0, angle=22, turn=false, visible=true, drag;
@@ -80,19 +106,7 @@ export function globe(figure){
     g.beginPath();g.arc(0,0,.999,0,2*Math.PI);g.clip();
     // Meridians and parallels are projected from the same sphere as the coast.
     g.strokeStyle='rgba(219,233,255,.19)';g.lineWidth=.88/r;
-    g.beginPath();
-    function vertex(lat,lon,first){
-      const x=Math.cos(lat)*Math.sin(lon), yy=Math.sin(lat), z=Math.cos(lat)*Math.cos(lon);
-      const y=cp*yy-sp*z;
-      if(!first && z*cp+yy*sp>=0)g.lineTo(x,y);else g.moveTo(x,y);
-    }
-    for(let lat=-75;lat<=75;lat+=15){
-      for(let a=-180;a<=180;a+=2)vertex(lat*rad,a*rad,a===-180);
-    }
-    for(let lon=0;lon<360;lon+=15){
-      for(let a=-90;a<=90;a+=2)vertex(a*rad,(lon-angle)*rad,a===-90);
-    }
-    g.stroke();
+    g.stroke(grid(angle));
     const c=Math.cos(angle*rad),s=Math.sin(angle*rad);
     g.fillStyle='#f2f7ff';
     const unit=Math.max(.00295,.76/r);

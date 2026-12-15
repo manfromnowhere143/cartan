@@ -12,20 +12,31 @@ const vec = (x,y,z) => new T.Vector3(x,y,z);
 // Large strip lights exist only in the reflection map. They never move with the camera.
 function studio(renderer) {
   const room = new T.Scene();
-  room.background = new T.Color(0x25272a);
-  function strip(x,y,z,w,h,power) {
-    const panel = new T.Mesh(new T.PlaneGeometry(w,h),
-      new T.MeshBasicMaterial({color:new T.Color(power,power,power)}));
+  room.background = new T.Color(0x1f2125);
+  // Feather the actual studio emitters before filtering the reflection map.
+  // A broad shoulder on machined edges and a thin kicker on the dark side
+  // survive downsampling. No screen-space glow or per-frame lights.
+  function strip(x,y,z,w,h,power,tint=0xffffff) {
+    const shape=new T.PlaneGeometry(w,h,12,8), uv=shape.attributes.uv;
+    const colors=[], light=new T.Color(tint);
+    for(let i=0;i<uv.count;i++){
+      const u=2*uv.getX(i)-1, v=2*uv.getY(i)-1;
+      const gain=power*(1-u**6)*(1-v**4)*(.97-.23*v);
+      colors.push(gain*light.r,gain*light.g,gain*light.b);
+    }
+    shape.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+    const panel=new T.Mesh(shape,new T.MeshBasicMaterial({vertexColors:true}));
     panel.position.set(x,y,z);
     panel.lookAt(0,0,0);
     room.add(panel);
   }
-  strip(-4,6,2,8,5,5);
-  strip(2,5,-5,11,2,7);
-  strip(6,1,1,2,8,2.2);
-  strip(-7,-2,-5,7,1,3.5);
-  strip(0,0,8,8,.64,1.8);
-  strip(0,-6,1,4,8,.48);
+  strip(-4,6,2,9.7,5.8,6.3,0xfffcf8);
+  strip(2,5,-5,12,2.5,9,0xeff3ff);
+  strip(6,1,1,2.6,9,2.8);
+  strip(-7,-2,-5,8,1.7,4.4);
+  strip(0,0,8,8.7,.86,2.2);
+  strip(0,-6,1,5,8,.55,0xe0e8fa);
+  strip(4.5,-2.5,4.5,.52,6,3.4,0xf2f6ff);
   const pmrem = new T.PMREMGenerator(renderer);
   const map = pmrem.fromScene(room,.03,.1,30,{size:128});
   pmrem.dispose();
@@ -36,7 +47,7 @@ function studio(renderer) {
 export function createScene(canvas, handlers) {
   const renderer = new T.WebGLRenderer({canvas, alpha:true, antialias:true, powerPreference:'low-power'});
   renderer.toneMapping = T.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.04;
+  renderer.toneMappingExposure = 1.01;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = T.PCFShadowMap;
   const scene = new T.Scene(), camera = new T.PerspectiveCamera(26,1,.2,100);
@@ -45,15 +56,15 @@ export function createScene(canvas, handlers) {
   scene.add(root);
   const env=studio(renderer);
   scene.environment=env.texture;
-  scene.environmentIntensity=.72;
-  const key = new T.DirectionalLight(0xfffcf7,3.15);
+  scene.environmentIntensity=.74;
+  const key = new T.DirectionalLight(0xfffcf7,2.92);
   key.position.set(-4,8,5);
   key.castShadow = true;
   key.shadow.mapSize.set(1024,1024);
   Object.assign(key.shadow.camera,{left:-7,right:7,top:6,bottom:-6,near:.1,far:24});
-  key.shadow.normalBias=.012;
+  key.shadow.normalBias=.009;
   key.shadow.bias=-.00015;
-  key.shadow.radius=2;
+  key.shadow.radius=1.65;
   // Shadow depth depends on the light and the casters, never the eye.
   // The before/after wipe needs two distinct maps while both sides are in use.
   const proposed=key.shadow;
@@ -81,7 +92,7 @@ export function createScene(canvas, handlers) {
     m.userData.original=material;
     if (!subdued.has(material)) {
       const quiet=material.clone();
-      quiet.color.multiplyScalar(.17);
+      quiet.color.multiplyScalar(.185);
       quiet.envMapIntensity=.21;
       subdued.set(material,quiet);
     }
@@ -168,10 +179,12 @@ export function createScene(canvas, handlers) {
       }
     } else {
       for(const sign of [-1,1]) for(const z of [-1.69,-.09])
-        include(vec(sign*(5.06+split*1.05),0,z));
-      for(const z of [2.41+split*1.08,-2.16-split*.45]) for(let i=0;i<8;i++)
+        include(vec(sign*(5.06+split*1.27),.49*split,z-.21*split));
+      for(const z of [2.41+split*1.52,-2.16-split*.79]) for(let i=0;i<8;i++)
         include(vec(Math.cos(i*.785),Math.sin(i*.785),z));
-      include(vec(0,1.55+split*1.24,-1.63));
+      include(vec(0,1.55+split*1.48,-1.63));
+      if(split)for(const side of [-1,1])
+        include(vec(side*1.28*split,1.55+split*1.48,-1.63-split*.27));
       include(vec(2.22,1.08,.4));
     }
     if(state.alignment) {

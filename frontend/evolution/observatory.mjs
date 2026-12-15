@@ -126,12 +126,12 @@ function assembly(parent, id, anchor, offset, build) {
 export function createObservatory() {
   const root = new T.Group();
   const silver = surface(0xe3e4e5, .83, .27);
-  const satin = surface(0xd2d1ce, .7, .34);
+  const satin = surface(0xd7d7d5, .74, .36);
   const bright = surface(0xf6f6f5, .94, .17);
   const dark = surface(0x222427, .74, .31);
   const graphite = surface(0x38393a, .68, .34);
   const black = surface(0x0c0e10, .35, .48);
-  const mirror = surface(0x414348, .99, .09);
+  const mirror = surface(0x525b64, .96, .105);
   const glass = surface(0x121518, .63, .16, {map:cells()});
   glass.color.setHex(0xd9dce2);
   const mark = plate();
@@ -147,7 +147,7 @@ export function createObservatory() {
   };
 
   // A dark optical well, secondary mirror and spider supported from the lip.
-  const optics = make('optics', [-.34, .48, 2.34], [0, 0, 1.08],
+  const optics = make('optics', [.63, -.63, 2.35], [0, 0, 1.52],
     ({disk, rod, ring, arc, add}) => {
       ring(dark, 1.52, .935, .885, 1.49);
       ring(silver, .88, .976, .903, .14);
@@ -182,8 +182,21 @@ export function createObservatory() {
     });
 
   // An open truss separates the optical bench from the service bus.
-  make('frame', [.64,.59,.42], [0,0,0], ({disk,ring,rod,box,cable}) => {
-    disk(black,.244,.59,1.12,24);
+  make('frame', [0,.91,.75], [0,0,0], ({disk,ring,rod,box,cable}) => {
+    disk(black,.244,.59,1.12,48);
+    // The annular seat is visible down the detached optical axis. Keep its
+    // mating face below the assembled tube, with a recessed central well.
+    ring(graphite,.807,.548,.243,.045,48);
+    ring(silver,.834,.533,.497,.013,48);
+    ring(silver,.834,.329,.313,.016,48);
+    ring(black,.826,.296,.228,.04,48);
+    ring(graphite,.812,.196,.146,.013,36);
+    around(6,(i,a)=>{
+      const [x,y]=point(.416,a,0);
+      disk(black,.83,.057,.009,12,.057,x,y);
+      disk(silver,.839,.037,.011,8,.037,x,y);
+      disk(graphite,.845,.017,.003,6,.017,x,y);
+    },PI/6);
     for (let i=0; i<14; i++) ring(i%4 ? graphite : silver, -.23+i*.069, .626,.545,.021,40);
     for (const z of [-.265,.747]) {
       ring(silver,z,.945,.554,.09,24);
@@ -200,7 +213,7 @@ export function createObservatory() {
       [.42+j*.05,.798,.22],[.43+j*.05,.821,.52],[.434,.752,.84]],.018);
   });
 
-  make('bus',[-.5,.62,-1.56],[0,0,-.45],({box,disk,ring,rod,cable}) => {
+  make('bus',[.749,.749,-1.16],[0,0,-.79],({box,disk,ring,rod,cable}) => {
     disk(graphite,-.948,1.015,1.28,12);
     for (const z of [-1.57,-1.43,-.49,-.335]) ring(bright,z,1.044,.907,.056,12);
     around(12,(i,a) => {
@@ -226,26 +239,31 @@ export function createObservatory() {
     cable(black,[[.65,.7,-1.43],[.683,.855,-1.61],[.542,.68,-1.84],[.39,.466,-1.96]],.034);
   });
 
-  const processor = make('compute',[.99,.51,.155],[1.29,.69,.86],({box,rod})=>{
+  const processor = make('compute',[.99,.51,.155],[1.44,.42,1.1],({box,rod})=>{
     box(black,[.29,.72,.868],[.917,.246,.209],.04,[0,0,.267]);
     box(satin,[.275,.642,.774],[.989,.267,.209],.037,[0,0,.267]);
     box(graphite,[.071,.54,.665],[1.136,.306,.21],.024,[0,0,.267]);
     for(let i=0;i<10;i++)box(silver,[.06,.487,.019],[1.178,.319,-.059+i*.06],.006,[0,0,.267]);
     for(const z of [-.153,.569])rod(silver,[1.126,.086,z],[.996,.58,z],.031);
   });
-  const processor2 = make('compute',[1.25,.48,.225],[1.29,.69,.86],({box,rod})=>{
+  const processor2 = make('compute',[1.25,.48,.225],[1.44,.42,1.1],({box,rod})=>{
     box(black,[.32,.8,.88],[.99,.26,.175],.066,[0,0,.267]);
     for(const z of [-.036,.382]) {
       box(satin,[.292,.764,.384],[1.125,.313,z],.04,[0,0,.267]);
       box(dark,[.04,.556,.265],[1.27,.348,z],.022,[0,0,.267]);
       for(let i=0;i<5;i++)box(bright,[.068,.024,.27],[1.348-i*.027,.165+i*.099,z],.006,[0,0,.267]);
+      for(const y of [.02,.62]){
+        const x=1.358-y*.274;
+        rod(dark,[x-.021,y,z],[x+.022,y,z],.027,12);
+        rod(bright,[x+.022,y,z],[x+.026,y,z],.014,6);
+      }
       rod(silver,[1.282,.094,z],[1.288,.096,z+.089],.018);
     }
   });
 
   // Two wings, with independent joints, yokes and a grid of photovoltaic cells.
   for (const side of [-1,1]) {
-    make('array',[side*3.71,0,-.73],[side*1.05,0,-.12],({box,rod,add,cable})=>{
+    make('array',[side*3.71,0,-.73],[side*1.27,.49,-.21],({box,rod,add,cable})=>{
       const x = n=>side*n;
       for(const [a,b,r,mat] of [[.86,1.403,.191,graphite],[1.064,1.222,.239,silver],
         [1.254,1.332,.216,bright],[1.43,1.6,.137,silver],[1.55,1.75,.093,dark]]) {
@@ -271,31 +289,68 @@ export function createObservatory() {
       }
     });
   }
-  const radiator = make('cooling',[0,1.086,-1.03],[0,1.28,-.35],({box,rod})=>{
+  const radiator = make('cooling',[0,1.238,-1.03],[0,1.48,-.35],({box,rod})=>{
     box(graphite,[.896,.18,1.173],[0,1.027,-.951],.039);
     box(silver,[.942,.101,1.252],[0,1.142,-.951],.03);
-    for(let i=0;i<11;i++) box(satin,[.069,.036,1.064],[-.396+.079*i,1.206,-.951],.008);
+    // A dark reveal between the conducting plate and the satin ribs.
+    box(graphite,[.884,.023,1.109],[0,1.197,-.951],.008);
+    for(let i=0;i<11;i++) box(satin,[.067,.035,1.064],[-.396+.079*i,1.222,-.951],.008);
+    for(const side of [-1,1]){
+      for(const z of [-1.402,-.951,-.5]){
+        const x=side*.462;
+        rod(graphite,[x,1.205,z-.084],[x,1.205,z+.084],.043,16);
+        rod(silver,[x,1.205,z-.047],[x,1.205,z+.047],.044,16);
+      }
+      for(const z of [-1.53,-.372]) {
+        const x=side*.373;
+        rod(graphite,[x,1.191,z],[x,1.204,z],.027,12);
+        rod(silver,[x,1.204,z],[x,1.208,z],.014,6);
+      }
+    }
     for(const side of [-1,1]) rod(bright,[.47*side,1.175,-1.521],[.47*side,1.175,-.356],.033);
   });
   const fins = [];
   for(const side of [-1,1]) {
-    const fin=make('cooling',[0,1.34,-1.525],[0,1.28,-.35],({box,rod})=>{
+    const fin=make('cooling',[0,1.34,-1.525],[0,1.48,-.35],({box,rod})=>{
       box(graphite,[.819,.052,1.214],[side*.421,0,0],.014);
       box(satin,[.791,.065,1.161],[side*.421,0,0],.011);
-      for(let i=0;i<13;i++)box(silver,[.022,.02,1.128],[side*(.058+i*.06),.04,0]);
+      for(let i=0;i<13;i++)box(silver,[.026,.016,1.102],[side*(.058+i*.06),.04,0]);
+      for(const z of [-.24,.24]) {
+        rod(graphite,[0,0,z-.126],[0,0,z+.126],.041,12);
+        for(const end of [-1,1]){
+          const at=z+end*.106;
+          rod(bright,[0,0,at-.012],[0,0,at+.012],.043,12);
+        }
+      }
       for(const sign of [-1,1])rod(bright,[0,0,sign*.57],[side*.825,0,sign*.57],.015);
     });
     fin.userData.side=side;
     fins.push(fin);
   }
 
-  const imager = make('sensor',[-.265,.97,1.22],[-.11,1.0,1.09],({box,disk,rod,ring})=>{
+  const imager = make('sensor',[-.245,1.253,1.45],[-.15,1.11,1.46],({box,disk,rod,add})=>{
     box(graphite,[.765,.332,1.215],[-.245,1.016,1.3],.056);
     box(silver,[.702,.28,1.07],[-.245,1.116,1.285],.061);
+    box(graphite,[.425,.018,.69],[-.245,1.256,1.235],.009);
+    box(silver,[.404,.017,.671],[-.245,1.265,1.235],.008);
+    for(const x of [-.4,-.09])for(const z of [.964,1.508]){
+      rod(dark,[x,1.27,z],[x,1.278,z],.015,10);
+    }
     for (const x of [-.409,-.081]) {
       disk(dark,1.883,.15,.31,32,.135,x,1.149);
       disk(bright,2.027,.159,.04,32,.162,x,1.149);
-      disk(mirror,2.055,.132,.019,32,.131,x,1.149);
+      disk(dark,2.054,.139,.026,40,.136,x,1.149);
+      // A spherical front element gives the small imager two moving
+      // specular reflections instead of a pair of flat black circles.
+      disk(graphite,2.069,.108,.011,40,.106,x,1.149);
+      add(mirror,new T.SphereGeometry(.226,40,8,0,TAU,0,.454),
+        [x,1.149,1.872],[PI/2,0,0]);
+      // An unbroken bevel catches the rim light as the imager turns.
+      add(silver,new T.TorusGeometry(.117,.004,6,40),[x,1.149,2.069]);
+      around(6,(_,a)=>{
+        const u=x+Math.cos(a)*.147, v=1.149+Math.sin(a)*.147;
+        disk(dark,2.048,.008,.005,6,.008,u,v);
+      });
       rod(satin,[x,1.24,.89],[x,1.24,1.68],.038);
     }
   });

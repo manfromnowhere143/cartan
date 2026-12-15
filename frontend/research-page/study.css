@@ -334,7 +334,10 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;
 .scan-field img{padding:3%}
 .scanner.interactive canvas{pointer-events:auto;opacity:1;cursor:grab}
 .scanner.interactive canvas:active{cursor:grabbing}
-.scanner.interactive :is(img,.assembly-link){display:none}
+.scanner.interactive .scan-field img{display:none}
+.scanner .assembly-link{min-height:44px;margin-top:1px;gap:10px}
+.scanner .assembly-link svg{width:19px;height:19px}
+.scanner .assembly-link span{font-size:13px}
 #research-record .scanner figcaption{font-size:13px;max-width:34em;text-wrap:balance;min-height:3em;line-height:1.55;margin:18px auto 0}
 .instruments{display:flex;gap:clamp(16px,2vw,34px);justify-content:center;margin-top:18px}
 .instruments button{position:relative;display:grid;justify-items:center;align-content:center;gap:6px;min-height:62px;min-width:56px;font-size:12px}

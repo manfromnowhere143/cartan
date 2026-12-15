@@ -127,7 +127,7 @@ if(base.origin!=='http://127.0.0.1:'+base.port)throw Error('A loopback preview i
     await click('[data-study=alignment]');await at('#rotation').press('End');
     assert.equal(await read('#value'),'1.41');assert.match(await read('#bars'),/5 of 6/);
     await click('#choices button:last-child');assert.match(await read('#bars'),/6 of 6/);
-    await paint();assert.equal(await at('#leaders g circle').count(),6);
+    await paint();assert.equal(await at('#alignment-diagram circle').count(),6);
     await p.reload();await at('body[data-ready=true]').waitFor();
     assert.equal(await at('#rotation').inputValue(),'90');assert.match(await read('#bars'),/6 of 6/);
     await click('[data-go=research]');await click('.records details:nth-of-type(3) summary');
@@ -145,7 +145,7 @@ if(base.origin!=='http://127.0.0.1:'+base.port)throw Error('A loopback preview i
       await at('#parts').selectOption('sensor');await inspect(width+' imager');
       await click('[data-go=laboratory]');await click('[data-study=heat]');await inspect(width+' heat');
       await click('[data-study=alignment]');await inspect(width+' alignment');
-      assert.equal(await at('#leaders g circle').first().isVisible(),true);
+      assert.equal(await at('#alignment-diagram circle').first().isVisible(),true);
       await click('[data-go=research]');await inspect(width+' research');
       console.log('Layout passed at '+width+' × '+height);
     }
@@ -174,7 +174,7 @@ if(base.origin!=='http://127.0.0.1:'+base.port)throw Error('A loopback preview i
     await click('#explore');assert.equal(await at('#parts').inputValue(),'sensor');
     await click('[data-go=laboratory]');await click('[data-study=alignment]');
     await at('#rotation').press('Home');assert.equal(await read('#value'),'0.00');
-    assert.ok(await at('#leaders g circle').first().isVisible());
+    assert.ok(await at('#alignment-diagram circle').first().isVisible());
     await at('#rotation').press('End');assert.equal(await read('#value'),'1.41');
     assert.deepEqual(failures,[]);
     console.log('Passed static comparisons and live 2D reference diagram without WebGL. No page errors or third-party requests.');

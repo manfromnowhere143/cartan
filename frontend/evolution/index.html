@@ -113,15 +113,19 @@
       <h1 class="sr" id="assembly-heading">Assembly</h1>
       <button id="configuration" title="Return to the sequence"><svg aria-hidden="true" focusable="false"><use href="#icon-evolution"/></svg><span>Initial orbit</span><svg><use href="#icon-next"/></svg></button>
     </div>
-    <div class="angle"><label><svg aria-hidden="true" focusable="false"><use href="#icon-angle"/></svg><select id="angle" aria-label="View angle"><option value="free" disabled hidden>Free orbit</option><option value="oblique">Three-quarter</option><option value="plan">Plan</option><option value="profile">Profile</option><option value="aperture">Aperture</option></select><svg><use href="#icon-down"/></svg></label></div>
+    <div class="angle"><label><svg aria-hidden="true" focusable="false"><use href="#icon-angle"/></svg><select data-focus-surface id="angle" aria-label="View angle"><option value="free" disabled hidden>Free orbit</option><option value="oblique">Three-quarter</option><option value="plan">Plan</option><option value="profile">Profile</option><option value="aperture">Aperture</option></select><svg><use href="#icon-down"/></svg></label></div>
     <div id="part-card" hidden>
       <button id="dismiss" aria-label="Close part description"><svg><use href="#icon-close"/></svg></button>
-      <h2 id="part-heading"></h2><p id="part-copy"></p>
+      <h2 id="part-heading" aria-live="polite" aria-atomic="true"></h2><p id="part-copy"></p>
       <div class="part-actions"><button class="subtle" id="isolate"><svg><use href="#icon-focus"/></svg><span>Isolate part</span></button>
       <a id="related" href="/evolution/?view=laboratory" data-case="time" class="text-link"><span>Time budget</span><svg><use href="#icon-arrow"/></svg></a></div>
     </div>
     <div id="assembly-controls">
-      <label class="select-part"><svg><use href="#icon-cube"/></svg><select id="parts" aria-label="Inspect a part"><option value="">Inspect a part</option></select><svg><use href="#icon-down"/></svg></label>
+      <div class="part-walk" role="group" aria-label="Assembly inspection">
+        <button id="previous-part" aria-label="Previous part" title="Previous part"><svg aria-hidden="true"><use href="#icon-back"/></svg></button>
+        <label class="select-part"><svg aria-hidden="true"><use href="#icon-cube"/></svg><select data-focus-surface id="parts" aria-label="Inspect a part"><option value="">Inspect a part</option></select><svg aria-hidden="true"><use href="#icon-down"/></svg></label>
+        <button id="next-part" aria-label="Next part" title="Next part"><svg aria-hidden="true"><use href="#icon-next"/></svg></button>
+      </div>
       <label class="separate">Separate<input type="range" id="split" min="0" max="100" value="100"><output for="split">100%</output></label>
     </div>
   </section>
