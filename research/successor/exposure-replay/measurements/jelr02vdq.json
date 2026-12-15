@@ -1,0 +1,109 @@
+{
+  "chips": [
+    {
+      "chip": 2,
+      "coarse_shift": [
+        -0.4694609561747711,
+        -0.8478150867297245
+      ],
+      "delivered_name": "IDC_4bb1536mj-FIT_IMG_GAIAeDR3",
+      "displaced": {
+        "distance": 145,
+        "faint": 37,
+        "flagged": 145,
+        "outside_shift": 1,
+        "shape": 1
+      },
+      "matches": {
+        "reference": {
+          "accepted": 132,
+          "competing": 1,
+          "flagged": 534
+        },
+        "score": {
+          "accepted": 68,
+          "flagged": 260,
+          "shape": 1
+        }
+      },
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 996,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.6825838926932154e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13538,
+        "outside_margin": 652
+      },
+      "state": "measured",
+      "support": 605,
+      "unaligned_key": "A",
+      "unaligned_name": "IDC_4bb1536mj",
+      "version": 1
+    },
+    {
+      "chip": 1,
+      "coarse_shift": [
+        -0.49977357234547526,
+        -0.8351005448275828
+      ],
+      "delivered_name": "IDC_4bb1536mj-FIT_IMG_GAIAeDR3",
+      "displaced": {
+        "distance": 126,
+        "faint": 31,
+        "flagged": 134,
+        "outside_shift": 3,
+        "shape": 1
+      },
+      "matches": {
+        "reference": {
+          "accepted": 100,
+          "flagged": 449,
+          "shape": 1
+        },
+        "score": {
+          "accepted": 59,
+          "flagged": 236
+        }
+      },
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 845,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.6478746315305847e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13756,
+        "outside_margin": 585
+      },
+      "state": "measured",
+      "support": 501,
+      "unaligned_key": "A",
+      "unaligned_name": "IDC_4bb1536mj",
+      "version": 2
+    }
+  ],
+  "engineering": true,
+  "fits_bytes": 168324480,
+  "fits_sha256": "f8147bfbb1377c66c65445994fee9780f9915815cdd1854ab65be82b2125dff2",
+  "gaia": "7be98503accc86b7b032f2e3fa196411933274490cd3f6f9895ac73c9637d530",
+  "gzip_bytes": 121695677,
+  "gzip_sha256": "27eacfa1b6d0295c11f2d44e1839fb33213f18546cbc29dbc5068823f3c8e226",
+  "headers": {
+    "APERTURE": "WFC",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-20",
+    "EXPEND": 59708.95486131,
+    "EXPSTART": 59708.95438758,
+    "IDCTAB": "jref$4bb1536mj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": 0.0,
+    "POSTARG2": 0.0
+  },
+  "name": "jelr02vdq",
+  "program": "16525",
+  "protocol": "1c7fd2909d34d0b0e44c0da1f62a5a1cf8d4b5539178df1c90dc6f1b3c6b7a24",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "table_sha256": "72912209dabf9beacb52874e63b377737f59369aab68bb99768c36c19592da78"
+}
