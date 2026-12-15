@@ -1,0 +1,284 @@
+{
+  "public": {
+    "navigation_active": true,
+    "stage_css": [
+      439,
+      88,
+      981,
+      666
+    ],
+    "model_ready_ms": 826,
+    "both_layers_above_3pct": 16,
+    "layer_transitions": [
+      [
+        826,
+        "transitionrun",
+        "poster",
+        "visibility",
+        ""
+      ],
+      [
+        826,
+        "transitionrun",
+        "poster",
+        "opacity",
+        ""
+      ],
+      [
+        826,
+        "transitionrun",
+        "model",
+        "opacity",
+        ""
+      ],
+      [
+        1192,
+        "transitionend",
+        "poster",
+        "opacity",
+        ""
+      ],
+      [
+        1192,
+        "transitionend",
+        "poster",
+        "visibility",
+        ""
+      ],
+      [
+        1192,
+        "transitionend",
+        "model",
+        "opacity",
+        ""
+      ]
+    ]
+  },
+  "phone-original": {
+    "navigation_active": true,
+    "stage_css": [
+      -13,
+      398,
+      453,
+      360
+    ],
+    "model_ready_ms": 581,
+    "both_layers_above_3pct": 16,
+    "layer_transitions": [
+      [
+        581,
+        "transitionrun",
+        "model",
+        "opacity",
+        ""
+      ],
+      [
+        581,
+        "transitionrun",
+        "poster",
+        "visibility",
+        ""
+      ],
+      [
+        581,
+        "transitionrun",
+        "poster",
+        "opacity",
+        ""
+      ],
+      [
+        934,
+        "transitionend",
+        "poster",
+        "opacity",
+        ""
+      ],
+      [
+        934,
+        "transitionend",
+        "poster",
+        "visibility",
+        ""
+      ],
+      [
+        934,
+        "transitionend",
+        "model",
+        "opacity",
+        ""
+      ]
+    ]
+  },
+  "phone-nav": {
+    "navigation_active": false,
+    "stage_css": [
+      -13,
+      398,
+      453,
+      360
+    ],
+    "model_ready_ms": 506,
+    "both_layers_above_3pct": 16,
+    "layer_transitions": [
+      [
+        506,
+        "transitionrun",
+        "model",
+        "opacity",
+        ""
+      ],
+      [
+        506,
+        "transitionrun",
+        "poster",
+        "visibility",
+        ""
+      ],
+      [
+        506,
+        "transitionrun",
+        "poster",
+        "opacity",
+        ""
+      ],
+      [
+        863,
+        "transitionend",
+        "poster",
+        "opacity",
+        ""
+      ],
+      [
+        863,
+        "transitionend",
+        "poster",
+        "visibility",
+        ""
+      ],
+      [
+        863,
+        "transitionend",
+        "model",
+        "opacity",
+        ""
+      ]
+    ]
+  },
+  "phone-navswitch": {
+    "navigation_active": false,
+    "stage_css": [
+      -13,
+      398,
+      453,
+      360
+    ],
+    "model_ready_ms": 505,
+    "both_layers_above_3pct": 0,
+    "layer_transitions": []
+  },
+  "phone-navhide": {
+    "navigation_active": false,
+    "stage_css": [
+      -13,
+      398,
+      453,
+      360
+    ],
+    "model_ready_ms": 505,
+    "both_layers_above_3pct": 0,
+    "layer_transitions": []
+  },
+  "wk-orig": {
+    "navigation_active": true,
+    "stage_css": [
+      -13,
+      398,
+      453,
+      360
+    ],
+    "model_ready_ms": 920,
+    "both_layers_above_3pct": 23,
+    "layer_transitions": [
+      [
+        172,
+        "transitionrun",
+        "model",
+        "opacity",
+        ""
+      ],
+      [
+        507,
+        "transitionend",
+        "model",
+        "opacity",
+        ""
+      ],
+      [
+        920,
+        "transitionrun",
+        "poster",
+        "opacity",
+        ""
+      ],
+      [
+        920,
+        "transitionrun",
+        "model",
+        "opacity",
+        ""
+      ],
+      [
+        920,
+        "transitionrun",
+        "poster",
+        "visibility",
+        ""
+      ],
+      [
+        1170,
+        "transitionend",
+        "poster",
+        "opacity",
+        ""
+      ],
+      [
+        1170,
+        "transitionend",
+        "poster",
+        "visibility",
+        ""
+      ],
+      [
+        1170,
+        "transitionend",
+        "model",
+        "opacity",
+        ""
+      ]
+    ]
+  },
+  "trial-chromium": {
+    "navigation_active": true,
+    "stage_css": [
+      -13,
+      398,
+      453,
+      360
+    ],
+    "model_ready_ms": 840,
+    "both_layers_above_3pct": 0,
+    "layer_transitions": []
+  },
+  "trial-webkit": {
+    "navigation_active": true,
+    "stage_css": [
+      -13,
+      398,
+      453,
+      360
+    ],
+    "model_ready_ms": 1141,
+    "both_layers_above_3pct": 0,
+    "layer_transitions": []
+  }
+}

@@ -1,8 +1,15 @@
 # CARTAN session handoff
 
-## Research in production, 15 December 2026
+## Observatory entry in production, 15 December 2026
 
-Live source `081a2e2`. [Checkpoint](../memory/checkpoints/ui-20261215T1514Z-research.md)
+Live source `f0aaa0b` matches the preview to the 3D camera on entry from
+Research. See the [checkpoint](../memory/checkpoints/ui-20261215T1528Z-entry.md)
+and [release evidence](../frontend/qa/entry-20261215/README.md) for the
+recording measurements, live checks, offline update and rollback.
+
+## Earlier Research release, 15 December 2026
+
+Earlier source `081a2e2`. [Checkpoint](../memory/checkpoints/ui-20261215T1514Z-research.md)
 and [release evidence](../frontend/qa/research-20261215/README.md) cover the
 new Research page, film focus regression, mobile offline checks, search
 and rollback. The opening film and scientific record remain unchanged.

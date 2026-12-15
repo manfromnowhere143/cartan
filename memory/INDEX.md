@@ -1,7 +1,10 @@
 # CARTAN memory
 
-Latest UI publication · [Research, film focus and search](checkpoints/ui-20261215T1514Z-research.md).
-Live version, offline review, device limits and Google indexing status.
+Latest UI publication · [Observatory entry](checkpoints/ui-20261215T1528Z-entry.md).
+Phone recording, matched camera, frame checks, offline update and rollback.
+
+Earlier UI publication · [Research, film focus and search](checkpoints/ui-20261215T1514Z-research.md).
+Earlier version, offline review, device limits and Google indexing status.
 
 Earlier UI publication · [Floating controls and load fixes](checkpoints/ui-20261215T1432Z-controls.md).
 The film remains the entrance. The handoff includes the update and rollback.

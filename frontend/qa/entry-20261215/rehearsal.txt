@@ -1,0 +1,62 @@
+Passed the film entrance, pause, Laboratory handoff, return and reduced motion
+Passed controls, rendering on demand, model selection, lab cases, history and film
+Layout passed at 320 × 568
+Layout passed at 390 × 844
+Layout passed at 667 × 375
+Layout passed at 844 × 390
+Layout passed at 768 × 1024
+Layout passed at 1024 × 680
+Layout passed at 1440 × 900
+Passed context loss and retry
+Passed static comparisons and live 2D reference diagram without WebGL. No page errors or third-party requests.
+chromium film samples 111 tints [] color transitions []
+chromium first entry samples 947 tints [] color transitions []
+chromium heat and framing samples 2059 tints [] color transitions []
+chromium cold laboratory link samples 576 tints [] color transitions []
+chromium passed transparent controls, delayed CSS, focus, comparison, camera, analysis and return
+webkit film samples 113 tints [] color transitions []
+webkit first entry samples 520 tints [] color transitions []
+webkit heat and framing samples 1988 tints [] color transitions []
+webkit cold laboratory link samples 445 tints [] color transitions []
+webkit passed transparent controls, delayed CSS, focus, comparison, camera, analysis and return
+New Research page, globe, mesh, values and thermal diagrams available without the server.
+Confirmed a waiting update, consistent old version, offline adoption and cache rollover. 9ffbeed7ae6bac9655635d50 -> df0accef56f59c14df76dce4
+chromium mobile 3D true
+Chromium installability []
+Passed two-contact pinch, one-contact orbit and reset
+chromium separate upgrade application reopened offline on Abort with the evidence dialog and pointer handling
+chromium offline emulation passed taps, layout, white type, CSP, 59 cached assets, offline reopen and nested app
+webkit mobile 3D true
+webkit separate upgrade application reopened offline on Abort with the evidence dialog and pointer handling
+webkit origin unavailable passed taps, layout, white type, CSP, 59 cached assets, offline reopen and nested app
+chromium cold film → Research, delayed CSS, white controls, globe rotation, keyboard, film and pause passed. 1164 samples
+chromium component views, four time readings, disclosure keyboard, thermal dials, routes and history passed
+chromium 11 viewports, no overflow, tap bounds, no panel backing, legacy Commission, Notes, destination switch, no runtime CSP errors
+chromium native article and original fragments passed with WebGL unavailable and with scripting off
+webkit cold film → Research, delayed CSS, white controls, globe rotation, keyboard, film and pause passed. 696 samples
+webkit component views, four time readings, disclosure keyboard, thermal dials, routes and history passed
+webkit 11 viewports, no overflow, tap bounds, no panel backing, legacy Commission, Notes, destination switch, no runtime CSP errors
+webkit native article and original fragments passed with WebGL unavailable and with scripting off
+chromium mouse research/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium mouse evolution/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium mouse evolution/?view=laboratory #source-dialog passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium mouse independent upgrade dialog and keyboard handoff passed
+chromium touch research/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium touch evolution/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium touch evolution/?view=laboratory #source-dialog passed opening, keyboard change, dismissal, Escape and unpaired activation
+chromium touch independent upgrade dialog and keyboard handoff passed
+Chromium forced colors retain the close button indicator
+webkit mouse research/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit mouse evolution/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit mouse evolution/?view=laboratory #source-dialog passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit mouse independent upgrade dialog and keyboard handoff passed
+webkit touch research/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit touch evolution/ #cinema passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit touch evolution/?view=laboratory #source-dialog passed opening, keyboard change, dismissal, Escape and unpaired activation
+webkit touch independent upgrade dialog and keyboard handoff passed
+chromium four repeated Research ↔ Laboratory visits through the installed root worker passed
+chromium unscripted fallback passed
+webkit four repeated Research ↔ Laboratory visits through the installed root worker passed
+webkit unscripted fallback passed
+Offline Research HTML passed globe, embedded film, 3D, times and ground comparison without network requests.
+Local file passed offline 3D, comparison, inspection, linked calculation and film

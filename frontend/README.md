@@ -13,8 +13,9 @@ The original film is the entrance. Laboratory opens the new
 `--evolution-release` to include the root PWA, the new study and all
 previous routes. The [Research article](https://cartan.danielwahnich.dev/research/)
 opens the mission, findings, proposed test and original sources. See the
-[release record](qa/research-20261215/README.md)
-for exact source, verification, search results and rollback.
+[release record](qa/entry-20261215/README.md) for exact source, entry
+verification and rollback. The [Research release](qa/research-20261215/README.md)
+records the search results.
 
 ## Retained December 10 baseline and December 12 recovery
 

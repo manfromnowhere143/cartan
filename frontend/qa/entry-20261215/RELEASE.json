@@ -1,0 +1,55 @@
+{
+  "release_source": "f0aaa0b2c229d9c8198843f3d83e110746d4f8b2",
+  "build_id": "f5485d8367d83d911fcca0e2caa87ede78c5d3783ab14d0de5eb46ff8f390712",
+  "deployment": "dpl_Fizw1iDK5ootz8nJGWF38sNgZgdH",
+  "rollback": "dpl_5QmwhiSqY3eXcoWXt4Likqv1FUzU",
+  "public_origin": "https://cartan.danielwahnich.dev",
+  "public_checked_at": "2026-12-15T15:26:43.397144+00:00",
+  "public_bytes": 13985025,
+  "public_files": 93,
+  "same_routing_and_headers": true,
+  "changed_files": [
+    "cartan-sw.js",
+    "evolution/entry-compact.webp",
+    "evolution/entry-wide.webp",
+    "evolution/framing.mjs",
+    "evolution/index.html",
+    "evolution/scene.mjs",
+    "evolution/static.css",
+    "evolution/study.css",
+    "evolution/study.mjs",
+    "research/study.css"
+  ],
+  "worker_revision": "df0accef56f59c14df76dce4",
+  "worker_entries": 59,
+  "worker_bytes": 4474670,
+  "checks_passed": {
+    "node": 84,
+    "release_identity": 7,
+    "fixture_negatives": 16,
+    "package": 832,
+    "protected": 431,
+    "public": 610
+  },
+  "standalone": {
+    "CARTAN-Research.html": "e1da384a3a2fe9ca8200b6c13a02de795e043349e106beb8ccb746336e2deadb",
+    "CARTAN-Observatory.html": "b8ee15b37a267949c4f45a06d716e44395a0be2af05491b2acd720ce86f83734"
+  },
+  "receipts": {
+    "before.jsonl": "bb490049cb403bce9a11336fbf1463645f28dbf8bf4eecfdc7280b250a454069",
+    "candidate-http.json": "3f6a76d71696dd22efa3f09dbc95f45c8bf83b028b984ae65c8e83076f6e1aa2",
+    "controls.json": "46b55fba2d9fe108c700cfa7358adec855f5db17fb9d054836febe91b6515727",
+    "live.jsonl": "e88cf7d648adfee24f794f092d055e66168ce1b53618dfbea99a68ac62ddcbb2",
+    "local.jsonl": "f074b7f84adc42abf6ffda246f5eee4ad5bb3e84c62f15c82425266829dc87a5",
+    "offline-live.txt": "1c92bb130ebf0afd886db4a92b6e4b7a08a1fbc571f83739aaf62bb4ea9073e1",
+    "package-verification.json": "a14922e06018e7ace0b03a5b0bcdc5be839a1b58355841c9e244e5ef88211de4",
+    "public-http.json": "5f657988422fd68648db88a733dd05267fdcb6b3b1625c64b48fa6dddb8118ec",
+    "recording-match.json": "03d54ce4dc7a2cad11de3cf8314799bec09eb10b275b8aafa4ca88ec199bf49e",
+    "rehearsal.txt": "1d639eb7d2efceae67d2fa888fbe0136da90682ef1d121a500795f6a3f678eec",
+    "release-manifest.json": "cbfe44acee8a5574ca62899f17c74eee91c3180b36c618f243c055f823b484d4",
+    "revisit-live.txt": "e3ff463c3585cc94abb27813a4227b6d84e7ad94dcc2961be765e0fd42d13e89",
+    "tests.txt": "1f31623b0390a4ee4ab473852cccce6168e747834314a1a28626c19ca3babc93",
+    "webkit-440-live.png": "550b290aceea0bdb68be69b960f2c7878ae64d96c5eb0d705ab6936452a928cb",
+    "webkit-440-preview.png": "e4dcb0e061386a4a4f36174a4ac188cb516efe240e00a8309b115d1c41150380"
+  }
+}
