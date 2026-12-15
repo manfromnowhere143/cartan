@@ -1,0 +1,962 @@
+{
+  "evidence": "Static fitted tables with simulated point reports; no image residual measurements",
+  "fit_families": {
+    "affine": {
+      "finite_references": {
+        "corner_lost": {
+          "axes": {
+            "1X": {
+              "lower_witness_uv": [
+                "1",
+                "67/256"
+              ],
+              "maximum_px": [
+                "0.028692767",
+                "0.028692795"
+              ],
+              "resolved": true,
+              "splits": 8,
+              "witness_is_fit_reference": false
+            },
+            "1Y": {
+              "lower_witness_uv": [
+                "857/1024",
+                "1"
+              ],
+              "maximum_px": [
+                "0.017162452",
+                "0.017162457"
+              ],
+              "resolved": true,
+              "splits": 11,
+              "witness_is_fit_reference": false
+            },
+            "2X": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.036856335",
+                "0.036856336"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": false
+            },
+            "2Y": {
+              "lower_witness_uv": [
+                "1",
+                "1"
+              ],
+              "maximum_px": [
+                "0.027786262",
+                "0.027786263"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": false
+            }
+          },
+          "component_max_px": [
+            "0.036856335",
+            "0.036856336"
+          ],
+          "gain": "25/9",
+          "resolved": true,
+          "status": "identified"
+        },
+        "full": {
+          "axes": {
+            "1X": {
+              "lower_witness_uv": [
+                "0",
+                "189/512"
+              ],
+              "maximum_px": [
+                "0.028558506",
+                "0.028558535"
+              ],
+              "resolved": true,
+              "splits": 9,
+              "witness_is_fit_reference": false
+            },
+            "1Y": {
+              "lower_witness_uv": [
+                "159/2048",
+                "87/2048"
+              ],
+              "maximum_px": [
+                "0.014346385",
+                "0.014346411"
+              ],
+              "resolved": true,
+              "splits": 20,
+              "witness_is_fit_reference": false
+            },
+            "2X": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.036796557",
+                "0.036796558"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": false
+            },
+            "2Y": {
+              "lower_witness_uv": [
+                "1",
+                "1"
+              ],
+              "maximum_px": [
+                "0.019222518",
+                "0.019222519"
+              ],
+              "resolved": true,
+              "splits": 2,
+              "witness_is_fit_reference": false
+            }
+          },
+          "component_max_px": [
+            "0.036796557",
+            "0.036796558"
+          ],
+          "gain": "19/9",
+          "resolved": true,
+          "status": "identified"
+        },
+        "row_lost": {
+          "axes": {
+            "1X": {
+              "lower_witness_uv": [
+                "1",
+                "45/256"
+              ],
+              "maximum_px": [
+                "0.028430992",
+                "0.028431082"
+              ],
+              "resolved": true,
+              "splits": 9,
+              "witness_is_fit_reference": false
+            },
+            "1Y": {
+              "lower_witness_uv": [
+                "297/1024",
+                "913/1024"
+              ],
+              "maximum_px": [
+                "0.013036517",
+                "0.013036566"
+              ],
+              "resolved": true,
+              "splits": 23,
+              "witness_is_fit_reference": false
+            },
+            "2X": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.050474636",
+                "0.050474637"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": false
+            },
+            "2Y": {
+              "lower_witness_uv": [
+                "1",
+                "1"
+              ],
+              "maximum_px": [
+                "0.023815216",
+                "0.023815217"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": false
+            }
+          },
+          "component_max_px": [
+            "0.050474636",
+            "0.050474637"
+          ],
+          "gain": "11/3",
+          "resolved": true,
+          "status": "identified"
+        }
+      },
+      "full_information": {
+        "all_axis_gaps_resolved": true,
+        "axes": {
+          "1X": {
+            "best_px": [
+              "0.019964550",
+              "0.019964639"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "99/256",
+                "1"
+              ],
+              "maximum_px": [
+                "0.019964548",
+                "0.019964639"
+              ],
+              "resolved": true,
+              "splits": 27,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          },
+          "1Y": {
+            "best_px": [
+              "0.012347971",
+              "0.012348040"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "21/256",
+                "5/128"
+              ],
+              "maximum_px": [
+                "0.012347963",
+                "0.012348040"
+              ],
+              "resolved": true,
+              "splits": 45,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          },
+          "2X": {
+            "best_px": [
+              "0.023425418",
+              "0.023425507"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.023425418",
+                "0.023425507"
+              ],
+              "resolved": true,
+              "splits": 32,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          },
+          "2Y": {
+            "best_px": [
+              "0.013628264",
+              "0.013628358"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "1",
+                "1"
+              ],
+              "maximum_px": [
+                "0.013628264",
+                "0.013628358"
+              ],
+              "resolved": true,
+              "splits": 26,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          }
+        },
+        "best_component_max_px": [
+          "0.023425418",
+          "0.023425507"
+        ]
+      },
+      "identified_by_number_retained_0_to_9": [
+        0,
+        0,
+        0,
+        76,
+        126,
+        126,
+        84,
+        36,
+        9,
+        1
+      ]
+    },
+    "quadratic": {
+      "finite_references": {
+        "corner_lost": {
+          "axes": {
+            "1X": {
+              "lower_witness_uv": [
+                "1",
+                "131/1024"
+              ],
+              "maximum_px": [
+                "0.012443031",
+                "0.012443034"
+              ],
+              "resolved": true,
+              "splits": 10,
+              "witness_is_fit_reference": false
+            },
+            "1Y": {
+              "lower_witness_uv": [
+                "1",
+                "485/512"
+              ],
+              "maximum_px": [
+                "0.029316368",
+                "0.029316386"
+              ],
+              "resolved": true,
+              "splits": 9,
+              "witness_is_fit_reference": false
+            },
+            "2X": {
+              "lower_witness_uv": [
+                "1",
+                "0"
+              ],
+              "maximum_px": [
+                "0.027667474",
+                "0.027667475"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": false
+            },
+            "2Y": {
+              "lower_witness_uv": [
+                "0",
+                "0"
+              ],
+              "maximum_px": [
+                "0.011077915",
+                "0.011077916"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": false
+            }
+          },
+          "component_max_px": [
+            "0.029316368",
+            "0.029316386"
+          ],
+          "gain": "79/9",
+          "resolved": true,
+          "status": "identified"
+        },
+        "full": {
+          "axes": {
+            "1X": {
+              "lower_witness_uv": [
+                "1",
+                "31/256"
+              ],
+              "maximum_px": [
+                "0.012155705",
+                "0.012155759"
+              ],
+              "resolved": true,
+              "splits": 8,
+              "witness_is_fit_reference": false
+            },
+            "1Y": {
+              "lower_witness_uv": [
+                "1",
+                "155/512"
+              ],
+              "maximum_px": [
+                "0.018223854",
+                "0.018223855"
+              ],
+              "resolved": true,
+              "splits": 10,
+              "witness_is_fit_reference": false
+            },
+            "2X": {
+              "lower_witness_uv": [
+                "1",
+                "0"
+              ],
+              "maximum_px": [
+                "0.027574370",
+                "0.027574371"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": false
+            },
+            "2Y": {
+              "lower_witness_uv": [
+                "0",
+                "0"
+              ],
+              "maximum_px": [
+                "0.010300867",
+                "0.010300868"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": false
+            }
+          },
+          "component_max_px": [
+            "0.027574370",
+            "0.027574371"
+          ],
+          "gain": "31/9",
+          "resolved": true,
+          "status": "identified"
+        },
+        "row_lost": {
+          "component_max_px": null,
+          "gain": null,
+          "status": "unidentified"
+        }
+      },
+      "full_information": {
+        "all_axis_gaps_resolved": false,
+        "axes": {
+          "1X": {
+            "best_px": [
+              "0.006049931",
+              "0.006050027"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.006049931",
+                "0.006050027"
+              ],
+              "resolved": true,
+              "splits": 45,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          },
+          "1Y": {
+            "best_px": [
+              "0.009333010",
+              "0.009333084"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "0",
+                "0"
+              ],
+              "maximum_px": [
+                "0.009333011",
+                "0.009333084"
+              ],
+              "resolved": true,
+              "splits": 42,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          },
+          "2X": {
+            "best_px": [
+              "0.009313983",
+              "0.009314140"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "167/512",
+                "133/512"
+              ],
+              "maximum_px": [
+                "0.009314086",
+                "0.009314140"
+              ],
+              "resolved": true,
+              "splits": 43,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          },
+          "2Y": {
+            "best_px": [
+              "0.004426518",
+              "0.004444036"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "93/1024",
+                "327/1024"
+              ],
+              "maximum_px": [
+                "0.004443936",
+                "0.004444036"
+              ],
+              "resolved": true,
+              "splits": 59,
+              "witness_is_fit_reference": null
+            },
+            "resolved": false
+          }
+        },
+        "best_component_max_px": [
+          "0.009333010",
+          "0.009333084"
+        ]
+      },
+      "identified_by_number_retained_0_to_9": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        76,
+        36,
+        9,
+        1
+      ]
+    },
+    "translation": {
+      "finite_references": {
+        "corner_lost": {
+          "axes": {
+            "1X": {
+              "lower_witness_uv": [
+                "0",
+                "45/256"
+              ],
+              "maximum_px": [
+                "0.165678776",
+                "0.165678843"
+              ],
+              "resolved": true,
+              "splits": 9,
+              "witness_is_fit_reference": false
+            },
+            "1Y": {
+              "lower_witness_uv": [
+                "1",
+                "0"
+              ],
+              "maximum_px": [
+                "0.352263917",
+                "0.352263918"
+              ],
+              "resolved": true,
+              "splits": 0,
+              "witness_is_fit_reference": false
+            },
+            "2X": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.154058349",
+                "0.154058350"
+              ],
+              "resolved": true,
+              "splits": 0,
+              "witness_is_fit_reference": false
+            },
+            "2Y": {
+              "lower_witness_uv": [
+                "1",
+                "1"
+              ],
+              "maximum_px": [
+                "0.323626081",
+                "0.323626082"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": false
+            }
+          },
+          "component_max_px": [
+            "0.352263917",
+            "0.352263918"
+          ],
+          "gain": "1",
+          "resolved": true,
+          "status": "identified"
+        },
+        "full": {
+          "axes": {
+            "1X": {
+              "lower_witness_uv": [
+                "0",
+                "45/256"
+              ],
+              "maximum_px": [
+                "0.179758906",
+                "0.179758974"
+              ],
+              "resolved": true,
+              "splits": 9,
+              "witness_is_fit_reference": false
+            },
+            "1Y": {
+              "lower_witness_uv": [
+                "1",
+                "0"
+              ],
+              "maximum_px": [
+                "0.323143770",
+                "0.323143771"
+              ],
+              "resolved": true,
+              "splits": 0,
+              "witness_is_fit_reference": false
+            },
+            "2X": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.166699690",
+                "0.166699691"
+              ],
+              "resolved": true,
+              "splits": 0,
+              "witness_is_fit_reference": false
+            },
+            "2Y": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.315036823",
+                "0.315036824"
+              ],
+              "resolved": true,
+              "splits": 0,
+              "witness_is_fit_reference": false
+            }
+          },
+          "component_max_px": [
+            "0.323143770",
+            "0.323143771"
+          ],
+          "gain": "1",
+          "resolved": true,
+          "status": "identified"
+        },
+        "row_lost": {
+          "axes": {
+            "1X": {
+              "lower_witness_uv": [
+                "0",
+                "45/256"
+              ],
+              "maximum_px": [
+                "0.174178461",
+                "0.174178529"
+              ],
+              "resolved": true,
+              "splits": 9,
+              "witness_is_fit_reference": false
+            },
+            "1Y": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.320734349",
+                "0.320734350"
+              ],
+              "resolved": true,
+              "splits": 0,
+              "witness_is_fit_reference": false
+            },
+            "2X": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.166390494",
+                "0.166390495"
+              ],
+              "resolved": true,
+              "splits": 0,
+              "witness_is_fit_reference": false
+            },
+            "2Y": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.320133194",
+                "0.320133195"
+              ],
+              "resolved": true,
+              "splits": 0,
+              "witness_is_fit_reference": false
+            }
+          },
+          "component_max_px": [
+            "0.320734349",
+            "0.320734350"
+          ],
+          "gain": "1",
+          "resolved": true,
+          "status": "identified"
+        }
+      },
+      "full_information": {
+        "all_axis_gaps_resolved": true,
+        "axes": {
+          "1X": {
+            "best_px": [
+              "0.159498506",
+              "0.159498567"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "1",
+                "63/64"
+              ],
+              "maximum_px": [
+                "0.159498506",
+                "0.159498567"
+              ],
+              "resolved": true,
+              "splits": 13,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          },
+          "1Y": {
+            "best_px": [
+              "0.319351354",
+              "0.319351355"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.319351354",
+                "0.319351355"
+              ],
+              "resolved": true,
+              "splits": 0,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          },
+          "2X": {
+            "best_px": [
+              "0.141329715",
+              "0.141329716"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "1",
+                "0"
+              ],
+              "maximum_px": [
+                "0.141329715",
+                "0.141329716"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          },
+          "2Y": {
+            "best_px": [
+              "0.305796228",
+              "0.305796229"
+            ],
+            "exhibited_fit": {
+              "lower_witness_uv": [
+                "0",
+                "1"
+              ],
+              "maximum_px": [
+                "0.305796228",
+                "0.305796229"
+              ],
+              "resolved": true,
+              "splits": 1,
+              "witness_is_fit_reference": null
+            },
+            "resolved": true
+          }
+        },
+        "best_component_max_px": [
+          "0.319351354",
+          "0.319351355"
+        ]
+      },
+      "identified_by_number_retained_0_to_9": [
+        0,
+        9,
+        36,
+        84,
+        126,
+        126,
+        84,
+        36,
+        9,
+        1
+      ]
+    }
+  },
+  "physical": {
+    "deadline_met": null,
+    "hardware_selection": null,
+    "reference_noise": null,
+    "registration_error": null
+  },
+  "post_to_post": {
+    "axes": {
+      "1X": {
+        "lower_witness_uv": [
+          "0",
+          "0"
+        ],
+        "maximum_px": [
+          "0.000000000",
+          "0.000000000"
+        ],
+        "resolved": true,
+        "splits": 0,
+        "witness_is_fit_reference": null
+      },
+      "1Y": {
+        "lower_witness_uv": [
+          "0",
+          "0"
+        ],
+        "maximum_px": [
+          "0.000000000",
+          "0.000000000"
+        ],
+        "resolved": true,
+        "splits": 0,
+        "witness_is_fit_reference": null
+      },
+      "2X": {
+        "lower_witness_uv": [
+          "0",
+          "0"
+        ],
+        "maximum_px": [
+          "0.000000000",
+          "0.000000000"
+        ],
+        "resolved": true,
+        "splits": 0,
+        "witness_is_fit_reference": null
+      },
+      "2Y": {
+        "lower_witness_uv": [
+          "0",
+          "0"
+        ],
+        "maximum_px": [
+          "0.000000000",
+          "0.000000000"
+        ],
+        "resolved": true,
+        "splits": 0,
+        "witness_is_fit_reference": null
+      }
+    },
+    "component_max_px": [
+      "0.000000000",
+      "0.000000000"
+    ],
+    "resolved": true
+  },
+  "protocol_sha256": "7f59c1149bbda158985bb0ed0c97f5a2d50c8c8325a45139dbe57160411bcf9e",
+  "quantity": "Maximum absolute coordinate discrepancy in nominal rectified pixels across both chips",
+  "schema": "cartan.calibration-transfer.v1",
+  "source_sha256": "4e8bf415d8c93868446d35d41a287946e26c43161276f69e2fb787cf1d1e63cd",
+  "unchanged": {
+    "axes": {
+      "1X": {
+        "lower_witness_uv": [
+          "0",
+          "45/256"
+        ],
+        "maximum_px": [
+          "0.188475002",
+          "0.188475069"
+        ],
+        "resolved": true,
+        "splits": 9,
+        "witness_is_fit_reference": null
+      },
+      "1Y": {
+        "lower_witness_uv": [
+          "1",
+          "0"
+        ],
+        "maximum_px": [
+          "0.328912670",
+          "0.328912671"
+        ],
+        "resolved": true,
+        "splits": 0,
+        "witness_is_fit_reference": null
+      },
+      "2X": {
+        "lower_witness_uv": [
+          "0",
+          "1"
+        ],
+        "maximum_px": [
+          "0.183818487",
+          "0.183818488"
+        ],
+        "resolved": true,
+        "splits": 0,
+        "witness_is_fit_reference": null
+      },
+      "2Y": {
+        "lower_witness_uv": [
+          "0",
+          "1"
+        ],
+        "maximum_px": [
+          "0.312708777",
+          "0.312708778"
+        ],
+        "resolved": true,
+        "splits": 0,
+        "witness_is_fit_reference": null
+      }
+    },
+    "component_max_px": [
+      "0.328912670",
+      "0.328912671"
+    ],
+    "resolved": true
+  },
+  "witnesses_sha256": "6f7904c826a805b34bf01ff59b6a5487ca942332e71ea2b68becc6f1d9a2b605"
+}
