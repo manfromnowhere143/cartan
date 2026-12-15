@@ -160,7 +160,7 @@ const heroMedia=createHeroController({
   video:hero,
   source:heroSourceFor,
   policy:()=>({
-    width:innerWidth,effectiveType:connection?.effectiveType,
+    width:innerWidth,effectiveType:navigator.onLine===false?'slow-2g':connection?.effectiveType,
     reducedMotion:motionPreference.matches,saveData:Boolean(connection?.saveData),
     visible:!document.hidden,inView:inView&&activeHero,
     autoplayDenied:typeof navigator.getAutoplayPolicy==='function'&&navigator.getAutoplayPolicy(hero)==='disallowed',
@@ -183,6 +183,7 @@ motionButton.addEventListener('click',()=>heroMedia.toggle());
 motionPreference.addEventListener('change',()=>heroMedia.sync());
 connection?.addEventListener?.('change',()=>heroMedia.sync());
 window.addEventListener('resize',()=>heroMedia.sync());
+for(const event of ['online','offline'])window.addEventListener(event,()=>heroMedia.sync());
 if('ResizeObserver' in window) new ResizeObserver(()=>heroMedia.sync()).observe(heroSection);
 if('IntersectionObserver' in window) {
   new IntersectionObserver(entries=>{

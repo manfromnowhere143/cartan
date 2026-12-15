@@ -1,0 +1,42 @@
+# CARTAN Observatory
+
+The original video entrance remains at /. Laboratory opens /evolution/. Select
+a stage, drag the comparison, pick a component or follow its analytical question.
+The drawing is an illustration in arbitrary units. The three calculations read
+a separate, immutable research projection. See [UI 021](../docs/ADR-UI-021-evolution.md)
+and [UI 022](../docs/ADR-UI-022-release.md). Earlier cases and deep links remain.
+
+## Reproduce from the project root
+
+```sh
+npm ci --prefix frontend/evolution --ignore-scripts --no-audit --no-fund
+package="$(mktemp -d)"
+python3 -B frontend/release/build_site.py "$package" --evolution-release
+python3 -B frontend/release/verify_package.py "$package"
+node --test --test-concurrency=1 frontend/tests/*.test.mjs
+python3 -B -m unittest discover -s frontend/tests -p test_release_identity.py
+python3 -B frontend/qa/evolution-serve.py "$package" --port 4741 --withdraw "$package/withdraw"
+```
+
+Use a second local shell for QA with Playwright and a compatible engine on
+the module path. Set CHROME to the local Chromium executable. The test runner
+uses fresh browser storage. Run engines in sequence.
+
+```sh
+node frontend/qa/evolution-browser.cjs http://127.0.0.1:4741/
+ENGINE=chromium node frontend/qa/evolution-mobile.cjs http://127.0.0.1:4741/
+WITHDRAW="$package/withdraw" ENGINE=webkit node frontend/qa/evolution-mobile.cjs http://127.0.0.1:4741/
+```
+
+The last command closes the local server's responses during offline checks.
+Only the HTTP rehearsal omits the production HTTPS upgrade directive. See the
+sealed release for actual headers. Never upload this source directory, receipts,
+or development dependencies. Only the generated prebuilt static output belongs
+in the project. Its license file accompanies the local Three.js modules.
+
+The installed root application saves its front door, the research article and
+the observatory with its calculations for offline reopening. The film, external
+references and older pages require connectivity. The original upgrade
+walkthrough retains its own installation. The app respects data saving, has
+a no-WebGL comparison and diagram, and never requests push permissions.
+Desktop and mobile emulation do not establish native Home Screen behavior.

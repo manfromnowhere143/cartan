@@ -6,8 +6,8 @@
   "pages": {
     "home": {
       "path": "/",
-      "title": "CARTAN | Spacecraft that can change",
-      "description": "Research into repeated spacecraft reconfiguration, physical architecture and the evidence needed to assess each change. Explore CARTAN’s conditional RCA-1 study."
+      "title": "CARTAN | Spacecraft that evolve after launch",
+      "description": "Daniel Wahnich investigates how spacecraft could gain capabilities in orbit. Explore an observatory concept, upgrade studies and their engineering limits."
     },
     "question": {
       "path": "/research/",
@@ -42,7 +42,7 @@
     "vision": {
       "path": "/vision/",
       "title": "Spacecraft that can change — CARTAN vision",
-      "description": "CARTAN’s long-term ambition is spacecraft maintenance, upgrades and reconfiguration. The imagery is conceptual; no flight architecture or capability is established."
+      "description": "Explore CARTAN’s proposal for cumulative changes to instruments and the services they rely on throughout the life of a spacecraft."
     }
   }
 }

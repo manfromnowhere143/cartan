@@ -68,9 +68,18 @@ def verify(package):
      check(view+' local reference '+value,resolved.exists() or path in [p['path'] for p in meta['pages'].values()])
  check('unique titles/descriptions',len(set(titles))==8 and len(set(descs))==8)
  sitemap=ET.parse(static/'sitemap.xml');locs=[n.text for n in sitemap.findall('.//{*}loc')]
- check('exact sitemap scope',set(locs)=={meta['origin']+p['path'] for p in meta['pages'].values()})
+ expected={meta['origin']+p['path'] for p in meta['pages'].values()}
+ if receipt.get('evolution_release'):
+  import evolution
+  expected.update(meta['origin']+p for p in ('/laboratory/upgrade/','/evolution/'))
+  evolution.verify(site=static,config=config,check=check,receipt=receipt)
+ check('exact sitemap scope',set(locs)==expected and len(locs)==len(expected))
  check('robots permits render resources','Allow: /' in (static/'robots.txt').read_text())
- check('no fabricated freshness',not sitemap.findall('.//{*}lastmod'))
+ if receipt.get('evolution_release'):
+  dates={e.findtext('{*}loc'):e.findtext('{*}lastmod') for e in sitemap.findall('{*}url') if e.findtext('{*}lastmod')}
+  check('dates limited to material edits',dates=={meta['origin']+url:date for url,date in [('/','2026-12-15'),('/research/','2026-12-15'),('/evolution/','2026-12-15'),('/laboratory/upgrade/','2026-12-10')]})
+ else:
+  check('no fabricated freshness',not sitemap.findall('.//{*}lastmod'))
  check('404 noindex','noindex' in (static/'404.html').read_text() and config['routes'][-1]['status']==404)
  check('404 shares default and saved appearance','data-theme="light"' in (static/'404.html').read_text() and theme in (static/'404.html').read_text() and '/theme.css' in (static/'404.html').read_text())
  check('preview noindex',any(r.get('missing') and r.get('headers',{}).get('X-Robots-Tag')=='noindex, nofollow' for r in config['routes']))

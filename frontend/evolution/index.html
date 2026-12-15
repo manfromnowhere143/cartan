@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Spacecraft that evolve | CARTAN Observatory</title>
+  <meta name="description" content="Explore a proposed orbital observatory through successive upgrades. Examine the engineering limits of changing a spacecraft in service.">
+  <meta name="theme-color" content="#07080a">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" href="/assets/icons/favicon.svg">
+  <link rel="stylesheet" href="/evolution/study.css">
+  <noscript><link rel="stylesheet" href="/evolution/static.css"></noscript>
+  <script type="module" src="/evolution/study.mjs"></script>
+</head>
+<body data-view="evolution">
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="icon-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="icon-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 4.6 20 12 7 19.4z"/></symbol>
+  <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12" stroke-width="3"/></symbol>
+  <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="icon-orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="4.7" ry="7.1"/><path d="M6 8.4c-2.8.8-4.6 2.1-4.6 3.6 0 2.5 4.8 4.4 10.6 4.4 5.8 0 10.6-1.9 10.6-4.4 0-1.5-1.9-2.9-4.6-3.6m1.3 3.3L17.6 8l4-1"/></symbol>
+  <symbol id="icon-reset" viewBox="0 0 24 24"><path d="M4 4v6h6M4.2 10a8 8 0 1 1 1.4 7"/></symbol>
+  <symbol id="icon-focus" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/><circle cx="12" cy="12" r="3.5"/></symbol>
+  <symbol id="icon-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="icon-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  <symbol id="icon-link" viewBox="0 0 24 24"><path d="m10 14 4-4m-4 .5 4.1-4.2a4 4 0 1 1 5.6 5.6L16.6 15m-2.6-1.5-4.1 4.2a4 4 0 1 1-5.6-5.6L7.4 9"/></symbol>
+  <symbol id="icon-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 20V12L3 7m9 5 9-5"/></symbol>
+  <symbol id="icon-back" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></symbol>
+  <symbol id="icon-next" viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></symbol>
+</svg>
+<a href="#main" class="skip">Skip navigation</a>
+<div class="world" aria-hidden="true"><div class="sky"></div><div class="horizon"></div></div>
+<header>
+  <a href="/" class="brand" aria-label="CARTAN home"><img src="/assets/cartan-home-mark.png" width="1096" height="466" alt="CARTAN"></a>
+  <nav aria-label="Main">
+    <a href="/evolution/" data-go="evolution" aria-current="page">Evolution</a>
+    <a href="/evolution/?view=assembly" data-go="assembly">Assembly</a>
+    <a href="/evolution/?view=laboratory" data-go="laboratory">Laboratory</a>
+    <a href="/evolution/?view=research" data-go="research">Research</a>
+  </nav>
+  <span id="offline" role="status" hidden>Offline</span>
+  <button class="film" id="film"><span class="round"><svg><use href="#icon-play"/></svg></span>Play film</button>
+</header>
+<main id="main">
+  <div id="theatre">
+    <div id="stage">
+      <img id="poster" src="/evolution/orbit.webp" alt="Concept observatory with a cylindrical telescope, two solar wings and a replaceable service bay." fetchpriority="high">
+      <img id="original" src="/evolution/orbit.webp" alt="" hidden>
+      <canvas id="model" tabindex="0" aria-label="Concept observatory. Drag or use arrow keys to turn. Use plus or minus to zoom and Home to reset." aria-describedby="figure-status"></canvas>
+      <div id="wipe" hidden>
+        <span>Original</span><span>Proposed</span>
+        <div class="divider"><svg><use href="#icon-back"/></svg><svg><use href="#icon-next"/></svg></div>
+        <input type="range" id="wipe-position" min="0" max="100" value="50" aria-label="Reveal original configuration">
+      </div>
+      <svg id="leaders" aria-hidden="true"></svg>
+      <div id="names"></div>
+    </div>
+    <div id="tools" role="group" aria-label="Camera">
+      <button id="turn" aria-label="Rotate continuously" aria-pressed="false" title="Rotate continuously"><svg><use href="#icon-orbit"/></svg></button>
+      <button id="smaller" aria-label="Zoom out" title="Zoom out"><svg><use href="#icon-minus"/></svg></button>
+      <button id="larger" aria-label="Zoom in" title="Zoom in"><svg><use href="#icon-plus"/></svg></button>
+      <button id="reset" aria-label="Reset view" title="Reset view"><svg><use href="#icon-reset"/></svg></button>
+    </div>
+    <div id="unavailable" hidden><span>Still view</span><button id="retry">Retry 3D</button></div>
+  </div>
+  <section id="evolution" aria-labelledby="intro-title">
+    <div class="intro">
+      <div class="eyebrow"><span class="orbit-mark" aria-hidden="true"></span>Orbital observatory</div>
+      <div class="narrative" aria-live="polite" aria-atomic="true">
+        <h1 id="intro-title">Spacecraft<br>that evolve.</h1>
+        <p id="intro-text">An observatory designed to gain new capabilities after launch, one physical change at a time.</p>
+      </div>
+      <div class="actions"><a href="/evolution/?view=assembly" id="explore" class="action" data-go="assembly"><span>Inspect assembly</span><svg><use href="#icon-arrow"/></svg></a>
+      <button id="compare" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 2v20M8 5H3v14h5m8-14h5v14h-5"/></svg><span>Compare</span></button></div>
+    </div>
+    <div id="sequence" role="group" aria-label="Proposed changes">
+      <button id="run" aria-label="Play the configuration sequence" class="round"><svg><use href="#icon-play"/></svg></button>
+      <div class="timeline">
+        <div id="ticks" aria-hidden="true"></div>
+        <input type="range" id="progress" min="0" max="300" value="0" aria-label="Configuration" aria-valuetext="Initial orbit">
+        <div id="phases">
+          <button data-step="0" aria-pressed="true">Initial orbit</button><button data-step="1">Processing</button>
+          <button data-step="2">Cooling</button><button data-step="3">New instrument</button>
+        </div>
+      </div>
+      <div class="count"><span id="count">01</span><i></i>04</div>
+    </div>
+  </section>
+  <section id="assembly" aria-labelledby="assembly-heading" hidden>
+    <div class="assembly-head">
+      <h1 id="assembly-heading">Assembly</h1>
+      <button id="configuration"><span>Initial orbit</span><svg><use href="#icon-next"/></svg></button>
+    </div>
+    <div class="angle"><label><select id="angle" aria-label="View angle"><option value="free" disabled hidden>Free orbit</option><option value="oblique">Three-quarter</option><option value="plan">Plan</option><option value="profile">Profile</option><option value="aperture">Aperture</option></select><svg><use href="#icon-down"/></svg></label></div>
+    <div id="part-card" hidden>
+      <button id="dismiss" aria-label="Close part description"><svg><use href="#icon-close"/></svg></button>
+      <h2 id="part-heading"></h2><p id="part-copy"></p>
+      <div class="part-actions"><button class="subtle" id="isolate"><svg><use href="#icon-focus"/></svg><span>Isolate part</span></button>
+      <a id="related" href="/evolution/?view=laboratory" data-case="time" class="text-link"><span>Time budget</span><svg><use href="#icon-arrow"/></svg></a></div>
+    </div>
+    <div id="assembly-controls">
+      <label class="select-part"><svg><use href="#icon-cube"/></svg><select id="parts" aria-label="Inspect a part"><option value="">Inspect a part</option></select><svg><use href="#icon-down"/></svg></label>
+      <label class="separate">Separate<input type="range" id="split" min="0" max="100" value="100"><output for="split">100%</output></label>
+    </div>
+  </section>
+  <section id="laboratory" aria-labelledby="case-title" hidden>
+    <div class="study-tabs" role="group" aria-label="Analytical study">
+      <button data-study="time">Time budget</button><button data-study="heat">Heat paths</button><button data-study="alignment">Alignment</button>
+    </div>
+    <div id="case-copy">
+      <div class="eyebrow" id="case-type"></div>
+      <h1 id="case-title"></h1>
+      <p id="case-body"></p>
+    </div>
+    <div id="case-controls">
+      <div id="choices" class="rule-tabs"></div>
+      <div class="headline" aria-live="polite" aria-atomic="true"><strong id="value"></strong><span id="unit"></span><span id="interpretation"></span></div>
+      <div id="bars"></div>
+      <label id="deflection" hidden>Rotation<input type="range" id="rotation" aria-label="Rotation around the reference line" min="0" max="90" value="55"><output for="rotation">55°</output></label>
+      <p id="finding"></p>
+      <button id="evidence" class="text-link">Assumptions and sources<svg><use href="#icon-arrow"/></svg></button>
+    </div>
+  </section>
+  <section id="research" aria-labelledby="record-title" hidden>
+    <div class="record-head"><div class="eyebrow">Research record</div>
+      <h1 id="record-title">What has to survive<br>an upgrade?</h1>
+      <p>Power can stay on while a camera loses its reference. A replacement can fit while its cooling system falls short. We study what still works after each change, and whether the next one remains possible.</p>
+      <a class="text-link" href="/research/">Read the research<svg><use href="#icon-arrow"/></svg></a>
+    </div>
+    <div class="records">
+      <details open><summary><span>01</span>Keep the reference</summary>
+        <p>Imagine rotating a telescope around a line of reference points. Every point on the line stays put. An off-axis instrument can still move. Preserving electrical service alone cannot establish where it points.</p>
+        <a href="/evolution/?view=laboratory&amp;study=alignment" data-case="alignment">Rotate the reference frame →</a></details>
+      <details><summary><span>02</span>Budget the whole change</summary>
+        <p>The exchange occupies 60 of a modeled 80 seconds. Cooling and commissioning can consume more time than remains. Aborting is a separate outcome with its own cost.</p>
+        <a href="/evolution/?view=laboratory" data-case="time">Compare both branches →</a></details>
+      <details><summary><span>03</span>Challenge the lighter design</summary>
+        <p>A structural tube carried just 1.43 W in a calculation requiring 100 W. A separate heat path helped. Then a compact conventional design erased the apparent mass saving.</p>
+        <a href="/evolution/?view=laboratory&amp;study=heat" data-case="heat">Change the comparison →</a></details>
+      <details><summary><span>04</span>Make the next change possible</summary>
+        <p>The proposed ground study would renew a support it has already relied on, recover from failed commissioning and then attempt another useful change. Hardware performance, calibrated imaging and complete costs remain open.</p>
+        <a data-record="research/foundations/physical-support/PHYSICAL-PROTOCOL.md" target="_blank" rel="noopener">Read the proposed test ↗</a></details>
+      <div class="links"><a href="/laboratory/?part=module">Module study</a><a href="/evidence/">Synthetic fixture</a><a href="https://danielwahnich.dev/work/cartan" rel="author">Daniel Wahnich ↗</a><a data-record="README.md" target="_blank" rel="noopener">Repository ↗</a><button id="install" class="text-link" hidden>Install CARTAN</button></div>
+      <p id="new-version" role="status" hidden>A new version is ready. Close all CARTAN windows and reopen to update.</p>
+    </div>
+  </section>
+  <div id="base"><span id="figure-status">Concept geometry</span><button id="share" aria-label="Copy study link"><svg><use href="#icon-link"/></svg><span>Copy link</span></button></div>
+</main>
+<dialog id="source-dialog" aria-labelledby="source-title">
+  <form method="dialog"><button aria-label="Close sources"><svg><use href="#icon-close"/></svg></button></form>
+  <div class="eyebrow">Constructed analysis</div>
+  <h2 id="source-title"></h2><div id="source-content"></div>
+</dialog>
+<dialog id="cinema" aria-label="Orbital assembly concept film">
+  <form method="dialog"><button aria-label="Close film"><svg><use href="#icon-close"/></svg></button></form>
+  <video controls playsinline muted preload="none" poster="/assets/cartan/cartan-hero-opening-720p.webp" aria-label="Silent film of two robotic arms assembling a reflector in orbit"></video>
+  <div>Orbital assembly <span>Concept film</span></div>
+</dialog>
+<noscript><p>Explore the <a href="/research/">research</a>, <a href="/laboratory/upgrade/">analytical case</a> or <a href="/">original opening</a>. The interactive study requires JavaScript.</p></noscript>
+</body></html>

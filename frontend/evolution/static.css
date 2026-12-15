@@ -1,0 +1,4 @@
+body header nav,body #film,body .actions,body #base,body #sequence,body #model{display:none}
+body main{min-height:420px;height:70svh}
+body #stage{bottom:0!important}
+noscript p{position:relative;z-index:2}

@@ -55,7 +55,7 @@ def verify(package):
         rows.append({'path':path,'status':status,'checks':{
             'real_404':status==404,'noindex':'noindex' in headers.get('x-robots-tag',''),
             'reviewed_error_page':data==(static/'404.html').read_bytes()}})
-    for route in manifest['pages']:
+    for route in manifest.get('public_routes',manifest['pages']):
         paths=[route+'index.html']+([route.rstrip('/')] if route!='/' else [])
         for path in paths:
             status,headers,_=fetch(path)

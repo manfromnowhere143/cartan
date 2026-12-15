@@ -44,6 +44,7 @@ def toolchain():
 
 def seal(receipt, source, options):
     routes = receipt['pages'] + (['/laboratory/upgrade/'] if options['upgrade_preview'] else [])
+    if options.get('evolution_release'): routes.append('/evolution/')
     receipt.update(schema='cartan.release.v2', source=source, build_options=options,
                    toolchain=toolchain(), public_routes=routes,
                    route_manifest_sha256=identity({'routes': routes, 'config_sha256': receipt['config_sha256']}))
@@ -61,9 +62,15 @@ def verify_identity(receipt, frontend):
     if source != source_snapshot(frontend):
         raise ValueError('Current source identity differs from the built input set')
     options = receipt['build_options']
-    if set(options) != {'upgrade_preview', 'laboratory_release', 'research_release'} or any(type(v) is not bool for v in options.values()):
+    expected = {'upgrade_preview', 'laboratory_release', 'research_release'}
+    if receipt.get('evolution_release'):
+        expected.add('evolution_release')
+        if not all(options.values()):
+            raise ValueError('Evolution requires the complete research release')
+    if set(options) != expected or any(type(v) is not bool for v in options.values()):
         raise ValueError('Invalid build options')
     routes = receipt['pages'] + (['/laboratory/upgrade/'] if options['upgrade_preview'] else [])
+    if options.get('evolution_release'): routes.append('/evolution/')
     if receipt['public_routes'] != routes or receipt['route_manifest_sha256'] != identity(
             {'routes': routes, 'config_sha256': receipt['config_sha256']}):
         raise ValueError('Route identity differs')

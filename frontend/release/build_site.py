@@ -3,7 +3,8 @@ from pathlib import Path
 import argparse,base64,hashlib,html,json,re,shutil,subprocess
 from source_identity import source_snapshot, seal
 ROOT=Path(__file__).resolve().parents[1]
-def build(target, upgrade_preview=False, laboratory_release=False, research_release=False):
+def build(target, upgrade_preview=False, laboratory_release=False, research_release=False, evolution_release=False):
+ research_release = research_release or evolution_release
  laboratory_release = laboratory_release or research_release
  upgrade_preview = upgrade_preview or laboratory_release
  inputs=source_snapshot(ROOT)
@@ -112,7 +113,11 @@ def build(target, upgrade_preview=False, laboratory_release=False, research_rele
  (static/'site.webmanifest').write_text(json.dumps({'id':'/','name':'CARTAN — Spacecraft serviceability research','short_name':'CARTAN','start_url':'/','scope':'/','display':'browser','background_color':'#ffffff','theme_color':'#ffffff','icons':[{'src':'/assets/icons/favicon.svg','sizes':'any','type':'image/svg+xml','purpose':'any'}]},indent=2)+'\n')
  (static/'llms.txt').write_text('# CARTAN\n\n> Spacecraft serviceability research by Daniel Wahnich.\n\n## Research boundaries\n\nThe public interface presents proposed methods, concept imagery and an explicitly synthetic fixture. It does not establish flight hardware, validated mechanics, physical safety or comparative performance. Missing and unmeasured outcomes are not zero.\n\n## Pages\n\n'+''.join('- ['+p['title']+']('+origin+p['path']+'): '+p['description']+'\n' for p in pages.values())+'\nThis optional machine-readable guide is not a ranking mechanism or evidence source.\n')
  (static/'404.html').write_text('<!doctype html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff"><script id="theme-init">'+bootstrap+'</script><title>Page not found — CARTAN</title><meta name="robots" content="noindex"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/theme.css"></head><body><main class="workspace"><p class="eyebrow">CARTAN / 404</p><h1>This page is not here.</h1><p><a class="action" href="/">Return to CARTAN</a></p></main></body></html>')
+ if evolution_release:
+  import evolution
+  evolution.extend(static,meta,runtime['graphs']['home'],hashes)
  csp="default-src 'none'; script-src 'self' "+' '.join(hashes)+"; style-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests"
+ if evolution_release:csp+="; worker-src 'self'"
  routes=[{'src':'/.*','headers':{'Content-Security-Policy':csp,'X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin','Permissions-Policy':'camera=(), microphone=(), geolocation=(), payment=()','Strict-Transport-Security':'max-age=31536000','Cache-Control':'public, max-age=0, must-revalidate'},'continue':True},
  {'src':'/.*','missing':[{'type':'host','value':'cartan.danielwahnich.dev'}],'headers':{'X-Robots-Tag':'noindex, nofollow'},'continue':True},
  {'src':'/vendor/.*','headers':{'X-Robots-Tag':'noindex','Cache-Control':'public, max-age=3600'},'continue':True},
@@ -128,20 +133,25 @@ def build(target, upgrade_preview=False, laboratory_release=False, research_rele
   routes.append({'src':path,'dest':path+'index.html'})
  if upgrade_preview:
   lab_path='/laboratory/upgrade/'
-  lab_headers={'Content-Security-Policy':csp+"; worker-src 'self'"}
+  lab_headers={'Content-Security-Policy':csp if evolution_release else csp+"; worker-src 'self'"}
   if not laboratory_release:lab_headers['X-Robots-Tag']='noindex, nofollow'
   routes.extend([{'src':lab_path+'.*','headers':lab_headers,'continue':True},
    {'src':lab_path.rstrip('/'),'status':308,'headers':{'Location':lab_path}},
    {'src':lab_path+'index\\.html','status':308,'headers':{'Location':lab_path}},
    {'src':lab_path,'dest':lab_path+'index.html'}])
+ if evolution_release:evolution.add_routes(routes)
  routes.extend([{'handle':'filesystem'},{'src':'/.*','status':404,'dest':'/404.html','headers':{'X-Robots-Tag':'noindex'}}])
  (out/'config.json').write_text(json.dumps({'version':3,'routes':routes},indent=2)+'\n')
  (target/'vercel.json').write_text('{"framework":null}\n')
  files={str(p.relative_to(static)):{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted(static.rglob('*')) if p.is_file()}
  receipt={'origin':origin,'pages':[p['path'] for p in pages.values()],'research_release':research_release,'files':files,'bytes':sum(x['bytes'] for x in files.values()),'config_sha256':hashlib.sha256((out/'config.json').read_bytes()).hexdigest()}
  if inputs != source_snapshot(ROOT):raise ValueError('Source changed during build')
- receipt=seal(receipt,inputs,{'upgrade_preview':upgrade_preview,'laboratory_release':laboratory_release,'research_release':research_release})
+ options={'upgrade_preview':upgrade_preview,'laboratory_release':laboratory_release,'research_release':research_release}
+ if evolution_release:
+  options['evolution_release']=True
+  receipt['evolution_release']=True
+ receipt=seal(receipt,inputs,options)
  (target/'release-manifest.json').write_text(json.dumps(receipt,indent=2)+'\n')
  print(json.dumps({'package':str(target),'pages':len(pages),'files':len(files),'bytes':receipt['bytes']},indent=2))
 if __name__=='__main__':
- parser=argparse.ArgumentParser();parser.add_argument('target',type=Path);parser.add_argument('--upgrade-preview',action='store_true');parser.add_argument('--laboratory-release',action='store_true');parser.add_argument('--research-release',action='store_true');args=parser.parse_args();build(args.target,args.upgrade_preview,args.laboratory_release,args.research_release)
+ parser=argparse.ArgumentParser();parser.add_argument('target',type=Path);parser.add_argument('--upgrade-preview',action='store_true');parser.add_argument('--laboratory-release',action='store_true');parser.add_argument('--research-release',action='store_true');parser.add_argument('--evolution-release',action='store_true');args=parser.parse_args();build(args.target,args.upgrade_preview,args.laboratory_release,args.research_release,args.evolution_release)

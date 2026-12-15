@@ -43,6 +43,8 @@ def run(submit: bool) -> dict:
             headers={"Authorization": "Bearer " + token, "Content-Type": "application/json"},
             data=json.dumps(data).encode() if data is not None else None,
         )
+        if adc.get("quota_project_id"):
+            req.add_header("x-goog-user-project", adc["quota_project_id"])
         with urllib.request.urlopen(req, timeout=45) as response:
             raw = response.read()
             return {"status": response.status, "data": json.loads(raw) if raw else None}
@@ -66,17 +68,28 @@ def run(submit: bool) -> dict:
             if (
                 response.status != 200
                 or f'href="{ORIGIN}"' not in html
-                or "Spacecraft serviceability research" not in html
+                or 'class="home-nav"' not in html
+                or 'href="/evolution/"' not in html
             ):
                 raise ValueError("CARTAN's canonical HTML is not publicly available")
-        receipt["added_property"] = request(API + quote(ORIGIN), "PUT")
+        import xml.etree.ElementTree as ET
+        with urllib.request.urlopen(ORIGIN + "sitemap.xml", timeout=30) as sitemap:
+            entries = [e.text for e in ET.fromstring(sitemap.read()).findall(".//{*}loc")]
+        expected = {ORIGIN + path for path in ("", "research/", "evolution/", "laboratory/",
+            "laboratory/upgrade/", "interruption/", "evidence/", "comparison/", "sources/", "vision/")}
+        if set(entries) != expected or len(entries) != len(expected):
+            raise ValueError("Published sitemap differs from the reviewed set")
+        if not any(s["siteUrl"] == ORIGIN for s in sites):
+            receipt["added_property"] = request(API + quote(ORIGIN), "PUT")
     if not submit and not any(s["siteUrl"]==ORIGIN for s in sites):
         receipt["url_property"]={"siteUrl":ORIGIN,"permissionLevel":"not_created"}
-        return receipt
-    receipt["url_property"] = request(API + quote(ORIGIN))["data"]
-    if receipt["url_property"]["permissionLevel"] != "siteOwner":
-        raise ValueError("The new URL property did not inherit owner verification")
-    for property_url in (DOMAIN, ORIGIN):
+        properties = (DOMAIN,)
+    else:
+        receipt["url_property"] = request(API + quote(ORIGIN))["data"]
+        if receipt["url_property"]["permissionLevel"] != "siteOwner":
+            raise ValueError("The new URL property did not inherit owner verification")
+        properties = (DOMAIN, ORIGIN)
+    for property_url in properties:
         sitemap_endpoint = API + quote(property_url) + "/sitemaps/" + quote(ORIGIN + "sitemap.xml")
         if submit:
             receipt["submitted"].append(
@@ -86,12 +99,18 @@ def run(submit: bool) -> dict:
                     **request(sitemap_endpoint, "PUT"),
                 }
             )
-        receipt["sitemaps"].append({"property": property_url, **request(sitemap_endpoint)["data"]})
-    for path in ("", "research/", "evidence/"):
+        try:
+            receipt["sitemaps"].append({"property": property_url, **request(sitemap_endpoint)["data"]})
+        except urllib.error.HTTPError as error:
+            if error.code != 404 or submit:
+                raise
+            receipt["sitemaps"].append({"property": property_url, "status": "not listed"})
+    for path in ("", "research/", "evolution/", "laboratory/upgrade/", "laboratory/",
+                 "interruption/", "evidence/", "comparison/", "sources/", "vision/"):
         result = request(
             "https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
             "POST",
-            {"inspectionUrl": ORIGIN + path, "siteUrl": ORIGIN, "languageCode": "en-US"},
+            {"inspectionUrl": ORIGIN + path, "siteUrl": properties[-1], "languageCode": "en-US"},
         )["data"]["inspectionResult"]
         receipt["inspection"][ORIGIN + path] = result
     return receipt
