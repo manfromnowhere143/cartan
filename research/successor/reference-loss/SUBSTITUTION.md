@@ -69,3 +69,29 @@ that the computed radius equals the lower bound whenever finite. Include
 zero error, a constant bias, an inconsistent record and unqualified
 precision. Do not submit the archive to an estimator whose hypotheses have
 yet to be established.
+## Test correction before later images · 20:39 UTC
+
+Two synthetic expected outcomes were wrong. The initial test treated an
+unbounded worst case over **all** reports as if every particular record
+had unbounded radius. It also expected two equal nonzero corner readings
+among zeros to be inconsistent with one bad report. On {0, 1/2, 1}² the
+quadratic
+
+```math
+h(x,y)=1-3x-3y+2x^2+2xy+2y^2
+```
+
+equals one at opposite corners (0,0) and (1,1), vanishes at the six
+off-diagonal sites and equals −1/2 at the centre. Only the centre must
+be unreliable. With (0,0) missing and all remaining values nine except
+a reading of 9 − M at (1,1), both the constant nine and 9 − M h explain
+the record with zero ordinary error and one unreliable report. At
+(1/4, 1/2) the values differ by 3M/8. No fixed radius works for every M.
+Yet for each finite record, every possible seven-row survivor matrix is
+full rank and the local radius is finite.
+
+Keep both revealing fixtures. For the unbounded nominal cases check
+scaled ambiguity at factors one and 100 against the finite local interval.
+Test rank abstention on a line and inconsistency with unequal opposite
+corners. The gain theorem, selector, image cuts and decision rules are
+unchanged.
