@@ -1,0 +1,384 @@
+{
+  "actual_placement_available": null,
+  "exchange": {
+    "best_px": [
+      "0.004427653",
+      "0.004427748"
+    ],
+    "candidate": {
+      "lower_witness_uv": [
+        "0",
+        "0"
+      ],
+      "maximum_px": [
+        "0.004427653",
+        "0.004427748"
+      ],
+      "resolved": true,
+      "splits": 84,
+      "witness_is_fit_reference": null
+    },
+    "case": "2Y quadratic",
+    "resolved": true,
+    "source_sha256": "6b9634ab6fffbef98e63d5c2d2006f18632cb1fba512a7fd85c03257616e3e0f"
+  },
+  "first_study_sha256": "8d9d16866799ba7b124aa8e946504223838f1801c47ff931c488f5264f2763d0",
+  "observed_reference_error_px": null,
+  "original_grid": {
+    "affine": {
+      "axis": "2X",
+      "gain": "19/9",
+      "sharp": true,
+      "upper_px": "25042439059172048167437276284796658395/680564733841876926926749214863536422912",
+      "witness_gain": "19/9",
+      "witness_px": "25042439059172048167437276284796658395/680564733841876926926749214863536422912",
+      "witness_uv": [
+        "0",
+        "1"
+      ]
+    },
+    "equal_error_per_reference_px": "2353610524859908985429573631539077215/340282366920938463463374607431768211456",
+    "quadratic": {
+      "axis": "2X",
+      "gain": "31/9",
+      "sharp": true,
+      "upper_px": "18766144326212290872958413267359119155/680564733841876926926749214863536422912",
+      "witness_gain": "31/9",
+      "witness_px": "18766144326212290872958413267359119155/680564733841876926926749214863536422912",
+      "witness_uv": [
+        "1",
+        "0"
+      ]
+    }
+  },
+  "plan_sha256": "191b997012bd75bf1171780ba37d5fd4c46c6b5270f8f22e03a1b021c22396fa",
+  "schema": "cartan.calibration-challenge.v1",
+  "wider_grid": {
+    "corner_lost": {
+      "affine": {
+        "axes": {
+          "1X": {
+            "lower_witness_uv": [
+              "1",
+              "37/128"
+            ],
+            "maximum_px": [
+              "0.023987639",
+              "0.023987687"
+            ],
+            "resolved": true,
+            "splits": 8,
+            "witness_is_fit_reference": false
+          },
+          "1Y": {
+            "lower_witness_uv": [
+              "883/1024",
+              "1"
+            ],
+            "maximum_px": [
+              "0.017329659",
+              "0.017329665"
+            ],
+            "resolved": true,
+            "splits": 11,
+            "witness_is_fit_reference": false
+          },
+          "2X": {
+            "lower_witness_uv": [
+              "0",
+              "1"
+            ],
+            "maximum_px": [
+              "0.029399074",
+              "0.029399075"
+            ],
+            "resolved": true,
+            "splits": 1,
+            "witness_is_fit_reference": false
+          },
+          "2Y": {
+            "lower_witness_uv": [
+              "1",
+              "1"
+            ],
+            "maximum_px": [
+              "0.028855228",
+              "0.028855229"
+            ],
+            "resolved": true,
+            "splits": 1,
+            "witness_is_fit_reference": false
+          }
+        },
+        "component_max_px": [
+          "0.029399074",
+          "0.029399075"
+        ],
+        "gain": "257/105",
+        "resolved": true,
+        "status": "identified"
+      },
+      "quadratic": {
+        "axes": {
+          "1X": {
+            "lower_witness_uv": [
+              "1",
+              "61/512"
+            ],
+            "maximum_px": [
+              "0.008829689",
+              "0.008829718"
+            ],
+            "resolved": true,
+            "splits": 10,
+            "witness_is_fit_reference": false
+          },
+          "1Y": {
+            "lower_witness_uv": [
+              "1",
+              "229/256"
+            ],
+            "maximum_px": [
+              "0.014290907",
+              "0.014291000"
+            ],
+            "resolved": true,
+            "splits": 10,
+            "witness_is_fit_reference": false
+          },
+          "2X": {
+            "lower_witness_uv": [
+              "1",
+              "0"
+            ],
+            "maximum_px": [
+              "0.016986880",
+              "0.016986881"
+            ],
+            "resolved": true,
+            "splits": 1,
+            "witness_is_fit_reference": false
+          },
+          "2Y": {
+            "lower_witness_uv": [
+              "0",
+              "0"
+            ],
+            "maximum_px": [
+              "0.008019781",
+              "0.008019782"
+            ],
+            "resolved": true,
+            "splits": 4,
+            "witness_is_fit_reference": false
+          }
+        },
+        "component_max_px": [
+          "0.016986880",
+          "0.016986881"
+        ],
+        "gain": "319/49",
+        "resolved": true,
+        "status": "identified"
+      }
+    },
+    "full": {
+      "affine": {
+        "axes": {
+          "1X": {
+            "lower_witness_uv": [
+              "0",
+              "99/256"
+            ],
+            "maximum_px": [
+              "0.025396209",
+              "0.025396285"
+            ],
+            "resolved": true,
+            "splits": 8,
+            "witness_is_fit_reference": false
+          },
+          "1Y": {
+            "lower_witness_uv": [
+              "291/1024",
+              "959/1024"
+            ],
+            "maximum_px": [
+              "0.014525687",
+              "0.014525765"
+            ],
+            "resolved": true,
+            "splits": 17,
+            "witness_is_fit_reference": false
+          },
+          "2X": {
+            "lower_witness_uv": [
+              "0",
+              "1"
+            ],
+            "maximum_px": [
+              "0.028513890",
+              "0.028513891"
+            ],
+            "resolved": true,
+            "splits": 1,
+            "witness_is_fit_reference": false
+          },
+          "2Y": {
+            "lower_witness_uv": [
+              "1",
+              "1"
+            ],
+            "maximum_px": [
+              "0.018923546",
+              "0.018923547"
+            ],
+            "resolved": true,
+            "splits": 2,
+            "witness_is_fit_reference": false
+          }
+        },
+        "component_max_px": [
+          "0.028513890",
+          "0.028513891"
+        ],
+        "gain": "13/7",
+        "resolved": true,
+        "status": "identified"
+      },
+      "quadratic": {
+        "axes": {
+          "1X": {
+            "lower_witness_uv": [
+              "1",
+              "59/512"
+            ],
+            "maximum_px": [
+              "0.008733330",
+              "0.008733421"
+            ],
+            "resolved": true,
+            "splits": 10,
+            "witness_is_fit_reference": false
+          },
+          "1Y": {
+            "lower_witness_uv": [
+              "1",
+              "127/512"
+            ],
+            "maximum_px": [
+              "0.011949371",
+              "0.011949421"
+            ],
+            "resolved": true,
+            "splits": 11,
+            "witness_is_fit_reference": false
+          },
+          "2X": {
+            "lower_witness_uv": [
+              "1",
+              "0"
+            ],
+            "maximum_px": [
+              "0.016987557",
+              "0.016987558"
+            ],
+            "resolved": true,
+            "splits": 1,
+            "witness_is_fit_reference": false
+          },
+          "2Y": {
+            "lower_witness_uv": [
+              "0",
+              "0"
+            ],
+            "maximum_px": [
+              "0.008255311",
+              "0.008255312"
+            ],
+            "resolved": true,
+            "splits": 4,
+            "witness_is_fit_reference": false
+          }
+        },
+        "component_max_px": [
+          "0.016987557",
+          "0.016987558"
+        ],
+        "gain": "1051/441",
+        "resolved": true,
+        "status": "identified"
+      }
+    },
+    "row_lost": {
+      "affine": {
+        "axes": {
+          "1X": {
+            "lower_witness_uv": [
+              "99/256",
+              "1"
+            ],
+            "maximum_px": [
+              "0.024397651",
+              "0.024397694"
+            ],
+            "resolved": true,
+            "splits": 9,
+            "witness_is_fit_reference": false
+          },
+          "1Y": {
+            "lower_witness_uv": [
+              "441/512",
+              "1"
+            ],
+            "maximum_px": [
+              "0.014702803",
+              "0.014702839"
+            ],
+            "resolved": true,
+            "splits": 13,
+            "witness_is_fit_reference": false
+          },
+          "2X": {
+            "lower_witness_uv": [
+              "0",
+              "1"
+            ],
+            "maximum_px": [
+              "0.041298088",
+              "0.041298089"
+            ],
+            "resolved": true,
+            "splits": 1,
+            "witness_is_fit_reference": false
+          },
+          "2Y": {
+            "lower_witness_uv": [
+              "1",
+              "1"
+            ],
+            "maximum_px": [
+              "0.024313264",
+              "0.024313265"
+            ],
+            "resolved": true,
+            "splits": 1,
+            "witness_is_fit_reference": false
+          }
+        },
+        "component_max_px": [
+          "0.041298088",
+          "0.041298089"
+        ],
+        "gain": "23/7",
+        "resolved": true,
+        "status": "identified"
+      },
+      "quadratic": {
+        "component_max_px": null,
+        "gain": null,
+        "status": "unidentified"
+      }
+    }
+  }
+}

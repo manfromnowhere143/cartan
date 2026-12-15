@@ -43,14 +43,19 @@ def summary(outs: dict[str, Enclosure], points=()) -> dict:
     }
 
 
-def sparse(main: dict[str, Poly], points, degree: int) -> dict:
-    response = weights(points, degree)
-    if response is None:
-        return {"status": "unidentified", "component_max_px": None, "gain": None}
+def residuals(main: dict[str, Poly], points, response) -> dict[str, Enclosure]:
     results = {}
     for name, field in main.items():
         observations = tuple(evaluate(field, pt) for pt in points)
         results[name] = enclose(subtract(field, fit(response, observations)))
+    return results
+
+
+def sparse(main: dict[str, Poly], points, degree: int) -> dict:
+    response = weights(points, degree)
+    if response is None:
+        return {"status": "unidentified", "component_max_px": None, "gain": None}
+    results = residuals(main, points, response)
     return {
         "status": "identified",
         "gain": str(amplification(response)),

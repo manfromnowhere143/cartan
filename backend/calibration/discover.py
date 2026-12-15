@@ -4,11 +4,13 @@ Run as a module; only this optional search command requires NumPy and SciPy.
 The verifier neither imports nor calls it.
 """
 
+import argparse
 import json
 from fractions import Fraction as Q
 from itertools import product
 
-from .fields import SOURCE_HASH, PROTOCOL_HASH, basis, fields, evaluate
+from .fields import SOURCE_HASH, PROTOCOL_HASH, basis, fields, evaluate, subtract
+from .enclosure import enclose
 from .geometry import weights
 
 
@@ -25,7 +27,7 @@ def balance(atoms, degree):
     return [[str(x), str(y), str(w)] for (x, y), w in sorted(result.items()) if w]
 
 
-def propose(field, degree):
+def propose(field, degree, *, exchange=False):
     import numpy as np
     from scipy.optimize import linprog
 
@@ -59,10 +61,15 @@ def propose(field, degree):
         atoms = {p: Q(str(float(w))) for p, w in zip(pts, net) if w != 0}
         if not atoms:
             raise ArithmeticError("Need a nonzero dual witness")
+        coef = [Q(str(float(a))) / int(scale) for a in problem.x[:-1]]
         if step == 15:
             break
         increment = Q(1, 2 ** (step + 5))
         old = len(sample)
+        if exchange:
+            residual = subtract(field, dict(zip(terms, coef, strict=True)))
+            worst = enclose(residual).witness
+            sample[worst] = evaluate(field, worst)
         for x, y in atoms:
             for dx, dy in product((-increment, Q(0), increment), repeat=2):
                 p = x + dx, y + dy
@@ -71,7 +78,7 @@ def propose(field, degree):
         if len(sample) == old:
             break
     return {
-        "polynomial": [str(Q(str(float(a))) / int(scale)) for a in problem.x[:-1]],
+        "polynomial": [str(a) for a in coef],
         "atoms": balance(atoms, degree),
     }
 
@@ -98,4 +105,14 @@ def proposals():
 
 
 if __name__ == "__main__":
-    print(json.dumps(proposals(), sort_keys=True, indent=2))
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--exchange",
+        action="store_true",
+        help="Replay the separate chip 2 Y quadratic challenge",
+    )
+    if parser.parse_args().exchange:
+        output = propose(fields()[0]["2Y"], 2, exchange=True)
+    else:
+        output = proposals()
+    print(json.dumps(output, sort_keys=True, indent=2))
