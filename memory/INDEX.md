@@ -1,5 +1,8 @@
 # CARTAN memory
 
+Latest integration · [Observatory and Research on main](checkpoints/research-20261215T1821Z-observatory.md).
+The 15 December production source, previous recovery and README diagrams are integrated.
+
 Latest UI publication · [Spacecraft inspection](checkpoints/ui-20261215T1559Z-inspection.md).
 Graphics measurements, paired renders, component navigation, offline update and rollback.
 

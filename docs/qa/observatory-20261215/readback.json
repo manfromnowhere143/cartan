@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-15T18:19:40.626602+00:00",
+  "main": "adcac77ff5068b0df3f4d943e7d54d70c74e099f",
+  "tree": "953e9699cde1aa50e3f5e7421fd638f19bb0889a",
+  "matched_git_files": 1268,
+  "raw_sha256": {
+    "README.md": "5562a17b102228a51e2dc2c4c200dd5a4a6dda156d08251eeabe63f1e7906f39",
+    "frontend/evolution/study.mjs": "099c8920a2f0b66923674bb225869b6b6cdbb6e3fca0d09a339df660e1f2d293",
+    "frontend/release/evolution.py": "ad4808b3a48d921420e3dd82b639d743d2382d30c6193ead50867692bf40597e",
+    "frontend/qa/inspection-20261215/release-manifest.json": "c2315dadf290b5d73ed34010378e0e960a5544dd712a1859ed399f59e1d1d719",
+    "docs/qa/observatory-20261215/inspection.svg": "96f91b696a2d5d5112c3a32649dc8060dacbf3170838855f36e9d2cdc07bc975",
+    "docs/qa/observatory-20261215/paths.png": "ea1a395c890757d53ab1303e24ca421da45c759be006faa64a94bbe91963eefb"
+  }
+}

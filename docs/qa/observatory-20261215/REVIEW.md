@@ -49,3 +49,19 @@ Ten earlier Mermaid sources are unchanged. One was revised and one added.
 Both SVG and PNG versions were rendered serially with Mermaid CLI 11.4.2
 and Chrome, then inspected for readable labels, routing and clipping.
 The original exports and publication records remain in their dated directories.
+
+## GitHub verification
+
+A second clean build at [adcac77](https://github.com/manfromnowhere143/cartan/commit/adcac77ff5068b0df3f4d943e7d54d70c74e099f)
+passed all 832 assertions and matched the 97 frontend inputs, tool versions,
+options, route and configuration digests and 93 public files from the deployed
+commit. All 15 commit messages and human identities were reviewed. The
+redacted Gitleaks scan returned no findings in the publication range.
+
+[Readback](readback.json) matched all 1,268 Git paths, modes and object IDs
+and six anonymous raw downloads. Chrome found twelve Mermaid frames with
+titles and descriptions on the pinned GitHub README. Frame-only screenshots
+omitted the diagrams, so the visual check used full viewport captures of
+[the research paths](github-paths.png) and [component navigation](github-inspection.png).
+Both diagrams are visible and legible. The remaining ten had unchanged sources
+and received a frame check only. No site deployment accompanied this push.

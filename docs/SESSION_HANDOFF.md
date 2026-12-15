@@ -1,5 +1,14 @@
 # CARTAN session handoff
 
+## Observatory source integrated, 15 December 2026
+
+[Research integration](../memory/checkpoints/research-20261215T1821Z-observatory.md)
+reconciles GitHub main with the deployed Observatory, Research and earlier studies.
+[Verification](qa/observatory-20261215/REVIEW.md) covers both builds, public
+responses, the updated diagrams and exact GitHub readback. Production remains
+on the UI owner's release. Continue scientific work at ADR-014 and the
+[physical support handoff](../research/foundations/physical-support/ARCHITECTURE-HANDOFF.md).
+
 ## Spacecraft inspection in production, 15 December 2026
 
 Live source `d1b9da2` refines the 3D assembly, camera and component controls.
