@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-15T18:38:01.323973+00:00",
+  "main": "310dfa4503c8517d54f0ee85b97905691b511e42",
+  "tree": "f83429871d35bf922c1c25f4691f540f671fe6a7",
+  "matched_git_files": 1291,
+  "raw_sha256": {
+    "README.md": "2e1ed16cb872b4f437267d2a3984227e26798257d9598e033eccb06bf4cee2ae",
+    "research/decisions/ADR-015.md": "86276415017f774197880895540f3ca07478a5b3f2b942478e33b57a8cb1dd26",
+    "research/successor/image-registration/README.md": "e2911d0f70a35764ac3dd87c09bd10a3b450f49ab062192d737636c4ea5f9ab5",
+    "research/successor/image-registration/results.json": "893c73d03e87b09fbd87dc3bf89348c6cd8b8533f37f126950fbf92032b9ad98",
+    "research/successor/image-registration/crossover.svg": "d7bbf9035a8391c1469ab6d22d769c3521945cb05681c30f54e9935abf8bba6f",
+    "research/successor/image-registration/REFERENCE.md": "33359236407b5ac6f09d2d21d2f6b81b4792e1aed399ae7ce63d31b151a2e37a",
+    "backend/registration/reference.py": "ca91f1e770cede1b6e110eb0c6c75658103393dc0717c8a8dc2bfa3fb5baf7af",
+    "docs/qa/registration-20261215/progression.mmd": "0302b0bf4fc99d0ddc93aefaaf49df7a220ef01e8c496c0f61d94ade7ed848c4"
+  }
+}

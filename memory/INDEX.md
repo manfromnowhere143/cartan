@@ -1,6 +1,9 @@
 # CARTAN memory
 
-Latest integration · [Observatory and Research on main](checkpoints/research-20261215T1821Z-observatory.md).
+Latest research · [First usable image after renewal](checkpoints/research-20261215T1839Z-registration.md).
+ADR-015, support sizing, conventional calibration and measurement priorities.
+
+UI integration · [Observatory and Research on main](checkpoints/research-20261215T1821Z-observatory.md).
 The 15 December production source, previous recovery and README diagrams are integrated.
 
 Latest UI publication · [Spacecraft inspection](checkpoints/ui-20261215T1559Z-inspection.md).
@@ -83,7 +86,7 @@ and renewal. Ordinary shared bypasses also succeed; no full architecture winner
 or mathematical novelty is claimed. Next: joint geometry, transfer/isolation,
 service and lifecycle envelope. The checkpoint records current publication status.
 
-Latest integration: [10 December research publication](checkpoints/research-20261210-publication.md).
+Earlier integration · [10 December research publication](checkpoints/research-20261210-publication.md).
 Records the current GitHub/main integration, updated README and six diagrams,
 fresh checks and remote verification. Published UI 015/016 history is incorporated;
 no new website deployment or setup/configuration change is made.
@@ -111,7 +114,7 @@ records packet integrity, reproducible RCA-1/retention checks and the public
 workflow follow-up. The next input remains one actual change dossier; no new
 model or physical study began.
 
-Latest publication: [6 December publication and source recovery](checkpoints/research-20261206-publication.md)
+Earlier publication · [6 December publication and source recovery](checkpoints/research-20261206-publication.md)
 records GitHub/main synchronization, research preservation, README diagrams,
 UI owner merge, recovered production source and an undeployed Escape fix.
 Production publication is explicitly deferred to Daniel. Setup's pending pin
@@ -130,7 +133,7 @@ Earlier accepted direction: [engine handoff](checkpoints/research-20261123-engin
 preserves the retention milestone and repository boundaries. Its archive-review
 deliverable is now completed; retention remains parked pending applicable evidence.
 
-Latest engine direction: [evidence that changes an outcome](checkpoints/research-20261123-engine-direction.md)
+Earlier engine direction · [evidence that changes an outcome](checkpoints/research-20261123-engine-direction.md)
 records the next milestone, current primary-method checks and the unchanged REA-1
 physical-evidence gate. No new engine implementation or comparative result.
 

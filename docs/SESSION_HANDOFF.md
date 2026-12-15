@@ -1,12 +1,21 @@
 # CARTAN session handoff
 
+## First usable image after renewal · 15 December 2026
+
+[ADR-015](../research/decisions/ADR-015.md) and the [engine study](../research/successor/image-registration/README.md)
+extend ADR-014 to one proposed image requirement. Test ordinary calibration
+on independent features before preferring a shared support. The service
+sequence, geometry and joint response remain unverified.
+[Checkpoint](../memory/checkpoints/research-20261215T1839Z-registration.md) ·
+[Publication and tests](qa/registration-20261215/REVIEW.md)
+
 ## Observatory source integrated, 15 December 2026
 
 [Research integration](../memory/checkpoints/research-20261215T1821Z-observatory.md)
 reconciles GitHub main with the deployed Observatory, Research and earlier studies.
 [Verification](qa/observatory-20261215/REVIEW.md) covers both builds, public
 responses, the updated diagrams and exact GitHub readback. Production remains
-on the UI owner's release. Continue scientific work at ADR-014 and the
+on the UI owner's release. The starting records for ADR-015 were ADR-014 and the
 [physical support handoff](../research/foundations/physical-support/ARCHITECTURE-HANDOFF.md).
 
 ## Spacecraft inspection in production, 15 December 2026
