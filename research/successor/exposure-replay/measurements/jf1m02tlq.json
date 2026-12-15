@@ -1,0 +1,108 @@
+{
+  "chips": [
+    {
+      "chip": 2,
+      "coarse_shift": [
+        -0.18555192565054313,
+        -0.9394381802161291
+      ],
+      "delivered_name": "IDC_4bb1536mj-GSC240",
+      "displaced": {
+        "accepted": 2,
+        "distance": 162,
+        "faint": 34,
+        "flagged": 184,
+        "outside_shift": 2
+      },
+      "matches": {
+        "reference": {
+          "accepted": 147,
+          "distance": 1,
+          "flagged": 600
+        },
+        "score": {
+          "accepted": 84,
+          "flagged": 300
+        }
+      },
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 1132,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.5975839106630366e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13350,
+        "outside_margin": 704
+      },
+      "state": "measured",
+      "support": 685,
+      "unaligned_key": "A",
+      "unaligned_name": "IDC_4bb1536mj",
+      "version": 1
+    },
+    {
+      "chip": 1,
+      "coarse_shift": [
+        -0.10683019857839327,
+        -1.0103611920230833
+      ],
+      "delivered_name": "IDC_4bb1536mj-GSC240",
+      "displaced": {
+        "distance": 137,
+        "faint": 27,
+        "flagged": 163,
+        "outside_shift": 1,
+        "shape": 1
+      },
+      "matches": {
+        "reference": {
+          "accepted": 128,
+          "flagged": 520
+        },
+        "score": {
+          "accepted": 75,
+          "flagged": 253,
+          "shape": 1
+        }
+      },
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 977,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.600359009433617e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13562,
+        "outside_margin": 647
+      },
+      "state": "measured",
+      "support": 578,
+      "unaligned_key": "A",
+      "unaligned_name": "IDC_4bb1536mj",
+      "version": 2
+    }
+  ],
+  "engineering": false,
+  "fits_bytes": 168206400,
+  "fits_sha256": "a1927c5e9940fecd6d7cbcf69eae70dd5d869f944317f6de0a7dd7acdcdc42c2",
+  "gaia": "7be98503accc86b7b032f2e3fa196411933274490cd3f6f9895ac73c9637d530",
+  "gzip_bytes": 121995304,
+  "gzip_sha256": "0b95d89aff5694ab2de1c6233e49f1ce446545f3aaa41f251bf1b4a696d90926",
+  "headers": {
+    "APERTURE": "WFC",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-20",
+    "EXPEND": 60082.21316146,
+    "EXPSTART": 60082.21268674,
+    "IDCTAB": "jref$4bb1536mj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": 0.0,
+    "POSTARG2": 103.639999
+  },
+  "name": "jf1m02tlq",
+  "program": "16973",
+  "protocol": "1c7fd2909d34d0b0e44c0da1f62a5a1cf8d4b5539178df1c90dc6f1b3c6b7a24",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "table_sha256": "c5fb6418899ba477f0052bbb1f257f99e0605dfb9c7fc0e0545a117168d3759c"
+}

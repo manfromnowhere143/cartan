@@ -1,0 +1,38 @@
+{
+  "chips": [
+    {
+      "chip": 2,
+      "reason": "fewer than 20 coarse supporters",
+      "state": "unavailable"
+    },
+    {
+      "chip": 1,
+      "reason": "fewer than 20 coarse supporters",
+      "state": "unavailable"
+    }
+  ],
+  "engineering": false,
+  "fits_bytes": 168324480,
+  "fits_sha256": "eb8ee18aa2170041f11883fc5f81bf44158c71146375e488f678757c55c1fb59",
+  "gaia": "7be98503accc86b7b032f2e3fa196411933274490cd3f6f9895ac73c9637d530",
+  "gzip_bytes": 121316406,
+  "gzip_sha256": "da80190e14a4cac3063944e1b60d57ea13a66b394d859a1928544c044797203e",
+  "headers": {
+    "APERTURE": "WFC",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-26",
+    "EXPEND": 61160.85347742,
+    "EXPSTART": 61160.8530027,
+    "IDCTAB": "jref$4bb1536mj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": 0.0,
+    "POSTARG2": 0.0
+  },
+  "name": "jfln02qtq",
+  "program": "17979",
+  "protocol": "1c7fd2909d34d0b0e44c0da1f62a5a1cf8d4b5539178df1c90dc6f1b3c6b7a24",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "table_sha256": "57e8918e26be94e7b794d1be6923ff08261a09e15bca30e501eb21355e8b28c2"
+}
