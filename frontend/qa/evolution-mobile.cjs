@@ -128,6 +128,18 @@ async function test(engine,name){
    await simulateNetwork(false);
    await p.goto(url('/laboratory/upgrade/?step=commission'));
    await p.waitForFunction(()=>navigator.serviceWorker.controller?.scriptURL.endsWith('/laboratory/upgrade/sw.js'));
+   await simulateNetwork(true);
+   try{
+     await p.goto(url('/laboratory/upgrade/?step=abort'));
+     await p.waitForFunction(()=>document.querySelector('#step-title').textContent.includes('no margin'));
+     await p.locator('[data-evidence]').first().tap();
+     await p.locator('#card[open]').waitFor();
+     assert.equal(await p.locator('#card-title').getAttribute('data-pointer-focus'),'true');
+     await p.locator('#close').tap();
+     await p.locator('#card').waitFor({state:'hidden'});
+     assert.deepEqual(await p.evaluate(()=>window.violations),[]);
+     console.log(name,'separate upgrade application reopened offline on Abort with the evidence dialog and pointer handling');
+   }finally{await simulateNetwork(false)}
    await p.goto(url('/evolution/'));await p.waitForFunction(()=>navigator.serviceWorker.controller?.scriptURL.endsWith('/cartan-sw.js'));
    assert.deepEqual(errors,[]);
    console.log(name, deadOrigin?'origin unavailable':'offline emulation', 'passed taps, layout, white type, CSP, '+cached.length+' cached assets, offline reopen and nested app');

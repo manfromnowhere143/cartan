@@ -1,3 +1,4 @@
+@import url('../focus-controls.css');
 :root{
  color-scheme:dark;
  --ground:#101012;--text:#f4f4f7;--soft:#cccdd1;--muted:#a6a7ad;

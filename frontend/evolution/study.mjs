@@ -1,3 +1,6 @@
+import {installFocusPresentation} from '../focus-presentation.mjs';
+installFocusPresentation(document);
+
 import { views, decode, encode, chapters, parts, timeCase, compareMass, separation } from './state.mjs';
 import data from './results.mjs';
 

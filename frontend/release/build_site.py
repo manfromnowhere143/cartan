@@ -3,6 +3,22 @@ from pathlib import Path
 import argparse,base64,hashlib,html,json,re,shutil,subprocess
 from source_identity import source_snapshot, seal
 ROOT=Path(__file__).resolve().parents[1]
+def compile_focus(static, folder, stem):
+ # Resolve the shared CSS locally so no extra render-blocking fetch is needed.
+ sheet=static/folder/(stem+'.css')
+ ref="@import url('../focus-controls.css');"
+ css=sheet.read_text()
+ assert css.count(ref)==1, 'Expected shared focus policy'
+ sheet.write_text(css.replace(ref,(ROOT/'focus-controls.css').read_text()))
+ if folder=='laboratory/upgrade':
+  # The nested application must remain functional without the parent cache.
+  module=static/folder/'lab.mjs'
+  ref="import {installFocusPresentation} from '../focus-presentation.mjs';"
+  source=module.read_text()
+  policy=(ROOT/'focus-presentation.mjs').read_text()
+  assert source.count(ref)==1 and policy.count('export function installFocusPresentation')==1
+  module.write_text(source.replace(ref,policy.replace('export function installFocusPresentation','function installFocusPresentation')))
+
 def build(target, upgrade_preview=False, laboratory_release=False, research_release=False, evolution_release=False):
  research_release = research_release or evolution_release
  laboratory_release = laboratory_release or research_release
@@ -59,6 +75,9 @@ def build(target, upgrade_preview=False, laboratory_release=False, research_rele
    if evolution_release:
     research=research.replace('</head>', '<script type="module" src="/research/inspect.mjs"></script>\n</head>')
     shutil.copyfile(ROOT/'research-page'/'inspect.mjs',path.parent/'inspect.mjs')
+    # Standalone documents use their own visible illustration in search and social previews.
+    metadata='\n'.join(line for line in metadata.splitlines() if line.startswith(
+     ('<title>', '<meta name="description"', '<meta name="robots"', '<link rel="icon"', '<link rel="manifest"')))
    path.write_text(research.replace('</head>',metadata+'\n</head>'))
    # The legacy research-only preview predates the full Observatory. Include
    # its two illustration assets and point optional exploration at the live site.
@@ -78,27 +97,24 @@ def build(target, upgrade_preview=False, laboratory_release=False, research_rele
   lab_source=ROOT/'upgrade-lab'
   lab_assets=['index.html','lab.css','lab.mjs','model.mjs','case-data.mjs','pwa.mjs','sw.js','manifest.webmanifest']
   lab_assets.extend(str(p.relative_to(lab_source)) for p in sorted((lab_source/'icons').glob('*.png')))
-  lab_revision=hashlib.sha256()
-  for rel in sorted(lab_assets):
-   lab_revision.update(rel.encode()+b'\0'+hashlib.sha256((lab_source/rel).read_bytes()).digest())
   # Inline the exact opening frame so the static response and the enhanced
   # walkthrough do not paint different spacecraft on the first visit.
   frame=subprocess.check_output(['node','--input-type=module','-e',
     "import {frameMarkup} from "+json.dumps((lab_source/'model.mjs').as_uri())+";process.stdout.write(frameMarkup())"],text=True)
-  lab_revision.update(frame.encode())
   lab_dest=static/'laboratory/upgrade'
   for rel in lab_assets:
    dest=lab_dest/rel;dest.parent.mkdir(parents=True,exist_ok=True)
    if rel=='sw.js':
-    content=(lab_source/rel).read_text()
-    assert content.count('LAB_BUILD_REVISION')==1,'Offline shell revision marker changed'
-    dest.write_text(content.replace('LAB_BUILD_REVISION',lab_revision.hexdigest()[:20]))
+    worker_template=(lab_source/rel).read_text()
+    assert worker_template.count('LAB_BUILD_REVISION')==1,'Offline shell revision marker changed'
    elif rel=='index.html':
     opening='<!-- Opening overview, generated from model.mjs -->'
     text=(lab_source/rel).read_text()
     assert text.count(opening)==1 and frame.startswith('<polygon ')
     text=text.replace(opening,frame)
-    if laboratory_release:
+    if evolution_release:
+     text=text.replace('content="noindex,nofollow"', 'content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"')
+    elif laboratory_release:
      text=text.replace('<meta name="robots" content="noindex,nofollow">','<meta name="robots" content="index,follow"><link rel="canonical" href="'+origin+'/laboratory/upgrade/">')
     dest.write_text(text)
    else:shutil.copyfile(lab_source/rel,dest)
@@ -126,6 +142,17 @@ def build(target, upgrade_preview=False, laboratory_release=False, research_rele
  if evolution_release:
   import evolution
   evolution.extend(static,meta,runtime['graphs']['home'],hashes)
+ if research_release:compile_focus(static,'research','study')
+ if evolution_release:compile_focus(static,'evolution','study')
+ if upgrade_preview:
+  compile_focus(static,'laboratory/upgrade','lab')
+  # Include every final response, including compiled controls and JSON-LD.
+  lab_revision=hashlib.sha256(worker_template.encode())
+  for item in sorted(lab_dest.rglob('*')):
+   if item.is_file() and item.name!='sw.js':
+    lab_revision.update(item.relative_to(lab_dest).as_posix().encode()+b'\0'+hashlib.sha256(item.read_bytes()).digest())
+  (lab_dest/'sw.js').write_text(worker_template.replace('LAB_BUILD_REVISION',lab_revision.hexdigest()[:20]))
+ if evolution_release:(static/'cartan-sw.js').write_text(evolution.worker_source(static))
  csp="default-src 'none'; script-src 'self' "+' '.join(hashes)+"; style-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; upgrade-insecure-requests"
  if evolution_release:csp+="; worker-src 'self'"
  routes=[{'src':'/.*','headers':{'Content-Security-Policy':csp,'X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin','Permissions-Policy':'camera=(), microphone=(), geolocation=(), payment=()','Strict-Transport-Security':'max-age=31536000','Cache-Control':'public, max-age=0, must-revalidate'},'continue':True},

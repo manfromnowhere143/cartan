@@ -1,3 +1,4 @@
+@import url('../focus-controls.css');
 *{box-sizing:border-box}
 html{background:#060709;color:#fff;color-scheme:dark;-webkit-tap-highlight-color:transparent;accent-color:white}
 :root{
@@ -138,8 +139,6 @@ details+.action{margin-top:0}
 .gauges{display:flex;justify-content:space-around;margin:32px 0 24px}
 .dial{width:43%;position:relative;display:grid;place-items:center}
 .dial svg{height:auto;width:100%;stroke-linecap:butt}
-.dial .rim{stroke:#fff6;stroke-width:1}
-.dial .ticks{stroke:#fff9;stroke-width:7;stroke-dasharray:.68 4.386}
 .dial .reading{stroke:white;stroke-width:2.2}
 .dial circle{fill:white;stroke:none}
 .dial strong{position:absolute;top:49%;transform:translateY(-50%);font-size:clamp(34px,3.3vw,56px);font-weight:300;letter-spacing:-.05em}
@@ -376,12 +375,12 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;
   .instruments button{font-size:11px}
   .index.pinned .rail{top:auto;bottom:0;right:0;width:100%;flex-direction:row;display:flex;justify-content:space-evenly;gap:0;
     translate:0;padding-bottom:var(--safe-bottom);isolation:isolate}
-  .index.pinned .rail::before{content:"";position:absolute;inset:-40px 0 0;z-index:-1;pointer-events:none;background:linear-gradient(#06070900,#060709fa 35%,#060709)}
+  .index.pinned .rail::before{content:"";position:absolute;inset:-21px 0 0;z-index:-1;pointer-events:none;background:linear-gradient(#06070900,#060709fa 25%,#060709)}
   .index.pinned .rail a{flex-direction:column;gap:4px;min-height:62px;width:24%;font-size:11px}
   .index.pinned .rail a::before{display:none}
   .index.pinned .rail a::after{bottom:3px}
-  .advance{bottom:calc(68px + var(--safe-bottom))}
-  #eca-2{padding-bottom:calc(128px + var(--safe-bottom))}
+  .advance{bottom:calc(83px + var(--safe-bottom))}
+  #eca-2{padding-bottom:calc(144px + var(--safe-bottom))}
   .instrument-readout{margin:16px 0}
   .instrument-readout p{font-size:12px}
   footer{padding-bottom:calc(90px + var(--safe-bottom))}
@@ -396,7 +395,6 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;
   .copy p+p{margin-top:10px}
   .study-actions{margin-top:5px}
   .study-actions summary,.study-actions .action{font-size:12px;gap:7px}
-  #eca-2{padding-bottom:calc(125px + var(--safe-bottom))}
   #research-record .scanner figcaption{margin-top:8px;min-height:0}
   .instruments{margin-top:9px}
   .ground .links{margin-top:3px}

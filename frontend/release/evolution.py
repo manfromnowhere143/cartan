@@ -80,15 +80,26 @@ def observatory(site):
     (assets / "results.mjs").write_text("export default " + json.dumps(studies(), indent=2) + ";\n")
 
 
-def write_page_identity(site, origin, graph, hashes):
-    """Use the shared creator and project graph for the new canonical document."""
-    path = site / "evolution/index.html"
+# Each image is captured directly from the illustration on the corresponding page.
+PREVIEWS = {
+    "/evolution/": ("/evolution/observatory.jpg",
+        "Illustrated orbital observatory with a second imager and extended cooling panels."),
+    "/research/": ("/research/orbit.jpg",
+        "Illustration of the CARTAN observatory in orbit around a globe traced with dots."),
+    "/laboratory/upgrade/": ("/research/exchange.jpg",
+        "Concept drawing of the service bay and removable module in the spacecraft upgrade study."),
+}
+
+
+def write_page_identity(site, origin, graph, hashes, route):
+    """Give each standalone document the same project and creator identifiers."""
+    path = site / route.lstrip("/") / "index.html"
     text = path.read_text()
-    url = origin + "/evolution/"
-    title = re.search(r"<title>(.*?)</title>", text)[1]
-    description = re.search(r'<meta name="description" content="(.*?)"', text)[1]
-    image = origin + "/evolution/observatory.jpg"
-    label = "Illustrated orbital observatory with a second imager and extended cooling panels."
+    url = origin + route
+    title = html.unescape(re.search(r"<title>(.*?)</title>", text)[1])
+    description = html.unescape(re.search(r'<meta name="description" content="(.*?)"', text)[1])
+    preview, label = PREVIEWS[route]
+    image = origin + preview
     graph = json.loads(json.dumps(graph))
     graph["@graph"][-1].update({
         "@id": url + "#webpage", "url": url, "name": title, "description": description,
@@ -143,7 +154,11 @@ def worker_source(site):
 def extend(site, meta, graph, hashes):
     origin = meta["origin"]
     observatory(site)
-    write_page_identity(site, origin, graph, hashes)
+    for route, (preview, _) in PREVIEWS.items():
+        if route != "/evolution/":
+            asset = Path(preview).name
+            shutil.copyfile(HERE.parent / "research-page" / asset, site / preview.lstrip("/"))
+        write_page_identity(site, origin, graph, hashes, route)
     # Browser tabs returning home through the prior SPA use the same destination.
     for document in sorted(site.rglob("*.html")):
         raw = document.read_text()
@@ -168,7 +183,7 @@ def extend(site, meta, graph, hashes):
         shutil.copyfile(site / "laboratory/upgrade/icons" / src, site / "assets/icons" / name)
     shutil.copyfile(HERE / "site.webmanifest", site / "site.webmanifest")
     dates = {"/":"2026-12-15", "/research/":"2026-12-15", "/evolution/":"2026-12-15",
-             "/laboratory/upgrade/":"2026-12-10"}
+             "/laboratory/upgrade/":"2026-12-15"}
     routes = [r["path"] for r in meta["pages"].values()] + ["/evolution/", "/laboratory/upgrade/"]
     lines = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for route in routes:
@@ -178,12 +193,12 @@ def extend(site, meta, graph, hashes):
     info = site / "llms.txt"
     info.write_text(info.read_text().replace("## Pages", f"""## Start here
 
+- [Research]({origin}/research/) explains the mission, analytical results and proposed ground test.
 - [Orbital observatory]({origin}/evolution/) follows four proposed configurations. Its 3D geometry is an illustration.
 - [Interruption budget]({origin}/laboratory/upgrade/) compares two branches of the constructed ECA-2 case.
 - [Daniel Wahnich](https://danielwahnich.dev/work/cartan) wrote the project overview. Read the [source records](https://github.com/manfromnowhere143/cartan) for methods and assumptions.
 
 ## Pages"""))
-    (site / "cartan-sw.js").write_text(worker_source(site))
 
 
 def add_routes(routes):

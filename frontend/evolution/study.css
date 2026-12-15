@@ -1,3 +1,4 @@
+@import url('../focus-controls.css');
 *{box-sizing:border-box}
 :root{color-scheme:dark;accent-color:white;-webkit-tap-highlight-color:transparent;--ink:#fff;--muted:#fff;--rule:#ffffff30;--edge:clamp(26px,4.1vw,100px);--inset:clamp(40px,6.65vw,162px);--header:clamp(76px,9.8svh,100px);--mono:"SFMono-Regular",ui-monospace,Menlo,monospace;--ease:cubic-bezier(.22,.68,.16,1);font:15px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif;background:#060709;color:var(--ink);-webkit-font-smoothing:antialiased}
 body{margin:0;position:relative;min-height:100svh;isolation:isolate;letter-spacing:-.006em}

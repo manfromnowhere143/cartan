@@ -1,0 +1,15 @@
+/* Native dialogs can make the first button :focus-visible even after touch.
+   Use the current input event, including restored focus after dismissal. */
+@media (forced-colors:none){
+  :root [data-pointer-focus="true"]:focus{outline:none}
+}
+:root[data-focus-modality="keyboard"] :is(a[href],button,summary,[data-focus-surface]):focus{
+  outline:2px solid currentColor;outline-offset:3px
+}
+dialog form button:focus-visible,
+:root[data-focus-modality="keyboard"] dialog form button:focus{
+  outline-offset:-3px;border-radius:50%
+}
+@media (forced-colors:active){
+  :root :is(a[href],button,summary,[data-focus-surface]):focus{outline:2px solid Highlight}
+}

@@ -1,3 +1,6 @@
+import {installFocusPresentation} from '../focus-presentation.mjs';
+installFocusPresentation(document);
+
 import {STEPS,MARKS,BUDGET,readState,stateURL} from './case-data.mjs';
 import {connectModel} from './model.mjs';
 

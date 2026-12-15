@@ -8,6 +8,36 @@ class Document(HTMLParser):
  def __init__(self,text):
   super().__init__();self.tags=[];self.feed(text)
  def handle_starttag(self,tag,attrs):self.tags.append((tag,dict(attrs)))
+def verify_discovery(static,locs,meta,config,check):
+ from evolution import PREVIEWS
+ origin=meta['origin']
+ policy=config['routes'][0]['headers']['Content-Security-Policy']
+ titles,descriptions=set(),set()
+ check('crawler sitemap location',(static/'robots.txt').read_text().splitlines()==[
+  'User-agent: *','Allow: /','','Sitemap: '+origin+'/sitemap.xml'])
+ for url in locs:
+  route=urlsplit(url).path
+  head=(static/route.lstrip('/')/'index.html').read_text().split('</head>',1)[0]
+  tags=Document(head).tags
+  def fields(key):
+   return [a['content'] for t,a in tags if t=='meta' and (a.get('name') or a.get('property'))==key]
+  title=re.findall('<title>(.*?)</title>',head)
+  description=fields('description')
+  check(route+' discoverable canonical URL',[a.get('href') for t,a in tags if t=='link' and a.get('rel')=='canonical']==[url] and fields('og:url')==[url])
+  check(route+' single descriptive title',len(title)==1 and title[0] not in titles and title==fields('og:title')==fields('twitter:title'))
+  check(route+' single description',len(description)==1 and description[0] not in descriptions and description==fields('og:description')==fields('twitter:description'))
+  titles.update(title);descriptions.update(description)
+  check(route+' permits large previews',len(fields('robots'))==1 and {'index','follow','max-image-preview:large'}<=set(fields('robots')[0].split(',')))
+  scripts=re.findall(r'<script id="structured-data" type="application/ld\+json">(.*?)</script>',head,re.S)
+  check(route+' one authorized graph',len(scripts)==1 and 'sha256-'+base64.b64encode(hashlib.sha256(scripts[0].encode()).digest()).decode() in policy)
+  data=json.loads(scripts[0])['@graph'][-1]
+  check(route+' author and project',fields('author')==['Daniel Wahnich'] and data['author']['@id']=='https://danielwahnich.dev/#person' and data['about']['@id']==origin+'/#project' and data['url']==url and [data['name']]==title and [data['description']]==description)
+  if route in PREVIEWS:
+   image,caption=PREVIEWS[route]
+   jpg=(static/image.lstrip('/')).read_bytes()
+   check(route+' 1200 by 630 preview',jpg.startswith(b'\xff\xd8') and any(marker+b'\x00\x11\x08\x02\x76\x04\xb0' in jpg for marker in [b'\xff\xc0',b'\xff\xc2']) and fields('og:image:width')==['1200'] and fields('og:image:height')==['630'])
+   check(route+' same illustration and label',fields('og:image')==fields('twitter:image')==[origin+image] and fields('og:image:alt')==fields('twitter:image:alt')==[caption] and data['primaryImageOfPage']['url']==origin+image)
+
 def verify(package):
  package=package.resolve()
  meta=json.loads((ROOT/'seo.json').read_text());static=package/'.vercel/output/static';config=json.loads((package/'.vercel/output/config.json').read_text());receipt=json.loads((package/'release-manifest.json').read_text());checks=[]
@@ -27,7 +57,11 @@ def verify(package):
   check(view+' exact description',metas('name','description')==[p['description']])
   check(view+' indexable robots',metas('name','robots')==['index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'])
   check(view+' share identity',metas('property','og:url')==[url] and metas('property','og:title')==[p['title']] and metas('name','twitter:title')==[p['title']])
-  check(view+' share image and truthful label',metas('property','og:image')==[meta['origin']+meta['image']] and metas('property','og:image:alt')==[meta['imageAlt']] and metas('name','twitter:image:alt')==[meta['imageAlt']])
+  preview,label=meta['image'],meta['imageAlt']
+  if view=='question' and receipt.get('evolution_release'):
+   from evolution import PREVIEWS
+   preview,label=PREVIEWS['/research/']
+  check(view+' share image and truthful label',metas('property','og:image')==[meta['origin']+preview] and metas('property','og:image:alt')==[label] and metas('name','twitter:image:alt')==[label])
   if view=='question' and receipt.get('research_release'):
    graph=re.search(r'<script id="structured-data" type="application/ld\+json">(.*?)</script>',raw,re.S)[1]
    check('research identity and CSP',json.loads(graph)['@graph'][-1]['url']==url and 'sha256-'+base64.b64encode(hashlib.sha256(graph.encode()).digest()).decode() in config['routes'][0]['headers']['Content-Security-Policy'])
@@ -73,11 +107,12 @@ def verify(package):
   import evolution
   expected.update(meta['origin']+p for p in ('/laboratory/upgrade/','/evolution/'))
   evolution.verify(site=static,config=config,check=check,receipt=receipt)
+  verify_discovery(static,locs,meta,config,check)
  check('exact sitemap scope',set(locs)==expected and len(locs)==len(expected))
  check('robots permits render resources','Allow: /' in (static/'robots.txt').read_text())
  if receipt.get('evolution_release'):
   dates={e.findtext('{*}loc'):e.findtext('{*}lastmod') for e in sitemap.findall('{*}url') if e.findtext('{*}lastmod')}
-  check('dates limited to material edits',dates=={meta['origin']+url:date for url,date in [('/','2026-12-15'),('/research/','2026-12-15'),('/evolution/','2026-12-15'),('/laboratory/upgrade/','2026-12-10')]})
+  check('dates limited to material edits',dates=={meta['origin']+url:date for url,date in [('/','2026-12-15'),('/research/','2026-12-15'),('/evolution/','2026-12-15'),('/laboratory/upgrade/','2026-12-15')]})
  else:
   check('no fabricated freshness',not sitemap.findall('.//{*}lastmod'))
  check('404 noindex','noindex' in (static/'404.html').read_text() and config['routes'][-1]['status']==404)

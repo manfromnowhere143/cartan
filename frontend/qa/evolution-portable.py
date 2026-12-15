@@ -72,9 +72,9 @@ def portable(package):
     data["film"] = embed(
         base / "assets/cartan/cartan-hero-desktop-720p.mp4", "video/mp4"
     )
-    imports = {}
+    imports = {"cartan/focus-presentation.mjs": embed(base / "focus-presentation.mjs", "text/javascript")}
     for p in modules:
-        source = p.read_text()
+        source = p.read_text().replace("'../focus-presentation.mjs'", "'cartan/focus-presentation.mjs'")
         for dep in modules:
             source = source.replace("'./" + dep.name + "'", "'cartan/" + dep.name + "'")
         if p.name == "study.mjs":

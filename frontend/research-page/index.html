@@ -119,7 +119,7 @@
             <g transform="rotate(-25 300 195)"><ellipse cx="300" cy="195" rx="231" ry="89" opacity=".32"/><circle cx="102" cy="149.2" r="3" fill="white" stroke="none"/></g>
           </svg>
           <img alt="CARTAN concept observatory with a second imager and extended cooling panels" loading="lazy" src="/evolution/orbit-3.webp">
-          <canvas id="assembly-model" aria-label="Concept assembly. Drag or use arrow keys to rotate. Press Home to reset." tabindex="-1"></canvas>
+          <canvas data-focus-surface id="assembly-model" aria-label="Concept assembly. Drag or use arrow keys to rotate. Press Home to reset." tabindex="-1"></canvas>
           <span>Concept geometry</span>
         </div>
         <div class="instruments" role="group" aria-label="Inspect a component" hidden>
@@ -201,7 +201,7 @@
               <svg viewBox="0 0 200 174" aria-hidden="true">
                 <defs>
                   <path id="arc" d="M39.19 156.81a86 86 0 1 1 121.62 0" pathLength="100"/>
-                  <g id="dial-face"><path class="ticks" d="M39.19 156.81a86 86 0 1 1 121.62 0"/><use href="#arc" class="rim"/><path d="M100 1v24" transform="rotate(50.625 100 96)"/></g>
+                  <g id="dial-face"><path class="ticks" stroke="#ffffff9a" stroke-width="7" stroke-dasharray=".68 4.386" d="M39.19 156.81a86 86 0 1 1 121.62 0"/><use href="#arc" class="rim" stroke="#ffffff44" stroke-width="1"/><path d="M100 1v24" transform="rotate(50.625 100 96)"/></g>
                 </defs>
                 <use href="#dial-face"/>
                 <use href="#arc" class="reading" stroke-dasharray="37.5 100"/>

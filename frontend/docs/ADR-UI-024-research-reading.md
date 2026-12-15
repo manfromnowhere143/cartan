@@ -82,3 +82,36 @@ to cover the controls and cards extends their presentation to this direct
 Research companion. Only presentation and navigation change there. Its
 scientific inputs, state, analytical implementation and cache scope remain
 untouched. Preserve light/dark preferences and legacy workspace navigation.
+
+## Film focus, installation and discovery
+
+Daniel reported the persistent white rectangle on the film close button and
+asked for site-wide prevention. Before edits, WebKit exposed a 2 px solid
+white outline after mouse and touch activation in both Research and Evolution.
+Chromium focused the same button without painting the outline. The standalone
+documents did not load [the earlier policy](ADR-UI-005-pointer-focus-and-responsive-motion.md).
+Reuse it, including [custom surface treatment](ADR-UI-009-scene-focus.md),
+in both and in the companion walkthrough. The shell already uses it. Keep
+the native dialog, focus location, Escape, return behavior, media and forced
+colors. No blur, timers, automatic keyboard suppression or global reset.
+Test real pointer and keyboard input, a zero-count activation, solid keyboard
+focus, an unmarked video and the independently cached walkthrough. Package
+the small shared CSS into each sheet and keep the walkthrough self-contained.
+
+A close-up also showed SVG graduations lost in Chromium when inherited
+through a use instance. Keep those strokes local to the dial definition.
+Prevent the floating phone index from shading the next-study link.
+
+The search audit found missing project, author and sharing data on the
+walkthrough and a generic old film still on Research. Build both preview
+images from their own visible illustrations. Use one project and person
+identity across ten canonical documents. Include actual page metadata in
+the walkthrough cache revision. Keep illustrations outside the offline
+cache and leave the verified root, icon sizes, shortcuts and app scopes
+intact. Update only the materially changed walkthrough sitemap date.
+Check titles, descriptions, author, preview dimensions, canonical links,
+robots, structured data, CSP and direct responses before acceptance.
+Check Search Console separately. Crawls and ranking remain Google's decision.
+
+References include Google's [sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
+and [structured data policies](https://developers.google.com/search/docs/appearance/structured-data/sd-policies).

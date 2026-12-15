@@ -1,3 +1,6 @@
+import {installFocusPresentation} from '../focus-presentation.mjs';
+installFocusPresentation(document);
+
 // Native navigation remains available without this module. In particular, the
 // browser owns history, direct study fragments and restoration from a lab.
 const $=s=>document.querySelector(s);
