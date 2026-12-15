@@ -1,0 +1,361 @@
+{
+  "jfln02qpq": {
+    "1": {
+      "delivered": "IDC_4bb1536mj-GSC240",
+      "mode_xy": [
+        -8,
+        -8
+      ],
+      "peaks": {
+        "faint": 129,
+        "flagged": 223
+      },
+      "references": 352,
+      "score_candidates": 206,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 558,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.5730169114589367e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 14192,
+        "outside_margin": 436
+      },
+      "support": 0,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "2": {
+      "delivered": "IDC_4bb1536mj-GSC240",
+      "mode_xy": [
+        7,
+        -8
+      ],
+      "peaks": {
+        "accepted": 2,
+        "faint": 159,
+        "flagged": 283
+      },
+      "references": 444,
+      "score_candidates": 206,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 650,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.5976031747860398e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 14074,
+        "outside_margin": 462
+      },
+      "support": 1,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "DATE-OBS": "2026-04-30",
+    "EXPFLAG": "NORMAL",
+    "FGSLOCK": "FINE",
+    "GYROMODE": "1",
+    "OBSMODE": "ACCUM",
+    "POSTARG1": 101.169998,
+    "POSTARG2": 8.19,
+    "QUALITY": "",
+    "TIME-OBS": "20:10:41"
+  },
+  "jfln02qrq": {
+    "1": {
+      "delivered": "IDC_4bb1536mj-GSC240",
+      "mode_xy": [
+        -2,
+        2
+      ],
+      "peaks": {
+        "accepted": 1,
+        "faint": 113,
+        "flagged": 238
+      },
+      "references": 352,
+      "score_candidates": 206,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 558,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.6088188440358155e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 14192,
+        "outside_margin": 436
+      },
+      "support": 1,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "2": {
+      "delivered": "IDC_4bb1536mj-GSC240",
+      "mode_xy": [
+        0,
+        4
+      ],
+      "peaks": {
+        "accepted": 1,
+        "faint": 152,
+        "flagged": 291
+      },
+      "references": 444,
+      "score_candidates": 206,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 650,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.575236281001411e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 14074,
+        "outside_margin": 462
+      },
+      "support": 1,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "DATE-OBS": "2026-04-30",
+    "EXPFLAG": "NORMAL",
+    "FGSLOCK": "FINE",
+    "GYROMODE": "1",
+    "OBSMODE": "ACCUM",
+    "POSTARG1": 101.169998,
+    "POSTARG2": 8.19,
+    "QUALITY": "",
+    "TIME-OBS": "20:19:30"
+  },
+  "jfln02qtq": {
+    "1": {
+      "delivered": "IDC_4bb1536mj-FIT_IMG_GAIAeDR3",
+      "mode_xy": [
+        -6,
+        -7
+      ],
+      "peaks": {
+        "accepted": 49,
+        "faint": 396,
+        "flagged": 117
+      },
+      "references": 562,
+      "score_candidates": 308,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 870,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.5668216731854344e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13736,
+        "outside_margin": 580
+      },
+      "support": 9,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "2": {
+      "delivered": "IDC_4bb1536mj-FIT_IMG_GAIAeDR3",
+      "mode_xy": [
+        -7,
+        -2
+      ],
+      "peaks": {
+        "accepted": 40,
+        "faint": 489,
+        "flagged": 123
+      },
+      "references": 652,
+      "score_candidates": 325,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 977,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 2.0635782699010105e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13554,
+        "outside_margin": 655
+      },
+      "support": 6,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "DATE-OBS": "2026-04-30",
+    "EXPFLAG": "NORMAL",
+    "FGSLOCK": "FINE",
+    "GYROMODE": "1",
+    "OBSMODE": "ACCUM",
+    "POSTARG1": 0.0,
+    "POSTARG2": 0.0,
+    "QUALITY": "EXPSHORT; LOCKLOST; TDF-DOWN; SLEWING",
+    "TIME-OBS": "20:28:19"
+  },
+  "jfln02qzq": {
+    "1": {
+      "delivered": "IDC_4bb1536mj-FIT_IMG_GAIAeDR3",
+      "mode_xy": [
+        1,
+        0
+      ],
+      "peaks": {
+        "accepted": 512,
+        "flagged": 50
+      },
+      "references": 562,
+      "score_candidates": 308,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 870,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.6514341166549806e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13736,
+        "outside_margin": 580
+      },
+      "support": 512,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "2": {
+      "delivered": "IDC_4bb1536mj-FIT_IMG_GAIAeDR3",
+      "mode_xy": [
+        0,
+        0
+      ],
+      "peaks": {
+        "accepted": 586,
+        "flagged": 66
+      },
+      "references": 652,
+      "score_candidates": 325,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 977,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.6555133310323578e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13554,
+        "outside_margin": 655
+      },
+      "support": 581,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "DATE-OBS": "2026-04-30",
+    "EXPFLAG": "NORMAL",
+    "FGSLOCK": "FINE",
+    "GYROMODE": "1",
+    "OBSMODE": "ACCUM",
+    "POSTARG1": 0.0,
+    "POSTARG2": 0.0,
+    "QUALITY": "EXPSHORT; LOCKLOST; TDF-DOWN; SLEWING",
+    "TIME-OBS": "21:43:37"
+  },
+  "jfln02r1q": {
+    "1": {
+      "delivered": "IDC_4bb1536mj-FIT_REL_GAIAeDR3",
+      "mode_xy": [
+        1,
+        -1
+      ],
+      "peaks": {
+        "accepted": 554,
+        "flagged": 64
+      },
+      "references": 618,
+      "score_candidates": 310,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 928,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.5798331297680132e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13630,
+        "outside_margin": 628
+      },
+      "support": 554,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "2": {
+      "delivered": "IDC_4bb1536mj-FIT_REL_GAIAeDR3",
+      "mode_xy": [
+        0,
+        0
+      ],
+      "peaks": {
+        "accepted": 631,
+        "flagged": 81
+      },
+      "references": 712,
+      "score_candidates": 341,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 1053,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.6215520140637287e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13477,
+        "outside_margin": 656
+      },
+      "support": 631,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "DATE-OBS": "2026-04-30",
+    "EXPFLAG": "NORMAL",
+    "FGSLOCK": "FINE",
+    "GYROMODE": "1",
+    "OBSMODE": "ACCUM",
+    "POSTARG1": 0.0,
+    "POSTARG2": 103.639999,
+    "QUALITY": "",
+    "TIME-OBS": "21:52:26"
+  },
+  "jfln02r3q": {
+    "1": {
+      "delivered": "IDC_4bb1536mj-FIT_REL_GAIAeDR3",
+      "mode_xy": [
+        0,
+        -1
+      ],
+      "peaks": {
+        "accepted": 561,
+        "flagged": 57
+      },
+      "references": 618,
+      "score_candidates": 310,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 928,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.6311565818350052e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13630,
+        "outside_margin": 628
+      },
+      "support": 561,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "2": {
+      "delivered": "IDC_4bb1536mj-FIT_REL_GAIAeDR3",
+      "mode_xy": [
+        0,
+        0
+      ],
+      "peaks": {
+        "accepted": 635,
+        "flagged": 77
+      },
+      "references": 712,
+      "score_candidates": 341,
+      "selection": {
+        "catalog_excluded": 60,
+        "eligible": 1053,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 2.0467433114671927e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 13477,
+        "outside_margin": 656
+      },
+      "support": 635,
+      "unaligned": "IDC_4bb1536mj"
+    },
+    "DATE-OBS": "2026-04-30",
+    "EXPFLAG": "NORMAL",
+    "FGSLOCK": "FINE",
+    "GYROMODE": "1",
+    "OBSMODE": "ACCUM",
+    "POSTARG1": 0.0,
+    "POSTARG2": 103.639999,
+    "QUALITY": "",
+    "TIME-OBS": "22:01:15"
+  }
+}

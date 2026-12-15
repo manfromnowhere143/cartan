@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760" role="img" aria-labelledby="title desc">
+<title id="title">Which nine-star layout has the smaller maximum error?</title>
+<desc id="desc">Each row is a detector chip in one observing visit. Each adjacent pair shows two exposures of the same pointing. The left panel scores a simulated polynomial on available positions. The right panel scores measured displacements in the same images. Crosses are incomplete cases.</desc>
+<rect width="1120" height="760" fill="#fcfdfd"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="51" fill="#102f42" font-size="31" font-weight="700" text-anchor="start">Which nine-star layout has the smaller maximum error?</text>
+<text x="40" y="88" fill="#425f70" font-size="19" font-weight="400" text-anchor="start">Hubble ACS/WFC   ·   30 later exposures of 47 Tuc   ·   Quadratic corrections scored on withheld stars</text>
+<circle cx="51" cy="133" r="9.5" fill="#0b7373"/>
+<text x="71" y="139" fill="#102f42" font-size="18" font-weight="400" text-anchor="start">Wider wins</text>
+<path d="M239 123l10 19h-20z" fill="#ae4927"/>
+<text x="259" y="139" fill="#102f42" font-size="18" font-weight="400" text-anchor="start">Original wins</text>
+<path d="M440 133h16" stroke="#102f42" stroke-width="3"/>
+<text x="468" y="139" fill="#102f42" font-size="18" font-weight="400" text-anchor="start">Tie</text>
+<path d="M548 126l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<text x="575" y="139" fill="#102f42" font-size="18" font-weight="400" text-anchor="start">Incomplete</text>
+<path d="M40 166L1080 166" stroke="#c7d8dc"/>
+<text x="40" y="206" fill="#102f42" font-size="18" font-weight="600" text-anchor="start">Program</text>
+<text x="218" y="206" fill="#102f42" font-size="18" font-weight="600" text-anchor="middle">Chip</text>
+<text x="40" y="288" fill="#102f42" font-size="19" font-weight="600" text-anchor="start">16973</text>
+<text x="40" y="313" fill="#425f70" font-size="16" font-weight="400" text-anchor="start">May 2023</text>
+<text x="218" y="288" fill="#425f70" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<text x="218" y="319" fill="#425f70" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M40 337L1080 337" stroke="#c7d8dc"/>
+<text x="40" y="364" fill="#102f42" font-size="19" font-weight="600" text-anchor="start">17336</text>
+<text x="40" y="389" fill="#425f70" font-size="16" font-weight="400" text-anchor="start">Jul 2024</text>
+<text x="218" y="364" fill="#425f70" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<text x="218" y="395" fill="#425f70" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M40 413L1080 413" stroke="#c7d8dc"/>
+<text x="40" y="440" fill="#102f42" font-size="19" font-weight="600" text-anchor="start">17656</text>
+<text x="40" y="465" fill="#425f70" font-size="16" font-weight="400" text-anchor="start">Apr 2025</text>
+<text x="218" y="440" fill="#425f70" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<text x="218" y="471" fill="#425f70" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M40 489L1080 489" stroke="#c7d8dc"/>
+<text x="40" y="516" fill="#102f42" font-size="19" font-weight="600" text-anchor="start">17979</text>
+<text x="40" y="541" fill="#425f70" font-size="16" font-weight="400" text-anchor="start">Apr 2026</text>
+<text x="218" y="516" fill="#425f70" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<text x="218" y="547" fill="#425f70" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M40 565L1080 565" stroke="#c7d8dc"/>
+<text x="40" y="592" fill="#102f42" font-size="19" font-weight="600" text-anchor="start">17979</text>
+<text x="40" y="617" fill="#425f70" font-size="16" font-weight="400" text-anchor="start">Jul 2026</text>
+<text x="218" y="592" fill="#425f70" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<text x="218" y="623" fill="#425f70" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<path d="M40 641L1080 641" stroke="#c7d8dc"/>
+<text x="462" y="206" fill="#102f42" font-size="19" font-weight="600" text-anchor="middle">Simulated field on star positions</text>
+<text x="334" y="243" fill="#425f70" font-size="16" font-weight="400" text-anchor="middle">Pair 1</text>
+<path d="M310 283L358 283" stroke="#c7d8dc"/>
+<circle cx="311" cy="283" r="9.5" fill="#0b7373"/>
+<circle cx="357" cy="283" r="9.5" fill="#0b7373"/>
+<path d="M310 314L358 314" stroke="#c7d8dc"/>
+<path d="M304 307l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M350 307l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M310 359L358 359" stroke="#c7d8dc"/>
+<path d="M304 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M350 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M310 390L358 390" stroke="#c7d8dc"/>
+<path d="M304 383l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M350 383l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M310 435L358 435" stroke="#c7d8dc"/>
+<path d="M304 428l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M350 428l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M310 466L358 466" stroke="#c7d8dc"/>
+<circle cx="311" cy="466" r="9.5" fill="#0b7373"/>
+<path d="M350 459l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M310 511L358 511" stroke="#c7d8dc"/>
+<path d="M304 504l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M350 504l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M310 542L358 542" stroke="#c7d8dc"/>
+<path d="M304 535l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M350 535l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M310 587L358 587" stroke="#c7d8dc"/>
+<path d="M304 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M350 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M310 618L358 618" stroke="#c7d8dc"/>
+<path d="M304 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M350 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<text x="462" y="243" fill="#425f70" font-size="16" font-weight="400" text-anchor="middle">Pair 2</text>
+<path d="M438 283L486 283" stroke="#c7d8dc"/>
+<circle cx="439" cy="283" r="9.5" fill="#0b7373"/>
+<circle cx="485" cy="283" r="9.5" fill="#0b7373"/>
+<path d="M438 314L486 314" stroke="#c7d8dc"/>
+<circle cx="439" cy="314" r="9.5" fill="#0b7373"/>
+<path d="M478 307l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M438 359L486 359" stroke="#c7d8dc"/>
+<path d="M432 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M478 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M438 390L486 390" stroke="#c7d8dc"/>
+<path d="M432 383l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<circle cx="485" cy="390" r="9.5" fill="#0b7373"/>
+<path d="M438 435L486 435" stroke="#c7d8dc"/>
+<circle cx="439" cy="435" r="9.5" fill="#0b7373"/>
+<circle cx="485" cy="435" r="9.5" fill="#0b7373"/>
+<path d="M438 466L486 466" stroke="#c7d8dc"/>
+<path d="M432 459l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M478 459l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M438 511L486 511" stroke="#c7d8dc"/>
+<path d="M432 504l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M478 504l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M438 542L486 542" stroke="#c7d8dc"/>
+<path d="M432 535l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M478 535l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M438 587L486 587" stroke="#c7d8dc"/>
+<path d="M432 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M478 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M438 618L486 618" stroke="#c7d8dc"/>
+<path d="M432 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M478 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<text x="590" y="243" fill="#425f70" font-size="16" font-weight="400" text-anchor="middle">Pair 3</text>
+<path d="M566 283L614 283" stroke="#c7d8dc"/>
+<circle cx="567" cy="283" r="9.5" fill="#0b7373"/>
+<circle cx="613" cy="283" r="9.5" fill="#0b7373"/>
+<path d="M566 314L614 314" stroke="#c7d8dc"/>
+<circle cx="567" cy="314" r="9.5" fill="#0b7373"/>
+<path d="M613 304l10 19h-20z" fill="#ae4927"/>
+<path d="M566 359L614 359" stroke="#c7d8dc"/>
+<path d="M560 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M606 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M566 390L614 390" stroke="#c7d8dc"/>
+<circle cx="567" cy="390" r="9.5" fill="#0b7373"/>
+<circle cx="613" cy="390" r="9.5" fill="#0b7373"/>
+<path d="M566 435L614 435" stroke="#c7d8dc"/>
+<circle cx="567" cy="435" r="9.5" fill="#0b7373"/>
+<circle cx="613" cy="435" r="9.5" fill="#0b7373"/>
+<path d="M566 466L614 466" stroke="#c7d8dc"/>
+<path d="M560 459l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M613 456l10 19h-20z" fill="#ae4927"/>
+<path d="M566 511L614 511" stroke="#c7d8dc"/>
+<circle cx="567" cy="511" r="9.5" fill="#0b7373"/>
+<circle cx="613" cy="511" r="9.5" fill="#0b7373"/>
+<path d="M566 542L614 542" stroke="#c7d8dc"/>
+<circle cx="567" cy="542" r="9.5" fill="#0b7373"/>
+<path d="M606 535l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M566 587L614 587" stroke="#c7d8dc"/>
+<path d="M560 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M606 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M566 618L614 618" stroke="#c7d8dc"/>
+<path d="M560 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M606 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<text x="462" y="683" fill="#102f42" font-size="18" font-weight="600" text-anchor="middle">19 wider   ·   2 original   ·   39 incomplete</text>
+<text x="882" y="206" fill="#102f42" font-size="19" font-weight="600" text-anchor="middle">Measured image offsets</text>
+<text x="754" y="243" fill="#425f70" font-size="16" font-weight="400" text-anchor="middle">Pair 1</text>
+<path d="M730 283L778 283" stroke="#c7d8dc"/>
+<path d="M731 273l10 19h-20z" fill="#ae4927"/>
+<path d="M777 273l10 19h-20z" fill="#ae4927"/>
+<path d="M730 314L778 314" stroke="#c7d8dc"/>
+<path d="M724 307l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M770 307l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M730 359L778 359" stroke="#c7d8dc"/>
+<path d="M724 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M770 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M730 390L778 390" stroke="#c7d8dc"/>
+<path d="M724 383l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M770 383l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M730 435L778 435" stroke="#c7d8dc"/>
+<path d="M724 428l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M770 428l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M730 466L778 466" stroke="#c7d8dc"/>
+<circle cx="731" cy="466" r="9.5" fill="#0b7373"/>
+<path d="M770 459l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M730 511L778 511" stroke="#c7d8dc"/>
+<path d="M724 504l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M770 504l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M730 542L778 542" stroke="#c7d8dc"/>
+<path d="M724 535l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M770 535l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M730 587L778 587" stroke="#c7d8dc"/>
+<path d="M724 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M770 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M730 618L778 618" stroke="#c7d8dc"/>
+<path d="M724 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M770 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<text x="882" y="243" fill="#425f70" font-size="16" font-weight="400" text-anchor="middle">Pair 2</text>
+<path d="M858 283L906 283" stroke="#c7d8dc"/>
+<circle cx="859" cy="283" r="9.5" fill="#0b7373"/>
+<path d="M905 273l10 19h-20z" fill="#ae4927"/>
+<path d="M858 314L906 314" stroke="#c7d8dc"/>
+<path d="M859 304l10 19h-20z" fill="#ae4927"/>
+<path d="M898 307l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M858 359L906 359" stroke="#c7d8dc"/>
+<path d="M852 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M898 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M858 390L906 390" stroke="#c7d8dc"/>
+<path d="M852 383l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M905 380l10 19h-20z" fill="#ae4927"/>
+<path d="M858 435L906 435" stroke="#c7d8dc"/>
+<circle cx="859" cy="435" r="9.5" fill="#0b7373"/>
+<circle cx="905" cy="435" r="9.5" fill="#0b7373"/>
+<path d="M858 466L906 466" stroke="#c7d8dc"/>
+<path d="M852 459l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M898 459l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M858 511L906 511" stroke="#c7d8dc"/>
+<path d="M852 504l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M898 504l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M858 542L906 542" stroke="#c7d8dc"/>
+<path d="M852 535l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M898 535l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M858 587L906 587" stroke="#c7d8dc"/>
+<path d="M852 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M898 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M858 618L906 618" stroke="#c7d8dc"/>
+<path d="M852 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M898 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<text x="1010" y="243" fill="#425f70" font-size="16" font-weight="400" text-anchor="middle">Pair 3</text>
+<path d="M986 283L1034 283" stroke="#c7d8dc"/>
+<path d="M987 273l10 19h-20z" fill="#ae4927"/>
+<path d="M1033 273l10 19h-20z" fill="#ae4927"/>
+<path d="M986 314L1034 314" stroke="#c7d8dc"/>
+<circle cx="987" cy="314" r="9.5" fill="#0b7373"/>
+<path d="M1033 304l10 19h-20z" fill="#ae4927"/>
+<path d="M986 359L1034 359" stroke="#c7d8dc"/>
+<path d="M980 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M1026 352l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M986 390L1034 390" stroke="#c7d8dc"/>
+<circle cx="987" cy="390" r="9.5" fill="#0b7373"/>
+<circle cx="1033" cy="390" r="9.5" fill="#0b7373"/>
+<path d="M986 435L1034 435" stroke="#c7d8dc"/>
+<path d="M987 425l10 19h-20z" fill="#ae4927"/>
+<path d="M1033 425l10 19h-20z" fill="#ae4927"/>
+<path d="M986 466L1034 466" stroke="#c7d8dc"/>
+<path d="M980 459l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<circle cx="1033" cy="466" r="9.5" fill="#0b7373"/>
+<path d="M986 511L1034 511" stroke="#c7d8dc"/>
+<path d="M987 501l10 19h-20z" fill="#ae4927"/>
+<path d="M1033 501l10 19h-20z" fill="#ae4927"/>
+<path d="M986 542L1034 542" stroke="#c7d8dc"/>
+<circle cx="987" cy="542" r="9.5" fill="#0b7373"/>
+<path d="M1026 535l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M986 587L1034 587" stroke="#c7d8dc"/>
+<path d="M980 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M1026 580l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M986 618L1034 618" stroke="#c7d8dc"/>
+<path d="M980 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<path d="M1026 611l14 14m-14 0l14 -14" stroke="#425f70" stroke-width="2.5"/>
+<text x="882" y="683" fill="#102f42" font-size="18" font-weight="600" text-anchor="middle">9 wider   ·   12 original   ·   39 incomplete</text>
+<text x="40" y="729" fill="#425f70" font-size="18" font-weight="400" text-anchor="start">Read each pair from earlier to later. Symbols show direction only. Stars can reappear in more than one visit.</text>
+</g></svg>
