@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {compactView} from './framing.mjs';
 import { createObservatory } from './observatory.mjs';
 
 export const cameras = {
@@ -120,7 +121,7 @@ export function createScene(canvas, handlers) {
     root.position.set(0,-.9*Math.sin(tiltAngle),.9*Math.cos(tiltAngle)-.9);
     root.updateMatrixWorld();
     const target = vec(0,0,-.46);
-    const compact=width<650 && width/height<1.6 && !state.alignment && preset==="oblique";
+    const compact=compactView(width,height) && !state.alignment && preset==="oblique";
     const angle = (az+(compact?10:0))*rad, tilt=(el+(compact?5:0))*rad;
     const direction=vec(Math.sin(angle)*Math.cos(tilt), Math.sin(tilt), Math.cos(angle)*Math.cos(tilt));
     if (isolation && selected) {

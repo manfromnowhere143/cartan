@@ -74,10 +74,19 @@ main{height:calc(100svh - var(--header));min-height:570px;position:relative}
 #theatre{position:absolute;inset:0;pointer-events:none}
 #stage{position:absolute;left:30.5%;right:1.4%;top:0%;bottom:18%;pointer-events:auto}
 #model,#poster,#leaders,#names{position:absolute;height:100%;width:100%;inset:0;display:block;pointer-events:none;object-fit:contain}
-#poster{transition:opacity .35s}
-body[data-ready=true] #poster{opacity:0}
-#model{cursor:grab;touch-action:none;opacity:0;transition:opacity .35s}
-body[data-ready=true] #model{pointer-events:auto;opacity:1}
+/* The live canvas replaces a pose-matched still on its first drawn frame.
+   The static fallback is separate. Never dissolve two projections together. */
+body:not([data-ready]) #stage[data-entry]::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:var(--entry-image) center/contain no-repeat
+}
+#stage[data-entry=compact]{--entry-image:url(entry-compact.webp)}
+#stage[data-entry=wide]{--entry-image:url(entry-wide.webp)}
+#poster{display:none}
+body[data-ready=false] #poster{display:block}
+#model{visibility:hidden}
+#model{cursor:grab;touch-action:none}
+body[data-ready=true] #model{pointer-events:auto;visibility:visible}
 #model:active{cursor:grabbing}
 #leaders,#names{overflow:visible;stroke-width:.85}
 #tools,#unavailable{display:flex;position:absolute;right:var(--edge);bottom:22%;align-items:center;pointer-events:auto;z-index:2}
@@ -495,8 +504,6 @@ body[data-view=laboratory] #stage{pointer-events:none}
 }
 
 body[data-ready=false] .angle,body[data-ready=false] .separate,body[data-ready=false] #isolate{display:none}
-body[data-ready=false] #model{visibility:hidden}
-body[data-ready=true] #poster{visibility:hidden;transition:opacity .35s,visibility 0s .35s}
 body[data-ready=false] #unavailable{text-shadow:0 1px 5px black}
 @media (max-width:360px) and (orientation:portrait){
   #tools button{width:42px}
@@ -680,5 +687,7 @@ header .views{translate:calc(22px + 1.125vw) 0}
   @view-transition{navigation:auto}
   .transfer{view-transition-name:cartan-destinations}
   ::view-transition-group(cartan-destinations){animation-duration:.38s;animation-timing-function:cubic-bezier(.2,.72,.16,1)}
-  ::view-transition-group(root){animation-duration:.33s;animation-timing-function:ease-out}
+  /* Move the shared switch alone. Do not superimpose unrelated spacecraft. */
+  ::view-transition-group(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+  ::view-transition-old(root){animation:none;opacity:0}
 }

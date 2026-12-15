@@ -36,7 +36,7 @@ def render(package):
         html = html.replace('"/' + name + '"', '"' + data(read(name), mime) + '"')
     html = html.replace('href="/', 'href="' + origin + '/')
     modules = ['focus-presentation.mjs', 'research/study.mjs', 'research/inspect.mjs', 'research/globe.mjs', 'research/land.mjs',
-               'evolution/scene.mjs', 'evolution/observatory.mjs', 'evolution/three.module.js',
+               'evolution/scene.mjs', 'evolution/framing.mjs', 'evolution/observatory.mjs', 'evolution/three.module.js',
                'evolution/three.core.js', 'evolution/RoundedBoxGeometry.js', 'evolution/BufferGeometryUtils.js']
     entries = {}
     for name in modules:

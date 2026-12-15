@@ -449,5 +449,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;
   @view-transition{navigation:auto}
   .transfer{view-transition-name:cartan-destinations}
   ::view-transition-group(cartan-destinations){animation-duration:.38s;animation-timing-function:cubic-bezier(.2,.72,.16,1)}
-  ::view-transition-group(root){animation-duration:.33s;animation-timing-function:ease-out}
+  /* Move the shared switch alone. Do not superimpose unrelated spacecraft. */
+  ::view-transition-group(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+  ::view-transition-old(root){animation:none;opacity:0}
 }

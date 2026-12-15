@@ -3,6 +3,7 @@ installFocusPresentation(document);
 
 import { views, decode, encode, chapters, parts, timeCase, compareMass, separation } from './state.mjs';
 import data from './results.mjs';
+import {compactView} from './framing.mjs';
 
 const $ = s => document.querySelector(s);
 const all = s => Array.from(document.querySelectorAll(s));
@@ -54,7 +55,11 @@ function referenceDiagram(points) {
 }
 function project(pts,w,h,az,el,zoom,landmarks) {
   referenceDiagram(landmarks);
-  ui.body.dataset.ready='true';
+  // Called immediately after renderer.render(). Only one layer may be visible.
+  if(ui.body.dataset.ready!=='true'){
+    ui.body.dataset.ready='true';
+    delete ui.stage.dataset.entry;
+  }
   const isAssembly=s.view==='assembly' && !isolated && !s.selected;
   const phone=innerWidth<=900;
   const annotate=isAssembly && split>.62 && (innerWidth>=740||h>280) && zoom<=1.1 &&
@@ -103,7 +108,15 @@ function fallback() {
     h*.60+scale*(.3*x-offset*(.8660254*Math.cos(a)-.4*Math.sin(a)))];
   referenceDiagram([pt(-3.7),pt(3.7),pt(0,r),pt(0,r,angle),pt(0,2.85),pt(0,2.85,angle)]);
 }
-new ResizeObserver(fallback).observe(ui.stage);
+// Never put a generic spacecraft over a deep-linked study or a restored camera.
+function preview(){
+  if(ui.body.hasAttribute('data-ready')||s.view!=='evolution'||t!==0||s.compare!=null){
+    delete ui.stage.dataset.entry;
+    return;
+  }
+  ui.stage.dataset.entry=compactView(ui.stage.clientWidth,ui.stage.clientHeight)?'compact':'wide';
+}
+new ResizeObserver(()=>{preview();fallback()}).observe(ui.stage);
 let captionFrame;
 new ResizeObserver(()=>{
   cancelAnimationFrame(captionFrame);
@@ -134,6 +147,7 @@ framing.addEventListener('click',()=>expandView(!ui.body.classList.contains('exp
 function still() {
   expandView(false);
   ui.body.dataset.ready='false';
+  delete ui.stage.dataset.entry;
   $('#unavailable').hidden=false;
   showWipe();
   $('#model').tabIndex=-1;
@@ -183,6 +197,7 @@ function stop() {
 }
 function setPosition(value) {
   t=value;
+  if(!ui.body.hasAttribute('data-ready'))preview();
   ui.progress.value=Math.round(t*100);
   $('.timeline').style.setProperty('--position',t/3*100+'%');
   ui.progress.setAttribute('aria-valuetext',chapters[Math.round(t)].name);
@@ -435,7 +450,7 @@ function render(animate=false) {
   document.title=({evolution:'Spacecraft that evolve | CARTAN Observatory',assembly:'Assembly | CARTAN',
     laboratory:'Laboratory | CARTAN',research:'Research record | CARTAN'})[s.view];
   cancelAnimationFrame(tween);
-  if(s.view==='research')return;
+  if(s.view==='research'){delete ui.stage.dataset.entry;return}
   const screenText=studyLabel();
   if(!model&&!loading && ui.body.dataset.ready!=='false')mount();
   showStep(s.step);setPosition(s.step);

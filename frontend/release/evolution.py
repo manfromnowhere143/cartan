@@ -65,7 +65,7 @@ def observatory(site):
     assets = site / "evolution"
     assets.mkdir()
     shutil.copyfile(HERE / "index.html", assets / "index.html")
-    for name in ["study.css", "study.mjs", "state.mjs", "scene.mjs", "observatory.mjs",
+    for name in ["study.css", "study.mjs", "state.mjs", "framing.mjs", "scene.mjs", "observatory.mjs",
                  "three.module.js", "three.core.js", "RoundedBoxGeometry.js", "BufferGeometryUtils.js"]:
         src = HERE / name
         if name.startswith("three."):
@@ -74,7 +74,7 @@ def observatory(site):
             src = THREE / "examples/jsm" / ("utils" if name.startswith("Buffer") else "geometries") / name
         (assets / name).write_text(src.read_text().replace("from 'three';", "from './three.module.js';"))
     shutil.copyfile(THREE / "LICENSE", assets / "THREE-LICENSE.txt")
-    for name in ("limb.webp", "orbit-sky.webp", "orbit.webp", "orbit-1.webp", "orbit-2.webp",
+    for name in ("entry-compact.webp", "entry-wide.webp", "limb.webp", "orbit-sky.webp", "orbit.webp", "orbit-1.webp", "orbit-2.webp",
                  "orbit-3.webp", "static.css", "pwa.mjs", "observatory.jpg"):
         shutil.copyfile(HERE / name, assets / name)
     (assets / "results.mjs").write_text("export default " + json.dumps(studies(), indent=2) + ";\n")
@@ -257,6 +257,8 @@ def verify(site, config, check, receipt):
     check("Exact worker generation",(site/"cartan-sw.js").read_text()==worker_source(site))
     offline=offline_records(site)
     check("Offline pages", {"/","/research/","/evolution/","/evolution/results.mjs"}.issubset(offline))
+    check("Offline first-frame resources",all("/evolution/"+name in offline for name in
+          ("entry-compact.webp","entry-wide.webp","framing.mjs")))
     check("Independent installed study and media",not any("/laboratory/" in k or k.endswith(".mp4") for k in offline))
     check("Offline cache bound",sum((site/name[1:]/"index.html" if name.endswith("/") else site/name[1:]).stat().st_size for name in offline)<5*1024**2)
     check("Ten distinct public routes",len(set(receipt["public_routes"]))==10)

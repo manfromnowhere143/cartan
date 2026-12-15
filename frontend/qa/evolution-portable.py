@@ -47,7 +47,7 @@ def portable(package):
         html,
     )
     css = (local / "study.css").read_text()
-    for name in ["orbit-sky.webp", "limb.webp"]:
+    for name in ["orbit-sky.webp", "limb.webp", "entry-compact.webp", "entry-wide.webp"]:
         css = css.replace(
             "url(" + name + ")", "url(" + embed(local / name, "image/webp") + ")"
         )

@@ -1,4 +1,5 @@
 import { test } from 'node:test';
+import { compactView } from '../evolution/framing.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { decode, encode, compareMass, timeCase, separation, parts } from '../evolution/state.mjs';
@@ -62,4 +63,13 @@ test('normalized displacement agrees with a direct 3D rotation over the full sli
     }
   }
   assert.equal(separation(90).toFixed(2),'1.41');
+});
+
+test('entry and live camera select by the stage, including both exact boundaries',()=>{
+  assert.equal(compactView(453,360),true);
+  assert.equal(compactView(649,460),true);
+  assert.equal(compactView(650,460),false);
+  assert.equal(compactView(639,400),true);
+  assert.equal(compactView(640,400),false);
+  assert.equal(compactView(540,246),false);
 });

@@ -44,7 +44,13 @@ httpsProxy.on('connect',(req,client,head)=>{
   }
   assert.ok(connected>0,'Expected WebKit to connect through the temporary CARTAN tunnel');
   const counts=await warm.evaluate(async()=>Promise.all((await caches.keys()).map(async k=>(await (await caches.open(k)).keys()).length)));
-  assert.deepEqual(counts.sort((a,b)=>a-b),[11,56]);console.log('Public HTTPS WebKit installed both applications',counts);
+  const assets=await warm.evaluate(async()=>{
+    const id=(await caches.keys()).find(k=>k.startsWith('cartan-orbit:'));
+    return (await (await caches.open(id)).keys()).map(r=>new URL(r.url).pathname);
+  });
+  for(const asset of ['framing.mjs','entry-wide.webp','entry-compact.webp'])
+    assert.ok(assets.includes('/evolution/'+asset));
+  assert.deepEqual(counts.sort((a,b)=>a-b),[11,59]);console.log('Public HTTPS WebKit installed both applications',counts);
   disabled=true;
   for(const s of sockets)s.destroy();
   const uncached=await warm.evaluate(()=>fetch('/robots.txt?check=offline',{cache:'no-store'}).then(()=>true,()=>false));
