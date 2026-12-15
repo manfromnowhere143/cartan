@@ -4,111 +4,312 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#101012">
+  <meta name="theme-color" content="#060709">
   <link rel="stylesheet" href="/research/study.css">
+  <link rel="modulepreload" href="/research/globe.mjs">
+  <link rel="modulepreload" href="/research/land.mjs">
   <script type="module" src="/research/study.mjs"></script>
 </head>
-<body>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="icon-evolution" viewBox="0 0 28 28"><g transform="rotate(-31 14 14)"><ellipse cx="14" cy="14" rx="12" ry="6.2"/><circle cx="20" cy="8.6" r="2" fill="currentColor" stroke="none"/></g><circle cx="14" cy="14" r="2.4"/></symbol>
+  <symbol id="icon-assembly" viewBox="0 0 28 28"><path d="M2.5 8.1 14 2.5l11.5 5.6L14 13.8zM2.5 14l11.5 5.7L25.5 14M2.5 19.9 14 25.5l11.5-5.6"/></symbol>
+  <symbol id="icon-laboratory" viewBox="0 0 28 28"><path d="M14 2 24.4 8v12L14 26 3.6 20V8zM3.6 8l6.6 3.8m7.6 0L24.4 8M14 18.4V26"/><circle cx="14" cy="14" r="4.2"/><path d="M14 2v4m-6.8 12.1L3.6 20m17.2-1.9 3.6 1.9"/></symbol>
+  <symbol id="icon-research" viewBox="0 0 28 28"><path d="M7 2.5h15.5v19H7zM3.5 6.5v19H19M11 16.8h7.5M11 7v5.7l3.3-3 1.6 1.1L19 7"/></symbol>
+  <symbol id="icon-cinema" viewBox="0 0 28 28"><path d="M21.7 5.3a11.5 11.5 0 1 0 2.8 4"/><path d="m11 8.8 8.4 5.2-8.4 5.2z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="icon-inspect" viewBox="0 0 28 28"><path d="M3 10V4h6m10 0h6v6M3 18v6h6m10 0h6v-6M14 7.8l5.5 3.1v6.2L14 20.2l-5.5-3.1v-6.2zM8.5 10.9 14 14l5.5-3.1M14 14v6.2"/></symbol>
+  <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="icon-external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12" stroke-width="3"/></symbol>
+  <symbol id="icon-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="icon-orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="4.7" ry="7.1"/><path d="M6 8.4c-2.8.8-4.6 2.1-4.6 3.6 0 2.5 4.8 4.4 10.6 4.4 5.8 0 10.6-1.9 10.6-4.4 0-1.5-1.9-2.9-4.6-3.6m1.3 3.3L17.6 8l4-1"/></symbol>
+  <symbol id="icon-link" viewBox="0 0 24 24"><path d="m10 14 4-4m-4 .5 4.1-4.2a4 4 0 1 1 5.6 5.6L16.6 15m-2.6-1.5-4.1 4.2a4 4 0 1 1-5.6-5.6L7.4 9"/></symbol>
+  <symbol id="icon-mission" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10"/><ellipse cx="14" cy="14" rx="5.3" ry="10" transform="rotate(32 14 14)"/><path d="M3 9q10-1 17 9l3 5M6 19 22 9"/></symbol>
+  <symbol id="icon-findings" viewBox="0 0 28 28"><path d="M2 22h24M4 18l5-7 5 4 6-10 4 5"/><circle cx="20" cy="5" r="1.8" fill="currentColor"/><path d="M20 12v2m0 3v1"/></symbol>
+  <symbol id="icon-ground" viewBox="0 0 28 28"><path d="m4 12 5-3v6l-5 3zm0 6 10 5 10-5-5-3V9l5 3v6m-15-3 5 2.5 5-2.5M14 3v10m-3.5-3.5L14 13l3.5-3.5"/></symbol>
+  <symbol id="icon-sources" viewBox="0 0 28 28"><path d="M3 5c6 0 8 .8 11 3 3-2.2 5-3 11-3v16c-6 0-8 .8-11 3-3-2.2-5-3-11-3zM14 8v16M7 10l3 1m8 0 3-1"/></symbol>
+  <symbol id="icon-scroll" viewBox="0 0 28 28"><path d="M14 3v21m-7-7 7 7 7-7"/></symbol>
+  <symbol id="icon-plus" viewBox="0 0 28 28"><path d="M4 14h20M14 4v20"/></symbol>
+  <symbol id="icon-imager" viewBox="0 0 28 28"><circle cx="14" cy="14" r="10.9"/><circle cx="14" cy="14" r="6.7"/><path d="M4 14h6m8 0h6M14 4v6m0 8v6"/></symbol>
+  <symbol id="icon-processor" viewBox="0 0 28 28"><rect x="6" y="6" width="16" height="16" rx="2"/><rect x="10" y="10" width="8" height="8"/><path d="M10 2v4m4-4v4m4-4v4m-8 16v4m4-4v4m4-4v4M2 10h4m-4 4h4m-4 4h4m16-8h4m-4 4h4m-4 4h4"/></symbol>
+  <symbol id="icon-thermal" viewBox="0 0 28 28"><path d="M4 23h20M7 18C1 12 13 10 7 4m7 14c-6-6 6-8 0-14m7 14c-6-6 6-8 0-14"/></symbol>
+  <symbol id="icon-time" viewBox="0 0 28 28"><circle cx="14" cy="15.5" r="10"/><path d="M14 9.5v6l4 2M11.5 2h5M14 2v3M22 7l1.8-1.8"/></symbol>
+  <symbol id="icon-next" viewBox="0 0 28 28"><path d="M11 6l8 8-8 8"/></symbol>
+</svg>
 <a class="skip" href="#title">Skip to research</a>
-<div class="shell">
- <header><a class="brand" href="/" aria-label="CARTAN home">CARTAN</a><nav class="surface" aria-label="Workspace"><a href="/research/" aria-current="page">Research</a><a href="/laboratory/upgrade/">Laboratory</a></nav><span class="edition">RESEARCH PROGRAM</span></header>
- <main id="research" aria-labelledby="title">
-  <figure class="figure">
-        <div class="frame-label"><span>SERVICE CONTINUITY</span><span>RESEARCH DIAGRAM</span></div>
-        <div class="optics"><svg id="diagram" viewBox="0 0 560 252" aria-labelledby="figure-title figure-desc" role="img" xmlns="http://www.w3.org/2000/svg">
-          <title id="figure-title">A service persists across two spacecraft changes</title>
-          <desc id="figure-desc">Three configurations share a continuous service line. The first change replaces a payload. The second renews a shared utility. The diagram is conceptual, not hardware geometry.</desc>
+<header class="mast">
+  <a class="brand" href="/" aria-label="CARTAN home"><img src="/assets/cartan-home-mark.png" width="1096" height="466" alt="CARTAN"></a>
+  <nav class="destinations transfer" aria-label="Main">
+    <a href="#top" aria-current="page"><svg aria-hidden="true"><use href="#icon-research"/></svg><span>Research</span></a>
+    <a href="/evolution/"><svg aria-hidden="true"><use href="#icon-laboratory"/></svg><span>Laboratory</span></a>
+  </nav>
+  <div class="cinema"><span id="offline" role="status" hidden>Offline</span><button id="film" type="button" aria-label="Play film" title="Play film" hidden><svg aria-hidden="true"><use href="#icon-cinema"/></svg></button></div>
+</header>
+<main id="research" aria-labelledby="title">
+  <section class="opening" aria-labelledby="title">
+    <div class="lead">
+      <p class="eyebrow"><span class="orbit-mark" aria-hidden="true"></span>Space systems research</p>
+      <h1 id="title" tabindex="-1">A longer life<br> for spacecraft.</h1>
+      <p id="summary">How could a spacecraft gain new capabilities in orbit while keeping the services its mission depends on?</p>
+      <a id="primary" class="action" href="#findings">Explore findings <svg aria-hidden="true"><use href="#icon-scroll"/></svg></a>
+    </div>
+    <figure class="atlas" aria-label="Concept illustration of the CARTAN observatory in orbit around Earth">
+      <div class="plate">
+        <div class="halo"></div>
+        <svg class="orbits distant" viewBox="0 0 1000 800" aria-hidden="true">
           <defs>
-            <linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f0f0"/><stop offset="1" stop-color="#828282"/></linearGradient>
-            <g id="host">
-              <path d="M-47 13 0-8 47 13 0 35Z" fill="#242424" stroke="#696969"/>
-              <path d="m-47 13 47 22v24l-47-22z" fill="#303030" stroke="#696969"/>
-              <path d="m0 35 47-22v24L0 59z" fill="#484848" stroke="#777"/>
-              <path d="m-37 23 31 14v11l-31-14z" fill="#101010" stroke="#666"/>
-              <path d="M7 38l30-15m-30 20 30-15m-30 20 30-15" stroke="#979797" stroke-width=".8"/>
-            </g>
-            <g id="payload">
-              <path d="M-28-10 0-25 28-10 0 3Z" fill="url(#face)" stroke="#e4e4e4" stroke-width=".7"/>
-              <path d="m-28-10 28 13v20L-28 9z" fill="#9c9c9c" stroke="#d3d3d3" stroke-width=".7"/>
-              <path d="m0 3 28-13V9L0 23z" fill="#646464" stroke="#aaa" stroke-width=".7"/>
-              <path d="M-23-1-5 7v7l-18-8z" fill="#333" stroke="#bfbfbf" stroke-width=".6"/>
-            </g>
+            <linearGradient id="orbit-light" x2="1" y2="0"><stop stop-color="white" stop-opacity=".48"/><stop offset=".4" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".58"/></linearGradient>
+            <radialGradient id="star"><stop stop-color="#fff"/><stop offset=".16" stop-color="#fff" stop-opacity=".62"/><stop offset=".48" stop-color="#dce7ff" stop-opacity=".13"/><stop offset="1" stop-color="#abc2ef" stop-opacity="0"/></radialGradient>
+            <g id="node" stroke="none"><circle r="22" fill="url(#star)"/><circle r="4.4" fill="white"/></g>
+            <g id="sight"><circle r="10"/><circle r="3.4" fill="white" stroke="none"/></g>
           </defs>
-          <g fill="none" stroke="#696969" stroke-width="1" opacity=".72">
-            <path d="M24 42v-12h12m488 0h12v12M24 207v12h12m488 0h12v-12"/>
-            <path stroke-dasharray="2 6" d="M103 47v161M280 47v161M457 47v161"/>
-            <path d="M156 119h72m-9-4 9 4-9 4m115-4h71m-9-4 9 4-9 4"/>
+          <g transform="translate(500 400)">
+            <circle r="315" opacity=".19" stroke-dasharray="1 7"/>
+            <circle r="292" opacity=".18"/>
+            <path d="M0-336v14M0 322v14M-336 0h14M322 0h14" opacity=".6"/>
+            <g opacity=".52" transform="rotate(-25)"><path d="M-472 0a472 144 0 0 1 944 0"/><use href="#node" x="-344" y="-98.6"/></g>
+            <g opacity=".5" transform="rotate(51)"><path d="M-397 0a397 162 0 0 1 794 0"/><use href="#sight" x="-343" y="-81.6"/></g>
+            <g opacity=".3" transform="rotate(-69)"><path stroke-dasharray="3 7" d="M-371 0a371 212 0 0 1 742 0"/></g>
           </g>
-          <path d="M42 185h476" stroke="#c1c1c1" opacity=".86" stroke-width="1.3"/>
-          <g fill="#d4d4d4" stroke="#151515" stroke-width="2"><circle cx="103" cy="185" r="4.5"/><circle cx="280" cy="185" r="4.5"/><circle cx="457" cy="185" r="4.5"/></g>
-          <use href="#host" x="103" y="98"/><use href="#host" x="280" y="98"/><use href="#host" x="457" y="98"/>
-          <use href="#payload" x="103" y="95" opacity=".63"/><use href="#payload" x="280" y="88"/><use href="#payload" x="457" y="88"/>
-          <path d="m412 135 45 23 45-23M457 158v13" fill="none" stroke="#ececec" stroke-width="1.8"/>
-          <g fill="#c5c5c5" font-family="ui-monospace, monospace" font-size="11" text-anchor="middle" letter-spacing=".5">
-            <text x="103" y="211">ORIGINAL</text><text x="280" y="211">PAYLOAD CHANGE</text><text x="457" y="211">UTILITY RENEWAL</text>
+        </svg>
+        <div class="earth">
+          <canvas width="640" height="640" aria-hidden="true"></canvas>
+        </div>
+        <svg class="orbits near" viewBox="0 0 1000 800" aria-hidden="true">
+          <g transform="translate(500 400)">
+            <g transform="rotate(51)"><path opacity=".58" d="M-397 0a397 162 0 0 0 794 0"/><use href="#node" x="-68" y="159.6"/></g>
+            <g transform="rotate(-69)" opacity=".52"><path d="M-371 0a371 212 0 0 0 742 0" stroke-dasharray="3 7"/><use href="#sight" x="310" y="116.5"/></g>
+            <g transform="rotate(-25)">
+              <path d="M-472 0a472 144 0 0 0 944 0" stroke="url(#orbit-light)" stroke-width="1.45"/>
+              <use href="#node" x="-316" y="106.97"/><use href="#node" x="462" y="29.47"/>
+              <circle class="tracer" cx="-316" cy="106.97" r="9"/>
+            </g>
           </g>
-        </svg></div>
-        <figcaption class="frame-note"><span class="line-key" aria-hidden="true"></span> Essential service is the continuity requirement.</figcaption>
-      </figure>
-  <section class="readout"><p class="kicker">Space systems research</p><h1 id="title" tabindex="-1">A longer life<br> for spacecraft.</h1>
-   <p id="summary">We study how a spacecraft could gain useful capabilities after launch without losing the services its mission already depends on.</p>
-   <p class="boundary">Analytical work today. Ground test not yet run.</p>
-   <a id="primary" href="#findings" data-card="findings">Open findings</a>
+        </svg>
+        <img class="craft" src="/evolution/orbit-3.webp" alt="" fetchpriority="high" draggable="false">
+      </div>
+      <figcaption><button id="rotate" type="button" aria-label="Rotate Earth" title="Rotate Earth" aria-pressed="false" hidden><svg aria-hidden="true"><use href="#icon-orbit"/></svg><svg aria-hidden="true"><use href="#icon-pause"/></svg></button>Concept orbit</figcaption>
+    </figure>
   </section>
- </main>
- <nav class="dock" aria-label="Research cards"><a class="glass-key" href="#mission" data-card="mission"><svg class="dock-glyph" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h20M7 12V6h10v6M7 12v6m10-6v6M5 18h4m6 0h4"/></svg><span class="dock-copy"><span class="dock-label">Mission</span><small>What can persist?</small></span></a><a class="glass-key" href="#findings" data-card="findings"><svg class="dock-glyph" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v14h16M7 15l4-4 3 2 6-6m-3 0h3v3"/></svg><span class="dock-copy"><span class="dock-label">Findings</span><small>What was established?</small></span></a><a class="glass-key" href="#ground-test" data-card="ground-test"><svg class="dock-glyph" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16h16v3H4zm2-1V7h4m8 8V7h-4m-4 2v4"/></svg><span class="dock-copy"><span class="dock-label">Ground test</span><small>What happens next?</small></span></a><a class="glass-key" href="#research-sources" data-card="research-sources"><svg class="dock-glyph" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8V4h10l3 3v9h-4M5 8h7l3 3v9H5zm7 0v4h3M8 16h4"/></svg><span class="dock-copy"><span class="dock-label">Sources</span><small>Read the record</small></span></a></nav>
- <footer><span>Independent research</span><span>CARTAN / Research</span></footer>
-</div>
-<div class="record" id="research-record">    <section id="mission" class="question" aria-labelledby="question-title">
-      <p class="kicker">01 / The question</p>
-      <h2 id="question-title">What still holds after a change?</h2>
-      <p>Replacing a module is only part of the problem. Installing it, bringing it into service and restoring the old state can all affect shared power, cooling and data. We ask which services can continue and which previously valid evidence still applies.</p>
-      <a class="ref" href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/decisions/ADR-009.md">Founding decision <span aria-hidden="true">↗</span></a>
+  <nav class="index" aria-label="Research sections">
+    <div class="rail">
+      <a href="#mission" aria-label="Mission"><svg aria-hidden="true"><use href="#icon-mission"/></svg>Mission</a>
+      <a href="#findings" aria-label="Findings"><svg aria-hidden="true"><use href="#icon-findings"/></svg>Findings</a>
+      <a href="#ground-test" aria-label="Ground test"><svg aria-hidden="true"><use href="#icon-ground"/></svg>Ground test</a>
+      <a href="#research-sources" aria-label="Sources"><svg aria-hidden="true"><use href="#icon-sources"/></svg>Sources</a>
+    </div>
+  </nav>
+  <div class="colophon"><span>Analytical studies · Ground test pending</span><button id="share" hidden><svg aria-hidden="true"><use href="#icon-link"/></svg><span>Copy link</span></button><span class="sr" id="feedback" role="status"></span></div>
+  <div id="research-record">
+    <section class="chapter mission" id="mission" aria-labelledby="question-title">
+      <div class="copy">
+        <p class="eyebrow"><svg aria-hidden="true"><use href="#icon-mission"/></svg>Mission</p>
+        <h2 id="question-title">What has to survive an upgrade?</h2>
+        <p>Can the observatory process images from a second camera and shed the extra heat while the first camera keeps working?</p>
+        <p>Each change can affect power, cooling and data. Which services can continue, what can we restore and which earlier tests still apply?</p>
+        <a class="action" href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/decisions/ADR-009.md">Founding decision <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+      </div>
+      <figure class="scanner" aria-label="Observatory component study">
+        <div class="scan-field">
+          <svg viewBox="0 0 600 390" class="reticle" aria-hidden="true">
+            <circle cx="300" cy="195" r="173" opacity=".26"/>
+            <circle cx="300" cy="195" r="182" stroke-dasharray=".4 5.955" stroke-width="4" stroke-linecap="butt" opacity=".58"/>
+            <circle cx="300" cy="195" r="125" stroke-dasharray="2 8" opacity=".33"/>
+            <path d="M103 195h26m342 0h26M300 0v25m0 340v25M20 195h58m444 0h58" opacity=".65"/>
+            <g transform="rotate(-25 300 195)"><ellipse cx="300" cy="195" rx="231" ry="89" opacity=".32"/><circle cx="102" cy="149.2" r="3" fill="white" stroke="none"/></g>
+          </svg>
+          <img alt="CARTAN concept observatory with a second imager and extended cooling panels" loading="lazy" src="/evolution/orbit-3.webp">
+          <canvas id="assembly-model" aria-label="Concept assembly. Drag or use arrow keys to rotate. Press Home to reset." tabindex="-1"></canvas>
+          <span>Concept geometry</span>
+        </div>
+        <div class="instruments" role="group" aria-label="Inspect a component" hidden>
+          <button data-part="" aria-pressed="true"><svg aria-hidden="true"><use href="#icon-assembly"/></svg>Assembly</button>
+          <button data-part="sensor" aria-pressed="false"><svg aria-hidden="true"><use href="#icon-imager"/></svg>Imager</button>
+          <button data-part="compute" aria-pressed="false"><svg aria-hidden="true"><use href="#icon-processor"/></svg>Processor</button>
+          <button data-part="cooling" aria-pressed="false"><svg aria-hidden="true"><use href="#icon-thermal"/></svg>Cooling</button>
+        </div>
+        <figcaption aria-live="polite">A second imager shares the observatory’s power, data and cooling.</figcaption>
+        <a href="/evolution/?view=assembly&amp;step=3" class="assembly-link action">Inspect the assembly <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+      </figure>
     </section>
-
-    <section class="findings" id="findings" aria-labelledby="findings-title">
-      <div class="section-heading"><p class="kicker">02 / Evidence</p><h2 id="findings-title">What the studies show.</h2><p>These are analytical results from constructed cases. They are not measurements from hardware or flight.</p></div>
-      <div class="studies">
-        <article class="study" id="eca-2">
-          <div class="study-id"><b>ECA-2</b><span>TRANSIENT BUDGET</span></div>
-          <div><h3>The exchange fits. The upgrade may not.</h3>
-            <p>In the selected model, allowing for cooldown under the declared uncertainty takes the completion bound past the buffer limit. The alternative abort stays at the limit. The model does not establish that the whole operation fits.</p>
-            <details><summary>Scope and sources</summary><div class="detail">
-              <p>The finding is conditional on a reduced thermal model, a stipulated exchange and abort, and a fixed buffer. A bound crossing the limit does not prove a real upgrade would fail.</p>
-              <div class="links"><a href="https://github.com/manfromnowhere143/cartan/tree/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca2">Method and reproduction <span aria-hidden="true">↗</span></a><a href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca2/results.json#L173-L216">Exact results <span aria-hidden="true">↗</span></a></div>
-            </div></details>
+    <section class="chapter findings" id="findings" aria-labelledby="findings-title">
+      <div class="sr">
+        <h2 id="findings-title">What the models show.</h2>
+      </div>
+      <article class="study" id="eca-2" aria-labelledby="time-title">
+        <div class="copy">
+          <p class="eyebrow"><svg aria-hidden="true"><use href="#icon-time"/></svg>ECA-2 <i></i> Time budget</p>
+          <h3 id="time-title">The exchange fits.<br> The upgrade may not.</h3>
+          <p>The swap takes 60 of the 80 seconds available. The payload still needs to cool down.</p>
+          <p>The upper bound reaches 89.04 seconds under uncertainty. Timely completion remains unresolved. Aborting takes all 80 seconds.</p>
+          <p class="qualification">Model results, not measurements from hardware or flight.</p>
+          <div class="study-actions">
+          <details>
+            <summary>Scope and sources <svg aria-hidden="true"><use href="#icon-plus"/></svg></summary>
+            <div class="detail">
+              <p>This case assumes a temporary thermal path of 0.4 W/K, a fixed buffer and a reduced thermal model. The nominal completion time is 68.62 seconds. The bound accounts for uncertainty in the initial temperature, heat load, heat capacity and conductance. It does not prove a real upgrade would fail.</p>
+              <div class="links">
+                <a href="https://github.com/manfromnowhere143/cartan/tree/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca2">Method and reproduction <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+                <a href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca2/results.json#L173-L216">Exact results <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+              </div>
+            </div>
+          </details>
+          <a class="action" href="/laboratory/upgrade/?step=commission#assessment">Commissioning <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
           </div>
-        </article>
-        <article class="study" id="eca-1">
-          <div class="study-id"><b>ECA-1</b><span>EVIDENCE VALIDITY</span></div>
-          <div><h3>Putting the part back did not restore the evidence.</h3>
-            <p>In the constructed case, changed thermal contact moved an unchanged channel from 3 K to 7 K above its reference, past a 5.5 K limit. The part's identity alone could not justify reusing the result.</p>
-            <details><summary>Scope and sources</summary><div class="detail">
-              <p>A conventional measurement ties the exact selector at two assumed cost units. The numerical example rejects a design shortcut; it does not establish a hardware or testing advantage.</p>
-              <div class="links"><a href="https://github.com/manfromnowhere143/cartan/tree/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca1">Method and reproduction <span aria-hidden="true">↗</span></a><a href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca1/results.json">Exact results <span aria-hidden="true">↗</span></a></div>
-            </div></details>
+        </div>
+        <figure class="scale" aria-labelledby="time-caption">
+          <figcaption id="time-caption">Payload processing pause</figcaption>
+          <div class="instrument-readout" aria-live="polite">
+            <div><strong id="pause-value">89.04</strong> <span>s</span></div>
+            <p id="pause-note">The completion bound exceeds the buffer by 9.04 seconds.</p>
           </div>
-        </article>
-        <p><a class="card-action" href="/laboratory/upgrade/?step=commission#assessment">Open Commission in the Laboratory ↗</a></p>
-        <a class="archive" href="https://github.com/manfromnowhere143/cartan/tree/cad6147a6cdba779661db4387c6570073aa88119/research/successor/rca1">Earlier work: RCA-1 <span aria-hidden="true">↗</span></a>
+          <div class="ruler">
+            <span class="threshold">80 s limit</span>
+            <div class="measure exchange"><span>Exchange alone</span><strong>60 s</strong><i></i></div>
+            <div class="measure nominal"><span>Nominal completion</span><strong>68.62 s</strong><i></i></div>
+            <div class="measure bound"><span>Completion bound</span><strong>89.04 s</strong><i></i></div>
+            <div class="measure abort"><span>Abort and reconnect</span><strong>80 s</strong><i></i></div>
+            <div class="axis" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100 s</span></div>
+          </div>
+        </figure>
+        <a class="advance" href="#eca-1"><svg aria-hidden="true"><use href="#icon-scroll"/></svg>Evidence validity</a>
+      </article>
+      <article id="eca-1" class="study" aria-labelledby="heat-title">
+        <div class="copy">
+          <p class="eyebrow"><svg aria-hidden="true"><use href="#icon-thermal"/></svg>ECA-1 <i></i> Evidence validity</p>
+          <h3 id="heat-title">Does the earlier test<br> still count?</h3>
+          <p>Refitting a cassette changed its thermal contact. In the model, the channel beside it went from 3 K to 7 K above its reference. Its limit was 5.5 K.</p>
+          <p>That channel never moved. Reusing its earlier result would have missed the failure.</p>
+          <p class="qualification">Model results, not measurements from hardware or flight.</p>
+          <div class="study-actions">
+          <details>
+            <summary>Scope and sources <svg aria-hidden="true"><use href="#icon-plus"/></svg></summary>
+            <div class="detail">
+              <p>These are two constructed steady states. A conventional measurement and the exact selection method each cost two assumed units. This case establishes no hardware or testing advantage.</p>
+              <div class="links">
+                <a href="https://github.com/manfromnowhere143/cartan/tree/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca1">Method and reproduction <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+                <a href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca1/results.json">Exact results <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+              </div>
+            </div>
+          </details>
+          </div>
+        </div>
+        <figure class="thermal" aria-labelledby="heat-caption">
+          <figcaption id="heat-caption">Temperature above reference</figcaption>
+          <div class="gauges">
+            <div class="dial">
+              <svg viewBox="0 0 200 174" aria-hidden="true">
+                <defs>
+                  <path id="arc" d="M39.19 156.81a86 86 0 1 1 121.62 0" pathLength="100"/>
+                  <g id="dial-face"><path class="ticks" d="M39.19 156.81a86 86 0 1 1 121.62 0"/><use href="#arc" class="rim"/><path d="M100 1v24" transform="rotate(50.625 100 96)"/></g>
+                </defs>
+                <use href="#dial-face"/>
+                <use href="#arc" class="reading" stroke-dasharray="37.5 100"/>
+                <circle cx="52.22" cy="24.49" r="4.25"/>
+              </svg>
+              <strong>3 <small>K</small></strong><span>Before</span>
+            </div>
+            <div class="dial">
+              <svg viewBox="0 0 200 174" aria-hidden="true">
+                <use href="#dial-face"/>
+                <use href="#arc" class="reading" stroke-dasharray="87.5 100"/>
+                <circle cx="184.35" cy="112.78" r="4.25"/>
+              </svg>
+              <strong>7 <small>K</small></strong><span>After refitting</span>
+            </div>
+          </div>
+          <p class="limit"><i></i> 5.5 K limit <span>Scale 0–8 K</span></p>
+          <p id="temperature-note" class="explanation" aria-live="polite">After refitting, the unchanged channel is 1.5 K above its limit.</p>
+        </figure>
+      </article>
+    </section>
+    <section class="chapter ground" id="ground-test" aria-labelledby="next-title">
+      <div class="copy">
+        <p class="eyebrow"><svg aria-hidden="true"><use href="#icon-ground"/></svg>Ground test</p>
+        <h2 id="next-title">Can one channel keep working?</h2>
+        <p>We would swap one computing cassette while a second workload runs, comparing a shared baseplate with separate heat returns.</p>
+        <p>Could separate paths reduce cross-heating enough to reuse the earlier result without missing a failure?</p>
+        <p class="status">Hardware not acquired. Study not run.</p>
+        <div class="links">
+          <a href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/successor/reference-mission-2026-12-10.md">Read CPR-0 <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+          <a href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/decisions/ADR-010.md">Architecture notes <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+        </div>
+      </div>
+      <figure class="rig" data-path="shared">
+        <figcaption>Proposed heat paths</figcaption>
+        <div class="choices" hidden>
+          <button type="button" aria-pressed="true" data-route="shared">Shared baseplate</button>
+          <button type="button" aria-pressed="false" data-route="separate">Separate returns</button>
+        </div>
+        <noscript><p>Shared baseplate</p></noscript>
+        <div class="ports"><span>Replace cassette</span><span>Keep running</span></div>
+        <svg viewBox="0 0 520 244" class="rig-art" role="img" aria-label="Two computing cassettes on a shared baseplate connected to one heat sink">
+          <defs>
+            <linearGradient id="metal" x1="0" y1=".25" x2=".8" y2="1"><stop stop-color="#eef0f3"/><stop offset=".3" stop-color="#9da3ac"/><stop offset=".76" stop-color="#eceff4"/><stop offset="1" stop-color="#767d87"/></linearGradient>
+            <linearGradient id="side"><stop stop-color="#181c24"/><stop offset="1" stop-color="#444951"/></linearGradient>
+            <g id="tray" stroke-linejoin="round">
+              <path fill="url(#side)" stroke="#b8bec6" d="M-70 0 0 34 70 0v14L0 48-70 14Z"/>
+              <path fill="#12151b" stroke="#7f8790" d="M0 34v14L70 14V0Z"/>
+              <path fill="url(#metal)" stroke="#d9dee6" d="M-70 0 0-34 70 0 0 34Z"/>
+              <path fill="#14181d" d="M-60 0 0-29 60 0 0 29Z"/>
+              <path stroke="#e0e4eb" d="m-57 11 16 8m-13-3 13 6m53 10 13-6m-13 10 13-6"/>
+            </g>
+            <g id="chip">
+              <path fill="url(#side)" stroke="#b8bec6" d="M-45-15 0 7 45-15V6L0 28-45 6Z"/>
+              <path fill="#11151b" stroke="#c2c4ca" d="M0 7v21L45 6v-21Z"/>
+              <path fill="url(#metal)" stroke="#f6f6f7" d="M-45-15 0-37 45-15 0 7Z"/>
+              <path fill="#07090c" d="m-39-9 29 14v11L-39 2Z"/>
+              <path stroke="#ccd1d8" d="M8 7 37-7M8 11 37-3M8 15 37 1M8 19 37 5"/>
+            </g>
+            <g id="module"><use href="#chip"/><path stroke="#17191f" stroke-width="2" d="m-31-16 32-15m-26 18L7-28m-26 18 32-15m-26 18 32-15M-7-4l32-15M-1-1l32-15"/></g>
+          </defs>
+          <g class="replace"><use href="#tray" x="130" y="54"/><use href="#module" x="130" y="31"/></g>
+          <use href="#tray" x="390" y="54"/><use href="#module" x="390" y="31"/>
+          <g class="pipes common">
+            <path d="M130 106v39h260v-39m-130 39v67"/>
+            <circle cx="130" cy="145" r="3"/><circle cx="260" cy="145" r="3"/><circle cx="390" cy="145" r="3"/>
+          </g>
+          <g class="pipes separate"><path d="M130 106v106m260-106v106"/></g>
+          <g stroke="#fff" stroke-width="1.5">
+            <path d="M68 212h384m-384 16h384"/>
+            <path class="fins" stroke-dasharray="1.2 6.5" stroke-width="12" d="M70 220h380"/>
+          </g>
+        </svg>
+        <p class="sink">Common heat sink</p>
+        <p class="explanation" aria-live="polite">Heat can cross between cassettes through the shared plate.</p>
+      </figure>
+    </section>
+    <section class="chapter sources" id="research-sources" aria-labelledby="sources-title">
+      <div class="copy">
+        <p class="eyebrow"><svg aria-hidden="true"><use href="#icon-sources"/></svg>Sources</p>
+        <h2 id="sources-title">The research record.</h2>
+        <p>Follow each result back to its assumptions, calculations and limits.</p>
+        <a href="https://danielwahnich.dev/work/cartan" class="action" rel="author">Daniel Wahnich <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+      </div>
+      <div class="bibliography">
+        <svg aria-hidden="true" viewBox="0 0 400 420" preserveAspectRatio="none" class="source-orbit">
+          <path d="M64 3Q-40 210 64 417" opacity=".6"/>
+          <path d="M40 3Q-64 210 40 417" opacity=".26" stroke-dasharray="1 7"/>
+        </svg>
+        <a href="https://github.com/manfromnowhere143/cartan/tree/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca2"><small>ECA-2</small>Operation budget <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+        <a href="https://github.com/manfromnowhere143/cartan/tree/cad6147a6cdba779661db4387c6570073aa88119/research/successor/eca1"><small>ECA-1</small>Evidence validity <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+        <a href="https://github.com/manfromnowhere143/cartan/tree/cad6147a6cdba779661db4387c6570073aa88119/research/successor/rca1"><small>RCA-1</small>Earlier analytical work <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
+        <a href="/evolution/?view=research"><svg aria-hidden="true"><use href="#icon-evolution"/></svg>Observatory notes <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        <a href="/sources/"><svg aria-hidden="true"><use href="#icon-sources"/></svg>Primary sources <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        <a href="https://github.com/manfromnowhere143/cartan"><svg aria-hidden="true"><use href="#icon-research"/></svg>CARTAN repository <svg aria-hidden="true"><use href="#icon-external"/></svg></a>
       </div>
     </section>
-
-    <section id="ground-test" class="next" aria-labelledby="next-title">
-      <div><p class="kicker">03 / Next test</p><h2 id="next-title">The first test is on the ground.</h2></div>
-      <div><p>The reference study would change a computing cassette while a second workload keeps running. The first comparison is a shared baseplate versus dedicated heat returns. The question is whether the unchanged workload still meets its requirements and whether earlier results can be reused without missing a failure.</p>
-        <p class="status">Reference study selected. Hardware not acquired; study not run.</p>
-        <div class="links"><a href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/successor/reference-mission-2026-12-10.md">Read CPR-0 <span aria-hidden="true">↗</span></a><a href="https://github.com/manfromnowhere143/cartan/blob/cad6147a6cdba779661db4387c6570073aa88119/research/decisions/ADR-010.md">Architecture notes <span aria-hidden="true">↗</span></a></div>
-      </div>
-    </section>
-
-    <section class="lab-link" aria-labelledby="lab-title">
-      <div><p class="kicker">Interactive companion</p><h2 id="lab-title">Walk through one upgrade.</h2></div>
-      <a href="/laboratory/upgrade/?step=commission#assessment">Open the Laboratory <span aria-hidden="true">↗</span></a>
-    </section>
-<section id="research-sources"><h2>Read the research record.</h2>
-<p>The linked studies include their assumptions, numerical records and limitations.</p>
-<p><a href="/sources/">Primary sources</a> · <a href="https://github.com/manfromnowhere143/cartan">CARTAN repository</a> · <a href="https://danielwahnich.dev/work/cartan" rel="author">Daniel Wahnich</a></p></section></div>
-<dialog id="card" aria-labelledby="card-title"><div class="card-head"><div><p class="kicker">CARTAN / RESEARCH</p><h2 id="card-title" tabindex="-1">Research record</h2></div><button id="close" type="button" aria-label="Close card"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15"/></svg></button></div><div id="card-body" class="card-body"></div></dialog>
+  </div>
+</main>
+<footer>
+  <a class="brand" href="/" aria-label="CARTAN home"><img src="/assets/cartan-home-mark.png" width="1096" height="466" alt="CARTAN"></a>
+  <a href="/evolution/">Explore the observatory <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+  <a class="up" href="#top" aria-label="Back to top"><svg aria-hidden="true"><use href="#icon-scroll"/></svg></a>
+</footer>
+<dialog id="cinema" aria-label="Orbital assembly concept film">
+  <form method="dialog"><button aria-label="Close film"><svg aria-hidden="true"><use href="#icon-close"/></svg></button></form>
+  <video controls playsinline muted preload="none" poster="/assets/cartan/cartan-hero-opening-720p.webp" aria-label="Silent film of two robotic arms assembling a reflector in orbit"></video>
+  <div>Orbital assembly <span>Concept film</span></div>
+</dialog>
 </body>
 </html>

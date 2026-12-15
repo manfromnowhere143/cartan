@@ -35,7 +35,7 @@ def verify(package):
    links={a.get('href') for t,a in d.tags if t=='a'}
    check('research links to laboratory case and own corpus',any((link or '').split('#',1)[0]=='/laboratory/upgrade/?step=commission' for link in links) and sum(bool(re.search('github.com/.+/cartan/(tree|blob)/[a-f0-9]{40}/',link or '')) for link in links)>=8)
    check('research two native disclosures',sum(t=='details' for t,a in d.tags)==2)
-   check('research sources disclose physical limits','not measurements from hardware or flight' in raw and 'Hardware not acquired; study not run.' in raw)
+   check('research sources disclose physical limits','not measurements from hardware or flight' in raw and 'Hardware not acquired. Study not run.' in raw)
    check('research preserves old query routes',all(any(r.get('src')=='/research/' and r.get('dest')=='/research/workspace.html' and r.get('has')==[{'type':'query','key':key}] for r in config['routes']) for key in ['part','panel','camera','az','el','layout','render','notes']))
    check('legacy research retains original workspace','data-view="question"' in (static/'research/workspace.html').read_text())
    raw=(static/'research/workspace.html').read_text();d=Document(raw)

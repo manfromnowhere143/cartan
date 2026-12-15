@@ -56,8 +56,18 @@ def build(target, upgrade_preview=False, laboratory_release=False, research_rele
    (path.parent/'workspace.html').write_text(text)
    research=(ROOT/'research-page'/'index.html').read_text()
    assert research.count('</head>')==1
+   if evolution_release:
+    research=research.replace('</head>', '<script type="module" src="/research/inspect.mjs"></script>\n</head>')
+    shutil.copyfile(ROOT/'research-page'/'inspect.mjs',path.parent/'inspect.mjs')
    path.write_text(research.replace('</head>',metadata+'\n</head>'))
-   for asset in ['study.css','study.mjs']:
+   # The legacy research-only preview predates the full Observatory. Include
+   # its two illustration assets and point optional exploration at the live site.
+   if not evolution_release:
+    path.write_text(path.read_text().replace('href="/evolution/', 'href="'+origin+'/evolution/'))
+    (static/'evolution').mkdir()
+    for name in ('orbit-sky.webp','orbit-3.webp'):
+     shutil.copyfile(ROOT/'evolution'/name, static/'evolution'/name)
+   for asset in ['study.css','study.mjs','globe.mjs','land.mjs']:
     shutil.copyfile(ROOT/'research-page'/asset,path.parent/asset)
  assets=['home-refinement.css','lab-refinement.css','scene-picking.mjs','workspace.css','workspace-shell.mjs','scene-annotation.mjs','style.css','interior.css','theme.css','theme.mjs','workspace-state.mjs','scene-geometry.mjs','spatial-scene.mjs','webgl-scene.mjs','app.mjs','adapter.mjs','contract-adapter.mjs','hero-controller.mjs','focus-presentation.mjs','routes.mjs','assets/cartan-logo.png','assets/cartan-home-mark.png','assets/scenes/assembly.png','assets/icons/favicon.svg','vendor/cartan/v1/fixture.json']
  assets += ['assets/cartan/'+n for n in ['cartan-hero-desktop-720p.mp4','cartan-hero-mobile-540p.mp4','cartan-hero-poster.jpg','cartan-hero-poster-mobile.jpg','cartan-hero-opening-720p.webp','cartan-hero-opening-540p.webp']]

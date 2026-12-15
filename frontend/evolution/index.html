@@ -50,11 +50,14 @@
 <div class="world" aria-hidden="true"><div class="sky"></div><div class="horizon"></div></div>
 <header>
   <a href="/" class="brand" aria-label="CARTAN home"><img src="/assets/cartan-home-mark.png" width="1096" height="466" alt="CARTAN"></a>
-  <nav aria-label="Main">
+  <nav class="views" aria-label="Observatory">
     <a href="/evolution/" data-go="evolution" aria-current="page"><svg aria-hidden="true" focusable="false"><use href="#icon-evolution"/></svg><span>Evolution</span></a>
     <a href="/evolution/?view=assembly" data-go="assembly"><svg aria-hidden="true" focusable="false"><use href="#icon-assembly"/></svg><span>Assembly</span></a>
-    <a href="/evolution/?view=laboratory" data-go="laboratory"><svg aria-hidden="true" focusable="false"><use href="#icon-laboratory"/></svg><span>Laboratory</span></a>
-    <a href="/evolution/?view=research" data-go="research"><svg aria-hidden="true" focusable="false"><use href="#icon-research"/></svg><span>Research</span></a>
+    <a href="/evolution/?view=research" data-go="research" aria-label="Observatory notes"><svg aria-hidden="true" focusable="false"><use href="#icon-explain"/></svg><span>Notes</span></a>
+  </nav>
+  <nav class="transfer" aria-label="Workspace">
+    <a href="/research/"><svg aria-hidden="true"><use href="#icon-research"/></svg><span>Research</span></a>
+    <a href="/evolution/?view=laboratory" data-go="laboratory"><svg aria-hidden="true"><use href="#icon-laboratory"/></svg><span>Laboratory</span></a>
   </nav>
   <span id="offline" role="status" hidden>Offline</span>
   <button class="film" id="film" aria-label="Play film" title="Play film"><svg aria-hidden="true" focusable="false"><use href="#icon-cinema"/></svg></button>

@@ -24,6 +24,7 @@ function site(dir) {
 }
 (async()=>{
   const [previous,next]=process.argv.slice(2).map(site);
+  const researchUpdate=next.has('/research/inspect.mjs');
   let current=previous;
   const server=http.createServer((req,res)=>{
     const row=current.get(req.url.split('?')[0]);
@@ -40,7 +41,7 @@ function site(dir) {
     ctx.setDefaultTimeout(15000);
     const p=await ctx.newPage();await p.goto(url);
     await p.waitForFunction(()=>navigator.serviceWorker.controller && document.querySelector('#value').textContent==='25.6');
-    assert.equal(await p.locator('#focus-view').count(),0);
+    assert.equal(await p.locator('#focus-view').count(),Number(fs.readFileSync(previous.get('/evolution/').file,'utf8').includes('id="focus-view"')));
     const revisions=page=>page.evaluate(async()=>(await caches.keys()).filter(k=>k.startsWith('cartan-orbit:')));
     const old=await revisions(p);assert.equal(old.length,1);
     const installation=ctx.waitForEvent('serviceworker');
@@ -51,7 +52,16 @@ function site(dir) {
     assert.equal(await p.locator('#value').textContent(),'25.6');
     const css=await p.evaluate(()=>fetch('/evolution/study.css').then(r=>r.text()));
     assert.equal(css,fs.readFileSync(previous.get('/evolution/study.css').file,'utf8'));
-    assert.equal(await p.locator('#focus-view').count(),0);
+    assert.equal(await p.locator('#focus-view').count(),Number(fs.readFileSync(previous.get('/evolution/').file,'utf8').includes('id="focus-view"')));
+    if(researchUpdate){
+      // The worker intentionally handles HTML only on navigation. Exercise
+      // a real second client while the previous study keeps control.
+      const reader=await ctx.newPage();
+      const response=await reader.goto(new URL('/research/',url).href);
+      assert.ok(response.fromServiceWorker());
+      assert.equal(await response.text(),fs.readFileSync(previous.get('/research/').file,'utf8'));
+      await reader.close();
+    }
     // Closing the final old tab triggers activation asynchronously. Wait for
     // that real lifecycle boundary before launching the installed app offline.
     const replacement=await installation;
@@ -80,6 +90,25 @@ function site(dir) {
     assert.equal(updated.length,1);assert.notEqual(old[0],updated[0]);
     await nextPage.goto(new URL('/',url).href);
     assert.equal(await nextPage.locator('.home-nav svg').count(),2);
+    if(researchUpdate){
+      await nextPage.locator('.home-nav a:first-child').click();
+      await nextPage.locator('.atlas[data-painted]').waitFor();
+      const fingerprint=()=>nextPage.locator('.earth canvas').evaluate(c=>c.toDataURL().slice(-10000));
+      const initial=await fingerprint();
+      await nextPage.locator('#rotate').press('ArrowRight');
+      await nextPage.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+      assert.notEqual(await fingerprint(),initial);
+      await nextPage.locator('[aria-label="Mission"]').click();
+      await nextPage.locator('.scanner.interactive').waitFor();
+      await nextPage.locator('[data-part=cooling]').click();
+      await nextPage.locator('[aria-label="Findings"]').click();
+      await nextPage.locator('.nominal button').click();
+      assert.equal(await nextPage.locator('#pause-value').textContent(),'68.62');
+      await nextPage.locator('[aria-label="Ground test"]').click();
+      await nextPage.locator('[data-route=separate]').click();
+      assert.equal(await nextPage.locator('.rig').getAttribute('data-path'),'separate');
+      console.log('New Research page, globe, mesh, values and thermal diagrams available without the server.');
+    }
     console.log('Confirmed a waiting update, consistent old version, offline adoption and cache rollover.',old[0].split(':').at(-1),'->',updated[0].split(':').at(-1));
   }finally{server.close();if(browser)await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
