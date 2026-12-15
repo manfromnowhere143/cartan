@@ -1,0 +1,213 @@
+{
+  "assumptions": {
+    "distance_m": 705000.0,
+    "handling_force_N": 400,
+    "handling_limit_mm": 1.0,
+    "heat_W": 100.0,
+    "intercepts": "Other residual terms set to zero only for one-at-a-time design ceilings",
+    "limit_m": 30.0,
+    "members_per_local_design": 4,
+    "modulus_Pa": 70358592182.7291,
+    "nonbulk_K_W": 0.02,
+    "repeat_days": 16,
+    "temperature_difference_K": 10.0
+  },
+  "engine_sha256": {
+    "beam.py": "ff6300cd75bc2359dbc6ee52106b7b40dbfb07163f3774af7cf558393585dd73",
+    "envelope.py": "53707af1e635ace1562b73f4e9bce2bc08e6e845c98d77673c9c50ba1a5804c2",
+    "study.py": "64340c02e0d728c97218e3c359a14e7198312665a6be5d96f02355565f04e6ea"
+  },
+  "handling_minimum_shared_width_bracket_mm": [
+    58.192845293269784,
+    58.192845293320715
+  ],
+  "original_local": {
+    "force_only_limit_N": 4.713725832235847,
+    "handling_deflection_mm": 0.24073348899171765,
+    "moment_only_limit_Nm": 0.2356862971835719,
+    "projected_m_per_N": 6.3643922170522575,
+    "projected_m_per_Nm": 127.28784133187654,
+    "solid_allows_full_unobserved_force": false,
+    "solid_force_only_limit_N": 7.983952967879144,
+    "span_mm": 100.0,
+    "width_mm": 20.0
+  },
+  "physical_assessment": {
+    "calibrated_output": "unmeasured",
+    "net_other_mass_kg": null,
+    "other_error_m": null,
+    "residual_force_N": null,
+    "residual_moment_Nm": null,
+    "status": "unresolved"
+  },
+  "reduced_shared": {
+    "mass_screens": {
+      "pgs_10um": {
+        "cap_crossing_mm": 51.903649065435346,
+        "cap_matches_force_only": true,
+        "four_witness_bulk_kg": 0.7189538461538462,
+        "mass_parity_width_mm": 24.83186858246286,
+        "max_extra_shared_kg_at_witness_parity": -0.02446734455247911,
+        "one_strap_kg": 0.13653846153846153,
+        "shared_bulk_kg": 0.7434211907063253,
+        "widest_admissible_local_mm": 24.83186858246286
+      },
+      "pgs_25um": {
+        "cap_crossing_mm": null,
+        "cap_matches_force_only": false,
+        "four_witness_bulk_kg": 0.76655,
+        "mass_parity_width_mm": 20.700258005539784,
+        "max_extra_shared_kg_at_witness_parity": 0.011229770832136273,
+        "one_strap_kg": 0.1484375,
+        "shared_bulk_kg": 0.7553202291678637,
+        "widest_admissible_local_mm": 20.700258005539784
+      }
+    },
+    "matching_local_width_bracket_mm": [
+      21.156440733448107,
+      21.156440733466297
+    ],
+    "rounded_crossing_mm": 8.865849842714871,
+    "rounded_local": {
+      "force_only_limit_N": 6.4510339980463485,
+      "handling_deflection_mm": 0.17590229195632437,
+      "moment_only_limit_Nm": 0.3225517075276526,
+      "projected_m_per_N": 4.6504172833510555,
+      "projected_m_per_Nm": 93.00834346824246,
+      "solid_allows_full_unobserved_force": false,
+      "solid_force_only_limit_N": 11.689305540271855,
+      "span_mm": 100.0,
+      "width_mm": 22.0
+    },
+    "shared": {
+      "force_only_limit_N": 5.673756182628599,
+      "handling_deflection_mm": 0.9999999999986942,
+      "moment_only_limit_Nm": 1.4184392133212802,
+      "projected_m_per_N": 5.287502499993096,
+      "projected_m_per_Nm": 21.150007499972382,
+      "solid_allows_full_unobserved_force": false,
+      "solid_force_only_limit_N": 22.889493523155096,
+      "span_mm": 500.0,
+      "width_mm": 58.192845293320715
+    }
+  },
+  "retained_shared": {
+    "mass_screens": {
+      "pgs_10um": {
+        "cap_crossing_mm": 87.19912617247367,
+        "cap_matches_force_only": true,
+        "four_witness_bulk_kg": 0.7189538461538462,
+        "mass_parity_width_mm": 27.090811965811966,
+        "max_extra_shared_kg_at_witness_parity": -0.043984615384615386,
+        "one_strap_kg": 0.13653846153846153,
+        "shared_bulk_kg": 0.7629384615384616,
+        "widest_admissible_local_mm": 27.090811965811966
+      },
+      "pgs_25um": {
+        "cap_crossing_mm": 12.401915067979598,
+        "cap_matches_force_only": true,
+        "four_witness_bulk_kg": 0.76655,
+        "mass_parity_width_mm": 22.95920138888889,
+        "max_extra_shared_kg_at_witness_parity": -0.0082875,
+        "one_strap_kg": 0.1484375,
+        "shared_bulk_kg": 0.7748375,
+        "widest_admissible_local_mm": 22.95920138888889
+      }
+    },
+    "matching_local_width_bracket_mm": [
+      21.776385395733087,
+      21.776385395751277
+    ],
+    "rounded_crossing_mm": 2.1478976457000463,
+    "rounded_local": {
+      "force_only_limit_N": 6.4510339980463485,
+      "handling_deflection_mm": 0.17590229195632437,
+      "moment_only_limit_Nm": 0.3225517075276526,
+      "projected_m_per_N": 4.6504172833510555,
+      "projected_m_per_Nm": 93.00834346824246,
+      "solid_allows_full_unobserved_force": false,
+      "solid_force_only_limit_N": 11.689305540271855,
+      "span_mm": 100.0,
+      "width_mm": 22.0
+    },
+    "shared": {
+      "force_only_limit_N": 6.238466874525975,
+      "handling_deflection_mm": 0.9094792513508868,
+      "moment_only_limit_Nm": 1.5596169029832865,
+      "projected_m_per_N": 4.808873815215942,
+      "projected_m_per_Nm": 19.23549298716564,
+      "solid_allows_full_unobserved_force": false,
+      "solid_force_only_limit_N": 25.867997831343885,
+      "span_mm": 500.0,
+      "width_mm": 60.0
+    }
+  },
+  "schema": "cartan.registration.v1",
+  "scope": "One-axis analytical screen, ideal members, no measured loads or hardware acceptance",
+  "section_trade_sha256": "dddf31f13fcc18585906068b0cf382234c9b755dd70d81c2fb767384693819c3",
+  "source_sha256": "aeb3b251cbd8bf7a0f9d588f2091453564ce0ffd1f4fe8d69c95cd33d9602755",
+  "spec_sha256": "4858e691853ca00796654287abb899a80c81d6e4e9893278416d18c6cd599bb9",
+  "variable_wall_equal_bulk": {
+    "pgs_10um": {
+      "lightest_shared_feasible_side": {
+        "bulk_kg": 0.7024732479886224,
+        "crossing_mm": 650.2832103638925,
+        "local_area_mm2": 144.74018688405215,
+        "local_handling_mm": 0.05142396564536801,
+        "local_wall_mm": 0.926066129951,
+        "shared_area_mm2": 419.21095292604514,
+        "shared_wall_mm": 1.800757780244
+      },
+      "log_ratio_derivative_lower_bound_per_m2": 3572.653191083324,
+      "lower_crossing_bracket_mm": [
+        650.2832103633946,
+        650.2832103638925
+      ],
+      "original_shared_mass": {
+        "bulk_kg": 0.7629384615384616,
+        "crossing_mm": 5169.878840714448,
+        "local_area_mm2": 200.72649572649573,
+        "local_handling_mm": 0.03777305125284533,
+        "local_wall_mm": 1.296567799776,
+        "shared_area_mm2": 464.0,
+        "shared_wall_mm": 2.0
+      }
+    },
+    "pgs_25um": {
+      "lightest_shared_feasible_side": {
+        "bulk_kg": 0.7143722864501609,
+        "crossing_mm": 258.53278885212245,
+        "local_area_mm2": 111.68730226866754,
+        "local_handling_mm": 0.06592919509284362,
+        "local_wall_mm": 0.710672006707,
+        "shared_area_mm2": 419.21095292604514,
+        "shared_wall_mm": 1.800757780244
+      },
+      "log_ratio_derivative_lower_bound_per_m2": 4804.7764710485435,
+      "lower_crossing_bracket_mm": [
+        258.53278885194555,
+        258.53278885212245
+      ],
+      "original_shared_mass": {
+        "bulk_kg": 0.7748375,
+        "crossing_mm": 821.6669567885143,
+        "local_area_mm2": 167.67361111111111,
+        "local_handling_mm": 0.04472621824287365,
+        "local_wall_mm": 1.07695592083,
+        "shared_area_mm2": 464.0,
+        "shared_wall_mm": 2.0
+      }
+    }
+  },
+  "wide_local": {
+    "force_only_limit_N": 43.93090281045821,
+    "handling_deflection_mm": 0.02583037436404298,
+    "moment_only_limit_Nm": 2.196545192450688,
+    "projected_m_per_N": 0.6828905868253222,
+    "projected_m_per_Nm": 13.657811413626765,
+    "solid_allows_full_unobserved_force": false,
+    "solid_force_only_limit_N": 127.74324748606631,
+    "span_mm": 100.0,
+    "width_mm": 40.0
+  }
+}
