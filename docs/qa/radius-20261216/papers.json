@@ -1,0 +1,65 @@
+{
+  "retrieved_utc": "2026-12-16",
+  "read_files": [
+    {
+      "url": "https://www.stsci.edu/files/live/sites/www/files/home/hst/instrumentation/acs/documentation/instrument-science-reports-isrs/_documents/isr1303.pdf",
+      "bytes": 843571,
+      "sha256": "e9687eec92c21efa838a42f6ddeb1e8ee8897e56a313a000beb549f331f2a849"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.20099",
+      "bytes": 4381590,
+      "sha256": "0b95a10c9770179ff09b9803d8bca6d702abae8cc50afff9c5f98e9352da92f6"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2102.09568",
+      "bytes": 5417161,
+      "sha256": "8eaba17ef02dd6543efb7a21717ea08f3058e4f01f13bd4cfc0cf5d3b3dd17cb"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1407.4664",
+      "bytes": 353399,
+      "sha256": "eb55fd546f09db94de743de16f1f8f0d20fa9d58b23b4a493d4f51782fe5a33d"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2006.15640",
+      "bytes": 1763063,
+      "sha256": "2ea84e22538b2be5e7e57a349332fdf83cbd0cd28a78de270a59ffd89610bdb5"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2306.06342",
+      "bytes": 2947734,
+      "sha256": "a5da210e0c3c09c0ff4f0e26d4a3bb2256c377829d62cab542d32292802a8a41"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2510.03214",
+      "bytes": 155318,
+      "sha256": "3d6ac1ab96cdd5e9805439f81dad965e8edb2c9a51252f5b389c79171fd6d0f1"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2204.12574",
+      "bytes": 10690123,
+      "sha256": "1b34e3abfc79a7a48ff7dea51497479eddcf503d13e93eb412e66c4f552a2a9d"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2205.08009",
+      "bytes": 7738836,
+      "sha256": "e8ce1fe4727908bdc9f7d2fc0e70b536b4d90091001031f8c05cceaf48332fda"
+    },
+    {
+      "url": "https://www2.isye.gatech.edu/~nemirovs/MOR_RCO_1998.pdf",
+      "bytes": 236459,
+      "sha256": "e5ee60d84bb6fa52c2c72d3ad2d689c8d9c65454629e015df03c34b36b203d96"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2610.10168",
+      "bytes": 1430228,
+      "sha256": "e2ae4b8d1feaf3c074cec18fde98655278053afb0f571c690b3673f965e26bc1"
+    },
+    {
+      "url": "https://www.zib.de/userpage/sagnol/uploads/optdes/07_equivalence_theorem.pdf",
+      "bytes": 259446,
+      "sha256": "03f4397998d688a92bfaf79ede13b2012a999d22c64dba65582808fe62c8c513"
+    }
+  ]
+}

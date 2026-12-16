@@ -1,0 +1,117 @@
+{
+  "conditional": {
+    "joint_covariance_score_problems": 55,
+    "max_standardized_design_condition": 1.8762960436318916,
+    "max_width_norm": 2.800000000191538e-07,
+    "stable_covered_chips": {
+      "1": 13,
+      "3": 8
+    }
+  },
+  "environment": {
+    "arch": "arm64",
+    "numerical_workers": 1,
+    "os": "macOS 14.4",
+    "python": "3.12.13"
+  },
+  "raw": {
+    "changed_identity_sets": 0,
+    "distinct_images": 12,
+    "fields": 6,
+    "image_instances": 32,
+    "independent_scores": 46,
+    "largest_difference_mas": 4.3655745685100555e-11,
+    "repeated_files": 65,
+    "scenarios": 16,
+    "sha256": {
+      "ic-exit/jb1603cqq.csv.gz": "0ab02f5c345e35f9d84219d04f4188c82dde519e167f8390406862d2695ed78f",
+      "ic-exit/jb1603cqq.json": "64146810e2d845af7a96c5c442e694aa423c40b69defdc205ff72b45c2b663b1",
+      "ic-exit/jb1603crq.csv.gz": "794111f73981c7d00a12eb7b3d8812e460d49194b5b9c7c84f5fba48bad47aed",
+      "ic-exit/jb1603crq.json": "4d651ebaeb9f6a362ca3ab0e03ab2343c5cf48120e5acb77f0d51a21f8cdf474",
+      "ic-inside/jb1603cqq.csv.gz": "7c9afa65464856d33245b656d11aaacee1843bb4d91cb8017ea123cceb1da53c",
+      "ic-inside/jb1603cqq.json": "368c1205ba1e3472412f70d270a82caf3bfb1c94f6c10e386edd6188ff35c7b7",
+      "ic-inside/jb1603crq.csv.gz": "6dba99f6eddbf29d275191bbb784195784d51adadc6468d6e5470fc21a4f5a9f",
+      "ic-inside/jb1603crq.json": "36318f9c1c97e813020da8e83d3eb328016e3914a772573535ce49821adc4ba3",
+      "ic-motion/jb1603cqq.csv.gz": "b12144e15997a9d4e23f530a63466e2581a897f45c7e6c8b7d31c216dc9da793",
+      "ic-motion/jb1603cqq.json": "68b9f7ad362d2409f535f5beca365c9fc72b856e015930b5b4b166db213942f4",
+      "ic-motion/jb1603crq.csv.gz": "7d60631944469eb1ae6052dda8c5167e53048a079d04e6fc2039227d920d37e4",
+      "ic-motion/jb1603crq.json": "23d0eeda1fec7016e874a6cc753ac08b75c8132fe9436da1371fcdda2104cc68",
+      "ic-zero/jb1603cqq.csv.gz": "d34fdf0818c1a692049b62b4d9dfd9e1da25648e015630b8969888d847ed3902",
+      "ic-zero/jb1603cqq.json": "a0d567a4127fc7dc1c743998f4eb0e5078bf6ea642a2d58c85c574ed6a19d633",
+      "ic-zero/jb1603crq.csv.gz": "8b944e4794d7e11ef29f21c597f5cec682f668bb538a2f3fa6f3ad24ba66921b",
+      "ic-zero/jb1603crq.json": "07ccd45d0fe6ec3ea5f6bbbbc448f05855bf65c03972e3ad3ce97e986f670a09",
+      "ic4499-branch/jb1603cqq.csv.gz": "d34fdf0818c1a692049b62b4d9dfd9e1da25648e015630b8969888d847ed3902",
+      "ic4499-branch/jb1603cqq.json": "693c530dd9aa55883ecfe639e9316f59225bbc6ad353f5349266565ea40a7ba4",
+      "ic4499-branch/jb1603crq.csv.gz": "8b944e4794d7e11ef29f21c597f5cec682f668bb538a2f3fa6f3ad24ba66921b",
+      "ic4499-branch/jb1603crq.json": "c0aa87a64cf866aa1b47aa6c3f746cbffa4e89567324bf7fcd0023404bf58251",
+      "ic4499-frame/jb1603cqq.csv.gz": "27eaff9e81172a28d870b9d06f3193bf9ae25aadff46d7f0a65c344325815145",
+      "ic4499-frame/jb1603cqq.json": "d57600530c1d68ff4ac706f2630b9f7c7425cbf4ef5927440f1e9c7656e5e2b3",
+      "ic4499-frame/jb1603crq.csv.gz": "f3d210a95fa364ca813c2bfade8baa1ca0e578b6a9d25d0980b01dec4df3972d",
+      "ic4499-frame/jb1603crq.json": "a1bfd253e6618bc201eec19566236f18719371fdcb3d77d88e8aae68e4c1784d",
+      "ngc-entry/jb1604kxq.csv.gz": "9b17f4313b8fc03cef69a3c52ec74690f6dc41ca76f4490fb91ad2a8df0474a0",
+      "ngc-entry/jb1604kxq.json": "0dd72e72a64a6786a4cac7560d83383d1c048514aaffc9db4d80cf767ad6d1c8",
+      "ngc-entry/jb1604kyq.csv.gz": "739c9296790df323dd7064ff61be6c4a9c150dd17e083ddc0442e552e9a0a2c2",
+      "ngc-entry/jb1604kyq.json": "0c4b7f73791eac2926c5306f29f68d208673d8ab625e2939cfdfd8aa6ade352b",
+      "ngc-inside/jb1604kxq.csv.gz": "bce06cab96522c2f04aa05dc72d93030365fce686715da37f32661c1aa1839d6",
+      "ngc-inside/jb1604kxq.json": "1ae9652d202d4b40170903d2cf81b3818be7913962a89e88559cdb6b2a8228ec",
+      "ngc-inside/jb1604kyq.csv.gz": "739c9296790df323dd7064ff61be6c4a9c150dd17e083ddc0442e552e9a0a2c2",
+      "ngc-inside/jb1604kyq.json": "dc081ed5d4dd8f985df1244cecb0791946aaa112f16393a5fcc24d43b114144f",
+      "ngc-motion/jb1604kxq.csv.gz": "3474865a2199e3eb271dc4595dcc0882f8d76a2aad91fa236201c373dd07b4c9",
+      "ngc-motion/jb1604kxq.json": "ac5375e1247fbe2f53bb62319d8e41bf4cc1ab60f692a323ec2d125356bb2ecd",
+      "ngc-motion/jb1604kyq.csv.gz": "dde5a55cbd0039a48ed5d91c5fcc929a8e9475bf8c9047b44e26cb571dd68a02",
+      "ngc-motion/jb1604kyq.json": "939797bda5b83bd610d2aa62d40ee89de756aa6bba5f8356646aa20e396bad16",
+      "ngc-zero/jb1604kxq.csv.gz": "e254a250799025bc653a7b10a3801b741159e202aabc47dab674d9408a20f538",
+      "ngc-zero/jb1604kxq.json": "55adadf178a0ab8aa757f14a1d23cb8c51f43e87f6a5b27eae51e3cc3820d83d",
+      "ngc-zero/jb1604kyq.csv.gz": "dde5a55cbd0039a48ed5d91c5fcc929a8e9475bf8c9047b44e26cb571dd68a02",
+      "ngc-zero/jb1604kyq.json": "77d366fef385195eaa51f14072aa45ae1feeb230e1c1f2aab80a54f3f5da09de",
+      "ngc6426-branch/jb1604kxq.csv.gz": "e254a250799025bc653a7b10a3801b741159e202aabc47dab674d9408a20f538",
+      "ngc6426-branch/jb1604kxq.json": "c9fd615f27f25ae8e19da825c6a06c566ddd86de768401e85afdd8b45240bc8b",
+      "ngc6426-branch/jb1604kyq.csv.gz": "dde5a55cbd0039a48ed5d91c5fcc929a8e9475bf8c9047b44e26cb571dd68a02",
+      "ngc6426-branch/jb1604kyq.json": "033388b5c6e153bba7b91570bb6b5e9b1d2a010c77ae1f66b1accce9efd29b90",
+      "ngc6426-frame/jb1604kxq.csv.gz": "7b1787ab78086235f8b2a61cdf45ec3e5c0978fe8d34e7276913958da6b169e6",
+      "ngc6426-frame/jb1604kxq.json": "95f662cc5cef8107c51f30269dd5aa7e3d46c0f5a2c2054b4097d801b30785a8",
+      "ngc6426-frame/jb1604kyq.csv.gz": "4a00b23b6de57628b812f9afb5d89a3fb721503de5c8d76e1188ec0cc76cded6",
+      "ngc6426-frame/jb1604kyq.json": "4d52cb019df606667925aadd7ce87a659c8b2b6995d2571ec9dd8d0e523a6acd",
+      "ngc7006-frame/jb1605iuq.csv.gz": "20577c6ffc1d25d861ac2eaccfc369b681fd50cb57b83f766ad19b5e6f5a7695",
+      "ngc7006-frame/jb1605iuq.json": "3b15b973b525f0940dce32292c3a37b5e4c6594c0463dcb03184e16a0461d926",
+      "ngc7006-frame/jb1605ivq.csv.gz": "49dcb2feadd546dd7998e3359c932d49d0a6b4e12f07b3f82ac7960b0ef0e05a",
+      "ngc7006-frame/jb1605ivq.json": "6c35d264ad0ad284ed4a90cea453895742fb9ddb3a8a58af2aeb2531d6ddf3bc",
+      "palomar15-frame/jb1606bwq.csv.gz": "d738317d51a1803dcea518664a6967b90b7a79b3e5e8274900884d0ddb2261c5",
+      "palomar15-frame/jb1606bwq.json": "a4e00fdcf28c73fa976221abebb2290cdab136ad1a061fc9b4c8e20512788029",
+      "palomar15-frame/jb1606bxq.csv.gz": "e17da6b158908819044ab3c311957320f3e3cc755b6f7af73f949e1827284d0f",
+      "palomar15-frame/jb1606bxq.json": "5e0a35dbc8f18a98790aa0113e99d05ee0d50d2924f85699995988ff1e864544",
+      "pyxis-frame/jb1601g8q.csv.gz": "dfecd16496bfd2f959c7f9cd2f505139cf9f80e5454143d9efe919515157e231",
+      "pyxis-frame/jb1601g8q.json": "622b4fb3a10cc69675823bd4b71727ea2694c0ace4056854af4d01c07b0705aa",
+      "pyxis-frame/jb1601g9q.csv.gz": "64b113fa3c1211a18e9935a2df5aba0bfa900b529aaf1d095d50feabcab48fe2",
+      "pyxis-frame/jb1601g9q.json": "dce21b1cb933fc528db3aed5520c66498d0726539c97188ef0231246c98f5503",
+      "ruprecht106-frame/jb1602ttq.csv.gz": "87e9cd07500c2640e19205b7f72253f6b74a4db9499e8ddc6f22bb1705ba5a64",
+      "ruprecht106-frame/jb1602ttq.json": "aed00e5654930dce9c9c37c95df6dba97b9b12c38ccb7423500cd6834bbc8d27",
+      "ruprecht106-frame/jb1602tuq.csv.gz": "e370f97ae66c29f94a41eb5d2da3d048cf60d56f26b5544b3c875181214add9a",
+      "ruprecht106-frame/jb1602tuq.json": "3bd1446489fc66458e3834116110a707b05d6291b4a8962ece6a6f3a93f5b4e0",
+      "summary.json": "4ef2b84e5ff75e5f9e27278441b1495ee607ba860d5132171daaabf7b9e5a9f0"
+    }
+  },
+  "runs": {
+    "evidence": {
+      "elapsed_s": 1.53,
+      "peak_rss_bytes": 265158656
+    },
+    "fixed": {
+      "elapsed_s": 2.73,
+      "peak_rss_bytes": 317079552
+    },
+    "pixels": {
+      "elapsed_s": 31.4,
+      "peak_rss_bytes": 554532864
+    },
+    "refit": {
+      "elapsed_s": 2.91,
+      "peak_rss_bytes": 378175488
+    },
+    "sites": {
+      "elapsed_s": 6.74,
+      "peak_rss_bytes": 393330688
+    }
+  },
+  "science_revision": "9ec85468a7bc4ed0ff0d190d56e0767abc46e38a"
+}

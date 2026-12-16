@@ -1,5 +1,16 @@
 # CARTAN session handoff
 
+## Catalogue uncertainty and image acceptance · 16 December 2026
+
+[ADR-021](../research/decisions/ADR-021.md) and the [full replays](../research/successor/decision-radius/README.md)
+showed a change from failure to acceptance in NGC 6426 and the reverse
+in IC 4499. The smallest demonstrated distance was 1.274445. Fixing
+matches gives a tight conditional bound. Rematching leaves the global
+minimum open. Seek independent north positions for the two pivotal
+stars and retain the outer checks. Physical qualification remains open.
+[Checkpoint](../memory/checkpoints/research-20261216T0747Z-radius.md) ·
+[Verification](qa/radius-20261216/REVIEW.md)
+
 ## Imaging after repair · 16 December 2026
 
 [ADR-019](../research/decisions/ADR-019.md) tested [35 Hubble exposures](../research/successor/servicing/README.md).

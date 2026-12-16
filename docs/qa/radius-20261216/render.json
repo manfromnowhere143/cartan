@@ -1,0 +1,57 @@
+{
+  "browser": "Chrome/159.0.8154.60",
+  "mermaid_titles_and_descriptions": 12,
+  "pages": [
+    {
+      "bounds": [
+        [
+          1012,
+          35.28125
+        ],
+        [
+          1012,
+          50.140625
+        ],
+        [
+          1012,
+          56.21875
+        ],
+        [
+          1012,
+          46.296875
+        ]
+      ],
+      "equations": 4,
+      "images": [],
+      "math_errors": false,
+      "status": 200,
+      "url": "https://github.com/manfromnowhere143/cartan/blob/9ec85468a7bc4ed0ff0d190d56e0767abc46e38a/research/successor/decision-radius/METHOD.md"
+    },
+    {
+      "bounds": [],
+      "equations": 0,
+      "images": [
+        [
+          "A change in one star\u2019s motion takes NGC 6426 from 32.564 to 24.874 mas and IC 4499 from 19.501 to 25.113 mas. Separate changes across the catalogue require less total distance.",
+          1160,
+          535
+        ],
+        [
+          "On the first detector, the pivotal NGC 6426 check is near the lower edge and the IC 4499 check is in the interior.",
+          1160,
+          555
+        ]
+      ],
+      "math_errors": false,
+      "status": 200,
+      "url": "https://github.com/manfromnowhere143/cartan/blob/9ec85468a7bc4ed0ff0d190d56e0767abc46e38a/research/successor/decision-radius/README.md"
+    }
+  ],
+  "progression": {
+    "desc": "After repair, test both detectors, the search and the exposure clock. A catalogue change reversed two field decisions in separate replays. Delivery and recovery still require an independent trial.",
+    "error": false,
+    "title": "From a physical change to a verified image decision",
+    "viewBox": "-36 -36 680 2408"
+  },
+  "revision": "9ec85468a7bc4ed0ff0d190d56e0767abc46e38a"
+}

@@ -1,6 +1,9 @@
 # CARTAN memory
 
-Latest research · [Images after a physical repair](checkpoints/research-20261216T0713Z-servicing.md).
+Latest research · [Catalogue uncertainty and timed field decisions](checkpoints/research-20261216T0747Z-radius.md).
+ADR-021, both directions of reversal, conditional distance bounds and the next independent measurement.
+
+Earlier research · [Images after a physical repair](checkpoints/research-20261216T0713Z-servicing.md).
 ADR-019 and ADR-020, 35 exposures, simultaneous detector checks and calibration uncertainty.
 
 Earlier research · [Image calibration and unreliable references](checkpoints/research-20261215T2120Z-exposures.md).
