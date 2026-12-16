@@ -1,5 +1,14 @@
 # CARTAN research
 
+[ADR-021](decisions/ADR-021.md) · 16 December 2026 ·
+[Can a catalogue change the acceptance decision?](successor/decision-radius/README.md)
+
+The smallest demonstrated change to a timed field decision had
+distance 1.274445 in the catalogue model. Separate replays found
+changes in both directions. Exact bounds apply under fixed associations.
+A separate calculation identifies a single position component that
+could confirm each measured verdict under explicit assumptions.
+
 [ADR-019](decisions/ADR-019.md) · [ADR-020](decisions/ADR-020.md) · 16 December 2026 ·
 [When could a repaired camera supply a checkable image?](successor/servicing/README.md)
 

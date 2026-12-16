@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="535" viewBox="0 0 1160 535" role="img" aria-labelledby="title desc">
+<title id="title">One star can change the field decision</title><desc id="desc">Maximum coordinate error over both chips. A motion-only change admits NGC 6426 and rejects IC 4499. A distinct minimum-distance search finds smaller reversals.</desc>
+<rect width="100%" height="100%" fill="#fff"/><g font-family="Arial, sans-serif">
+<text x="35" y="53" font-size="32" font-weight="700" fill="#103145" text-anchor="start">One star can change the field decision</text>
+<text x="35" y="90" font-size="20" font-weight="400" fill="#456171" text-anchor="start">Same images and 900 s clock  ·  Change only one star’s proper motion in each field  ·  Lower error is better</text>
+<rect x="268" y="140" width="400" height="216" fill="#e6f3ee"/>
+<rect x="668" y="140" width="400" height="216" fill="#fff2e9"/>
+<path d="M268 140 L268 362" stroke="#c7d8dc" fill="none"/>
+<text x="268" y="388" font-size="18" font-weight="400" fill="#103145" text-anchor="middle">15</text>
+<path d="M468 140 L468 362" stroke="#c7d8dc" fill="none"/>
+<text x="468" y="388" font-size="18" font-weight="400" fill="#103145" text-anchor="middle">20</text>
+<path d="M668 140 L668 362" stroke="#456171" fill="none"/>
+<text x="668" y="388" font-size="18" font-weight="700" fill="#103145" text-anchor="middle">25</text>
+<path d="M868 140 L868 362" stroke="#c7d8dc" fill="none"/>
+<text x="868" y="388" font-size="18" font-weight="400" fill="#103145" text-anchor="middle">30</text>
+<path d="M1068 140 L1068 362" stroke="#c7d8dc" fill="none"/>
+<text x="1068" y="388" font-size="18" font-weight="400" fill="#103145" text-anchor="middle">35</text>
+<text x="668" y="128" font-size="19" font-weight="700" fill="#103145" text-anchor="middle">25 mas limit</text>
+<text x="35" y="192" font-size="24" font-weight="700" fill="#103145" text-anchor="start">NGC 6426</text>
+<text x="35" y="220" font-size="19" font-weight="400" fill="#456171" text-anchor="start">Fail to pass</text>
+<path d="M970.5781313514744 195H662.9451113514078" stroke="#103145" stroke-width="3"/>
+<circle cx="970.5781313514744" cy="195" r="8" stroke="#ac411c" stroke-width="4" fill="white"/>
+<path d="M662.9451113514078 195l18 -11v22z" fill="#006e70"/>
+<text x="970.5781313514744" y="175" font-size="18" font-weight="700" fill="#103145" text-anchor="middle">Original 32.564</text>
+<text x="662.9451113514078" y="229" font-size="18" font-weight="700" fill="#103145" text-anchor="middle">Changed 24.874</text>
+<text x="35" y="300" font-size="24" font-weight="700" fill="#103145" text-anchor="start">IC 4499</text>
+<text x="35" y="328" font-size="19" font-weight="400" fill="#456171" text-anchor="start">Pass to fail</text>
+<path d="M448.03948262834456 303H672.519274628401" stroke="#103145" stroke-width="3"/>
+<circle cx="448.03948262834456" cy="303" r="8" stroke="#006e70" stroke-width="4" fill="white"/>
+<path d="M672.519274628401 303l-18 -11v22z" fill="#ac411c"/>
+<text x="448.03948262834456" y="283" font-size="18" font-weight="700" fill="#103145" text-anchor="middle">Original 19.501</text>
+<text x="672.519274628401" y="337" font-size="18" font-weight="700" fill="#103145" text-anchor="middle">Changed 25.113</text>
+<text x="668" y="419" font-size="18" font-weight="400" fill="#456171" text-anchor="middle">Largest absolute check error across the two detectors (mas)</text>
+<path d="M35 440 L1125 440" stroke="#c7d8dc" fill="none"/>
+<text x="35" y="476" font-size="22" font-weight="700" fill="#103145" text-anchor="start">NGC 6426   ·   1.274445 norm units</text>
+<text x="595" y="476" font-size="22" font-weight="700" fill="#103145" text-anchor="start">IC 4499   ·   1.816670 norm units</text>
+<text x="35" y="510" font-size="18" font-weight="400" fill="#456171" text-anchor="start">Smallest flips found in separate full-catalogue replays. These are upper bounds on distance, with no probability attached.</text>
+</g></svg>

@@ -1,5 +1,16 @@
 # CARTAN research priorities
 
+## Which independent position can resolve the decision? · 16 December 2026
+
+[ADR-021](decisions/ADR-021.md) narrows the [next observation](successor/decision-radius/README.md).
+First seek a position independent of the Gaia reduction for each of the
+two pivotal stars. Require the epoch, frame tie, identity and total
+error bound. For a separate coverage test Pyxis lacks one outer check
+on chip 2. Check whether any suitable independent observation exists.
+Neither a new fit using the same sources nor an assumed edge value can
+answer those questions. Compare the time and cost with reacquisition.
+Preserve independent confirmation and recovery before retirement.
+
 ## Can a deliberate check exposure earn its time? · 16 December 2026
 
 [The six-field study](successor/servicing/README.md) provides a real

@@ -20,6 +20,7 @@ advantage remain research questions. No physical prototype or flight capability
 is established by these artifacts.
 
 [Founding architecture](research/decisions/ADR-009.md) ·
+[Catalogue uncertainty and acceptance](research/successor/decision-radius/README.md) ·
 [Post-repair images](research/successor/servicing/README.md) ·
 [Acquisition decision](research/decisions/ADR-020.md) ·
 [Missing and unreliable references](research/successor/reference-loss/README.md) ·
@@ -63,6 +64,7 @@ experiment is an instrument for this research, not the limit of the architecture
 
 | Work | Finding or decision | Engineering consequence |
 |---|---|---|
+| [Can the catalogue change an acceptance decision?](research/successor/decision-radius/README.md) | Replaying the same images with plausible changes to stellar motions reversed the trial decision in each direction. | Seek an independent position for each decisive star before collecting more images against the same catalogue. |
 | [Images after a repair](research/successor/servicing/README.md) | In 35 Hubble exposures of six star clusters, three supported a check across both detectors at once. In 12 of 15 individually covered chip cases, shifts within the catalogue sensitivity test could reverse which calibration led. | Budget independent checks across the field and time to restore service before releasing the incumbent. |
 | [Individual Hubble images](research/successor/exposure-replay/README.md) | Wider reference spacing improved the worst prediction in 19 of 21 model comparisons and only 9 of the same 21 image comparisons. Another 39 cases lacked the required evidence. | Keep both layouts available. Record which stars can actually be used and where the correction can be checked. |
 | [Missing and unreliable references](research/successor/reference-loss/README.md) | One missing reference and one wrong report can leave a regular nine-point grid with no uniform quadratic error bound. An irregular design restores a finite bound at high sensitivity to error. | Check both whether the field can be identified and how much ordinary error can grow. A single correction cannot authorize the handover. |
@@ -89,6 +91,17 @@ trial 25 milliarcsecond limit within 900 seconds using an ordinary image
 correction. Another missed the error limit. For four fields the pair of
 detectors never supplied enough evidence to decide. Exposure end leaves
 processing and recovery time unmeasured.
+
+[ADR-021](research/decisions/ADR-021.md) asks how much the catalogue
+would have to change to alter those decisions. Repeating the entire
+measurement with a change to just one star’s proper motion brought
+NGC 6426 inside the limit. A separate change took IC 4499 outside.
+These are sensitivity tests on real images. The true sky errors remain
+unknown. The [independent check calculation](research/successor/decision-radius/README.md)
+identifies the two stars and the precision needed to confirm each
+verdict if their positions agree with the catalogue.
+
+[![One star’s motion changes the NGC 6426 maximum from 32.564 to 24.874 mas. A separate change moves IC 4499 from 19.501 to 25.113 mas.](research/successor/decision-radius/decisions.svg)](research/successor/decision-radius/README.md)
 
 The [search experiment](research/decisions/ADR-020.md) illustrates the
 difference between finding more stars and checking the whole field. In
@@ -1039,8 +1052,8 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: From a physical change to a checkable image
-    accDescr: Models and Hubble images lead to two checks after repair. Measure when both detectors have enough reference stars and whether a search stopped at its own boundary. Delivery and recovery still require an independent trial.
+    accTitle: From a physical change to a verified image decision
+    accDescr: After repair, test both detectors, the search and the exposure clock. A catalogue change reversed two field decisions in separate replays. Delivery and recovery still require an independent trial.
     M["ADR-009 · Mission<br/>Gain useful capabilities<br/>after launch"]
     M --> R["Imaging · 008 and 010<br/>What must the next<br/>image deliver?"]
     M --> J["Renewal · 011 and 012<br/>Can the next change<br/>still be completed?"]
@@ -1058,8 +1071,9 @@ flowchart TB
     G --> T
     T --> S["ADR-020 · Acquisition<br/>Did the search stop<br/>at its own boundary?"]
     T --> L["Observation clock<br/>How much time remains<br/>after the exposure?"]
-    S --> C["Independent service trial<br/>Can we deliver on time<br/>and still recover?"]
-    L --> C
+    S --> U["ADR-021 · Decision<br/>Two field verdicts<br/>can reverse"]
+    L --> U
+    U --> C["Independent service trial<br/>Can we deliver on time<br/>and still recover?"]
     C --> Y["If sufficient<br/>Compare field coverage,<br/>blur and full cost"]
     C --> N["If insufficient<br/>Measure joint rotation<br/>and optical drift"]
     Y -.-> P["Proposed sequence<br/>Renew support, recover<br/>and deliver an upgrade"]
@@ -1069,12 +1083,13 @@ flowchart TB
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
     class M,R,J,F model;
-    class B,H,I,E,G,T,S,L evidence;
+    class B,H,I,E,G,T,S,L,U evidence;
     class A,K,C open;
     class Y,N,P future;
 ```
 
-[Full-size diagram](docs/qa/servicing-20261216/progression.svg) · [PNG](docs/qa/servicing-20261216/progression.png) ·
+[Full-size diagram](docs/qa/radius-20261216/progression.svg) · [PNG](docs/qa/radius-20261216/progression.png) ·
+[ADR-020 progression](docs/qa/servicing-20261216/progression.svg) ·
 [ADR-018 progression](docs/qa/exposures-20261215/progression.svg) ·
 [ADR-016 progression](docs/qa/calibration-20261215/progression.svg) ·
 [ADR-015 progression](docs/qa/registration-20261215/progression.svg) ·
@@ -1093,6 +1108,10 @@ successful software check. Recovery, safety, mass, power, engineering effort and
 economic benefit remain unmeasured.
 
 ## Reproduction
+
+[Replay the decision changes](backend/decision_radius/README.md) offline
+or start again from the public images. The study retains integer bounds,
+separate numerical refits and the catalogue changes for every trial.
 
 [Recompute the post-repair study](backend/servicing/README.md) from the
 retained positions. The two offline runs test calibration sensitivity and
@@ -1188,6 +1207,7 @@ Architecture decisions [001](research/decisions/ADR-001.md),
 [018](research/decisions/ADR-018.md) distinguishes known losses from undetected errors and bounds the ambiguity they leave.
 [019](research/decisions/ADR-019.md) checks the timing and accuracy of images from six fields after a physical repair.
 [020](research/decisions/ADR-020.md) tests whether to extend a search near its boundary.
+[021](research/decisions/ADR-021.md) measures the catalogue change needed to reverse a timed decision.
 The independent [foundations decision](research/foundations/renewal-boundaries/DECISION.md)
 defines the deadline investigation without selecting a new physical architecture.
 The [inverse-design decision](research/foundations/inverse-renewal/DECISION.md)

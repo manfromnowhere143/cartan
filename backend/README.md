@@ -8,11 +8,17 @@ The offline studies cover [abstract exchange](#bounded-abstract-verification),
 [image registration](../research/successor/image-registration/README.md),
 [calibration transfer](../research/successor/calibration-transfer/README.md),
 [exposure replay](exposures/README.md),
-[reference loss](reference_loss/README.md) and
-[images after servicing](servicing/README.md).
+[reference loss](reference_loss/README.md),
+[images after servicing](servicing/README.md) and
+[absolute decision stability](decision_radius/README.md).
 Read the [current research index](../research/README.md) for results.
 
 ## After a repair
+
+[Reproduce ADR-021](decision_radius/README.md) to check the decision
+distance with fixed matches and to replay epoch perturbations through
+the original extractor. The retained measurement tables support a
+separate offline refit.
 
 [Replay both post-repair studies](servicing/README.md). The first follows
 the same catalogue errors through two plate fits and checks both chips
