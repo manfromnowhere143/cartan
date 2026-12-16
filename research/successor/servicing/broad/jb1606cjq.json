@@ -1,0 +1,83 @@
+{
+  "chips": [
+    {
+      "chip": 2,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "reason": "no reliable coarse shift",
+      "search": {
+        "mode": [
+          4,
+          -15
+        ],
+        "peak": 7,
+        "runner_up": 1,
+        "search_px": 40,
+        "support": 7
+      },
+      "selection": {
+        "catalog_excluded": 2,
+        "eligible": 27,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.0684189039687747e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 155,
+        "outside_margin": 18
+      },
+      "state": "unavailable",
+      "unaligned": "IDC_4bb1536cj"
+    },
+    {
+      "chip": 1,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "reason": "no reliable coarse shift",
+      "search": {
+        "mode": [
+          5,
+          -16
+        ],
+        "peak": 15,
+        "runner_up": 2,
+        "search_px": 40,
+        "support": 15
+      },
+      "selection": {
+        "catalog_excluded": 2,
+        "eligible": 37,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.0743455751613829e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 143,
+        "outside_margin": 20
+      },
+      "state": "unavailable",
+      "unaligned": "IDC_4bb1536cj"
+    }
+  ],
+  "field": "PALOMAR15",
+  "fits_bytes": 168448320,
+  "fits_sha256": "177a6fdb6f4888761d6f90338d3917b7632fd6da193dc3c6a1437f6ead0db6e4",
+  "gaia": "cc8c972037f296df02cc7bb4213ecb04de48bb4d5ce52b71942aee82a8d00802",
+  "gzip_bytes": 114778449,
+  "gzip_sha256": "a91027ff18128e32b0fffcfc3e783f477bb9e90fb8cdbf1aad8ff1a45f1871a2",
+  "headers": {
+    "APERTURE": "WFCENTER",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-15",
+    "EXPEND": 55120.33324997,
+    "EXPSTART": 55120.32687229,
+    "IDCTAB": "jref$4bb1536cj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": 4.0,
+    "POSTARG2": -4.0,
+    "QUALITY": ""
+  },
+  "name": "jb1606cjq",
+  "program": 11586,
+  "protocol": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "search_policy": "broad",
+  "table_sha256": "a86daa314bb54cc4fb10c26acb56b68821857e9a2b36503d9a392450ef7746ca",
+  "window_protocol": "2657b2c5135a07ce415ca9fd72ffeb00a26e876d01642970cb82bec9c9b8f1e5"
+}

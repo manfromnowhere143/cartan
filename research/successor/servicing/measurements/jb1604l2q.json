@@ -1,0 +1,137 @@
+{
+  "chips": [
+    {
+      "audit": {
+        "delivered_max_mas": 2.063386567182096e-07,
+        "idc_max_mas": 3.197442310920451e-08,
+        "refits_px": [
+          9.67656887951307e-09,
+          5.8714704209705815e-09
+        ]
+      },
+      "chip": 2,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "accepted": 3,
+        "distance": 31,
+        "faint": 12,
+        "flagged": 11,
+        "plateau": 1
+      },
+      "matches": {
+        "reference": {
+          "accepted": 1,
+          "distance": 94,
+          "faint": 15,
+          "flagged": 24,
+          "plateau": 15,
+          "shape": 2
+        },
+        "score": {
+          "accepted": 1,
+          "distance": 40,
+          "faint": 4,
+          "flagged": 9,
+          "plateau": 3,
+          "shape": 1
+        }
+      },
+      "search": {
+        "search_px": 8,
+        "support": 37
+      },
+      "selection": {
+        "catalog_excluded": 1,
+        "eligible": 209,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 7.993605777301127e-08,
+        "not_isolated": 0,
+        "outside_linear_guard": 433,
+        "outside_margin": 112
+      },
+      "shift": [
+        -7.998955096678969,
+        7.978556674827587
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    },
+    {
+      "audit": {
+        "delivered_max_mas": 7.993605777301127e-09,
+        "idc_max_mas": 2.238209617644316e-08,
+        "refits_px": [
+          5.165247785043903e-09
+        ]
+      },
+      "chip": 1,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "accepted": 3,
+        "distance": 15,
+        "faint": 14,
+        "flagged": 21
+      },
+      "matches": {
+        "reference": {
+          "distance": 72,
+          "faint": 13,
+          "flagged": 17,
+          "plateau": 12,
+          "shape": 2
+        },
+        "score": {
+          "accepted": 1,
+          "distance": 36,
+          "faint": 3,
+          "flagged": 10,
+          "plateau": 3
+        }
+      },
+      "search": {
+        "search_px": 8,
+        "support": 21
+      },
+      "selection": {
+        "catalog_excluded": 1,
+        "eligible": 169,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 7.673861546209083e-08,
+        "not_isolated": 0,
+        "outside_linear_guard": 479,
+        "outside_margin": 106
+      },
+      "shift": [
+        -8.088319847521689,
+        7.986381667070418
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    }
+  ],
+  "field": "NGC6426",
+  "fits_bytes": 168448320,
+  "fits_sha256": "1b9feb0959906143228870d878c9d0cdb19bff347b1a325fb03c59305bfc3f7f",
+  "gaia": "e4f604d5421cdc4537763165344b1d96a0487683087792a8516d83ea129ed5c6",
+  "gzip_bytes": 115972819,
+  "gzip_sha256": "05bef3d63a16ce65fa16590492d5a9a1ea289c7b5da417e1885edb7de3cfb757",
+  "headers": {
+    "APERTURE": "WFCENTER",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-20",
+    "EXPEND": 55047.62493812,
+    "EXPSTART": 55047.61913896,
+    "IDCTAB": "jref$4bb1536cj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": 0.0,
+    "POSTARG2": 0.0,
+    "QUALITY": ""
+  },
+  "name": "jb1604l2q",
+  "program": 11586,
+  "protocol": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "table_sha256": "2029679fb83446b711c644624f5d41f45f555ad13a43a37e87e96109a310f567"
+}

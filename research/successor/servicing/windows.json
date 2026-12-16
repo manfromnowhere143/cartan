@@ -1,0 +1,6265 @@
+{
+  "design_field": "NGC6426",
+  "fields": {
+    "IC4499": {
+      "boundary": {
+        "broad_calls": 0,
+        "by_900s": true,
+        "covered": [
+          "jb1603cqq",
+          "jb1603d1q"
+        ],
+        "first_25mas": {
+          "clocks": {
+            "3600": {
+              "margin_s": 3538.98432,
+              "state": "in_window"
+            },
+            "900": {
+              "margin_s": 838.98432,
+              "state": "in_window"
+            }
+          },
+          "end_s": 61.01568,
+          "first": "jb1603cqq",
+          "state": "observed"
+        },
+        "missing": []
+      },
+      "broad": {
+        "broad_calls": 10,
+        "by_900s": true,
+        "covered": [
+          "jb1603cqq",
+          "jb1603d1q"
+        ],
+        "first_25mas": {
+          "clocks": {
+            "3600": {
+              "margin_s": 3538.98432,
+              "state": "in_window"
+            },
+            "900": {
+              "margin_s": 838.98432,
+              "state": "in_window"
+            }
+          },
+          "end_s": 61.01568,
+          "first": "jb1603cqq",
+          "state": "observed"
+        },
+        "missing": []
+      },
+      "original": {
+        "broad_calls": 0,
+        "by_900s": true,
+        "covered": [
+          "jb1603cqq",
+          "jb1603d1q"
+        ],
+        "first_25mas": {
+          "clocks": {
+            "3600": {
+              "margin_s": 3538.98432,
+              "state": "in_window"
+            },
+            "900": {
+              "margin_s": 838.98432,
+              "state": "in_window"
+            }
+          },
+          "end_s": 61.01568,
+          "first": "jb1603cqq",
+          "state": "observed"
+        },
+        "missing": []
+      }
+    },
+    "NGC6426": {
+      "boundary": {
+        "broad_calls": 10,
+        "by_900s": false,
+        "covered": [
+          "jb1604kxq"
+        ],
+        "first_25mas": {
+          "state": "above_tolerance"
+        },
+        "missing": []
+      },
+      "broad": {
+        "broad_calls": 10,
+        "by_900s": false,
+        "covered": [
+          "jb1604kxq"
+        ],
+        "first_25mas": {
+          "state": "above_tolerance"
+        },
+        "missing": []
+      },
+      "original": {
+        "broad_calls": 3,
+        "by_900s": false,
+        "covered": [
+          "jb1604kxq"
+        ],
+        "first_25mas": {
+          "state": "above_tolerance"
+        },
+        "missing": []
+      }
+    },
+    "NGC7006": {
+      "boundary": {
+        "broad_calls": 0,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      },
+      "broad": {
+        "broad_calls": 10,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      },
+      "original": {
+        "broad_calls": 0,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      }
+    },
+    "PALOMAR15": {
+      "boundary": {
+        "broad_calls": 20,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      },
+      "broad": {
+        "broad_calls": 20,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      },
+      "original": {
+        "broad_calls": 20,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      }
+    },
+    "PYXIS": {
+      "boundary": {
+        "broad_calls": 1,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      },
+      "broad": {
+        "broad_calls": 10,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      },
+      "original": {
+        "broad_calls": 1,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      }
+    },
+    "RUPRECHT106": {
+      "boundary": {
+        "broad_calls": 0,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      },
+      "broad": {
+        "broad_calls": 10,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      },
+      "original": {
+        "broad_calls": 0,
+        "by_900s": false,
+        "covered": [],
+        "first_25mas": {
+          "state": "no_coverage"
+        },
+        "missing": []
+      }
+    }
+  },
+  "images": [
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 25,
+            "outer_checks": 3,
+            "quadrants": [
+              11,
+              9,
+              4,
+              1
+            ],
+            "radius": 40,
+            "references": 39,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 32.56445328378686,
+                "median": 2.1929395311599365,
+                "outer": 32.56445328378686,
+                "p90": 10.837912775378209
+              }
+            },
+            "shift": [
+              -15.335770130496257,
+              9.066480655827277
+            ],
+            "state": "covered",
+            "support": 80
+          },
+          "2": {
+            "check_stars": 20,
+            "outer_checks": 2,
+            "quadrants": [
+              2,
+              1,
+              10,
+              7
+            ],
+            "radius": 40,
+            "references": 40,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 8.38245895410364,
+                "median": 3.32547042270744,
+                "outer": 8.38245895410364,
+                "p90": 6.208656808450179
+              }
+            },
+            "shift": [
+              -15.31886045301701,
+              8.797448713950203
+            ],
+            "state": "covered",
+            "support": 78
+          }
+        },
+        "control": {
+          "accepted": 45,
+          "attempted": 114,
+          "displaced": 0,
+          "passed": true,
+          "searched": 114
+        },
+        "end_mjd": 55047.60213701,
+        "field": "NGC6426",
+        "index": 0,
+        "name": "jb1604kxq",
+        "start_mjd": 55047.60160414,
+        "state": "covered"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 25,
+            "outer_checks": 3,
+            "quadrants": [
+              11,
+              9,
+              4,
+              1
+            ],
+            "radius": 40,
+            "references": 39,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 32.56445328378686,
+                "median": 2.1929395311599365,
+                "outer": 32.56445328378686,
+                "p90": 10.837912775378209
+              }
+            },
+            "shift": [
+              -15.335770130496257,
+              9.066480655827277
+            ],
+            "state": "covered",
+            "support": 80
+          },
+          "2": {
+            "check_stars": 20,
+            "outer_checks": 2,
+            "quadrants": [
+              2,
+              1,
+              10,
+              7
+            ],
+            "radius": 40,
+            "references": 40,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 8.38245895410364,
+                "median": 3.32547042270744,
+                "outer": 8.38245895410364,
+                "p90": 6.208656808450179
+              }
+            },
+            "shift": [
+              -15.31886045301701,
+              8.797448713950203
+            ],
+            "state": "covered",
+            "support": 78
+          }
+        },
+        "control": {
+          "accepted": 45,
+          "attempted": 114,
+          "displaced": 0,
+          "passed": true,
+          "searched": 114
+        },
+        "end_mjd": 55047.60213701,
+        "field": "NGC6426",
+        "index": 0,
+        "name": "jb1604kxq",
+        "start_mjd": 55047.60160414,
+        "state": "covered"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 25,
+            "outer_checks": 3,
+            "quadrants": [
+              11,
+              9,
+              4,
+              1
+            ],
+            "radius": 40,
+            "references": 39,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 32.56445328378686,
+                "median": 2.1929395311599365,
+                "outer": 32.56445328378686,
+                "p90": 10.837912775378209
+              }
+            },
+            "shift": [
+              -15.335770130496257,
+              9.066480655827277
+            ],
+            "state": "covered",
+            "support": 80
+          },
+          "2": {
+            "check_stars": 20,
+            "outer_checks": 2,
+            "quadrants": [
+              2,
+              1,
+              10,
+              7
+            ],
+            "radius": 40,
+            "references": 40,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 8.38245895410364,
+                "median": 3.32547042270744,
+                "outer": 8.38245895410364,
+                "p90": 6.208656808450179
+              }
+            },
+            "shift": [
+              -15.31886045301701,
+              8.797448713950203
+            ],
+            "state": "covered",
+            "support": 78
+          }
+        },
+        "control": {
+          "accepted": 45,
+          "attempted": 114,
+          "displaced": 0,
+          "passed": true,
+          "searched": 114
+        },
+        "end_mjd": 55047.60213701,
+        "field": "NGC6426",
+        "index": 0,
+        "name": "jb1604kxq",
+        "start_mjd": 55047.60160414,
+        "state": "covered"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 17,
+            "outer_checks": 2,
+            "quadrants": [
+              8,
+              7,
+              2,
+              0
+            ],
+            "radius": 40,
+            "references": 25,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 32.07753103431969,
+                "median": 6.2470839528759825,
+                "outer": 32.07753103431969,
+                "p90": 16.26925187150264
+              }
+            },
+            "shift": [
+              -15.243451130525955,
+              9.13880000060037
+            ],
+            "state": "partial",
+            "support": 53
+          },
+          "2": {
+            "check_stars": 15,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              0,
+              6,
+              7
+            ],
+            "radius": 40,
+            "references": 28,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.113989416986442,
+                "median": 2.8170952297368785,
+                "outer": 10.113989416986442,
+                "p90": 5.884213634656044
+              }
+            },
+            "shift": [
+              -15.283433806940593,
+              8.765594754055854
+            ],
+            "state": "partial",
+            "support": 57
+          }
+        },
+        "control": {
+          "accepted": 32,
+          "attempted": 114,
+          "displaced": 2,
+          "passed": true,
+          "searched": 114
+        },
+        "end_mjd": 55047.60954442,
+        "field": "NGC6426",
+        "index": 1,
+        "name": "jb1604kyq",
+        "start_mjd": 55047.60374525,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 17,
+            "outer_checks": 2,
+            "quadrants": [
+              8,
+              7,
+              2,
+              0
+            ],
+            "radius": 40,
+            "references": 25,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 32.07753103431969,
+                "median": 6.2470839528759825,
+                "outer": 32.07753103431969,
+                "p90": 16.26925187150264
+              }
+            },
+            "shift": [
+              -15.243451130525955,
+              9.13880000060037
+            ],
+            "state": "partial",
+            "support": 53
+          },
+          "2": {
+            "check_stars": 15,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              0,
+              6,
+              7
+            ],
+            "radius": 40,
+            "references": 28,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.113989416986442,
+                "median": 2.8170952297368785,
+                "outer": 10.113989416986442,
+                "p90": 5.884213634656044
+              }
+            },
+            "shift": [
+              -15.283433806940593,
+              8.765594754055854
+            ],
+            "state": "partial",
+            "support": 57
+          }
+        },
+        "control": {
+          "accepted": 32,
+          "attempted": 114,
+          "displaced": 2,
+          "passed": true,
+          "searched": 114
+        },
+        "end_mjd": 55047.60954442,
+        "field": "NGC6426",
+        "index": 1,
+        "name": "jb1604kyq",
+        "start_mjd": 55047.60374525,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 1,
+            "outer_checks": 0,
+            "quadrants": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "radius": 8,
+            "references": 1,
+            "shift": [
+              -7.965556774312972,
+              7.951684891279456
+            ],
+            "state": "insufficient",
+            "support": 27
+          },
+          "2": {
+            "check_stars": 0,
+            "outer_checks": 0,
+            "quadrants": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radius": 8,
+            "references": 0,
+            "shift": [
+              -8.167145382555859,
+              7.944539419388548
+            ],
+            "state": "insufficient",
+            "support": 29
+          }
+        },
+        "control": {
+          "accepted": 1,
+          "attempted": 114,
+          "displaced": 5,
+          "passed": false,
+          "searched": 114
+        },
+        "end_mjd": 55047.60954442,
+        "field": "NGC6426",
+        "index": 1,
+        "name": "jb1604kyq",
+        "start_mjd": 55047.60374525,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 19,
+            "outer_checks": 1,
+            "quadrants": [
+              9,
+              5,
+              2,
+              3
+            ],
+            "radius": 40,
+            "references": 23,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.203470246378856,
+                "median": 6.601154247935483,
+                "outer": 4.130757074115536,
+                "p90": 12.16492860253129
+              }
+            },
+            "shift": [
+              -15.022456329279976,
+              8.968064987595447
+            ],
+            "state": "partial",
+            "support": 44
+          },
+          "2": {
+            "check_stars": 16,
+            "outer_checks": 1,
+            "quadrants": [
+              3,
+              0,
+              4,
+              9
+            ],
+            "radius": 40,
+            "references": 32,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 33.11818255310209,
+                "median": 5.124863320361328,
+                "outer": 33.11818255310209,
+                "p90": 11.593123843928879
+              }
+            },
+            "shift": [
+              -15.325771789891405,
+              8.806524404862216
+            ],
+            "state": "partial",
+            "support": 60
+          }
+        },
+        "control": {
+          "accepted": 35,
+          "attempted": 112,
+          "displaced": 3,
+          "passed": true,
+          "searched": 112
+        },
+        "end_mjd": 55047.61724109,
+        "field": "NGC6426",
+        "index": 2,
+        "name": "jb1604l0q",
+        "start_mjd": 55047.61144192,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 19,
+            "outer_checks": 1,
+            "quadrants": [
+              9,
+              5,
+              2,
+              3
+            ],
+            "radius": 40,
+            "references": 23,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.203470246378856,
+                "median": 6.601154247935483,
+                "outer": 4.130757074115536,
+                "p90": 12.16492860253129
+              }
+            },
+            "shift": [
+              -15.022456329279976,
+              8.968064987595447
+            ],
+            "state": "partial",
+            "support": 44
+          },
+          "2": {
+            "check_stars": 16,
+            "outer_checks": 1,
+            "quadrants": [
+              3,
+              0,
+              4,
+              9
+            ],
+            "radius": 40,
+            "references": 32,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 33.11818255310209,
+                "median": 5.124863320361328,
+                "outer": 33.11818255310209,
+                "p90": 11.593123843928879
+              }
+            },
+            "shift": [
+              -15.325771789891405,
+              8.806524404862216
+            ],
+            "state": "partial",
+            "support": 60
+          }
+        },
+        "control": {
+          "accepted": 35,
+          "attempted": 112,
+          "displaced": 3,
+          "passed": true,
+          "searched": 112
+        },
+        "end_mjd": 55047.61724109,
+        "field": "NGC6426",
+        "index": 2,
+        "name": "jb1604l0q",
+        "start_mjd": 55047.61144192,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 1,
+            "outer_checks": 0,
+            "quadrants": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "radius": 8,
+            "references": 0,
+            "shift": [
+              -8.028589408675089,
+              8.108017771235666
+            ],
+            "state": "insufficient",
+            "support": 24
+          },
+          "2": {
+            "check_stars": 0,
+            "outer_checks": 0,
+            "quadrants": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "radius": 8,
+            "references": 0,
+            "shift": [
+              -8.004885255473994,
+              7.926263482627775
+            ],
+            "state": "insufficient",
+            "support": 26
+          }
+        },
+        "control": {
+          "accepted": 1,
+          "attempted": 112,
+          "displaced": 6,
+          "passed": false,
+          "searched": 112
+        },
+        "end_mjd": 55047.61724109,
+        "field": "NGC6426",
+        "index": 2,
+        "name": "jb1604l0q",
+        "start_mjd": 55047.61144192,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 11,
+            "outer_checks": 0,
+            "quadrants": [
+              5,
+              3,
+              1,
+              2
+            ],
+            "radius": 40,
+            "references": 26,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.718343911456031,
+                "median": 5.361090702084766,
+                "outer": null,
+                "p90": 8.88344108638421
+              }
+            },
+            "shift": [
+              -15.199700861113797,
+              9.14733536877577
+            ],
+            "state": "partial",
+            "support": 43
+          },
+          "2": {
+            "check_stars": 17,
+            "outer_checks": 0,
+            "quadrants": [
+              4,
+              3,
+              3,
+              7
+            ],
+            "radius": 40,
+            "references": 31,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.742470699577098,
+                "median": 4.60641978323838,
+                "outer": null,
+                "p90": 6.503077561642203
+              }
+            },
+            "shift": [
+              -15.373714457640972,
+              8.881955441854046
+            ],
+            "state": "partial",
+            "support": 60
+          }
+        },
+        "control": {
+          "accepted": 28,
+          "attempted": 111,
+          "displaced": 4,
+          "passed": false,
+          "searched": 111
+        },
+        "end_mjd": 55047.62493812,
+        "field": "NGC6426",
+        "index": 3,
+        "name": "jb1604l2q",
+        "start_mjd": 55047.61913896,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 11,
+            "outer_checks": 0,
+            "quadrants": [
+              5,
+              3,
+              1,
+              2
+            ],
+            "radius": 40,
+            "references": 26,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.718343911456031,
+                "median": 5.361090702084766,
+                "outer": null,
+                "p90": 8.88344108638421
+              }
+            },
+            "shift": [
+              -15.199700861113797,
+              9.14733536877577
+            ],
+            "state": "partial",
+            "support": 43
+          },
+          "2": {
+            "check_stars": 17,
+            "outer_checks": 0,
+            "quadrants": [
+              4,
+              3,
+              3,
+              7
+            ],
+            "radius": 40,
+            "references": 31,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.742470699577098,
+                "median": 4.60641978323838,
+                "outer": null,
+                "p90": 6.503077561642203
+              }
+            },
+            "shift": [
+              -15.373714457640972,
+              8.881955441854046
+            ],
+            "state": "partial",
+            "support": 60
+          }
+        },
+        "control": {
+          "accepted": 28,
+          "attempted": 111,
+          "displaced": 4,
+          "passed": false,
+          "searched": 111
+        },
+        "end_mjd": 55047.62493812,
+        "field": "NGC6426",
+        "index": 3,
+        "name": "jb1604l2q",
+        "start_mjd": 55047.61913896,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 1,
+            "outer_checks": 0,
+            "quadrants": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "radius": 8,
+            "references": 0,
+            "shift": [
+              -8.088319847521689,
+              7.986381667070418
+            ],
+            "state": "insufficient",
+            "support": 21
+          },
+          "2": {
+            "check_stars": 1,
+            "outer_checks": 0,
+            "quadrants": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "radius": 8,
+            "references": 1,
+            "shift": [
+              -7.998955096678969,
+              7.978556674827587
+            ],
+            "state": "insufficient",
+            "support": 37
+          }
+        },
+        "control": {
+          "accepted": 2,
+          "attempted": 111,
+          "displaced": 6,
+          "passed": false,
+          "searched": 111
+        },
+        "end_mjd": 55047.62493812,
+        "field": "NGC6426",
+        "index": 3,
+        "name": "jb1604l2q",
+        "start_mjd": 55047.61913896,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 13,
+            "outer_checks": 1,
+            "quadrants": [
+              5,
+              4,
+              3,
+              1
+            ],
+            "radius": 40,
+            "references": 18,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.85878057255104,
+                "median": 4.28543246298068,
+                "outer": 1.2115919884454343,
+                "p90": 7.938935274367397
+              }
+            },
+            "shift": [
+              -15.225387711192752,
+              9.190777653772102
+            ],
+            "state": "partial",
+            "support": 32
+          },
+          "2": {
+            "check_stars": 14,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              4,
+              2,
+              6
+            ],
+            "radius": 40,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 12.807862081418534,
+                "median": 3.912295936836017,
+                "outer": null,
+                "p90": 9.045380763856524
+              }
+            },
+            "shift": [
+              -15.13002021023658,
+              8.726923829030284
+            ],
+            "state": "partial",
+            "support": 59
+          }
+        },
+        "control": {
+          "accepted": 27,
+          "attempted": 109,
+          "displaced": 2,
+          "passed": true,
+          "searched": 109
+        },
+        "end_mjd": 55047.63263479,
+        "field": "NGC6426",
+        "index": 4,
+        "name": "jb1604l4q",
+        "start_mjd": 55047.62683562,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 13,
+            "outer_checks": 1,
+            "quadrants": [
+              5,
+              4,
+              3,
+              1
+            ],
+            "radius": 40,
+            "references": 18,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.85878057255104,
+                "median": 4.28543246298068,
+                "outer": 1.2115919884454343,
+                "p90": 7.938935274367397
+              }
+            },
+            "shift": [
+              -15.225387711192752,
+              9.190777653772102
+            ],
+            "state": "partial",
+            "support": 32
+          },
+          "2": {
+            "check_stars": 14,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              4,
+              2,
+              6
+            ],
+            "radius": 40,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 12.807862081418534,
+                "median": 3.912295936836017,
+                "outer": null,
+                "p90": 9.045380763856524
+              }
+            },
+            "shift": [
+              -15.13002021023658,
+              8.726923829030284
+            ],
+            "state": "partial",
+            "support": 59
+          }
+        },
+        "control": {
+          "accepted": 27,
+          "attempted": 109,
+          "displaced": 2,
+          "passed": true,
+          "searched": 109
+        },
+        "end_mjd": 55047.63263479,
+        "field": "NGC6426",
+        "index": 4,
+        "name": "jb1604l4q",
+        "start_mjd": 55047.62683562,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 13,
+            "outer_checks": 1,
+            "quadrants": [
+              5,
+              4,
+              3,
+              1
+            ],
+            "radius": 40,
+            "references": 18,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.85878057255104,
+                "median": 4.28543246298068,
+                "outer": 1.2115919884454343,
+                "p90": 7.938935274367397
+              }
+            },
+            "shift": [
+              -15.225387711192752,
+              9.190777653772102
+            ],
+            "state": "partial",
+            "support": 32
+          },
+          "2": {
+            "check_stars": 2,
+            "outer_checks": 1,
+            "quadrants": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "radius": 8,
+            "references": 0,
+            "shift": [
+              -7.985895098072888,
+              8.064450019329797
+            ],
+            "state": "insufficient",
+            "support": 35
+          }
+        },
+        "control": {
+          "accepted": 15,
+          "attempted": 109,
+          "displaced": 5,
+          "passed": false,
+          "searched": 109
+        },
+        "end_mjd": 55047.63263479,
+        "field": "NGC6426",
+        "index": 4,
+        "name": "jb1604l4q",
+        "start_mjd": 55047.62683562,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 32,
+            "outer_checks": 1,
+            "quadrants": [
+              16,
+              12,
+              1,
+              3
+            ],
+            "radius": 8,
+            "references": 53,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.366888941483921,
+                "median": 3.3187570241198046,
+                "outer": 0.4721591973429895,
+                "p90": 10.282670478249203
+              }
+            },
+            "shift": [
+              1.1169551198245244,
+              -2.979597259460718
+            ],
+            "state": "partial",
+            "support": 110
+          },
+          "2": {
+            "check_stars": 18,
+            "outer_checks": 1,
+            "quadrants": [
+              1,
+              3,
+              8,
+              6
+            ],
+            "radius": 8,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.241610782219823,
+                "median": 2.8678723793236713,
+                "outer": 2.047072577101062,
+                "p90": 7.699031128910475
+              }
+            },
+            "shift": [
+              1.0154517888471446,
+              -2.9168094019078126
+            ],
+            "state": "partial",
+            "support": 76
+          }
+        },
+        "control": {
+          "accepted": 50,
+          "attempted": 137,
+          "displaced": 0,
+          "passed": true,
+          "searched": 137
+        },
+        "end_mjd": 55109.66080775,
+        "field": "NGC7006",
+        "index": 0,
+        "name": "jb1605iuq",
+        "start_mjd": 55109.66027488,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 32,
+            "outer_checks": 1,
+            "quadrants": [
+              16,
+              12,
+              1,
+              3
+            ],
+            "radius": 40,
+            "references": 53,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.366888941483921,
+                "median": 3.3187570241198046,
+                "outer": 0.4721591973429895,
+                "p90": 10.282670478249203
+              }
+            },
+            "shift": [
+              1.1169551198245244,
+              -2.979597259460718
+            ],
+            "state": "partial",
+            "support": 110
+          },
+          "2": {
+            "check_stars": 18,
+            "outer_checks": 1,
+            "quadrants": [
+              1,
+              3,
+              8,
+              6
+            ],
+            "radius": 40,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.241610782219823,
+                "median": 2.8678723793236713,
+                "outer": 2.047072577101062,
+                "p90": 7.699031128910475
+              }
+            },
+            "shift": [
+              1.0172845875824805,
+              -2.919398240660712
+            ],
+            "state": "partial",
+            "support": 77
+          }
+        },
+        "control": {
+          "accepted": 50,
+          "attempted": 137,
+          "displaced": 0,
+          "passed": true,
+          "searched": 137
+        },
+        "end_mjd": 55109.66080775,
+        "field": "NGC7006",
+        "index": 0,
+        "name": "jb1605iuq",
+        "start_mjd": 55109.66027488,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 32,
+            "outer_checks": 1,
+            "quadrants": [
+              16,
+              12,
+              1,
+              3
+            ],
+            "radius": 8,
+            "references": 53,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.366888941483921,
+                "median": 3.3187570241198046,
+                "outer": 0.4721591973429895,
+                "p90": 10.282670478249203
+              }
+            },
+            "shift": [
+              1.1169551198245244,
+              -2.979597259460718
+            ],
+            "state": "partial",
+            "support": 110
+          },
+          "2": {
+            "check_stars": 18,
+            "outer_checks": 1,
+            "quadrants": [
+              1,
+              3,
+              8,
+              6
+            ],
+            "radius": 8,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.241610782219823,
+                "median": 2.8678723793236713,
+                "outer": 2.047072577101062,
+                "p90": 7.699031128910475
+              }
+            },
+            "shift": [
+              1.0154517888471446,
+              -2.9168094019078126
+            ],
+            "state": "partial",
+            "support": 76
+          }
+        },
+        "control": {
+          "accepted": 50,
+          "attempted": 137,
+          "displaced": 0,
+          "passed": true,
+          "searched": 137
+        },
+        "end_mjd": 55109.66080775,
+        "field": "NGC7006",
+        "index": 0,
+        "name": "jb1605iuq",
+        "start_mjd": 55109.66027488,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 26,
+            "outer_checks": 1,
+            "quadrants": [
+              16,
+              7,
+              2,
+              1
+            ],
+            "radius": 8,
+            "references": 38,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.739646034649923,
+                "median": 4.662627407695254,
+                "outer": 8.005283176811645,
+                "p90": 13.292947403819198
+              }
+            },
+            "shift": [
+              1.0277021311969747,
+              -2.898968435836366
+            ],
+            "state": "partial",
+            "support": 70
+          },
+          "2": {
+            "check_stars": 14,
+            "outer_checks": 1,
+            "quadrants": [
+              1,
+              3,
+              5,
+              5
+            ],
+            "radius": 8,
+            "references": 28,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 9.889027894922037,
+                "median": 3.4045716842892944,
+                "outer": 3.7904779136297293,
+                "p90": 8.47650676023739
+              }
+            },
+            "shift": [
+              1.050602920438223,
+              -2.8266020995831695
+            ],
+            "state": "partial",
+            "support": 45
+          }
+        },
+        "control": {
+          "accepted": 40,
+          "attempted": 137,
+          "displaced": 4,
+          "passed": false,
+          "searched": 137
+        },
+        "end_mjd": 55109.66827293,
+        "field": "NGC7006",
+        "index": 1,
+        "name": "jb1605ivq",
+        "start_mjd": 55109.66241599,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 26,
+            "outer_checks": 1,
+            "quadrants": [
+              16,
+              7,
+              2,
+              1
+            ],
+            "radius": 40,
+            "references": 38,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.739646034649923,
+                "median": 4.662627407695254,
+                "outer": 8.005283176811645,
+                "p90": 13.292947403819198
+              }
+            },
+            "shift": [
+              1.0277021311969747,
+              -2.898968435836366
+            ],
+            "state": "partial",
+            "support": 70
+          },
+          "2": {
+            "check_stars": 14,
+            "outer_checks": 1,
+            "quadrants": [
+              1,
+              3,
+              5,
+              5
+            ],
+            "radius": 40,
+            "references": 28,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 9.889027894922037,
+                "median": 3.4045716842892944,
+                "outer": 3.7904779136297293,
+                "p90": 8.47650676023739
+              }
+            },
+            "shift": [
+              1.050602920438223,
+              -2.8266020995831695
+            ],
+            "state": "partial",
+            "support": 45
+          }
+        },
+        "control": {
+          "accepted": 40,
+          "attempted": 137,
+          "displaced": 4,
+          "passed": false,
+          "searched": 137
+        },
+        "end_mjd": 55109.66827293,
+        "field": "NGC7006",
+        "index": 1,
+        "name": "jb1605ivq",
+        "start_mjd": 55109.66241599,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 26,
+            "outer_checks": 1,
+            "quadrants": [
+              16,
+              7,
+              2,
+              1
+            ],
+            "radius": 8,
+            "references": 38,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.739646034649923,
+                "median": 4.662627407695254,
+                "outer": 8.005283176811645,
+                "p90": 13.292947403819198
+              }
+            },
+            "shift": [
+              1.0277021311969747,
+              -2.898968435836366
+            ],
+            "state": "partial",
+            "support": 70
+          },
+          "2": {
+            "check_stars": 14,
+            "outer_checks": 1,
+            "quadrants": [
+              1,
+              3,
+              5,
+              5
+            ],
+            "radius": 8,
+            "references": 28,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 9.889027894922037,
+                "median": 3.4045716842892944,
+                "outer": 3.7904779136297293,
+                "p90": 8.47650676023739
+              }
+            },
+            "shift": [
+              1.050602920438223,
+              -2.8266020995831695
+            ],
+            "state": "partial",
+            "support": 45
+          }
+        },
+        "control": {
+          "accepted": 40,
+          "attempted": 137,
+          "displaced": 4,
+          "passed": false,
+          "searched": 137
+        },
+        "end_mjd": 55109.66827293,
+        "field": "NGC7006",
+        "index": 1,
+        "name": "jb1605ivq",
+        "start_mjd": 55109.66241599,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 23,
+            "outer_checks": 0,
+            "quadrants": [
+              15,
+              5,
+              2,
+              1
+            ],
+            "radius": 8,
+            "references": 31,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 54.42299398021896,
+                "median": 3.8924882865831023,
+                "outer": null,
+                "p90": 14.207341982689831
+              }
+            },
+            "shift": [
+              0.9241446079618498,
+              -3.0248752632743248
+            ],
+            "state": "partial",
+            "support": 64
+          },
+          "2": {
+            "check_stars": 12,
+            "outer_checks": 2,
+            "quadrants": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "radius": 8,
+            "references": 24,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 9.69341121560501,
+                "median": 3.96243056878302,
+                "outer": 9.69341121560501,
+                "p90": 6.978155615195829
+              }
+            },
+            "shift": [
+              1.0727108652149582,
+              -3.0151434392680585
+            ],
+            "state": "covered",
+            "support": 41
+          }
+        },
+        "control": {
+          "accepted": 35,
+          "attempted": 136,
+          "displaced": 3,
+          "passed": true,
+          "searched": 136
+        },
+        "end_mjd": 55109.67602775,
+        "field": "NGC7006",
+        "index": 2,
+        "name": "jb1605jcq",
+        "start_mjd": 55109.67017081,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 23,
+            "outer_checks": 0,
+            "quadrants": [
+              15,
+              5,
+              2,
+              1
+            ],
+            "radius": 40,
+            "references": 31,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 54.42299398021896,
+                "median": 3.8924882865831023,
+                "outer": null,
+                "p90": 14.207341982689831
+              }
+            },
+            "shift": [
+              0.9241446079618498,
+              -3.0248752632743248
+            ],
+            "state": "partial",
+            "support": 64
+          },
+          "2": {
+            "check_stars": 12,
+            "outer_checks": 2,
+            "quadrants": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "radius": 40,
+            "references": 24,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 9.69341121560501,
+                "median": 3.96243056878302,
+                "outer": 9.69341121560501,
+                "p90": 6.978155615195829
+              }
+            },
+            "shift": [
+              1.0790969692184262,
+              -3.0129284724091576
+            ],
+            "state": "covered",
+            "support": 42
+          }
+        },
+        "control": {
+          "accepted": 35,
+          "attempted": 136,
+          "displaced": 3,
+          "passed": true,
+          "searched": 136
+        },
+        "end_mjd": 55109.67602775,
+        "field": "NGC7006",
+        "index": 2,
+        "name": "jb1605jcq",
+        "start_mjd": 55109.67017081,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 23,
+            "outer_checks": 0,
+            "quadrants": [
+              15,
+              5,
+              2,
+              1
+            ],
+            "radius": 8,
+            "references": 31,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 54.42299398021896,
+                "median": 3.8924882865831023,
+                "outer": null,
+                "p90": 14.207341982689831
+              }
+            },
+            "shift": [
+              0.9241446079618498,
+              -3.0248752632743248
+            ],
+            "state": "partial",
+            "support": 64
+          },
+          "2": {
+            "check_stars": 12,
+            "outer_checks": 2,
+            "quadrants": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "radius": 8,
+            "references": 24,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 9.69341121560501,
+                "median": 3.96243056878302,
+                "outer": 9.69341121560501,
+                "p90": 6.978155615195829
+              }
+            },
+            "shift": [
+              1.0727108652149582,
+              -3.0151434392680585
+            ],
+            "state": "covered",
+            "support": 41
+          }
+        },
+        "control": {
+          "accepted": 35,
+          "attempted": 136,
+          "displaced": 3,
+          "passed": true,
+          "searched": 136
+        },
+        "end_mjd": 55109.67602775,
+        "field": "NGC7006",
+        "index": 2,
+        "name": "jb1605jcq",
+        "start_mjd": 55109.67017081,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 21,
+            "outer_checks": 2,
+            "quadrants": [
+              13,
+              6,
+              1,
+              1
+            ],
+            "radius": 8,
+            "references": 32,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 54.670800935229636,
+                "median": 5.757439542518114,
+                "outer": 10.605535843416874,
+                "p90": 14.879983912960597
+              }
+            },
+            "shift": [
+              1.0112202105289043,
+              -2.948199748376858
+            ],
+            "state": "covered",
+            "support": 54
+          },
+          "2": {
+            "check_stars": 10,
+            "outer_checks": 1,
+            "quadrants": [
+              1,
+              2,
+              4,
+              3
+            ],
+            "radius": 8,
+            "references": 17,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 13.496793207893234,
+                "median": 3.7810362276868545,
+                "outer": 4.8365602851663425,
+                "p90": 7.8822443378811595
+              }
+            },
+            "shift": [
+              0.9987299595227341,
+              -2.7543357013880723
+            ],
+            "state": "partial",
+            "support": 35
+          }
+        },
+        "control": {
+          "accepted": 31,
+          "attempted": 138,
+          "displaced": 6,
+          "passed": false,
+          "searched": 138
+        },
+        "end_mjd": 55109.68378256,
+        "field": "NGC7006",
+        "index": 3,
+        "name": "jb1605jeq",
+        "start_mjd": 55109.67792525,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 21,
+            "outer_checks": 2,
+            "quadrants": [
+              13,
+              6,
+              1,
+              1
+            ],
+            "radius": 40,
+            "references": 32,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 54.670800935229636,
+                "median": 5.757439542518114,
+                "outer": 10.605535843416874,
+                "p90": 14.879983912960597
+              }
+            },
+            "shift": [
+              1.0112202105289043,
+              -2.948199748376858
+            ],
+            "state": "covered",
+            "support": 54
+          },
+          "2": {
+            "check_stars": 10,
+            "outer_checks": 1,
+            "quadrants": [
+              1,
+              2,
+              4,
+              3
+            ],
+            "radius": 40,
+            "references": 17,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 13.496793207893234,
+                "median": 3.7810362276868545,
+                "outer": 4.8365602851663425,
+                "p90": 7.8822443378811595
+              }
+            },
+            "shift": [
+              0.9744717773564844,
+              -2.746118991795811
+            ],
+            "state": "partial",
+            "support": 36
+          }
+        },
+        "control": {
+          "accepted": 31,
+          "attempted": 138,
+          "displaced": 6,
+          "passed": false,
+          "searched": 138
+        },
+        "end_mjd": 55109.68378256,
+        "field": "NGC7006",
+        "index": 3,
+        "name": "jb1605jeq",
+        "start_mjd": 55109.67792525,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 21,
+            "outer_checks": 2,
+            "quadrants": [
+              13,
+              6,
+              1,
+              1
+            ],
+            "radius": 8,
+            "references": 32,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 54.670800935229636,
+                "median": 5.757439542518114,
+                "outer": 10.605535843416874,
+                "p90": 14.879983912960597
+              }
+            },
+            "shift": [
+              1.0112202105289043,
+              -2.948199748376858
+            ],
+            "state": "covered",
+            "support": 54
+          },
+          "2": {
+            "check_stars": 10,
+            "outer_checks": 1,
+            "quadrants": [
+              1,
+              2,
+              4,
+              3
+            ],
+            "radius": 8,
+            "references": 17,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 13.496793207893234,
+                "median": 3.7810362276868545,
+                "outer": 4.8365602851663425,
+                "p90": 7.8822443378811595
+              }
+            },
+            "shift": [
+              0.9987299595227341,
+              -2.7543357013880723
+            ],
+            "state": "partial",
+            "support": 35
+          }
+        },
+        "control": {
+          "accepted": 31,
+          "attempted": 138,
+          "displaced": 6,
+          "passed": false,
+          "searched": 138
+        },
+        "end_mjd": 55109.68378256,
+        "field": "NGC7006",
+        "index": 3,
+        "name": "jb1605jeq",
+        "start_mjd": 55109.67792525,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 11,
+            "outer_checks": 1,
+            "quadrants": [
+              5,
+              4,
+              2,
+              0
+            ],
+            "radius": 8,
+            "references": 22,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 26.683509090069492,
+                "median": 4.872364624607144,
+                "outer": 26.683509090069492,
+                "p90": 5.740246651002963
+              }
+            },
+            "shift": [
+              1.1575302963616423,
+              -2.797205591094894
+            ],
+            "state": "partial",
+            "support": 49
+          },
+          "2": {
+            "check_stars": 12,
+            "outer_checks": 2,
+            "quadrants": [
+              1,
+              4,
+              3,
+              4
+            ],
+            "radius": 8,
+            "references": 22,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 38.44986659794813,
+                "median": 2.5644023028580705,
+                "outer": 4.4363959230704495,
+                "p90": 9.685139510948375
+              }
+            },
+            "shift": [
+              0.9144822237403787,
+              -2.815530683275483
+            ],
+            "state": "covered",
+            "support": 33
+          }
+        },
+        "control": {
+          "accepted": 23,
+          "attempted": 133,
+          "displaced": 4,
+          "passed": false,
+          "searched": 133
+        },
+        "end_mjd": 55109.69153701,
+        "field": "NGC7006",
+        "index": 4,
+        "name": "jb1605jgq",
+        "start_mjd": 55109.68568006,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 11,
+            "outer_checks": 1,
+            "quadrants": [
+              5,
+              4,
+              2,
+              0
+            ],
+            "radius": 40,
+            "references": 22,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 26.683509090069492,
+                "median": 4.872364624607144,
+                "outer": 26.683509090069492,
+                "p90": 5.740246651002963
+              }
+            },
+            "shift": [
+              1.1575302963616423,
+              -2.797205591094894
+            ],
+            "state": "partial",
+            "support": 49
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 34
+          }
+        },
+        "control": {
+          "accepted": 11,
+          "attempted": 65,
+          "displaced": 0,
+          "passed": true,
+          "searched": 65
+        },
+        "end_mjd": 55109.69153701,
+        "field": "NGC7006",
+        "index": 4,
+        "name": "jb1605jgq",
+        "start_mjd": 55109.68568006,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 11,
+            "outer_checks": 1,
+            "quadrants": [
+              5,
+              4,
+              2,
+              0
+            ],
+            "radius": 8,
+            "references": 22,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 26.683509090069492,
+                "median": 4.872364624607144,
+                "outer": 26.683509090069492,
+                "p90": 5.740246651002963
+              }
+            },
+            "shift": [
+              1.1575302963616423,
+              -2.797205591094894
+            ],
+            "state": "partial",
+            "support": 49
+          },
+          "2": {
+            "check_stars": 12,
+            "outer_checks": 2,
+            "quadrants": [
+              1,
+              4,
+              3,
+              4
+            ],
+            "radius": 8,
+            "references": 22,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 38.44986659794813,
+                "median": 2.5644023028580705,
+                "outer": 4.4363959230704495,
+                "p90": 9.685139510948375
+              }
+            },
+            "shift": [
+              0.9144822237403787,
+              -2.815530683275483
+            ],
+            "state": "covered",
+            "support": 33
+          }
+        },
+        "control": {
+          "accepted": 23,
+          "attempted": 133,
+          "displaced": 4,
+          "passed": false,
+          "searched": 133
+        },
+        "end_mjd": 55109.69153701,
+        "field": "NGC7006",
+        "index": 4,
+        "name": "jb1605jgq",
+        "start_mjd": 55109.68568006,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 14,
+            "outer_checks": 3,
+            "quadrants": [
+              5,
+              3,
+              3,
+              3
+            ],
+            "radius": 8,
+            "references": 20,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 4.317881081311498,
+                "median": 2.435325358848786,
+                "outer": 3.7462530289631104,
+                "p90": 3.8080678026817623
+              }
+            },
+            "shift": [
+              -0.7315557023798647,
+              -5.300324195831166
+            ],
+            "state": "covered",
+            "support": 37
+          },
+          "2": {
+            "check_stars": 10,
+            "outer_checks": 1,
+            "quadrants": [
+              4,
+              2,
+              2,
+              2
+            ],
+            "radius": 8,
+            "references": 19,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 7.590592855995055,
+                "median": 2.811912724047943,
+                "outer": 7.590592855995055,
+                "p90": 4.494722715103125
+              }
+            },
+            "shift": [
+              -1.0464637747022607,
+              -4.940325106883392
+            ],
+            "state": "partial",
+            "support": 31
+          }
+        },
+        "control": {
+          "accepted": 24,
+          "attempted": 57,
+          "displaced": 0,
+          "passed": true,
+          "searched": 58
+        },
+        "end_mjd": 55115.6164096,
+        "field": "PYXIS",
+        "index": 0,
+        "name": "jb1601g8q",
+        "start_mjd": 55115.61581895,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 14,
+            "outer_checks": 3,
+            "quadrants": [
+              5,
+              3,
+              3,
+              3
+            ],
+            "radius": 40,
+            "references": 20,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 4.317881081311498,
+                "median": 2.435325358848786,
+                "outer": 3.7462530289631104,
+                "p90": 3.8080678026817623
+              }
+            },
+            "shift": [
+              -0.7315557023798647,
+              -5.300324195831166
+            ],
+            "state": "covered",
+            "support": 37
+          },
+          "2": {
+            "check_stars": 10,
+            "outer_checks": 1,
+            "quadrants": [
+              4,
+              2,
+              2,
+              2
+            ],
+            "radius": 40,
+            "references": 19,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 7.590592855995055,
+                "median": 2.811912724047943,
+                "outer": 7.590592855995055,
+                "p90": 4.494722715103125
+              }
+            },
+            "shift": [
+              -1.0464637747022607,
+              -4.940325106883392
+            ],
+            "state": "partial",
+            "support": 31
+          }
+        },
+        "control": {
+          "accepted": 24,
+          "attempted": 57,
+          "displaced": 0,
+          "passed": true,
+          "searched": 58
+        },
+        "end_mjd": 55115.6164096,
+        "field": "PYXIS",
+        "index": 0,
+        "name": "jb1601g8q",
+        "start_mjd": 55115.61581895,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 14,
+            "outer_checks": 3,
+            "quadrants": [
+              5,
+              3,
+              3,
+              3
+            ],
+            "radius": 8,
+            "references": 20,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 4.317881081311498,
+                "median": 2.435325358848786,
+                "outer": 3.7462530289631104,
+                "p90": 3.8080678026817623
+              }
+            },
+            "shift": [
+              -0.7315557023798647,
+              -5.300324195831166
+            ],
+            "state": "covered",
+            "support": 37
+          },
+          "2": {
+            "check_stars": 10,
+            "outer_checks": 1,
+            "quadrants": [
+              4,
+              2,
+              2,
+              2
+            ],
+            "radius": 8,
+            "references": 19,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 7.590592855995055,
+                "median": 2.811912724047943,
+                "outer": 7.590592855995055,
+                "p90": 4.494722715103125
+              }
+            },
+            "shift": [
+              -1.0464637747022607,
+              -4.940325106883392
+            ],
+            "state": "partial",
+            "support": 31
+          }
+        },
+        "control": {
+          "accepted": 24,
+          "attempted": 57,
+          "displaced": 0,
+          "passed": true,
+          "searched": 58
+        },
+        "end_mjd": 55115.6164096,
+        "field": "PYXIS",
+        "index": 0,
+        "name": "jb1601g8q",
+        "start_mjd": 55115.61581895,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 6,
+            "outer_checks": 2,
+            "quadrants": [
+              0,
+              2,
+              2,
+              2
+            ],
+            "radius": 8,
+            "references": 12,
+            "shift": [
+              -0.7876111820539791,
+              -5.357142818833722
+            ],
+            "state": "insufficient",
+            "support": 26
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 19
+          }
+        },
+        "control": {
+          "accepted": 6,
+          "attempted": 34,
+          "displaced": 1,
+          "passed": false,
+          "searched": 35
+        },
+        "end_mjd": 55115.62401405,
+        "field": "PYXIS",
+        "index": 1,
+        "name": "jb1601g9q",
+        "start_mjd": 55115.61801784,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 6,
+            "outer_checks": 2,
+            "quadrants": [
+              0,
+              2,
+              2,
+              2
+            ],
+            "radius": 40,
+            "references": 12,
+            "shift": [
+              -0.7876111820539791,
+              -5.357142818833722
+            ],
+            "state": "insufficient",
+            "support": 26
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 19
+          }
+        },
+        "control": {
+          "accepted": 6,
+          "attempted": 34,
+          "displaced": 1,
+          "passed": false,
+          "searched": 35
+        },
+        "end_mjd": 55115.62401405,
+        "field": "PYXIS",
+        "index": 1,
+        "name": "jb1601g9q",
+        "start_mjd": 55115.61801784,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 6,
+            "outer_checks": 2,
+            "quadrants": [
+              0,
+              2,
+              2,
+              2
+            ],
+            "radius": 8,
+            "references": 12,
+            "shift": [
+              -0.7876111820539791,
+              -5.357142818833722
+            ],
+            "state": "insufficient",
+            "support": 26
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 19
+          }
+        },
+        "control": {
+          "accepted": 6,
+          "attempted": 34,
+          "displaced": 1,
+          "passed": false,
+          "searched": 35
+        },
+        "end_mjd": 55115.62401405,
+        "field": "PYXIS",
+        "index": 1,
+        "name": "jb1601g9q",
+        "start_mjd": 55115.61801784,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 9,
+            "outer_checks": 3,
+            "quadrants": [
+              1,
+              2,
+              3,
+              3
+            ],
+            "radius": 8,
+            "references": 14,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 4.944878391776001,
+                "median": 3.2537209094298305,
+                "outer": 4.140012750853202,
+                "p90": 4.300985879037762
+              }
+            },
+            "shift": [
+              -0.710960415593263,
+              -5.100359182270523
+            ],
+            "state": "covered",
+            "support": 24
+          },
+          "2": {
+            "check_stars": 3,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              1,
+              0,
+              0
+            ],
+            "radius": 8,
+            "references": 9,
+            "shift": [
+              -0.7213813787335539,
+              -4.907106199625105
+            ],
+            "state": "insufficient",
+            "support": 20
+          }
+        },
+        "control": {
+          "accepted": 12,
+          "attempted": 60,
+          "displaced": 1,
+          "passed": true,
+          "searched": 60
+        },
+        "end_mjd": 55115.63190738,
+        "field": "PYXIS",
+        "index": 2,
+        "name": "jb1601gbq",
+        "start_mjd": 55115.62591155,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 9,
+            "outer_checks": 3,
+            "quadrants": [
+              1,
+              2,
+              3,
+              3
+            ],
+            "radius": 40,
+            "references": 14,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 4.944878391776001,
+                "median": 3.2537209094298305,
+                "outer": 4.140012750853202,
+                "p90": 4.300985879037762
+              }
+            },
+            "shift": [
+              -0.710960415593263,
+              -5.100359182270523
+            ],
+            "state": "covered",
+            "support": 24
+          },
+          "2": {
+            "check_stars": 3,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              1,
+              0,
+              0
+            ],
+            "radius": 40,
+            "references": 9,
+            "shift": [
+              -0.7213813787335539,
+              -4.907106199625105
+            ],
+            "state": "insufficient",
+            "support": 20
+          }
+        },
+        "control": {
+          "accepted": 12,
+          "attempted": 60,
+          "displaced": 1,
+          "passed": true,
+          "searched": 60
+        },
+        "end_mjd": 55115.63190738,
+        "field": "PYXIS",
+        "index": 2,
+        "name": "jb1601gbq",
+        "start_mjd": 55115.62591155,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 9,
+            "outer_checks": 3,
+            "quadrants": [
+              1,
+              2,
+              3,
+              3
+            ],
+            "radius": 8,
+            "references": 14,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 4.944878391776001,
+                "median": 3.2537209094298305,
+                "outer": 4.140012750853202,
+                "p90": 4.300985879037762
+              }
+            },
+            "shift": [
+              -0.710960415593263,
+              -5.100359182270523
+            ],
+            "state": "covered",
+            "support": 24
+          },
+          "2": {
+            "check_stars": 3,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              1,
+              0,
+              0
+            ],
+            "radius": 8,
+            "references": 9,
+            "shift": [
+              -0.7213813787335539,
+              -4.907106199625105
+            ],
+            "state": "insufficient",
+            "support": 20
+          }
+        },
+        "control": {
+          "accepted": 12,
+          "attempted": 60,
+          "displaced": 1,
+          "passed": true,
+          "searched": 60
+        },
+        "end_mjd": 55115.63190738,
+        "field": "PYXIS",
+        "index": 2,
+        "name": "jb1601gbq",
+        "start_mjd": 55115.62591155,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 10,
+            "outer_checks": 0,
+            "quadrants": [
+              0,
+              3,
+              3,
+              4
+            ],
+            "radius": 8,
+            "references": 16,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 5.082313906474155,
+                "median": 2.523657295879275,
+                "outer": null,
+                "p90": 4.840379935500096
+              }
+            },
+            "shift": [
+              -0.7592906223317186,
+              -5.1411374193202946
+            ],
+            "state": "partial",
+            "support": 26
+          },
+          "2": {
+            "check_stars": 4,
+            "outer_checks": 0,
+            "quadrants": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "radius": 8,
+            "references": 15,
+            "shift": [
+              -0.9974555967666845,
+              -5.090477488689572
+            ],
+            "state": "insufficient",
+            "support": 28
+          }
+        },
+        "control": {
+          "accepted": 14,
+          "attempted": 54,
+          "displaced": 0,
+          "passed": true,
+          "searched": 54
+        },
+        "end_mjd": 55115.63980108,
+        "field": "PYXIS",
+        "index": 3,
+        "name": "jb1601gdq",
+        "start_mjd": 55115.63380488,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 10,
+            "outer_checks": 0,
+            "quadrants": [
+              0,
+              3,
+              3,
+              4
+            ],
+            "radius": 40,
+            "references": 16,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 5.082313906474155,
+                "median": 2.523657295879275,
+                "outer": null,
+                "p90": 4.840379935500096
+              }
+            },
+            "shift": [
+              -0.7592906223317186,
+              -5.1411374193202946
+            ],
+            "state": "partial",
+            "support": 26
+          },
+          "2": {
+            "check_stars": 4,
+            "outer_checks": 0,
+            "quadrants": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "radius": 40,
+            "references": 15,
+            "shift": [
+              -0.9974555967666845,
+              -5.090477488689572
+            ],
+            "state": "insufficient",
+            "support": 28
+          }
+        },
+        "control": {
+          "accepted": 14,
+          "attempted": 54,
+          "displaced": 0,
+          "passed": true,
+          "searched": 54
+        },
+        "end_mjd": 55115.63980108,
+        "field": "PYXIS",
+        "index": 3,
+        "name": "jb1601gdq",
+        "start_mjd": 55115.63380488,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 10,
+            "outer_checks": 0,
+            "quadrants": [
+              0,
+              3,
+              3,
+              4
+            ],
+            "radius": 8,
+            "references": 16,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 5.082313906474155,
+                "median": 2.523657295879275,
+                "outer": null,
+                "p90": 4.840379935500096
+              }
+            },
+            "shift": [
+              -0.7592906223317186,
+              -5.1411374193202946
+            ],
+            "state": "partial",
+            "support": 26
+          },
+          "2": {
+            "check_stars": 4,
+            "outer_checks": 0,
+            "quadrants": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "radius": 8,
+            "references": 15,
+            "shift": [
+              -0.9974555967666845,
+              -5.090477488689572
+            ],
+            "state": "insufficient",
+            "support": 28
+          }
+        },
+        "control": {
+          "accepted": 14,
+          "attempted": 54,
+          "displaced": 0,
+          "passed": true,
+          "searched": 54
+        },
+        "end_mjd": 55115.63980108,
+        "field": "PYXIS",
+        "index": 3,
+        "name": "jb1601gdq",
+        "start_mjd": 55115.63380488,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 10,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              4,
+              4,
+              0
+            ],
+            "radius": 8,
+            "references": 13,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 5.601411130599445,
+                "median": 3.0447998905801796,
+                "outer": 5.601411130599445,
+                "p90": 4.297965643956558
+              }
+            },
+            "shift": [
+              -0.8340297308006939,
+              -5.22086599219881
+            ],
+            "state": "partial",
+            "support": 23
+          },
+          "2": {
+            "check_stars": 6,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              1,
+              1,
+              2
+            ],
+            "radius": 8,
+            "references": 13,
+            "shift": [
+              -0.7722303475702574,
+              -5.098570567529009
+            ],
+            "state": "insufficient",
+            "support": 23
+          }
+        },
+        "control": {
+          "accepted": 16,
+          "attempted": 59,
+          "displaced": 0,
+          "passed": true,
+          "searched": 59
+        },
+        "end_mjd": 55115.64769479,
+        "field": "PYXIS",
+        "index": 4,
+        "name": "jb1601gfq",
+        "start_mjd": 55115.64169858,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 10,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              4,
+              4,
+              0
+            ],
+            "radius": 40,
+            "references": 13,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 5.601411130599445,
+                "median": 3.0447998905801796,
+                "outer": 5.601411130599445,
+                "p90": 4.297965643956558
+              }
+            },
+            "shift": [
+              -0.8340297308006939,
+              -5.22086599219881
+            ],
+            "state": "partial",
+            "support": 23
+          },
+          "2": {
+            "check_stars": 6,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              1,
+              1,
+              2
+            ],
+            "radius": 40,
+            "references": 13,
+            "shift": [
+              -0.7722303475702574,
+              -5.098570567529009
+            ],
+            "state": "insufficient",
+            "support": 23
+          }
+        },
+        "control": {
+          "accepted": 16,
+          "attempted": 59,
+          "displaced": 0,
+          "passed": true,
+          "searched": 59
+        },
+        "end_mjd": 55115.64769479,
+        "field": "PYXIS",
+        "index": 4,
+        "name": "jb1601gfq",
+        "start_mjd": 55115.64169858,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 10,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              4,
+              4,
+              0
+            ],
+            "radius": 8,
+            "references": 13,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 5.601411130599445,
+                "median": 3.0447998905801796,
+                "outer": 5.601411130599445,
+                "p90": 4.297965643956558
+              }
+            },
+            "shift": [
+              -0.8340297308006939,
+              -5.22086599219881
+            ],
+            "state": "partial",
+            "support": 23
+          },
+          "2": {
+            "check_stars": 6,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              1,
+              1,
+              2
+            ],
+            "radius": 8,
+            "references": 13,
+            "shift": [
+              -0.7722303475702574,
+              -5.098570567529009
+            ],
+            "state": "insufficient",
+            "support": 23
+          }
+        },
+        "control": {
+          "accepted": 16,
+          "attempted": 59,
+          "displaced": 0,
+          "passed": true,
+          "searched": 59
+        },
+        "end_mjd": 55115.64769479,
+        "field": "PYXIS",
+        "index": 4,
+        "name": "jb1601gfq",
+        "start_mjd": 55115.64169858,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 1,
+            "outer_checks": 0,
+            "quadrants": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "radius": 40,
+            "references": 12,
+            "shift": [
+              5.1114890736357665,
+              -15.46389936305036
+            ],
+            "state": "insufficient",
+            "support": 21
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 10
+          }
+        },
+        "control": {
+          "accepted": 1,
+          "attempted": 11,
+          "displaced": 0,
+          "passed": true,
+          "searched": 11
+        },
+        "end_mjd": 55120.30043738,
+        "field": "PALOMAR15",
+        "index": 0,
+        "name": "jb1606bwq",
+        "start_mjd": 55120.30030969,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 1,
+            "outer_checks": 0,
+            "quadrants": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "radius": 40,
+            "references": 12,
+            "shift": [
+              5.1114890736357665,
+              -15.46389936305036
+            ],
+            "state": "insufficient",
+            "support": 21
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 10
+          }
+        },
+        "control": {
+          "accepted": 1,
+          "attempted": 11,
+          "displaced": 0,
+          "passed": true,
+          "searched": 11
+        },
+        "end_mjd": 55120.30043738,
+        "field": "PALOMAR15",
+        "index": 0,
+        "name": "jb1606bwq",
+        "start_mjd": 55120.30030969,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 1,
+            "outer_checks": 0,
+            "quadrants": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "radius": 40,
+            "references": 12,
+            "shift": [
+              5.1114890736357665,
+              -15.46389936305036
+            ],
+            "state": "insufficient",
+            "support": 21
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 10
+          }
+        },
+        "control": {
+          "accepted": 1,
+          "attempted": 11,
+          "displaced": 0,
+          "passed": true,
+          "searched": 11
+        },
+        "end_mjd": 55120.30043738,
+        "field": "PALOMAR15",
+        "index": 0,
+        "name": "jb1606bwq",
+        "start_mjd": 55120.30030969,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 6
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.30842368,
+        "field": "PALOMAR15",
+        "index": 1,
+        "name": "jb1606bxq",
+        "start_mjd": 55120.30204562,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 6
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.30842368,
+        "field": "PALOMAR15",
+        "index": 1,
+        "name": "jb1606bxq",
+        "start_mjd": 55120.30204562,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 6
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.30842368,
+        "field": "PALOMAR15",
+        "index": 1,
+        "name": "jb1606bxq",
+        "start_mjd": 55120.30204562,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.31669923,
+        "field": "PALOMAR15",
+        "index": 2,
+        "name": "jb1606cfq",
+        "start_mjd": 55120.31032118,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.31669923,
+        "field": "PALOMAR15",
+        "index": 2,
+        "name": "jb1606cfq",
+        "start_mjd": 55120.31032118,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.31669923,
+        "field": "PALOMAR15",
+        "index": 2,
+        "name": "jb1606cfq",
+        "start_mjd": 55120.31032118,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 14
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 5
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.32497479,
+        "field": "PALOMAR15",
+        "index": 3,
+        "name": "jb1606chq",
+        "start_mjd": 55120.31859673,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 14
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 5
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.32497479,
+        "field": "PALOMAR15",
+        "index": 3,
+        "name": "jb1606chq",
+        "start_mjd": 55120.31859673,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 14
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 5
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.32497479,
+        "field": "PALOMAR15",
+        "index": 3,
+        "name": "jb1606chq",
+        "start_mjd": 55120.31859673,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 15
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.33324997,
+        "field": "PALOMAR15",
+        "index": 4,
+        "name": "jb1606cjq",
+        "start_mjd": 55120.32687229,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 15
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.33324997,
+        "field": "PALOMAR15",
+        "index": 4,
+        "name": "jb1606cjq",
+        "start_mjd": 55120.32687229,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 15
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.33324997,
+        "field": "PALOMAR15",
+        "index": 4,
+        "name": "jb1606cjq",
+        "start_mjd": 55120.32687229,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 2,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "radius": 40,
+            "references": 15,
+            "shift": [
+              5.041563974779365,
+              -15.394712471655438
+            ],
+            "state": "insufficient",
+            "support": 22
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 11
+          }
+        },
+        "control": {
+          "accepted": 2,
+          "attempted": 11,
+          "displaced": 0,
+          "passed": true,
+          "searched": 11
+        },
+        "end_mjd": 55120.36702293,
+        "field": "PALOMAR15",
+        "index": 5,
+        "name": "jb1606cmq",
+        "start_mjd": 55120.36625858,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 2,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "radius": 40,
+            "references": 15,
+            "shift": [
+              5.041563974779365,
+              -15.394712471655438
+            ],
+            "state": "insufficient",
+            "support": 22
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 11
+          }
+        },
+        "control": {
+          "accepted": 2,
+          "attempted": 11,
+          "displaced": 0,
+          "passed": true,
+          "searched": 11
+        },
+        "end_mjd": 55120.36702293,
+        "field": "PALOMAR15",
+        "index": 5,
+        "name": "jb1606cmq",
+        "start_mjd": 55120.36625858,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 2,
+            "outer_checks": 0,
+            "quadrants": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "radius": 40,
+            "references": 15,
+            "shift": [
+              5.041563974779365,
+              -15.394712471655438
+            ],
+            "state": "insufficient",
+            "support": 22
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 11
+          }
+        },
+        "control": {
+          "accepted": 2,
+          "attempted": 11,
+          "displaced": 0,
+          "passed": true,
+          "searched": 11
+        },
+        "end_mjd": 55120.36702293,
+        "field": "PALOMAR15",
+        "index": 5,
+        "name": "jb1606cmq",
+        "start_mjd": 55120.36625858,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 6
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.37500923,
+        "field": "PALOMAR15",
+        "index": 6,
+        "name": "jb1606cnq",
+        "start_mjd": 55120.36863155,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 6
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.37500923,
+        "field": "PALOMAR15",
+        "index": 6,
+        "name": "jb1606cnq",
+        "start_mjd": 55120.36863155,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 6
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.37500923,
+        "field": "PALOMAR15",
+        "index": 6,
+        "name": "jb1606cnq",
+        "start_mjd": 55120.36863155,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.38328479,
+        "field": "PALOMAR15",
+        "index": 7,
+        "name": "jb1606cqq",
+        "start_mjd": 55120.37690673,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.38328479,
+        "field": "PALOMAR15",
+        "index": 7,
+        "name": "jb1606cqq",
+        "start_mjd": 55120.37690673,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 17
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.38328479,
+        "field": "PALOMAR15",
+        "index": 7,
+        "name": "jb1606cqq",
+        "start_mjd": 55120.37690673,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 14
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 5
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.39156034,
+        "field": "PALOMAR15",
+        "index": 8,
+        "name": "jb1606csq",
+        "start_mjd": 55120.38518229,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 14
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 5
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.39156034,
+        "field": "PALOMAR15",
+        "index": 8,
+        "name": "jb1606csq",
+        "start_mjd": 55120.38518229,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 14
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 5
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.39156034,
+        "field": "PALOMAR15",
+        "index": 8,
+        "name": "jb1606csq",
+        "start_mjd": 55120.38518229,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 15
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.39983553,
+        "field": "PALOMAR15",
+        "index": 9,
+        "name": "jb1606cuq",
+        "start_mjd": 55120.39345784,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 15
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.39983553,
+        "field": "PALOMAR15",
+        "index": 9,
+        "name": "jb1606cuq",
+        "start_mjd": 55120.39345784,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 15
+          },
+          "2": {
+            "radius": 40,
+            "reason": "no reliable coarse shift",
+            "shift": null,
+            "state": "unavailable",
+            "support": 7
+          }
+        },
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_mjd": 55120.39983553,
+        "field": "PALOMAR15",
+        "index": 9,
+        "name": "jb1606cuq",
+        "start_mjd": 55120.39345784,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 35,
+            "outer_checks": 3,
+            "quadrants": [
+              11,
+              9,
+              10,
+              5
+            ],
+            "radius": 8,
+            "references": 53,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 19.500987065708614,
+                "median": 3.272990071447566,
+                "outer": 11.506019228385412,
+                "p90": 9.691497752104988
+              }
+            },
+            "shift": [
+              -1.0880265101289979,
+              -3.0081689700458867
+            ],
+            "state": "covered",
+            "support": 103
+          },
+          "2": {
+            "check_stars": 27,
+            "outer_checks": 2,
+            "quadrants": [
+              4,
+              7,
+              9,
+              7
+            ],
+            "radius": 8,
+            "references": 54,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 12.825547877942881,
+                "median": 3.4548933922937977,
+                "outer": 2.9887873517000116,
+                "p90": 10.475214112436518
+              }
+            },
+            "shift": [
+              -1.348316071514546,
+              -2.889348647330735
+            ],
+            "state": "covered",
+            "support": 99
+          }
+        },
+        "control": {
+          "accepted": 62,
+          "attempted": 180,
+          "displaced": 1,
+          "passed": true,
+          "searched": 181
+        },
+        "end_mjd": 55378.90690082,
+        "field": "IC4499",
+        "index": 0,
+        "name": "jb1603cqq",
+        "start_mjd": 55378.90619462,
+        "state": "covered"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 35,
+            "outer_checks": 3,
+            "quadrants": [
+              11,
+              9,
+              10,
+              5
+            ],
+            "radius": 40,
+            "references": 53,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 19.500987065708614,
+                "median": 3.272990071447566,
+                "outer": 11.506019228385412,
+                "p90": 9.691497752104988
+              }
+            },
+            "shift": [
+              -1.0880265101289979,
+              -3.0081689700458867
+            ],
+            "state": "covered",
+            "support": 103
+          },
+          "2": {
+            "check_stars": 27,
+            "outer_checks": 2,
+            "quadrants": [
+              4,
+              7,
+              9,
+              7
+            ],
+            "radius": 40,
+            "references": 54,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 12.825547877942881,
+                "median": 3.4548933922937977,
+                "outer": 2.9887873517000116,
+                "p90": 10.475214112436518
+              }
+            },
+            "shift": [
+              -1.348316071514546,
+              -2.8981349064745245
+            ],
+            "state": "covered",
+            "support": 101
+          }
+        },
+        "control": {
+          "accepted": 62,
+          "attempted": 180,
+          "displaced": 1,
+          "passed": true,
+          "searched": 181
+        },
+        "end_mjd": 55378.90690082,
+        "field": "IC4499",
+        "index": 0,
+        "name": "jb1603cqq",
+        "start_mjd": 55378.90619462,
+        "state": "covered"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 35,
+            "outer_checks": 3,
+            "quadrants": [
+              11,
+              9,
+              10,
+              5
+            ],
+            "radius": 8,
+            "references": 53,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 19.500987065708614,
+                "median": 3.272990071447566,
+                "outer": 11.506019228385412,
+                "p90": 9.691497752104988
+              }
+            },
+            "shift": [
+              -1.0880265101289979,
+              -3.0081689700458867
+            ],
+            "state": "covered",
+            "support": 103
+          },
+          "2": {
+            "check_stars": 27,
+            "outer_checks": 2,
+            "quadrants": [
+              4,
+              7,
+              9,
+              7
+            ],
+            "radius": 8,
+            "references": 54,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 12.825547877942881,
+                "median": 3.4548933922937977,
+                "outer": 2.9887873517000116,
+                "p90": 10.475214112436518
+              }
+            },
+            "shift": [
+              -1.348316071514546,
+              -2.889348647330735
+            ],
+            "state": "covered",
+            "support": 99
+          }
+        },
+        "control": {
+          "accepted": 62,
+          "attempted": 180,
+          "displaced": 1,
+          "passed": true,
+          "searched": 181
+        },
+        "end_mjd": 55378.90690082,
+        "field": "IC4499",
+        "index": 0,
+        "name": "jb1603cqq",
+        "start_mjd": 55378.90619462,
+        "state": "covered"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 28,
+            "outer_checks": 3,
+            "quadrants": [
+              11,
+              5,
+              8,
+              4
+            ],
+            "radius": 8,
+            "references": 39,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 19.55932406001739,
+                "median": 4.0612211381449015,
+                "outer": 12.961364115675678,
+                "p90": 9.510336033094427
+              }
+            },
+            "shift": [
+              -1.0807311864155054,
+              -3.008290043455901
+            ],
+            "state": "covered",
+            "support": 69
+          },
+          "2": {
+            "check_stars": 19,
+            "outer_checks": 1,
+            "quadrants": [
+              4,
+              5,
+              5,
+              5
+            ],
+            "radius": 8,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 12.801534971047658,
+                "median": 3.656254312925739,
+                "outer": 3.7523144833539845,
+                "p90": 11.152704196988998
+              }
+            },
+            "shift": [
+              -1.348302352194139,
+              -2.89375854403778
+            ],
+            "state": "partial",
+            "support": 72
+          }
+        },
+        "control": {
+          "accepted": 47,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 181
+        },
+        "end_mjd": 55378.91550082,
+        "field": "IC4499",
+        "index": 1,
+        "name": "jb1603crq",
+        "start_mjd": 55378.90850944,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 28,
+            "outer_checks": 3,
+            "quadrants": [
+              11,
+              5,
+              8,
+              4
+            ],
+            "radius": 40,
+            "references": 39,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 19.55932406001739,
+                "median": 4.0612211381449015,
+                "outer": 12.961364115675678,
+                "p90": 9.510336033094427
+              }
+            },
+            "shift": [
+              -1.0793028754358147,
+              -2.988526038012594
+            ],
+            "state": "covered",
+            "support": 72
+          },
+          "2": {
+            "check_stars": 19,
+            "outer_checks": 1,
+            "quadrants": [
+              4,
+              5,
+              5,
+              5
+            ],
+            "radius": 40,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 12.801534971047658,
+                "median": 3.656254312925739,
+                "outer": 3.7523144833539845,
+                "p90": 11.152704196988998
+              }
+            },
+            "shift": [
+              -1.348252062453298,
+              -2.898119252082438
+            ],
+            "state": "partial",
+            "support": 73
+          }
+        },
+        "control": {
+          "accepted": 47,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 181
+        },
+        "end_mjd": 55378.91550082,
+        "field": "IC4499",
+        "index": 1,
+        "name": "jb1603crq",
+        "start_mjd": 55378.90850944,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 28,
+            "outer_checks": 3,
+            "quadrants": [
+              11,
+              5,
+              8,
+              4
+            ],
+            "radius": 8,
+            "references": 39,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 19.55932406001739,
+                "median": 4.0612211381449015,
+                "outer": 12.961364115675678,
+                "p90": 9.510336033094427
+              }
+            },
+            "shift": [
+              -1.0807311864155054,
+              -3.008290043455901
+            ],
+            "state": "covered",
+            "support": 69
+          },
+          "2": {
+            "check_stars": 19,
+            "outer_checks": 1,
+            "quadrants": [
+              4,
+              5,
+              5,
+              5
+            ],
+            "radius": 8,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 12.801534971047658,
+                "median": 3.656254312925739,
+                "outer": 3.7523144833539845,
+                "p90": 11.152704196988998
+              }
+            },
+            "shift": [
+              -1.348302352194139,
+              -2.89375854403778
+            ],
+            "state": "partial",
+            "support": 72
+          }
+        },
+        "control": {
+          "accepted": 47,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 181
+        },
+        "end_mjd": 55378.91550082,
+        "field": "IC4499",
+        "index": 1,
+        "name": "jb1603crq",
+        "start_mjd": 55378.90850944,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 22,
+            "outer_checks": 1,
+            "quadrants": [
+              11,
+              4,
+              5,
+              2
+            ],
+            "radius": 8,
+            "references": 41,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 23.58583041683596,
+                "median": 6.0166694382241985,
+                "outer": 6.197335288023169,
+                "p90": 13.598464045368024
+              }
+            },
+            "shift": [
+              -1.1113950916499107,
+              -2.9543451812223225
+            ],
+            "state": "partial",
+            "support": 75
+          },
+          "2": {
+            "check_stars": 17,
+            "outer_checks": 1,
+            "quadrants": [
+              5,
+              5,
+              4,
+              3
+            ],
+            "radius": 8,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.838661777110246,
+                "median": 2.969863916747272,
+                "outer": 0.907049733963504,
+                "p90": 10.853450469788006
+              }
+            },
+            "shift": [
+              -1.269134829923928,
+              -3.0083968222575663
+            ],
+            "state": "partial",
+            "support": 72
+          }
+        },
+        "control": {
+          "accepted": 39,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 180
+        },
+        "end_mjd": 55378.92438971,
+        "field": "IC4499",
+        "index": 2,
+        "name": "jb1603cwq",
+        "start_mjd": 55378.91739832,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 22,
+            "outer_checks": 1,
+            "quadrants": [
+              11,
+              4,
+              5,
+              2
+            ],
+            "radius": 40,
+            "references": 41,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 23.58583041683596,
+                "median": 6.0166694382241985,
+                "outer": 6.197335288023169,
+                "p90": 13.598464045368024
+              }
+            },
+            "shift": [
+              -1.1240192178544248,
+              -2.959927426411582
+            ],
+            "state": "partial",
+            "support": 78
+          },
+          "2": {
+            "check_stars": 17,
+            "outer_checks": 1,
+            "quadrants": [
+              5,
+              5,
+              4,
+              3
+            ],
+            "radius": 40,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.838661777110246,
+                "median": 2.969863916747272,
+                "outer": 0.907049733963504,
+                "p90": 10.853450469788006
+              }
+            },
+            "shift": [
+              -1.269134829923928,
+              -3.0083968222575663
+            ],
+            "state": "partial",
+            "support": 72
+          }
+        },
+        "control": {
+          "accepted": 39,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 180
+        },
+        "end_mjd": 55378.92438971,
+        "field": "IC4499",
+        "index": 2,
+        "name": "jb1603cwq",
+        "start_mjd": 55378.91739832,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 22,
+            "outer_checks": 1,
+            "quadrants": [
+              11,
+              4,
+              5,
+              2
+            ],
+            "radius": 8,
+            "references": 41,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 23.58583041683596,
+                "median": 6.0166694382241985,
+                "outer": 6.197335288023169,
+                "p90": 13.598464045368024
+              }
+            },
+            "shift": [
+              -1.1113950916499107,
+              -2.9543451812223225
+            ],
+            "state": "partial",
+            "support": 75
+          },
+          "2": {
+            "check_stars": 17,
+            "outer_checks": 1,
+            "quadrants": [
+              5,
+              5,
+              4,
+              3
+            ],
+            "radius": 8,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.838661777110246,
+                "median": 2.969863916747272,
+                "outer": 0.907049733963504,
+                "p90": 10.853450469788006
+              }
+            },
+            "shift": [
+              -1.269134829923928,
+              -3.0083968222575663
+            ],
+            "state": "partial",
+            "support": 72
+          }
+        },
+        "control": {
+          "accepted": 39,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 180
+        },
+        "end_mjd": 55378.92438971,
+        "field": "IC4499",
+        "index": 2,
+        "name": "jb1603cwq",
+        "start_mjd": 55378.91739832,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 24,
+            "outer_checks": 2,
+            "quadrants": [
+              9,
+              6,
+              4,
+              5
+            ],
+            "radius": 8,
+            "references": 36,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 24.599878449946118,
+                "median": 5.2566192267058796,
+                "outer": 4.920777501731209,
+                "p90": 9.595698875502602
+              }
+            },
+            "shift": [
+              -1.1988539243932337,
+              -3.0520552787878614
+            ],
+            "state": "covered",
+            "support": 68
+          },
+          "2": {
+            "check_stars": 23,
+            "outer_checks": 1,
+            "quadrants": [
+              7,
+              7,
+              5,
+              4
+            ],
+            "radius": 8,
+            "references": 39,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 13.722606076713419,
+                "median": 2.1759648328152252,
+                "outer": 1.642444438279199,
+                "p90": 9.46885254393128
+              }
+            },
+            "shift": [
+              -1.3174492508023832,
+              -3.0505178971582154
+            ],
+            "state": "partial",
+            "support": 70
+          }
+        },
+        "control": {
+          "accepted": 47,
+          "attempted": 185,
+          "displaced": 3,
+          "passed": true,
+          "searched": 186
+        },
+        "end_mjd": 55378.9332786,
+        "field": "IC4499",
+        "index": 3,
+        "name": "jb1603czq",
+        "start_mjd": 55378.92628721,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 24,
+            "outer_checks": 2,
+            "quadrants": [
+              9,
+              6,
+              4,
+              5
+            ],
+            "radius": 40,
+            "references": 36,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 24.599878449946118,
+                "median": 5.2566192267058796,
+                "outer": 4.920777501731209,
+                "p90": 9.595698875502602
+              }
+            },
+            "shift": [
+              -1.2127990170004068,
+              -3.0434170043338327
+            ],
+            "state": "covered",
+            "support": 69
+          },
+          "2": {
+            "check_stars": 23,
+            "outer_checks": 1,
+            "quadrants": [
+              7,
+              7,
+              5,
+              4
+            ],
+            "radius": 40,
+            "references": 39,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 13.722606076713419,
+                "median": 2.1759648328152252,
+                "outer": 1.642444438279199,
+                "p90": 9.46885254393128
+              }
+            },
+            "shift": [
+              -1.3174492508023832,
+              -3.0505178971582154
+            ],
+            "state": "partial",
+            "support": 70
+          }
+        },
+        "control": {
+          "accepted": 47,
+          "attempted": 185,
+          "displaced": 3,
+          "passed": true,
+          "searched": 186
+        },
+        "end_mjd": 55378.9332786,
+        "field": "IC4499",
+        "index": 3,
+        "name": "jb1603czq",
+        "start_mjd": 55378.92628721,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 24,
+            "outer_checks": 2,
+            "quadrants": [
+              9,
+              6,
+              4,
+              5
+            ],
+            "radius": 8,
+            "references": 36,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 24.599878449946118,
+                "median": 5.2566192267058796,
+                "outer": 4.920777501731209,
+                "p90": 9.595698875502602
+              }
+            },
+            "shift": [
+              -1.1988539243932337,
+              -3.0520552787878614
+            ],
+            "state": "covered",
+            "support": 68
+          },
+          "2": {
+            "check_stars": 23,
+            "outer_checks": 1,
+            "quadrants": [
+              7,
+              7,
+              5,
+              4
+            ],
+            "radius": 8,
+            "references": 39,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 13.722606076713419,
+                "median": 2.1759648328152252,
+                "outer": 1.642444438279199,
+                "p90": 9.46885254393128
+              }
+            },
+            "shift": [
+              -1.3174492508023832,
+              -3.0505178971582154
+            ],
+            "state": "partial",
+            "support": 70
+          }
+        },
+        "control": {
+          "accepted": 47,
+          "attempted": 185,
+          "displaced": 3,
+          "passed": true,
+          "searched": 186
+        },
+        "end_mjd": 55378.9332786,
+        "field": "IC4499",
+        "index": 3,
+        "name": "jb1603czq",
+        "start_mjd": 55378.92628721,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 26,
+            "outer_checks": 2,
+            "quadrants": [
+              11,
+              5,
+              4,
+              6
+            ],
+            "radius": 8,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 24.060230562587094,
+                "median": 4.892873229412544,
+                "outer": 3.5449731426160724,
+                "p90": 12.387805646787456
+              }
+            },
+            "shift": [
+              -1.1843837052560957,
+              -3.140216268310269
+            ],
+            "state": "covered",
+            "support": 61
+          },
+          "2": {
+            "check_stars": 20,
+            "outer_checks": 3,
+            "quadrants": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "radius": 8,
+            "references": 40,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.368461083995498,
+                "median": 5.127715133254242,
+                "outer": 5.157316294396878,
+                "p90": 13.402474800758046
+              }
+            },
+            "shift": [
+              -1.3960362440027438,
+              -3.119534848925241
+            ],
+            "state": "covered",
+            "support": 77
+          }
+        },
+        "control": {
+          "accepted": 46,
+          "attempted": 185,
+          "displaced": 1,
+          "passed": true,
+          "searched": 185
+        },
+        "end_mjd": 55378.94216749,
+        "field": "IC4499",
+        "index": 4,
+        "name": "jb1603d1q",
+        "start_mjd": 55378.9351761,
+        "state": "covered"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 26,
+            "outer_checks": 2,
+            "quadrants": [
+              11,
+              5,
+              4,
+              6
+            ],
+            "radius": 40,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 24.060230562587094,
+                "median": 4.892873229412544,
+                "outer": 3.5449731426160724,
+                "p90": 12.387805646787456
+              }
+            },
+            "shift": [
+              -1.1843837052560957,
+              -3.140216268310269
+            ],
+            "state": "covered",
+            "support": 63
+          },
+          "2": {
+            "check_stars": 20,
+            "outer_checks": 3,
+            "quadrants": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "radius": 40,
+            "references": 40,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.368461083995498,
+                "median": 5.127715133254242,
+                "outer": 5.157316294396878,
+                "p90": 13.402474800758046
+              }
+            },
+            "shift": [
+              -1.3853879782956255,
+              -3.1280453661655656
+            ],
+            "state": "covered",
+            "support": 78
+          }
+        },
+        "control": {
+          "accepted": 46,
+          "attempted": 185,
+          "displaced": 1,
+          "passed": true,
+          "searched": 185
+        },
+        "end_mjd": 55378.94216749,
+        "field": "IC4499",
+        "index": 4,
+        "name": "jb1603d1q",
+        "start_mjd": 55378.9351761,
+        "state": "covered"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 26,
+            "outer_checks": 2,
+            "quadrants": [
+              11,
+              5,
+              4,
+              6
+            ],
+            "radius": 8,
+            "references": 37,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 24.060230562587094,
+                "median": 4.892873229412544,
+                "outer": 3.5449731426160724,
+                "p90": 12.387805646787456
+              }
+            },
+            "shift": [
+              -1.1843837052560957,
+              -3.140216268310269
+            ],
+            "state": "covered",
+            "support": 61
+          },
+          "2": {
+            "check_stars": 20,
+            "outer_checks": 3,
+            "quadrants": [
+              3,
+              6,
+              8,
+              3
+            ],
+            "radius": 8,
+            "references": 40,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.368461083995498,
+                "median": 5.127715133254242,
+                "outer": 5.157316294396878,
+                "p90": 13.402474800758046
+              }
+            },
+            "shift": [
+              -1.3960362440027438,
+              -3.119534848925241
+            ],
+            "state": "covered",
+            "support": 77
+          }
+        },
+        "control": {
+          "accepted": 46,
+          "attempted": 185,
+          "displaced": 1,
+          "passed": true,
+          "searched": 185
+        },
+        "end_mjd": 55378.94216749,
+        "field": "IC4499",
+        "index": 4,
+        "name": "jb1603d1q",
+        "start_mjd": 55378.9351761,
+        "state": "covered"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 19,
+            "outer_checks": 0,
+            "quadrants": [
+              6,
+              4,
+              5,
+              4
+            ],
+            "radius": 8,
+            "references": 48,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 7.720497771502778,
+                "median": 1.9650819541557212,
+                "outer": null,
+                "p90": 5.133515859649923
+              }
+            },
+            "shift": [
+              6.203766938532908,
+              -6.566000566690661
+            ],
+            "state": "partial",
+            "support": 78
+          },
+          "2": {
+            "check_stars": 20,
+            "outer_checks": 1,
+            "quadrants": [
+              4,
+              4,
+              7,
+              5
+            ],
+            "radius": 8,
+            "references": 33,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.78674094627786,
+                "median": 1.5942836679314496,
+                "outer": 0.4858323991211364,
+                "p90": 4.905443357409243
+              }
+            },
+            "shift": [
+              5.895147807007561,
+              -6.452643082743521
+            ],
+            "state": "partial",
+            "support": 60
+          }
+        },
+        "control": {
+          "accepted": 39,
+          "attempted": 125,
+          "displaced": 1,
+          "passed": true,
+          "searched": 127
+        },
+        "end_mjd": 55381.4016349,
+        "field": "RUPRECHT106",
+        "index": 0,
+        "name": "jb1602ttq",
+        "start_mjd": 55381.4009861,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 19,
+            "outer_checks": 0,
+            "quadrants": [
+              6,
+              4,
+              5,
+              4
+            ],
+            "radius": 40,
+            "references": 48,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 7.720497771502778,
+                "median": 1.9650819541557212,
+                "outer": null,
+                "p90": 5.133515859649923
+              }
+            },
+            "shift": [
+              6.216936683441645,
+              -6.539927894664345
+            ],
+            "state": "partial",
+            "support": 80
+          },
+          "2": {
+            "check_stars": 20,
+            "outer_checks": 1,
+            "quadrants": [
+              4,
+              4,
+              7,
+              5
+            ],
+            "radius": 40,
+            "references": 33,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.78674094627786,
+                "median": 1.5942836679314496,
+                "outer": 0.4858323991211364,
+                "p90": 4.905443357409243
+              }
+            },
+            "shift": [
+              5.891322876447703,
+              -6.4160314461094
+            ],
+            "state": "partial",
+            "support": 61
+          }
+        },
+        "control": {
+          "accepted": 39,
+          "attempted": 125,
+          "displaced": 1,
+          "passed": true,
+          "searched": 127
+        },
+        "end_mjd": 55381.4016349,
+        "field": "RUPRECHT106",
+        "index": 0,
+        "name": "jb1602ttq",
+        "start_mjd": 55381.4009861,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 19,
+            "outer_checks": 0,
+            "quadrants": [
+              6,
+              4,
+              5,
+              4
+            ],
+            "radius": 8,
+            "references": 48,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 7.720497771502778,
+                "median": 1.9650819541557212,
+                "outer": null,
+                "p90": 5.133515859649923
+              }
+            },
+            "shift": [
+              6.203766938532908,
+              -6.566000566690661
+            ],
+            "state": "partial",
+            "support": 78
+          },
+          "2": {
+            "check_stars": 20,
+            "outer_checks": 1,
+            "quadrants": [
+              4,
+              4,
+              7,
+              5
+            ],
+            "radius": 8,
+            "references": 33,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.78674094627786,
+                "median": 1.5942836679314496,
+                "outer": 0.4858323991211364,
+                "p90": 4.905443357409243
+              }
+            },
+            "shift": [
+              5.895147807007561,
+              -6.452643082743521
+            ],
+            "state": "partial",
+            "support": 60
+          }
+        },
+        "control": {
+          "accepted": 39,
+          "attempted": 125,
+          "displaced": 1,
+          "passed": true,
+          "searched": 127
+        },
+        "end_mjd": 55381.4016349,
+        "field": "RUPRECHT106",
+        "index": 0,
+        "name": "jb1602ttq",
+        "start_mjd": 55381.4009861,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 12,
+            "outer_checks": 0,
+            "quadrants": [
+              3,
+              4,
+              4,
+              1
+            ],
+            "radius": 8,
+            "references": 40,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 8.081862229450053,
+                "median": 2.6050913132639835,
+                "outer": null,
+                "p90": 6.208113686639263
+              }
+            },
+            "shift": [
+              6.194854318196121,
+              -6.5126170637092855
+            ],
+            "state": "partial",
+            "support": 61
+          },
+          "2": {
+            "check_stars": 15,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              4,
+              4,
+              5
+            ],
+            "radius": 8,
+            "references": 27,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.40775249201397,
+                "median": 2.2063110713916103,
+                "outer": 0.6696571573374968,
+                "p90": 5.654415658710058
+              }
+            },
+            "shift": [
+              5.872729478963038,
+              -6.493529893580103
+            ],
+            "state": "partial",
+            "support": 46
+          }
+        },
+        "control": {
+          "accepted": 27,
+          "attempted": 125,
+          "displaced": 2,
+          "passed": true,
+          "searched": 127
+        },
+        "end_mjd": 55381.40961846,
+        "field": "RUPRECHT106",
+        "index": 1,
+        "name": "jb1602tuq",
+        "start_mjd": 55381.40324173,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 12,
+            "outer_checks": 0,
+            "quadrants": [
+              3,
+              4,
+              4,
+              1
+            ],
+            "radius": 40,
+            "references": 40,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 8.081862229450053,
+                "median": 2.6050913132639835,
+                "outer": null,
+                "p90": 6.208113686639263
+              }
+            },
+            "shift": [
+              6.195157289100962,
+              -6.5075495153246266
+            ],
+            "state": "partial",
+            "support": 62
+          },
+          "2": {
+            "check_stars": 15,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              4,
+              4,
+              5
+            ],
+            "radius": 40,
+            "references": 27,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.40775249201397,
+                "median": 2.2063110713916103,
+                "outer": 0.6696571573374968,
+                "p90": 5.654415658710058
+              }
+            },
+            "shift": [
+              5.882154944019021,
+              -6.497104855137877
+            ],
+            "state": "partial",
+            "support": 47
+          }
+        },
+        "control": {
+          "accepted": 27,
+          "attempted": 125,
+          "displaced": 2,
+          "passed": true,
+          "searched": 127
+        },
+        "end_mjd": 55381.40961846,
+        "field": "RUPRECHT106",
+        "index": 1,
+        "name": "jb1602tuq",
+        "start_mjd": 55381.40324173,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 12,
+            "outer_checks": 0,
+            "quadrants": [
+              3,
+              4,
+              4,
+              1
+            ],
+            "radius": 8,
+            "references": 40,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 8.081862229450053,
+                "median": 2.6050913132639835,
+                "outer": null,
+                "p90": 6.208113686639263
+              }
+            },
+            "shift": [
+              6.194854318196121,
+              -6.5126170637092855
+            ],
+            "state": "partial",
+            "support": 61
+          },
+          "2": {
+            "check_stars": 15,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              4,
+              4,
+              5
+            ],
+            "radius": 8,
+            "references": 27,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 15.40775249201397,
+                "median": 2.2063110713916103,
+                "outer": 0.6696571573374968,
+                "p90": 5.654415658710058
+              }
+            },
+            "shift": [
+              5.872729478963038,
+              -6.493529893580103
+            ],
+            "state": "partial",
+            "support": 46
+          }
+        },
+        "control": {
+          "accepted": 27,
+          "attempted": 125,
+          "displaced": 2,
+          "passed": true,
+          "searched": 127
+        },
+        "end_mjd": 55381.40961846,
+        "field": "RUPRECHT106",
+        "index": 1,
+        "name": "jb1602tuq",
+        "start_mjd": 55381.40324173,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 14,
+            "outer_checks": 2,
+            "quadrants": [
+              6,
+              2,
+              4,
+              2
+            ],
+            "radius": 8,
+            "references": 35,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 7.477604796324158,
+                "median": 1.56546549650011,
+                "outer": 3.5079946500918595,
+                "p90": 3.9838252518045927
+              }
+            },
+            "shift": [
+              5.952641556572189,
+              -6.635463624089482
+            ],
+            "state": "covered",
+            "support": 57
+          },
+          "2": {
+            "check_stars": 19,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              2,
+              8,
+              7
+            ],
+            "radius": 8,
+            "references": 27,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 16.071612605832343,
+                "median": 2.165569573371613,
+                "outer": 4.447920040637655,
+                "p90": 6.075119299918878
+              }
+            },
+            "shift": [
+              5.690137833632207,
+              -6.193025213599583
+            ],
+            "state": "partial",
+            "support": 50
+          }
+        },
+        "control": {
+          "accepted": 33,
+          "attempted": 127,
+          "displaced": 1,
+          "passed": true,
+          "searched": 127
+        },
+        "end_mjd": 55381.41789638,
+        "field": "RUPRECHT106",
+        "index": 2,
+        "name": "jb1602txq",
+        "start_mjd": 55381.41151869,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 14,
+            "outer_checks": 2,
+            "quadrants": [
+              6,
+              2,
+              4,
+              2
+            ],
+            "radius": 40,
+            "references": 35,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 7.477604796324158,
+                "median": 1.56546549650011,
+                "outer": 3.5079946500918595,
+                "p90": 3.9838252518045927
+              }
+            },
+            "shift": [
+              5.961083048214391,
+              -6.640022149604107
+            ],
+            "state": "covered",
+            "support": 58
+          },
+          "2": {
+            "check_stars": 19,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              2,
+              8,
+              7
+            ],
+            "radius": 40,
+            "references": 27,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 16.071612605832343,
+                "median": 2.165569573371613,
+                "outer": 4.447920040637655,
+                "p90": 6.075119299918878
+              }
+            },
+            "shift": [
+              5.696438395536916,
+              -6.2267827018498565
+            ],
+            "state": "partial",
+            "support": 51
+          }
+        },
+        "control": {
+          "accepted": 33,
+          "attempted": 127,
+          "displaced": 1,
+          "passed": true,
+          "searched": 127
+        },
+        "end_mjd": 55381.41789638,
+        "field": "RUPRECHT106",
+        "index": 2,
+        "name": "jb1602txq",
+        "start_mjd": 55381.41151869,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 14,
+            "outer_checks": 2,
+            "quadrants": [
+              6,
+              2,
+              4,
+              2
+            ],
+            "radius": 8,
+            "references": 35,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 7.477604796324158,
+                "median": 1.56546549650011,
+                "outer": 3.5079946500918595,
+                "p90": 3.9838252518045927
+              }
+            },
+            "shift": [
+              5.952641556572189,
+              -6.635463624089482
+            ],
+            "state": "covered",
+            "support": 57
+          },
+          "2": {
+            "check_stars": 19,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              2,
+              8,
+              7
+            ],
+            "radius": 8,
+            "references": 27,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 16.071612605832343,
+                "median": 2.165569573371613,
+                "outer": 4.447920040637655,
+                "p90": 6.075119299918878
+              }
+            },
+            "shift": [
+              5.690137833632207,
+              -6.193025213599583
+            ],
+            "state": "partial",
+            "support": 50
+          }
+        },
+        "control": {
+          "accepted": 33,
+          "attempted": 127,
+          "displaced": 1,
+          "passed": true,
+          "searched": 127
+        },
+        "end_mjd": 55381.41789638,
+        "field": "RUPRECHT106",
+        "index": 2,
+        "name": "jb1602txq",
+        "start_mjd": 55381.41151869,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 15,
+            "outer_checks": 2,
+            "quadrants": [
+              8,
+              0,
+              4,
+              3
+            ],
+            "radius": 8,
+            "references": 27,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.564175275127411,
+                "median": 2.0140165811026236,
+                "outer": 2.6481374720897293,
+                "p90": 6.20567696669168
+              }
+            },
+            "shift": [
+              5.978599220610249,
+              -6.583581556643395
+            ],
+            "state": "partial",
+            "support": 52
+          },
+          "2": {
+            "check_stars": 15,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              7,
+              3,
+              3
+            ],
+            "radius": 8,
+            "references": 22,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 17.68321801449929,
+                "median": 3.0893511196627514,
+                "outer": 10.249086158160935,
+                "p90": 9.121781173656926
+              }
+            },
+            "shift": [
+              5.504671406527052,
+              -6.222527260264144
+            ],
+            "state": "partial",
+            "support": 50
+          }
+        },
+        "control": {
+          "accepted": 30,
+          "attempted": 120,
+          "displaced": 1,
+          "passed": true,
+          "searched": 121
+        },
+        "end_mjd": 55381.42617082,
+        "field": "RUPRECHT106",
+        "index": 3,
+        "name": "jb1602tzq",
+        "start_mjd": 55381.41979275,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 15,
+            "outer_checks": 2,
+            "quadrants": [
+              8,
+              0,
+              4,
+              3
+            ],
+            "radius": 40,
+            "references": 27,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.564175275127411,
+                "median": 2.0140165811026236,
+                "outer": 2.6481374720897293,
+                "p90": 6.20567696669168
+              }
+            },
+            "shift": [
+              5.983263947588966,
+              -6.579305970025189
+            ],
+            "state": "partial",
+            "support": 53
+          },
+          "2": {
+            "check_stars": 15,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              7,
+              3,
+              3
+            ],
+            "radius": 40,
+            "references": 22,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 17.68321801449929,
+                "median": 3.0893511196627514,
+                "outer": 10.249086158160935,
+                "p90": 9.121781173656926
+              }
+            },
+            "shift": [
+              5.507600779881159,
+              -6.211776412214817
+            ],
+            "state": "partial",
+            "support": 51
+          }
+        },
+        "control": {
+          "accepted": 30,
+          "attempted": 120,
+          "displaced": 1,
+          "passed": true,
+          "searched": 121
+        },
+        "end_mjd": 55381.42617082,
+        "field": "RUPRECHT106",
+        "index": 3,
+        "name": "jb1602tzq",
+        "start_mjd": 55381.41979275,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 15,
+            "outer_checks": 2,
+            "quadrants": [
+              8,
+              0,
+              4,
+              3
+            ],
+            "radius": 8,
+            "references": 27,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 10.564175275127411,
+                "median": 2.0140165811026236,
+                "outer": 2.6481374720897293,
+                "p90": 6.20567696669168
+              }
+            },
+            "shift": [
+              5.978599220610249,
+              -6.583581556643395
+            ],
+            "state": "partial",
+            "support": 52
+          },
+          "2": {
+            "check_stars": 15,
+            "outer_checks": 1,
+            "quadrants": [
+              2,
+              7,
+              3,
+              3
+            ],
+            "radius": 8,
+            "references": 22,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 17.68321801449929,
+                "median": 3.0893511196627514,
+                "outer": 10.249086158160935,
+                "p90": 9.121781173656926
+              }
+            },
+            "shift": [
+              5.504671406527052,
+              -6.222527260264144
+            ],
+            "state": "partial",
+            "support": 50
+          }
+        },
+        "control": {
+          "accepted": 30,
+          "attempted": 120,
+          "displaced": 1,
+          "passed": true,
+          "searched": 121
+        },
+        "end_mjd": 55381.42617082,
+        "field": "RUPRECHT106",
+        "index": 3,
+        "name": "jb1602tzq",
+        "start_mjd": 55381.41979275,
+        "state": "incomplete"
+      }
+    },
+    {
+      "boundary": {
+        "chips": {
+          "1": {
+            "check_stars": 16,
+            "outer_checks": 0,
+            "quadrants": [
+              5,
+              5,
+              4,
+              2
+            ],
+            "radius": 8,
+            "references": 29,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 6.269932367591537,
+                "median": 1.9507489115530916,
+                "outer": null,
+                "p90": 4.364843329278301
+              }
+            },
+            "shift": [
+              5.773093256895606,
+              -6.534334717382194
+            ],
+            "state": "partial",
+            "support": 54
+          },
+          "2": {
+            "check_stars": 18,
+            "outer_checks": 2,
+            "quadrants": [
+              6,
+              3,
+              4,
+              5
+            ],
+            "radius": 8,
+            "references": 30,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.413956656899245,
+                "median": 2.392761144373253,
+                "outer": 1.89610540902504,
+                "p90": 4.382526352799326
+              }
+            },
+            "shift": [
+              5.430076895503589,
+              -6.07630810511705
+            ],
+            "state": "covered",
+            "support": 55
+          }
+        },
+        "control": {
+          "accepted": 34,
+          "attempted": 122,
+          "displaced": 1,
+          "passed": true,
+          "searched": 123
+        },
+        "end_mjd": 55381.43444749,
+        "field": "RUPRECHT106",
+        "index": 4,
+        "name": "jb1602u1q",
+        "start_mjd": 55381.42806944,
+        "state": "incomplete"
+      },
+      "broad": {
+        "chips": {
+          "1": {
+            "check_stars": 16,
+            "outer_checks": 0,
+            "quadrants": [
+              5,
+              5,
+              4,
+              2
+            ],
+            "radius": 40,
+            "references": 29,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 6.269932367591537,
+                "median": 1.9507489115530916,
+                "outer": null,
+                "p90": 4.364843329278301
+              }
+            },
+            "shift": [
+              5.771060701110287,
+              -6.511229881825841
+            ],
+            "state": "partial",
+            "support": 55
+          },
+          "2": {
+            "check_stars": 18,
+            "outer_checks": 2,
+            "quadrants": [
+              6,
+              3,
+              4,
+              5
+            ],
+            "radius": 40,
+            "references": 30,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.413956656899245,
+                "median": 2.392761144373253,
+                "outer": 1.89610540902504,
+                "p90": 4.382526352799326
+              }
+            },
+            "shift": [
+              5.444991644845686,
+              -6.09451725415704
+            ],
+            "state": "covered",
+            "support": 56
+          }
+        },
+        "control": {
+          "accepted": 34,
+          "attempted": 122,
+          "displaced": 1,
+          "passed": true,
+          "searched": 123
+        },
+        "end_mjd": 55381.43444749,
+        "field": "RUPRECHT106",
+        "index": 4,
+        "name": "jb1602u1q",
+        "start_mjd": 55381.42806944,
+        "state": "incomplete"
+      },
+      "original": {
+        "chips": {
+          "1": {
+            "check_stars": 16,
+            "outer_checks": 0,
+            "quadrants": [
+              5,
+              5,
+              4,
+              2
+            ],
+            "radius": 8,
+            "references": 29,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 6.269932367591537,
+                "median": 1.9507489115530916,
+                "outer": null,
+                "p90": 4.364843329278301
+              }
+            },
+            "shift": [
+              5.773093256895606,
+              -6.534334717382194
+            ],
+            "state": "partial",
+            "support": 54
+          },
+          "2": {
+            "check_stars": 18,
+            "outer_checks": 2,
+            "quadrants": [
+              6,
+              3,
+              4,
+              5
+            ],
+            "radius": 8,
+            "references": 30,
+            "scores_mas": {
+              "idc_affine": {
+                "max": 14.413956656899245,
+                "median": 2.392761144373253,
+                "outer": 1.89610540902504,
+                "p90": 4.382526352799326
+              }
+            },
+            "shift": [
+              5.430076895503589,
+              -6.07630810511705
+            ],
+            "state": "covered",
+            "support": 55
+          }
+        },
+        "control": {
+          "accepted": 34,
+          "attempted": 122,
+          "displaced": 1,
+          "passed": true,
+          "searched": 123
+        },
+        "end_mjd": 55381.43444749,
+        "field": "RUPRECHT106",
+        "index": 4,
+        "name": "jb1602u1q",
+        "start_mjd": 55381.42806944,
+        "state": "incomplete"
+      }
+    }
+  ],
+  "inputs": {
+    "broad": "e2b9625e84612d203c13786564ccb2952d0ab2768dff391899e7a7d120e1d1cf",
+    "original": "93bc6772ae3bcb278288c3192c2850f9c459035bf1dfd4796e5f2799241f3b23"
+  },
+  "test": {
+    "added_by_900s": [],
+    "advance_for_testing": false,
+    "broad_calls": {
+      "boundary": 21,
+      "broad": 60,
+      "original": 21
+    },
+    "broad_images_missed": [],
+    "gained_images": [],
+    "gaining_fields": [],
+    "lost_by_900s": [],
+    "lost_images": [],
+    "unpaired_fields": []
+  },
+  "window_protocol": "2657b2c5135a07ce415ca9fd72ffeb00a26e876d01642970cb82bec9c9b8f1e5"
+}

@@ -1,0 +1,112 @@
+{
+  "chips": [
+    {
+      "chip": 2,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "reason": "no reliable coarse shift",
+      "search": {
+        "initial_failure": "fewer than 20 coarse supporters",
+        "mode": [
+          4,
+          -15
+        ],
+        "peak": 11,
+        "runner_up": 1,
+        "search_px": 40,
+        "support": 11
+      },
+      "selection": {
+        "catalog_excluded": 2,
+        "eligible": 27,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.0374695114736443e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 156,
+        "outside_margin": 17
+      },
+      "state": "unavailable",
+      "unaligned": "IDC_4bb1536cj"
+    },
+    {
+      "audit": {
+        "delivered_max_mas": 1.1200068683766905e-07,
+        "idc_max_mas": 1.0969826415990681e-07,
+        "refits_px": [
+          7.75037278799573e-09,
+          1.56303485709941e-08,
+          2.9858711059205234e-09,
+          9.002178558148444e-09,
+          1.36196831590496e-09
+        ]
+      },
+      "chip": 1,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "distance": 4,
+        "faint": 3,
+        "flagged": 4
+      },
+      "matches": {
+        "reference": {
+          "accepted": 16,
+          "flagged": 12
+        },
+        "score": {
+          "accepted": 2,
+          "flagged": 9
+        }
+      },
+      "search": {
+        "initial_failure": "fewer than 20 coarse supporters",
+        "mode": [
+          5,
+          -16
+        ],
+        "peak": 22,
+        "runner_up": 0,
+        "search_px": 40,
+        "support": 22
+      },
+      "selection": {
+        "catalog_excluded": 2,
+        "eligible": 39,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.1778449562841893e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 140,
+        "outside_margin": 21
+      },
+      "shift": [
+        5.041563974779365,
+        -15.394712471655438
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    }
+  ],
+  "field": "PALOMAR15",
+  "fits_bytes": 168448320,
+  "fits_sha256": "1ac3da42e5db232d697c2c8f84b2dce9345ff21e0c424a4fb7466e005cca0cc3",
+  "gaia": "cc8c972037f296df02cc7bb4213ecb04de48bb4d5ce52b71942aee82a8d00802",
+  "gzip_bytes": 116279437,
+  "gzip_sha256": "fa5e5f03130c9ae26e11eabc9881dbf51dc93b75a3736a5ee1c6ee914b57f776",
+  "headers": {
+    "APERTURE": "WFCENTER",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-15",
+    "EXPEND": 55120.36702293,
+    "EXPSTART": 55120.36625858,
+    "IDCTAB": "jref$4bb1536cj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": -8.0,
+    "POSTARG2": 8.0,
+    "QUALITY": ""
+  },
+  "name": "jb1606cmq",
+  "program": 11586,
+  "protocol": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "table_sha256": "d0e674d347e3c538e3cbe85554aef99459193a3fabd3c54dd2fd515e43890e93"
+}

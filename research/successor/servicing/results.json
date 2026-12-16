@@ -1,0 +1,2116 @@
+{
+  "decision": {
+    "authority_to_retire_incumbent": false,
+    "calibration_preference": "withhold",
+    "delivery_time_s": null,
+    "field_balanced_post_minus_pre_mas": null,
+    "gates": {
+      "post": {
+        "all_fields_have_covered_image": false,
+        "every_covered_chip_stable": false,
+        "field_maxima": false,
+        "field_medians_stable": false,
+        "field_tail_and_outer": false
+      },
+      "pre": {
+        "all_fields_have_covered_image": false,
+        "every_covered_chip_stable": false,
+        "field_maxima": false,
+        "field_medians_stable": false,
+        "field_tail_and_outer": false
+      }
+    },
+    "physical_qualification": "unmeasured"
+  },
+  "fields": {
+    "IC4499": {
+      "chip_states": {
+        "covered": 6,
+        "partial": 4
+      },
+      "covered_catalogue": {
+        "reversed": 6
+      },
+      "covered_effects_mas": {
+        "max": -0.25983449586783536,
+        "outer": 0.23624654951345292,
+        "p90": 0.2693681442997331
+      },
+      "covered_images": 2,
+      "effect_interval_mas": [
+        -1.3659629743979296,
+        0.8605269760639414
+      ],
+      "timing": {
+        "delivered": {
+          "best_so_far": [
+            {
+              "end_s": 61.01568,
+              "index": 0,
+              "max_mas": 20.395207999998092,
+              "name": "jb1603cqq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "25": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            }
+          }
+        },
+        "idc": {
+          "best_so_far": [
+            {
+              "end_s": 61.01568,
+              "index": 0,
+              "max_mas": 155.90451719999965,
+              "name": "jb1603cqq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "state": "above_tolerance"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "state": "above_tolerance"
+            }
+          }
+        },
+        "idc_affine": {
+          "best_so_far": [
+            {
+              "end_s": 61.01568,
+              "index": 0,
+              "max_mas": 19.500987065708614,
+              "name": "jb1603cqq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "25": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            }
+          }
+        },
+        "idc_quadratic": {
+          "best_so_far": [
+            {
+              "end_s": 61.01568,
+              "index": 0,
+              "max_mas": 19.236843564594892,
+              "name": "jb1603cqq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "25": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            }
+          }
+        },
+        "idc_robust": {
+          "best_so_far": [
+            {
+              "end_s": 61.01568,
+              "index": 0,
+              "max_mas": 19.49609117268119,
+              "name": "jb1603cqq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "25": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            }
+          }
+        },
+        "post": {
+          "best_so_far": [
+            {
+              "end_s": 61.01568,
+              "index": 0,
+              "max_mas": 17.85891021108546,
+              "name": "jb1603cqq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "25": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            }
+          }
+        },
+        "post_quadratic": {
+          "best_so_far": [
+            {
+              "end_s": 61.01568,
+              "index": 0,
+              "max_mas": 17.72964168789258,
+              "name": "jb1603cqq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "25": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            }
+          }
+        },
+        "pre": {
+          "best_so_far": [
+            {
+              "end_s": 61.01568,
+              "index": 0,
+              "max_mas": 18.088258079056686,
+              "name": "jb1603cqq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "25": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            }
+          }
+        },
+        "pre_quadratic": {
+          "best_so_far": [
+            {
+              "end_s": 61.01568,
+              "index": 0,
+              "max_mas": 17.730413780751405,
+              "name": "jb1603cqq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "25": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3538.98432,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 838.98432,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 61.01568,
+              "first": "jb1603cqq",
+              "state": "observed"
+            }
+          }
+        },
+        "raw_affine": {
+          "best_so_far": [
+            {
+              "end_s": 61.01568,
+              "index": 0,
+              "max_mas": 2645.7807840500172,
+              "name": "jb1603cqq"
+            },
+            {
+              "end_s": 3108.055968,
+              "index": 4,
+              "max_mas": 1979.8447791658982,
+              "name": "jb1603d1q"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "state": "above_tolerance"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "state": "above_tolerance"
+            }
+          }
+        }
+      }
+    },
+    "NGC6426": {
+      "chip_states": {
+        "covered": 2,
+        "insufficient": 7,
+        "partial": 1
+      },
+      "covered_catalogue": {
+        "reversed": 1,
+        "stable": 1
+      },
+      "covered_effects_mas": {
+        "max": 0.22601275951092248,
+        "outer": 0.22601275951092248,
+        "p90": -0.04748938739048736
+      },
+      "covered_images": 1,
+      "effect_interval_mas": [
+        -1.4228090801361724,
+        0.831717670539393
+      ],
+      "timing": {
+        "delivered": {
+          "best_so_far": [
+            {
+              "end_s": 46.039968,
+              "index": 0,
+              "max_mas": 25.78372169999966,
+              "name": "jb1604kxq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            }
+          }
+        },
+        "idc": {
+          "best_so_far": [
+            {
+              "end_s": 46.039968,
+              "index": 0,
+              "max_mas": 854.7687588000044,
+              "name": "jb1604kxq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "state": "above_tolerance"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "state": "above_tolerance"
+            }
+          }
+        },
+        "idc_affine": {
+          "best_so_far": [
+            {
+              "end_s": 46.039968,
+              "index": 0,
+              "max_mas": 32.56445328378686,
+              "name": "jb1604kxq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            }
+          }
+        },
+        "idc_quadratic": {
+          "best_so_far": [
+            {
+              "end_s": 46.039968,
+              "index": 0,
+              "max_mas": 31.842908939517656,
+              "name": "jb1604kxq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            }
+          }
+        },
+        "idc_robust": {
+          "best_so_far": [
+            {
+              "end_s": 46.039968,
+              "index": 0,
+              "max_mas": 31.34206169454046,
+              "name": "jb1604kxq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            }
+          }
+        },
+        "post": {
+          "best_so_far": [
+            {
+              "end_s": 46.039968,
+              "index": 0,
+              "max_mas": 39.34695916767305,
+              "name": "jb1604kxq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            }
+          }
+        },
+        "post_quadratic": {
+          "best_so_far": [
+            {
+              "end_s": 46.039968,
+              "index": 0,
+              "max_mas": 37.56778158497764,
+              "name": "jb1604kxq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            }
+          }
+        },
+        "pre": {
+          "best_so_far": [
+            {
+              "end_s": 46.039968,
+              "index": 0,
+              "max_mas": 39.58266136802922,
+              "name": "jb1604kxq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            }
+          }
+        },
+        "pre_quadratic": {
+          "best_so_far": [
+            {
+              "end_s": 46.039968,
+              "index": 0,
+              "max_mas": 37.45594775831705,
+              "name": "jb1604kxq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "clocks": {
+                "3600": {
+                  "margin_s": 3553.960032,
+                  "state": "in_window"
+                },
+                "900": {
+                  "margin_s": 853.960032,
+                  "state": "in_window"
+                }
+              },
+              "end_s": 46.039968,
+              "first": "jb1604kxq",
+              "state": "observed"
+            }
+          }
+        },
+        "raw_affine": {
+          "best_so_far": [
+            {
+              "end_s": 46.039968,
+              "index": 0,
+              "max_mas": 1718.1138465190452,
+              "name": "jb1604kxq"
+            }
+          ],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "above_tolerance"
+            },
+            "100": {
+              "state": "above_tolerance"
+            },
+            "25": {
+              "state": "above_tolerance"
+            },
+            "5": {
+              "state": "above_tolerance"
+            },
+            "50": {
+              "state": "above_tolerance"
+            }
+          }
+        }
+      }
+    },
+    "NGC7006": {
+      "chip_states": {
+        "covered": 3,
+        "partial": 7
+      },
+      "covered_catalogue": {
+        "reversed": 1,
+        "stable": 2
+      },
+      "covered_effects_mas": {
+        "max": -0.22763315627344127,
+        "outer": -0.23652053306432208,
+        "p90": 0.14558668827103283
+      },
+      "covered_images": 0,
+      "effect_interval_mas": [
+        -0.8390954562892255,
+        1.4121824609714881
+      ],
+      "timing": {
+        "delivered": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_affine": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_robust": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "post": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "post_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "pre": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "pre_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "raw_affine": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        }
+      }
+    },
+    "PALOMAR15": {
+      "chip_states": {
+        "insufficient": 2,
+        "unavailable": 18
+      },
+      "covered_catalogue": {},
+      "covered_effects_mas": {
+        "max": null,
+        "outer": null,
+        "p90": null
+      },
+      "covered_images": 0,
+      "effect_interval_mas": null,
+      "timing": {
+        "delivered": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_affine": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_robust": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "post": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "post_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "pre": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "pre_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "raw_affine": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        }
+      }
+    },
+    "PYXIS": {
+      "chip_states": {
+        "covered": 2,
+        "insufficient": 4,
+        "partial": 3,
+        "unavailable": 1
+      },
+      "covered_catalogue": {
+        "reversed": 2
+      },
+      "covered_effects_mas": {
+        "max": -0.1275412038585273,
+        "outer": -0.06572536333987955,
+        "p90": 0.005281338513634548
+      },
+      "covered_images": 0,
+      "effect_interval_mas": [
+        -1.476774481620698,
+        1.476774481620698
+      ],
+      "timing": {
+        "delivered": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_affine": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_robust": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "post": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "post_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "pre": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "pre_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "raw_affine": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        }
+      }
+    },
+    "RUPRECHT106": {
+      "chip_states": {
+        "covered": 2,
+        "partial": 8
+      },
+      "covered_catalogue": {
+        "reversed": 2
+      },
+      "covered_effects_mas": {
+        "max": 0.16490018859985867,
+        "outer": -0.09494368590094382,
+        "p90": 0.12194684757305385
+      },
+      "covered_images": 0,
+      "effect_interval_mas": [
+        -0.9168476176089019,
+        1.5160641149473333
+      ],
+      "timing": {
+        "delivered": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_affine": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "idc_robust": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "post": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "post_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "pre": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "pre_quadratic": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        },
+        "raw_affine": {
+          "best_so_far": [],
+          "missing": [],
+          "state": "complete_archive",
+          "thresholds_mas": {
+            "10": {
+              "state": "no_coverage"
+            },
+            "100": {
+              "state": "no_coverage"
+            },
+            "25": {
+              "state": "no_coverage"
+            },
+            "5": {
+              "state": "no_coverage"
+            },
+            "50": {
+              "state": "no_coverage"
+            }
+          }
+        }
+      }
+    }
+  },
+  "image_states": {
+    "covered": 3,
+    "incomplete": 32
+  },
+  "inputs": {
+    "INFERENCE.md": "3303bdafbd65f1be27e3abced09ae89a74e7e352cac626df4e07b2a7f1149c4c",
+    "PROTOCOL.md": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",
+    "catalogs.json": "79216f91ca769c44d0458c2794909be02b57e2f125dfb98bef465533f5a97123",
+    "frames.csv": "ffc6fbb02fda8a77aa8f76c01b134b3bcec9f499aaa504344115d7b5a1b0a710",
+    "program.sql": "05bd297664ade7a3a993473a4e09dd36714508c7b4903d7f8b226687a4c193ac"
+  },
+  "manifest_sha256": "93bc6772ae3bcb278288c3192c2850f9c459035bf1dfd4796e5f2799241f3b23",
+  "repeat_states": {
+    "compared": 19,
+    "insufficient": 19,
+    "unavailable": 18
+  }
+}

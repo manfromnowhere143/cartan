@@ -1,0 +1,83 @@
+{
+  "chips": [
+    {
+      "chip": 2,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "reason": "no reliable coarse shift",
+      "search": {
+        "initial_failure": "fewer than 20 coarse supporters",
+        "mode": [
+          4,
+          -15
+        ],
+        "peak": 6,
+        "runner_up": 2,
+        "search_px": 40,
+        "support": 6
+      },
+      "selection": {
+        "catalog_excluded": 2,
+        "eligible": 27,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 3.717026686445025e-08,
+        "not_isolated": 0,
+        "outside_linear_guard": 156,
+        "outside_margin": 17
+      },
+      "state": "unavailable",
+      "unaligned": "IDC_4bb1536cj"
+    },
+    {
+      "chip": 1,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "reason": "no reliable coarse shift",
+      "search": {
+        "initial_failure": "fewer than 20 coarse supporters",
+        "mode": [
+          5,
+          -16
+        ],
+        "peak": 17,
+        "runner_up": 2,
+        "search_px": 40,
+        "support": 17
+      },
+      "selection": {
+        "catalog_excluded": 2,
+        "eligible": 39,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 7.713829575095589e-08,
+        "not_isolated": 0,
+        "outside_linear_guard": 140,
+        "outside_margin": 21
+      },
+      "state": "unavailable",
+      "unaligned": "IDC_4bb1536cj"
+    }
+  ],
+  "field": "PALOMAR15",
+  "fits_bytes": 168448320,
+  "fits_sha256": "040341ab32909df703daffea6e49ae64091b76187d30fb6975b5f3ee3bb246e7",
+  "gaia": "cc8c972037f296df02cc7bb4213ecb04de48bb4d5ce52b71942aee82a8d00802",
+  "gzip_bytes": 114925372,
+  "gzip_sha256": "f41fe77830a2920dbeb94cb7aaab321b8e12bd7076cebd696ebbf8fdcfa23957",
+  "headers": {
+    "APERTURE": "WFCENTER",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-15",
+    "EXPEND": 55120.30842368,
+    "EXPSTART": 55120.30204562,
+    "IDCTAB": "jref$4bb1536cj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": -8.0,
+    "POSTARG2": 8.0,
+    "QUALITY": ""
+  },
+  "name": "jb1606bxq",
+  "program": 11586,
+  "protocol": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "table_sha256": "a86daa314bb54cc4fb10c26acb56b68821857e9a2b36503d9a392450ef7746ca"
+}

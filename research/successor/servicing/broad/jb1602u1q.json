@@ -1,0 +1,149 @@
+{
+  "chips": [
+    {
+      "audit": {
+        "delivered_max_mas": 1.0003396812131984e-07,
+        "idc_max_mas": 1.207986716711254e-07,
+        "refits_px": [
+          3.341938281664625e-09,
+          2.3908626189950155e-09,
+          3.5122411645716056e-09,
+          1.8426362657919526e-09,
+          1.07002051663585e-09,
+          4.094999894732609e-09
+        ]
+      },
+      "chip": 2,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "distance": 27,
+        "faint": 22,
+        "flagged": 21,
+        "outside_shift": 1
+      },
+      "matches": {
+        "reference": {
+          "accepted": 35,
+          "distance": 1,
+          "flagged": 84
+        },
+        "score": {
+          "accepted": 18,
+          "distance": 2,
+          "flagged": 51
+        }
+      },
+      "search": {
+        "mode": [
+          5,
+          -6
+        ],
+        "peak": 56,
+        "runner_up": 7,
+        "search_px": 40,
+        "support": 56
+      },
+      "selection": {
+        "catalog_excluded": 11,
+        "eligible": 191,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.2079296218184713e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 545,
+        "outside_margin": 93
+      },
+      "shift": [
+        5.444991644845686,
+        -6.09451725415704
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    },
+    {
+      "audit": {
+        "delivered_max_mas": 1.207652728962743e-07,
+        "idc_max_mas": 1.207864324083288e-07,
+        "refits_px": [
+          3.3687967970763566e-09,
+          3.39366579282796e-09,
+          2.9308466764632612e-09,
+          2.84072143585945e-09,
+          1.2587406672537327e-09,
+          2.8960585041204467e-09
+        ]
+      },
+      "chip": 1,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "accepted": 1,
+        "distance": 24,
+        "faint": 15,
+        "flagged": 12
+      },
+      "matches": {
+        "reference": {
+          "accepted": 32,
+          "distance": 2,
+          "flagged": 84
+        },
+        "score": {
+          "accepted": 16,
+          "distance": 1,
+          "flagged": 35
+        }
+      },
+      "search": {
+        "mode": [
+          6,
+          -7
+        ],
+        "peak": 55,
+        "runner_up": 5,
+        "search_px": 40,
+        "support": 55
+      },
+      "selection": {
+        "catalog_excluded": 11,
+        "eligible": 170,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.0231815394945444e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 553,
+        "outside_margin": 106
+      },
+      "shift": [
+        5.771060701110287,
+        -6.511229881825841
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    }
+  ],
+  "field": "RUPRECHT106",
+  "fits_bytes": 168448320,
+  "fits_sha256": "130015d51541108f553e10c207039d244f7fb167f4d811c8528688db233a11ef",
+  "gaia": "7d948fc73a198841a04cfa7d7f73d66fb5413e3af6d6fe994e9a27dd36634588",
+  "gzip_bytes": 115263032,
+  "gzip_sha256": "2bf8da55219fce7ac2cc2456fcbd479002b6c8002011e9323566b618395af3be",
+  "headers": {
+    "APERTURE": "WFCENTER",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-12",
+    "EXPEND": 55381.43444749,
+    "EXPSTART": 55381.42806944,
+    "IDCTAB": "jref$4bb1536cj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": 4.0,
+    "POSTARG2": -4.0,
+    "QUALITY": ""
+  },
+  "name": "jb1602u1q",
+  "program": 11586,
+  "protocol": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "search_policy": "broad",
+  "table_sha256": "13dbce5bb36483dd321eaee1ed48e06f0e787195b5d4f221e53b21f163ee3b73",
+  "window_protocol": "2657b2c5135a07ce415ca9fd72ffeb00a26e876d01642970cb82bec9c9b8f1e5"
+}

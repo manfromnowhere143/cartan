@@ -1,0 +1,736 @@
+[
+  {
+    "check_stars": 0,
+    "chip": 1,
+    "early": "jb1604kxq",
+    "field": "NGC6426",
+    "late": "jb1604kyq",
+    "references": 0,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 0,
+    "chip": 2,
+    "early": "jb1604kxq",
+    "field": "NGC6426",
+    "late": "jb1604kyq",
+    "references": 0,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 1,
+    "chip": 1,
+    "early": "jb1604kyq",
+    "field": "NGC6426",
+    "late": "jb1604l0q",
+    "references": 0,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 0,
+    "chip": 2,
+    "early": "jb1604kyq",
+    "field": "NGC6426",
+    "late": "jb1604l0q",
+    "references": 0,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 1,
+    "chip": 1,
+    "early": "jb1604l0q",
+    "field": "NGC6426",
+    "late": "jb1604l2q",
+    "references": 0,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 0,
+    "chip": 2,
+    "early": "jb1604l0q",
+    "field": "NGC6426",
+    "late": "jb1604l2q",
+    "references": 0,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 1,
+    "chip": 1,
+    "early": "jb1604l2q",
+    "field": "NGC6426",
+    "late": "jb1604l4q",
+    "references": 0,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 0,
+    "chip": 2,
+    "early": "jb1604l2q",
+    "field": "NGC6426",
+    "late": "jb1604l4q",
+    "references": 0,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 22,
+    "chip": 1,
+    "early": "jb1605iuq",
+    "field": "NGC7006",
+    "late": "jb1605ivq",
+    "references": 35,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.027911882021612655,
+        "median": 0.015181853444786952,
+        "outer": null,
+        "p90": 0.024166759300192096
+      },
+      "pre": {
+        "max": 0.02791404351341953,
+        "median": 0.015183056498685232,
+        "outer": null,
+        "p90": 0.024167887298528968
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 13,
+    "chip": 2,
+    "early": "jb1605iuq",
+    "field": "NGC7006",
+    "late": "jb1605ivq",
+    "references": 23,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.029130484207826157,
+        "median": 0.01169294895606754,
+        "outer": 0.029130484207826157,
+        "p90": 0.02003314179433886
+      },
+      "pre": {
+        "max": 0.029131380522812833,
+        "median": 0.01169400341251503,
+        "outer": 0.029131380522812833,
+        "p90": 0.020034437577659502
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 14,
+    "chip": 1,
+    "early": "jb1605ivq",
+    "field": "NGC7006",
+    "late": "jb1605jcq",
+    "references": 16,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.03742551383101045,
+        "median": 0.01987558131193623,
+        "outer": null,
+        "p90": 0.03259440516036421
+      },
+      "pre": {
+        "max": 0.03759474266729512,
+        "median": 0.019686855334924758,
+        "outer": null,
+        "p90": 0.0321419246433834
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 3,
+    "chip": 2,
+    "early": "jb1605ivq",
+    "field": "NGC7006",
+    "late": "jb1605jcq",
+    "references": 13,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 14,
+    "chip": 1,
+    "early": "jb1605jcq",
+    "field": "NGC7006",
+    "late": "jb1605jeq",
+    "references": 16,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.05055510452677936,
+        "median": 0.019131881348982915,
+        "outer": null,
+        "p90": 0.03237419733309821
+      },
+      "pre": {
+        "max": 0.05081964135126782,
+        "median": 0.018833537230591446,
+        "outer": null,
+        "p90": 0.032504356170390734
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 4,
+    "chip": 2,
+    "early": "jb1605jcq",
+    "field": "NGC7006",
+    "late": "jb1605jeq",
+    "references": 9,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 8,
+    "chip": 1,
+    "early": "jb1605jeq",
+    "field": "NGC7006",
+    "late": "jb1605jgq",
+    "references": 17,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.02681414708661123,
+        "median": 0.012102120023612883,
+        "outer": 0.020702122334341766,
+        "p90": 0.022655444728468407
+      },
+      "pre": {
+        "max": 0.026008168192220182,
+        "median": 0.012217759275884532,
+        "outer": 0.018739332041150192,
+        "p90": 0.023259545111568514
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 3,
+    "chip": 2,
+    "early": "jb1605jeq",
+    "field": "NGC7006",
+    "late": "jb1605jgq",
+    "references": 12,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 6,
+    "chip": 1,
+    "early": "jb1601g8q",
+    "field": "PYXIS",
+    "late": "jb1601g9q",
+    "references": 12,
+    "state": "insufficient"
+  },
+  {
+    "chip": 2,
+    "early": "jb1601g8q",
+    "field": "PYXIS",
+    "late": "jb1601g9q",
+    "state": "unavailable"
+  },
+  {
+    "check_stars": 4,
+    "chip": 1,
+    "early": "jb1601g9q",
+    "field": "PYXIS",
+    "late": "jb1601gbq",
+    "references": 6,
+    "state": "insufficient"
+  },
+  {
+    "chip": 2,
+    "early": "jb1601g9q",
+    "field": "PYXIS",
+    "late": "jb1601gbq",
+    "state": "unavailable"
+  },
+  {
+    "check_stars": 4,
+    "chip": 1,
+    "early": "jb1601gbq",
+    "field": "PYXIS",
+    "late": "jb1601gdq",
+    "references": 7,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 0,
+    "chip": 2,
+    "early": "jb1601gbq",
+    "field": "PYXIS",
+    "late": "jb1601gdq",
+    "references": 6,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 6,
+    "chip": 1,
+    "early": "jb1601gdq",
+    "field": "PYXIS",
+    "late": "jb1601gfq",
+    "references": 6,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 2,
+    "chip": 2,
+    "early": "jb1601gdq",
+    "field": "PYXIS",
+    "late": "jb1601gfq",
+    "references": 4,
+    "state": "insufficient"
+  },
+  {
+    "chip": 1,
+    "early": "jb1606bwq",
+    "field": "PALOMAR15",
+    "late": "jb1606bxq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 2,
+    "early": "jb1606bwq",
+    "field": "PALOMAR15",
+    "late": "jb1606bxq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 1,
+    "early": "jb1606bxq",
+    "field": "PALOMAR15",
+    "late": "jb1606cfq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 2,
+    "early": "jb1606bxq",
+    "field": "PALOMAR15",
+    "late": "jb1606cfq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 1,
+    "early": "jb1606cfq",
+    "field": "PALOMAR15",
+    "late": "jb1606chq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 2,
+    "early": "jb1606cfq",
+    "field": "PALOMAR15",
+    "late": "jb1606chq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 1,
+    "early": "jb1606chq",
+    "field": "PALOMAR15",
+    "late": "jb1606cjq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 2,
+    "early": "jb1606chq",
+    "field": "PALOMAR15",
+    "late": "jb1606cjq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 1,
+    "early": "jb1606cmq",
+    "field": "PALOMAR15",
+    "late": "jb1606cnq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 2,
+    "early": "jb1606cmq",
+    "field": "PALOMAR15",
+    "late": "jb1606cnq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 1,
+    "early": "jb1606cnq",
+    "field": "PALOMAR15",
+    "late": "jb1606cqq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 2,
+    "early": "jb1606cnq",
+    "field": "PALOMAR15",
+    "late": "jb1606cqq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 1,
+    "early": "jb1606cqq",
+    "field": "PALOMAR15",
+    "late": "jb1606csq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 2,
+    "early": "jb1606cqq",
+    "field": "PALOMAR15",
+    "late": "jb1606csq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 1,
+    "early": "jb1606csq",
+    "field": "PALOMAR15",
+    "late": "jb1606cuq",
+    "state": "unavailable"
+  },
+  {
+    "chip": 2,
+    "early": "jb1606csq",
+    "field": "PALOMAR15",
+    "late": "jb1606cuq",
+    "state": "unavailable"
+  },
+  {
+    "check_stars": 28,
+    "chip": 1,
+    "early": "jb1603cqq",
+    "field": "IC4499",
+    "late": "jb1603crq",
+    "references": 39,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.028182648255722142,
+        "median": 0.011986645313015742,
+        "outer": 0.02321844756841074,
+        "p90": 0.01869442554518912
+      },
+      "pre": {
+        "max": 0.028181296931904853,
+        "median": 0.01198777316608357,
+        "outer": 0.02322007810073501,
+        "p90": 0.018694210322925644
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 19,
+    "chip": 2,
+    "early": "jb1603cqq",
+    "field": "IC4499",
+    "late": "jb1603crq",
+    "references": 37,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.019512765200033755,
+        "median": 0.0076363211105672235,
+        "outer": 0.012890149206782553,
+        "p90": 0.015181658955668807
+      },
+      "pre": {
+        "max": 0.01951358990004337,
+        "median": 0.007635746428263701,
+        "outer": 0.01288968012386249,
+        "p90": 0.015182300232470422
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 10,
+    "chip": 1,
+    "early": "jb1603crq",
+    "field": "IC4499",
+    "late": "jb1603cwq",
+    "references": 17,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.0520190599434045,
+        "median": 0.02605920668605677,
+        "outer": 0.023861024698135225,
+        "p90": 0.05166452234220742
+      },
+      "pre": {
+        "max": 0.05050333288158981,
+        "median": 0.025445451697578392,
+        "outer": 0.020051478531172506,
+        "p90": 0.05048714395143179
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 9,
+    "chip": 2,
+    "early": "jb1603crq",
+    "field": "IC4499",
+    "late": "jb1603cwq",
+    "references": 17,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.03182829499934314,
+        "median": 0.012157630429669553,
+        "outer": null,
+        "p90": 0.023897163121739597
+      },
+      "pre": {
+        "max": 0.03240866061270253,
+        "median": 0.012622788917923344,
+        "outer": null,
+        "p90": 0.025067413850467804
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 10,
+    "chip": 1,
+    "early": "jb1603cwq",
+    "field": "IC4499",
+    "late": "jb1603czq",
+    "references": 17,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.03649212039090344,
+        "median": 0.017255061069661792,
+        "outer": null,
+        "p90": 0.03405224150581034
+      },
+      "pre": {
+        "max": 0.0357661998751837,
+        "median": 0.01732134848464284,
+        "outer": null,
+        "p90": 0.03443325201370726
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 12,
+    "chip": 2,
+    "early": "jb1603cwq",
+    "field": "IC4499",
+    "late": "jb1603czq",
+    "references": 22,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.026909392171091895,
+        "median": 0.01626690316419399,
+        "outer": null,
+        "p90": 0.024965028442424854
+      },
+      "pre": {
+        "max": 0.02635398420807178,
+        "median": 0.01643396690036525,
+        "outer": null,
+        "p90": 0.02384210454259659
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 12,
+    "chip": 1,
+    "early": "jb1603czq",
+    "field": "IC4499",
+    "late": "jb1603d1q",
+    "references": 19,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.0499593461013319,
+        "median": 0.01985634154604554,
+        "outer": 0.030050167005583717,
+        "p90": 0.04371763452920732
+      },
+      "pre": {
+        "max": 0.046326165146183484,
+        "median": 0.020837088671186166,
+        "outer": 0.029512025525036734,
+        "p90": 0.04370310717400799
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 12,
+    "chip": 2,
+    "early": "jb1603czq",
+    "field": "IC4499",
+    "late": "jb1603d1q",
+    "references": 16,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.031149124440958076,
+        "median": 0.012240558599391882,
+        "outer": null,
+        "p90": 0.027379919223983508
+      },
+      "pre": {
+        "max": 0.030901955491572153,
+        "median": 0.01173521017184953,
+        "outer": null,
+        "p90": 0.026880892251034537
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 12,
+    "chip": 1,
+    "early": "jb1602ttq",
+    "field": "RUPRECHT106",
+    "late": "jb1602tuq",
+    "references": 39,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.02413494390100368,
+        "median": 0.009842562474034366,
+        "outer": null,
+        "p90": 0.0194531396976835
+      },
+      "pre": {
+        "max": 0.02413322891641201,
+        "median": 0.009844379893820587,
+        "outer": null,
+        "p90": 0.019455499820917058
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 15,
+    "chip": 2,
+    "early": "jb1602ttq",
+    "field": "RUPRECHT106",
+    "late": "jb1602tuq",
+    "references": 26,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.023722441387690196,
+        "median": 0.007929572798161644,
+        "outer": 0.006329887535684975,
+        "p90": 0.01602646956860667
+      },
+      "pre": {
+        "max": 0.023721666650317275,
+        "median": 0.007930861276804535,
+        "outer": 0.0063297583318444595,
+        "p90": 0.01602766012629786
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 6,
+    "chip": 1,
+    "early": "jb1602tuq",
+    "field": "RUPRECHT106",
+    "late": "jb1602txq",
+    "references": 22,
+    "state": "insufficient"
+  },
+  {
+    "check_stars": 9,
+    "chip": 2,
+    "early": "jb1602tuq",
+    "field": "RUPRECHT106",
+    "late": "jb1602txq",
+    "references": 15,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.04211565229655889,
+        "median": 0.01333718884109203,
+        "outer": 0.007612897548369801,
+        "p90": 0.026297524795415944
+      },
+      "pre": {
+        "max": 0.04273991474997274,
+        "median": 0.013367841340368614,
+        "outer": 0.007018062582119455,
+        "p90": 0.026400285466843348
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 8,
+    "chip": 1,
+    "early": "jb1602txq",
+    "field": "RUPRECHT106",
+    "late": "jb1602tzq",
+    "references": 13,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.035748959583088435,
+        "median": 0.024546848759761986,
+        "outer": null,
+        "p90": 0.03367683077575521
+      },
+      "pre": {
+        "max": 0.035002913610583164,
+        "median": 0.02428065940907942,
+        "outer": null,
+        "p90": 0.03347311176173662
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 8,
+    "chip": 2,
+    "early": "jb1602txq",
+    "field": "RUPRECHT106",
+    "late": "jb1602tzq",
+    "references": 13,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.03952207604271507,
+        "median": 0.01889375894965184,
+        "outer": null,
+        "p90": 0.035236525994611155
+      },
+      "pre": {
+        "max": 0.03998161500095421,
+        "median": 0.019052682087082218,
+        "outer": null,
+        "p90": 0.03590587136720273
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 10,
+    "chip": 1,
+    "early": "jb1602tzq",
+    "field": "RUPRECHT106",
+    "late": "jb1602u1q",
+    "references": 14,
+    "scores_rectified_px": {
+      "post": {
+        "max": 0.044490897092373416,
+        "median": 0.020885062460138215,
+        "outer": 0.04213869172968998,
+        "p90": 0.042373912265958324
+      },
+      "pre": {
+        "max": 0.04583777556354107,
+        "median": 0.02128404437013387,
+        "outer": 0.039572373241071546,
+        "p90": 0.0401989134733185
+      }
+    },
+    "state": "compared"
+  },
+  {
+    "check_stars": 6,
+    "chip": 2,
+    "early": "jb1602tzq",
+    "field": "RUPRECHT106",
+    "late": "jb1602u1q",
+    "references": 12,
+    "state": "insufficient"
+  }
+]

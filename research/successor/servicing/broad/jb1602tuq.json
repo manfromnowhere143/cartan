@@ -1,0 +1,150 @@
+{
+  "chips": [
+    {
+      "audit": {
+        "delivered_max_mas": 1.5347723092418167e-07,
+        "idc_max_mas": 1.2789769243681803e-07,
+        "refits_px": [
+          5.3571511671179906e-09,
+          1.9383605831535533e-09,
+          3.253944669268094e-09,
+          2.704155122046359e-09,
+          1.925400283653289e-09,
+          4.722096491605043e-09
+        ]
+      },
+      "chip": 2,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "accepted": 1,
+        "distance": 21,
+        "faint": 25,
+        "flagged": 17,
+        "shape": 1
+      },
+      "matches": {
+        "reference": {
+          "accepted": 31,
+          "distance": 2,
+          "flagged": 77
+        },
+        "score": {
+          "accepted": 15,
+          "flagged": 50
+        }
+      },
+      "search": {
+        "mode": [
+          6,
+          -7
+        ],
+        "peak": 47,
+        "runner_up": 8,
+        "search_px": 40,
+        "support": 47
+      },
+      "selection": {
+        "catalog_excluded": 11,
+        "eligible": 175,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.2789769243681803e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 563,
+        "outside_margin": 91
+      },
+      "shift": [
+        5.882154944019021,
+        -6.497104855137877
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    },
+    {
+      "audit": {
+        "delivered_max_mas": 1.0003405906315309e-07,
+        "idc_max_mas": 1.6636407837359078e-07,
+        "refits_px": [
+          2.6346924641984515e-09,
+          4.286903276806697e-09,
+          2.2920403353055008e-09,
+          1.5729710867162794e-09,
+          1.7023467080434784e-09,
+          4.1186467569787055e-09
+        ]
+      },
+      "chip": 1,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "accepted": 1,
+        "distance": 30,
+        "faint": 12,
+        "flagged": 17,
+        "outside_shift": 2
+      },
+      "matches": {
+        "reference": {
+          "accepted": 44,
+          "distance": 1,
+          "flagged": 89
+        },
+        "score": {
+          "accepted": 12,
+          "distance": 1,
+          "flagged": 49
+        }
+      },
+      "search": {
+        "mode": [
+          6,
+          -7
+        ],
+        "peak": 62,
+        "runner_up": 8,
+        "search_px": 40,
+        "support": 62
+      },
+      "selection": {
+        "catalog_excluded": 11,
+        "eligible": 196,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.4309751019926355e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 532,
+        "outside_margin": 101
+      },
+      "shift": [
+        6.195157289100962,
+        -6.5075495153246266
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    }
+  ],
+  "field": "RUPRECHT106",
+  "fits_bytes": 168448320,
+  "fits_sha256": "44cab643c2dc8def8a5d6dc225ed10e651bf17301d9e652c31b21ff99310bd7b",
+  "gaia": "7d948fc73a198841a04cfa7d7f73d66fb5413e3af6d6fe994e9a27dd36634588",
+  "gzip_bytes": 114743905,
+  "gzip_sha256": "91dc7522bfcd86b595bf676f3a741845832f5199abab7fbf1e59343791854a0d",
+  "headers": {
+    "APERTURE": "WFCENTER",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-12",
+    "EXPEND": 55381.40961846,
+    "EXPSTART": 55381.40324173,
+    "IDCTAB": "jref$4bb1536cj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": -8.0,
+    "POSTARG2": 8.0,
+    "QUALITY": ""
+  },
+  "name": "jb1602tuq",
+  "program": 11586,
+  "protocol": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "search_policy": "broad",
+  "table_sha256": "c4858e06deed646a48e5b3ee1c0e319811f44a087176bd8a2f67532f7707a4b4",
+  "window_protocol": "2657b2c5135a07ce415ca9fd72ffeb00a26e876d01642970cb82bec9c9b8f1e5"
+}
