@@ -1,0 +1,1474 @@
+{
+  "ic-exit": {
+    "accept": false,
+    "images": [
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 62,
+          "attempted": 180,
+          "displaced": 1,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 61.01568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 25.000129566757096
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771813176783497984",
+            "max_mas": 12.825566791232632
+          }
+        },
+        "lost": [],
+        "name": "jb1603cqq",
+        "receipt": "64146810e2d845af7a96c5c442e694aa423c40b69defdc205ff72b45c2b663b1",
+        "scores": {
+          "1": 25.000129566753458,
+          "2": 12.825566791190795
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "0dee2903db56c90b0db7b09646d39c7d49d45641d535af0faecb067540c1c642"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 47,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 804.05568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 25.08494413158769
+          },
+          "2": {
+            "axis": "N",
+            "covered": false,
+            "id": "5771813069411439872",
+            "max_mas": 12.801522376241337
+          }
+        },
+        "lost": [],
+        "name": "jb1603crq",
+        "receipt": "4d651ebaeb9f6a362ca3ab0e03ab2343c5cf48120e5acb77f0d51a21f8cdf474",
+        "scores": {
+          "1": 25.08494413160588,
+          "2": 12.801522376248613
+        },
+        "states": {
+          "1": "covered",
+          "2": "partial"
+        },
+        "table": "e5613378fe1e410b4cc390de6244be1a74e4dd34446fa0516c56874b8785e47f"
+      }
+    ],
+    "original": true,
+    "perturbation": {
+      "cost_upper": 1.8166699999999998,
+      "epoch_sha256": "d78986dec77c75e5f95fcae79aacfc6667badefd1769859dde451a8b1b2278dd",
+      "largest_id": "5771812558310891904",
+      "largest_step": [
+        0.06392448593349873,
+        -0.13523420364925187,
+        0.1540253843175705,
+        -0.13157695200265912,
+        0.9481974112888332
+      ]
+    },
+    "recipe": {
+      "field": "IC4499",
+      "mode": "face",
+      "radius": 1.81667
+    }
+  },
+  "ic-inside": {
+    "accept": true,
+    "images": [
+      {
+        "accept": true,
+        "added": [],
+        "control": {
+          "accepted": 62,
+          "attempted": 180,
+          "displaced": 1,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 61.01568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 24.999857154463825
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771813176783497984",
+            "max_mas": 12.825566796736894
+          }
+        },
+        "lost": [],
+        "name": "jb1603cqq",
+        "receipt": "368c1205ba1e3472412f70d270a82caf3bfb1c94f6c10e386edd6188ff35c7b7",
+        "scores": {
+          "1": 24.99985715445291,
+          "2": 12.82556679670779
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "2f5e5cdfa8d708e134575a1bde5767a2511a5ee11ca9cc33044f2972ff3f650e"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 47,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 804.05568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 25.08467040765754
+          },
+          "2": {
+            "axis": "N",
+            "covered": false,
+            "id": "5771813069411439872",
+            "max_mas": 12.801522376241337
+          }
+        },
+        "lost": [],
+        "name": "jb1603crq",
+        "receipt": "36318f9c1c97e813020da8e83d3eb328016e3914a772573535ce49821adc4ba3",
+        "scores": {
+          "1": 25.08467040766118,
+          "2": 12.801522376248613
+        },
+        "states": {
+          "1": "covered",
+          "2": "partial"
+        },
+        "table": "5d58ceefe858f7d613ead9df1a37fa0193026123d97ad9e286580b146abc4790"
+      }
+    ],
+    "original": true,
+    "perturbation": {
+      "cost_upper": 1.8165799999999996,
+      "epoch_sha256": "48c71861e81c8f598e0626aaf5d6bdbdc0d585ed02d9108e84ee9924b3fe263b",
+      "largest_id": "5771812558310891904",
+      "largest_step": [
+        0.06392131903817155,
+        -0.13522750398540073,
+        0.15401775371620177,
+        -0.13157043352341952,
+        0.948150436457402
+      ]
+    },
+    "recipe": {
+      "field": "IC4499",
+      "mode": "face",
+      "radius": 1.81658
+    }
+  },
+  "ic-motion": {
+    "accept": false,
+    "images": [
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 62,
+          "attempted": 180,
+          "displaced": 1,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 61.01568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 25.112981865713664
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771813176783497984",
+            "max_mas": 12.825547877971985
+          }
+        },
+        "lost": [],
+        "name": "jb1603cqq",
+        "receipt": "68b9f7ad362d2409f535f5beca365c9fc72b856e015930b5b4b166db213942f4",
+        "scores": {
+          "1": 25.112981865710026,
+          "2": 12.825547877942881
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "3226ead8d141689a0b372d729ca7cbcf5bfe73e3351ba9776c263df6467ef257"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 47,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 804.05568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 25.17130366000856
+          },
+          "2": {
+            "axis": "N",
+            "covered": false,
+            "id": "5771813069411439872",
+            "max_mas": 12.801534971011279
+          }
+        },
+        "lost": [],
+        "name": "jb1603crq",
+        "receipt": "23d0eeda1fec7016e874a6cc753ac08b75c8132fe9436da1371fcdda2104cc68",
+        "scores": {
+          "1": 25.171303660019476,
+          "2": 12.801534971047658
+        },
+        "states": {
+          "1": "covered",
+          "2": "partial"
+        },
+        "table": "6d550e007cf99c2f012c9d1233e454491029dcec1232d6ce07ef1b7153fb3054"
+      }
+    ],
+    "original": true,
+    "perturbation": {
+      "cost_upper": 2.0096425682188306,
+      "epoch_sha256": "30bb02cd8ee2230ebb9a83bdadc0b136a9c0a4b49665d72a2f990e99c16613cb",
+      "largest_id": "5771812558310891904",
+      "largest_step": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.02
+      ]
+    },
+    "recipe": {
+      "field": "IC4499",
+      "id": "5771812558310891904",
+      "mode": "star",
+      "offset": [
+        0,
+        0,
+        0,
+        0,
+        1.02
+      ]
+    }
+  },
+  "ic-zero": {
+    "accept": true,
+    "images": [
+      {
+        "accept": true,
+        "added": [],
+        "control": {
+          "accepted": 62,
+          "attempted": 180,
+          "displaced": 1,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 61.01568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 19.500987065712252
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771813176783497984",
+            "max_mas": 12.825547877971985
+          }
+        },
+        "lost": [],
+        "name": "jb1603cqq",
+        "receipt": "a0d567a4127fc7dc1c743998f4eb0e5078bf6ea642a2d58c85c574ed6a19d633",
+        "scores": {
+          "1": 19.500987065708614,
+          "2": 12.825547877942881
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "0bf40f24749e99db61b009cbacf521788dc562f921b527b1ffa5e34bcca2afde"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 47,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 804.05568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 19.559324060006475
+          },
+          "2": {
+            "axis": "N",
+            "covered": false,
+            "id": "5771813069411439872",
+            "max_mas": 12.801534971011279
+          }
+        },
+        "lost": [],
+        "name": "jb1603crq",
+        "receipt": "07ccd45d0fe6ec3ea5f6bbbbc448f05855bf65c03972e3ad3ce97e986f670a09",
+        "scores": {
+          "1": 19.55932406001739,
+          "2": 12.801534971047658
+        },
+        "states": {
+          "1": "covered",
+          "2": "partial"
+        },
+        "table": "30cbf1e406a976c8898ab9fb4e04ddccb7190d80aa7589bc0b00a1fde50252e2"
+      }
+    ],
+    "original": true,
+    "perturbation": {
+      "cost_upper": null,
+      "epoch_sha256": "c25236f56f2772dd4a3dafbb805617caa0654af190fede7140d304c5617897ac",
+      "largest_id": null,
+      "largest_step": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "recipe": {
+      "field": "IC4499",
+      "mode": "zero"
+    }
+  },
+  "ic4499-branch": {
+    "accept": true,
+    "images": [
+      {
+        "accept": true,
+        "added": [],
+        "control": {
+          "accepted": 62,
+          "attempted": 180,
+          "displaced": 1,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 61.01568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 19.500987065712252
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771813176783497984",
+            "max_mas": 12.825547877971985
+          }
+        },
+        "lost": [],
+        "name": "jb1603cqq",
+        "receipt": "693c530dd9aa55883ecfe639e9316f59225bbc6ad353f5349266565ea40a7ba4",
+        "scores": {
+          "1": 19.500987065708614,
+          "2": 12.825547877942881
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "0bf40f24749e99db61b009cbacf521788dc562f921b527b1ffa5e34bcca2afde"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 47,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 804.05568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 19.559324060006475
+          },
+          "2": {
+            "axis": "N",
+            "covered": false,
+            "id": "5771813069411439872",
+            "max_mas": 12.801534971011279
+          }
+        },
+        "lost": [],
+        "name": "jb1603crq",
+        "receipt": "c0aa87a64cf866aa1b47aa6c3f746cbffa4e89567324bf7fcd0023404bf58251",
+        "scores": {
+          "1": 19.55932406001739,
+          "2": 12.801534971047658
+        },
+        "states": {
+          "1": "covered",
+          "2": "partial"
+        },
+        "table": "30cbf1e406a976c8898ab9fb4e04ddccb7190d80aa7589bc0b00a1fde50252e2"
+      }
+    ],
+    "original": true,
+    "perturbation": {
+      "cost_upper": 0.039315625734858965,
+      "epoch_sha256": "2afea9bf4eacfd8109c49e97009ec35b4a6c517d2a23c364591b73062a5f8fe1",
+      "largest_id": "5771813069408832128",
+      "largest_step": [
+        0.0019117487256978703,
+        0.0008346587636688554,
+        -0.0014989308502924212,
+        -0.0054183723767281455,
+        -0.0025055623358108967
+      ]
+    },
+    "recipe": {
+      "field": "IC4499",
+      "id": "5771813069408832128",
+      "mode": "star",
+      "offset": [
+        0.0019117487256978703,
+        0.0008346587636688554,
+        -0.0014989308502924212,
+        -0.0054183723767281455,
+        -0.0025055623358108967
+      ]
+    }
+  },
+  "ic4499-frame": {
+    "accept": true,
+    "images": [
+      {
+        "accept": true,
+        "added": [],
+        "control": {
+          "accepted": 62,
+          "attempted": 180,
+          "displaced": 1,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 61.01568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 19.500987190873275
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771813176783497984",
+            "max_mas": 12.825547960997937
+          }
+        },
+        "lost": [],
+        "name": "jb1603cqq",
+        "receipt": "d57600530c1d68ff4ac706f2630b9f7c7425cbf4ef5927440f1e9c7656e5e2b3",
+        "scores": {
+          "1": 19.500987190876913,
+          "2": 12.825547960990662
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "ec14b925e2eb7c62f91c8f336a0de0dad94b689e09c64611021277b8d07b7ad4"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 47,
+          "attempted": 180,
+          "displaced": 2,
+          "passed": true,
+          "searched": 181
+        },
+        "end_s": 804.05568,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5771812558310891904",
+            "max_mas": 19.559324079062208
+          },
+          "2": {
+            "axis": "N",
+            "covered": false,
+            "id": "5771813069411439872",
+            "max_mas": 12.80153508256626
+          }
+        },
+        "lost": [],
+        "name": "jb1603crq",
+        "receipt": "a1bfd253e6618bc201eec19566236f18719371fdcb3d77d88e8aae68e4c1784d",
+        "scores": {
+          "1": 19.55932407907676,
+          "2": 12.80153508256626
+        },
+        "states": {
+          "1": "covered",
+          "2": "partial"
+        },
+        "table": "bc66bac1190fc00ec22baaa812cc9e1ef51b181fd49815e7bc1ef8bf8e8b04b9"
+      }
+    ],
+    "original": true,
+    "perturbation": {
+      "cost_upper": null,
+      "epoch_sha256": "8b7b4fe05b35fbb27c8d06a3fbaa6c66813d2abf7c92e9e1b53e6915c893a243",
+      "largest_id": "5771814031481280640",
+      "largest_step": [
+        0.003008534315744138,
+        -0.005653885563080408,
+        0.0,
+        0.003008534315744138,
+        -0.005653885563080408
+      ]
+    },
+    "recipe": {
+      "field": "IC4499",
+      "mode": "frame",
+      "orientation_mas": 0.01,
+      "spin_mas_yr": 0.01
+    }
+  },
+  "ngc-entry": {
+    "accept": true,
+    "images": [
+      {
+        "accept": true,
+        "added": [],
+        "control": {
+          "accepted": 45,
+          "attempted": 114,
+          "displaced": 0,
+          "passed": true,
+          "searched": 114
+        },
+        "end_s": 46.039968,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728730163072",
+            "max_mas": 24.999893636486377
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728726108544",
+            "max_mas": 8.382426517342537
+          }
+        },
+        "lost": [],
+        "name": "jb1604kxq",
+        "receipt": "0dd72e72a64a6786a4cac7560d83383d1c048514aaffc9db4d80cf767ad6d1c8",
+        "scores": {
+          "1": 24.999893636508205,
+          "2": 8.382426517327985
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "99ace36c9ce48556cd19d3a35c6288ba168cf5753baa6eb242e36faf55bd6125"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 1,
+          "attempted": 114,
+          "displaced": 5,
+          "passed": false,
+          "searched": 114
+        },
+        "end_s": 686.040192,
+        "independent": {},
+        "lost": [],
+        "name": "jb1604kyq",
+        "receipt": "0c4b7f73791eac2926c5306f29f68d208673d8ab625e2939cfdfd8aa6ade352b",
+        "scores": {},
+        "states": {
+          "1": "insufficient",
+          "2": "insufficient"
+        },
+        "table": "5edaa6b51d93fc6cda79bbe2eff4ac467ef8bc52ef4b0b8bbdb9edd39483acfe"
+      }
+    ],
+    "original": false,
+    "perturbation": {
+      "cost_upper": 1.274445,
+      "epoch_sha256": "7ce3eafe9a6ccf3528bd07a1409afcc8bf749e731d2a513176f6f8d6b6ebe837",
+      "largest_id": "4376297728730163072",
+      "largest_step": [
+        0.5976633116712543,
+        0.7246933601709644,
+        -0.12435871342884479,
+        -0.7312389959376903,
+        -1.062008286483698
+      ]
+    },
+    "recipe": {
+      "field": "NGC6426",
+      "mode": "face",
+      "radius": 1.274445
+    }
+  },
+  "ngc-inside": {
+    "accept": false,
+    "images": [
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 45,
+          "attempted": 114,
+          "displaced": 0,
+          "passed": true,
+          "searched": 114
+        },
+        "end_s": 46.039968,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728730163072",
+            "max_mas": 25.000160783325555
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728726108544",
+            "max_mas": 8.382426517342537
+          }
+        },
+        "lost": [],
+        "name": "jb1604kxq",
+        "receipt": "1ae9652d202d4b40170903d2cf81b3818be7913962a89e88559cdb6b2a8228ec",
+        "scores": {
+          "1": 25.000160783343745,
+          "2": 8.382426517327985
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "3f4912c5adfa4bfd7358ffa1798e91512e2193ed31589cb38ecbb5646c6d89f0"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 1,
+          "attempted": 114,
+          "displaced": 5,
+          "passed": false,
+          "searched": 114
+        },
+        "end_s": 686.040192,
+        "independent": {},
+        "lost": [],
+        "name": "jb1604kyq",
+        "receipt": "dc081ed5d4dd8f985df1244cecb0791946aaa112f16393a5fcc24d43b114144f",
+        "scores": {},
+        "states": {
+          "1": "insufficient",
+          "2": "insufficient"
+        },
+        "table": "5edaa6b51d93fc6cda79bbe2eff4ac467ef8bc52ef4b0b8bbdb9edd39483acfe"
+      }
+    ],
+    "original": false,
+    "perturbation": {
+      "cost_upper": 1.2744,
+      "epoch_sha256": "0929ff074b47e980e0a97273979b8cbfe075deb7dc73da04856b2a7891058121",
+      "largest_id": "4376297728730163072",
+      "largest_step": [
+        0.5976422084859263,
+        0.7246677716197065,
+        -0.12435432238638762,
+        -0.7312131762633871,
+        -1.0619707875152122
+      ]
+    },
+    "recipe": {
+      "field": "NGC6426",
+      "mode": "face",
+      "radius": 1.2744
+    }
+  },
+  "ngc-motion": {
+    "accept": true,
+    "images": [
+      {
+        "accept": true,
+        "added": [],
+        "control": {
+          "accepted": 45,
+          "attempted": 114,
+          "displaced": 0,
+          "passed": true,
+          "searched": 114
+        },
+        "end_s": 46.039968,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728730163072",
+            "max_mas": 24.873627783763368
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728726108544",
+            "max_mas": 8.38245895410364
+          }
+        },
+        "lost": [],
+        "name": "jb1604kxq",
+        "receipt": "ac5375e1247fbe2f53bb62319d8e41bf4cc1ab60f692a323ec2d125356bb2ecd",
+        "scores": {
+          "1": 24.873627783785196,
+          "2": 8.38245895410364
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "f4a83a2a4d1ea89785c3296838aeb996b1a133ed35901b4a0a68eb3f7751635b"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 1,
+          "attempted": 114,
+          "displaced": 5,
+          "passed": false,
+          "searched": 114
+        },
+        "end_s": 686.040192,
+        "independent": {},
+        "lost": [],
+        "name": "jb1604kyq",
+        "receipt": "939797bda5b83bd610d2aa62d40ee89de756aa6bba5f8356646aa20e396bad16",
+        "scores": {},
+        "states": {
+          "1": "insufficient",
+          "2": "insufficient"
+        },
+        "table": "7166798ac5e9a9ab903fae44ba64ef0ea12c317e3a45866b3a5e4309c15f43c7"
+      }
+    ],
+    "original": false,
+    "perturbation": {
+      "cost_upper": 2.489856014990393,
+      "epoch_sha256": "7dda9b5fe8a394426fd3a450d206b3a258c368e8a729deae7ecee64fc5dbc869",
+      "largest_id": "4376297728730163072",
+      "largest_step": [
+        0.0,
+        0.0,
+        0.0,
+        -0.5,
+        -1.2
+      ]
+    },
+    "recipe": {
+      "field": "NGC6426",
+      "id": "4376297728730163072",
+      "mode": "star",
+      "offset": [
+        0,
+        0,
+        0,
+        -0.5,
+        -1.2
+      ]
+    }
+  },
+  "ngc-zero": {
+    "accept": false,
+    "images": [
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 45,
+          "attempted": 114,
+          "displaced": 0,
+          "passed": true,
+          "searched": 114
+        },
+        "end_s": 46.039968,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728730163072",
+            "max_mas": 32.56445328376503
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728726108544",
+            "max_mas": 8.38245895410364
+          }
+        },
+        "lost": [],
+        "name": "jb1604kxq",
+        "receipt": "55adadf178a0ab8aa757f14a1d23cb8c51f43e87f6a5b27eae51e3cc3820d83d",
+        "scores": {
+          "1": 32.56445328378686,
+          "2": 8.38245895410364
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "b9706f1a0eec6a9e8f7ce2b4cd82ed8a473bc7c16f051ccb2fc8889eae95b9db"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 1,
+          "attempted": 114,
+          "displaced": 5,
+          "passed": false,
+          "searched": 114
+        },
+        "end_s": 686.040192,
+        "independent": {},
+        "lost": [],
+        "name": "jb1604kyq",
+        "receipt": "77d366fef385195eaa51f14072aa45ae1feeb230e1c1f2aab80a54f3f5da09de",
+        "scores": {},
+        "states": {
+          "1": "insufficient",
+          "2": "insufficient"
+        },
+        "table": "7166798ac5e9a9ab903fae44ba64ef0ea12c317e3a45866b3a5e4309c15f43c7"
+      }
+    ],
+    "original": false,
+    "perturbation": {
+      "cost_upper": null,
+      "epoch_sha256": "e650d458bab7ccd254aaef9615aeb785f5062f12a393befb0a8d83a01c95ab66",
+      "largest_id": null,
+      "largest_step": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "recipe": {
+      "field": "NGC6426",
+      "mode": "zero"
+    }
+  },
+  "ngc6426-branch": {
+    "accept": false,
+    "images": [
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 45,
+          "attempted": 114,
+          "displaced": 0,
+          "passed": true,
+          "searched": 114
+        },
+        "end_s": 46.039968,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728730163072",
+            "max_mas": 32.56445328376503
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728726108544",
+            "max_mas": 8.38245895410364
+          }
+        },
+        "lost": [],
+        "name": "jb1604kxq",
+        "receipt": "c9fd615f27f25ae8e19da825c6a06c566ddd86de768401e85afdd8b45240bc8b",
+        "scores": {
+          "1": 32.56445328378686,
+          "2": 8.38245895410364
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "b9706f1a0eec6a9e8f7ce2b4cd82ed8a473bc7c16f051ccb2fc8889eae95b9db"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 1,
+          "attempted": 114,
+          "displaced": 5,
+          "passed": false,
+          "searched": 114
+        },
+        "end_s": 686.040192,
+        "independent": {},
+        "lost": [],
+        "name": "jb1604kyq",
+        "receipt": "033388b5c6e153bba7b91570bb6b5e9b1d2a010c77ae1f66b1accce9efd29b90",
+        "scores": {},
+        "states": {
+          "1": "insufficient",
+          "2": "insufficient"
+        },
+        "table": "7166798ac5e9a9ab903fae44ba64ef0ea12c317e3a45866b3a5e4309c15f43c7"
+      }
+    ],
+    "original": false,
+    "perturbation": {
+      "cost_upper": 0.014978474526561135,
+      "epoch_sha256": "c0361d549951a408cb68798af6aa863efd4455d9be906d8e20ed5586d09ece93",
+      "largest_id": "4376297930590492416",
+      "largest_step": [
+        0.002561325672421714,
+        0.003410851395635722,
+        -0.000509566866713762,
+        -0.00414108003277981,
+        -0.004802259827529099
+      ]
+    },
+    "recipe": {
+      "field": "NGC6426",
+      "id": "4376297930590492416",
+      "mode": "star",
+      "offset": [
+        0.002561325672421714,
+        0.003410851395635722,
+        -0.000509566866713762,
+        -0.00414108003277981,
+        -0.004802259827529099
+      ]
+    }
+  },
+  "ngc6426-frame": {
+    "accept": false,
+    "images": [
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 45,
+          "attempted": 114,
+          "displaced": 0,
+          "passed": true,
+          "searched": 114
+        },
+        "end_s": 46.039968,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728730163072",
+            "max_mas": 32.56445325850291
+          },
+          "2": {
+            "axis": "N",
+            "covered": true,
+            "id": "4376297728726108544",
+            "max_mas": 8.382458915282768
+          }
+        },
+        "lost": [],
+        "name": "jb1604kxq",
+        "receipt": "95f662cc5cef8107c51f30269dd5aa7e3d46c0f5a2c2054b4097d801b30785a8",
+        "scores": {
+          "1": 32.564453258524736,
+          "2": 8.382458915282768
+        },
+        "states": {
+          "1": "covered",
+          "2": "covered"
+        },
+        "table": "02a2623fa829215f8f8296046586164f056cf2713102d644988d30cb55632eac"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 1,
+          "attempted": 114,
+          "displaced": 5,
+          "passed": false,
+          "searched": 114
+        },
+        "end_s": 686.040192,
+        "independent": {},
+        "lost": [],
+        "name": "jb1604kyq",
+        "receipt": "4d52cb019df606667925aadd7ce87a659c8b2b6995d2571ec9dd8d0e523a6acd",
+        "scores": {},
+        "states": {
+          "1": "insufficient",
+          "2": "insufficient"
+        },
+        "table": "32deff27f4b96db582c2b915102af361fa08b0a0b17c06066ed37ed45bacd095"
+      }
+    ],
+    "original": false,
+    "perturbation": {
+      "cost_upper": null,
+      "epoch_sha256": "ec626bd8fb60d7dfa37362efa491fe903a91d4c00129ed7d6a0765f151f48f68",
+      "largest_id": "4376296453121582720",
+      "largest_step": [
+        0.00772605825434703,
+        -0.0030199378490169543,
+        0.0,
+        0.00772605825434703,
+        -0.0030199378490169543
+      ]
+    },
+    "recipe": {
+      "field": "NGC6426",
+      "mode": "frame",
+      "orientation_mas": 0.01,
+      "spin_mas_yr": 0.01
+    }
+  },
+  "ngc7006-frame": {
+    "accept": false,
+    "images": [
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 50,
+          "attempted": 137,
+          "displaced": 0,
+          "passed": true,
+          "searched": 137
+        },
+        "end_s": 46.039968,
+        "independent": {
+          "1": {
+            "axis": "E",
+            "covered": false,
+            "id": "1763620331742130560",
+            "max_mas": 15.366888854827266
+          },
+          "2": {
+            "axis": "N",
+            "covered": false,
+            "id": "1763620331742139136",
+            "max_mas": 10.241610810122438
+          }
+        },
+        "lost": [],
+        "name": "jb1605iuq",
+        "receipt": "3b15b973b525f0940dce32292c3a37b5e4c6594c0463dcb03184e16a0461d926",
+        "scores": {
+          "1": 15.366888854809076,
+          "2": 10.241610810117663
+        },
+        "states": {
+          "1": "partial",
+          "2": "partial"
+        },
+        "table": "e3be2d36801ee434fa648e9ebdbb68d33d740e59bfe2ec34414a5cb025302ff0"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 40,
+          "attempted": 137,
+          "displaced": 4,
+          "passed": false,
+          "searched": 137
+        },
+        "end_s": 691.03152,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": false,
+            "id": "1763620228661313280",
+            "max_mas": 15.739645986774121
+          },
+          "2": {
+            "axis": "N",
+            "covered": false,
+            "id": "1763623286678162432",
+            "max_mas": 9.889027914257895
+          }
+        },
+        "lost": [],
+        "name": "jb1605ivq",
+        "receipt": "6c35d264ad0ad284ed4a90cea453895742fb9ddb3a8a58af2aeb2531d6ddf3bc",
+        "scores": {
+          "1": 15.73964598675957,
+          "2": 9.88902791424698
+        },
+        "states": {
+          "1": "partial",
+          "2": "partial"
+        },
+        "table": "808f3390216290b203e1813dc07cc7265265039fb1afbaaf3ba8d3d73bc6ba7d"
+      }
+    ],
+    "original": false,
+    "perturbation": {
+      "cost_upper": null,
+      "epoch_sha256": "5416753da7d5a2e639ced1fd75f710335d31c5f77995e190e035c4aa78f32013",
+      "largest_id": "1763617681745021440",
+      "largest_step": [
+        0.006131033381451734,
+        0.001928162325193369,
+        0.0,
+        0.006131033381451734,
+        0.001928162325193369
+      ]
+    },
+    "recipe": {
+      "field": "NGC7006",
+      "mode": "frame",
+      "orientation_mas": 0.01,
+      "spin_mas_yr": 0.01
+    }
+  },
+  "palomar15-frame": {
+    "accept": false,
+    "images": [
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 1,
+          "attempted": 11,
+          "displaced": 0,
+          "passed": true,
+          "searched": 11
+        },
+        "end_s": 11.032416,
+        "independent": {},
+        "lost": [],
+        "name": "jb1606bwq",
+        "receipt": "a4e00fdcf28c73fa976221abebb2290cdab136ad1a061fc9b4c8e20512788029",
+        "scores": {},
+        "states": {
+          "1": "insufficient",
+          "2": "unavailable"
+        },
+        "table": "773a730de1a39f47aaf06ea9bdab25728e80e7322c7e87f1ffc3f222705b85b5"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 0,
+          "attempted": 0,
+          "displaced": 0,
+          "passed": false,
+          "searched": 0
+        },
+        "end_s": 701.048736,
+        "independent": {},
+        "lost": [],
+        "name": "jb1606bxq",
+        "receipt": "5e0a35dbc8f18a98790aa0113e99d05ee0d50d2924f85699995988ff1e864544",
+        "scores": {},
+        "states": {
+          "1": "unavailable",
+          "2": "unavailable"
+        },
+        "table": "a86daa314bb54cc4fb10c26acb56b68821857e9a2b36503d9a392450ef7746ca"
+      }
+    ],
+    "original": false,
+    "perturbation": {
+      "cost_upper": null,
+      "epoch_sha256": "077e0b6181008f6ec03ccc07675c9102fa2768cd470f20846d58f2086ebda05c",
+      "largest_id": "4380926221707768960",
+      "largest_step": [
+        0.00806373028820076,
+        -0.003969463285312883,
+        0.0,
+        0.00806373028820076,
+        -0.003969463285312883
+      ]
+    },
+    "recipe": {
+      "field": "PALOMAR15",
+      "mode": "frame",
+      "orientation_mas": 0.01,
+      "spin_mas_yr": 0.01
+    }
+  },
+  "pyxis-frame": {
+    "accept": false,
+    "images": [
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 24,
+          "attempted": 57,
+          "displaced": 0,
+          "passed": true,
+          "searched": 58
+        },
+        "end_s": 51.03216,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": true,
+            "id": "5623105771022686336",
+            "max_mas": 4.317880987582612
+          },
+          "2": {
+            "axis": "E",
+            "covered": false,
+            "id": "5623107007973283456",
+            "max_mas": 7.590592839100282
+          }
+        },
+        "lost": [],
+        "name": "jb1601g8q",
+        "receipt": "622b4fb3a10cc69675823bd4b71727ea2694c0ace4056854af4d01c07b0705aa",
+        "scores": {
+          "1": 4.317880987626268,
+          "2": 7.590592839114834
+        },
+        "states": {
+          "1": "covered",
+          "2": "partial"
+        },
+        "table": "468a598d70cc2e795b3213d30764fddf5ba6c995cf9732c1700cb0c2331bbfb7"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 6,
+          "attempted": 34,
+          "displaced": 1,
+          "passed": false,
+          "searched": 35
+        },
+        "end_s": 708.05664,
+        "independent": {},
+        "lost": [],
+        "name": "jb1601g9q",
+        "receipt": "dce21b1cb933fc528db3aed5520c66498d0726539c97188ef0231246c98f5503",
+        "scores": {},
+        "states": {
+          "1": "insufficient",
+          "2": "unavailable"
+        },
+        "table": "4c6be0d6c06b31d4b281d5b1b8a9872ee03a2b9c7403842c124cbd90cd742df5"
+      }
+    ],
+    "original": false,
+    "perturbation": {
+      "cost_upper": null,
+      "epoch_sha256": "78030b9731c5c987b3b350a3f588311ea82454fbdf9b1d713a0212088f27a032",
+      "largest_id": "5623107871266485504",
+      "largest_step": [
+        0.0030062864907081737,
+        -0.0020901487703276034,
+        0.0,
+        0.0030062864907081737,
+        -0.0020901487703276034
+      ]
+    },
+    "recipe": {
+      "field": "PYXIS",
+      "mode": "frame",
+      "orientation_mas": 0.01,
+      "spin_mas_yr": 0.01
+    }
+  },
+  "ruprecht106-frame": {
+    "accept": false,
+    "images": [
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 39,
+          "attempted": 125,
+          "displaced": 1,
+          "passed": true,
+          "searched": 127
+        },
+        "end_s": 56.05632,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": false,
+            "id": "6078980677925011840",
+            "max_mas": 7.720497734185301
+          },
+          "2": {
+            "axis": "N",
+            "covered": false,
+            "id": "6078981575572212736",
+            "max_mas": 15.786740933755937
+          }
+        },
+        "lost": [],
+        "name": "jb1602ttq",
+        "receipt": "aed00e5654930dce9c9c37c95df6dba97b9b12c38ccb7423500cd6834bbc8d27",
+        "scores": {
+          "1": 7.72049773416893,
+          "2": 15.78674093374866
+        },
+        "states": {
+          "1": "partial",
+          "2": "partial"
+        },
+        "table": "0c3c112ecabcf6bfda04a2caaaec3426d6af9dcef0c461493604d8c41d79a5c5"
+      },
+      {
+        "accept": false,
+        "added": [],
+        "control": {
+          "accepted": 27,
+          "attempted": 125,
+          "displaced": 2,
+          "passed": true,
+          "searched": 127
+        },
+        "end_s": 745.835904,
+        "independent": {
+          "1": {
+            "axis": "N",
+            "covered": false,
+            "id": "6078980677925011840",
+            "max_mas": 8.08186221512915
+          },
+          "2": {
+            "axis": "N",
+            "covered": false,
+            "id": "6078981575572212736",
+            "max_mas": 15.407752545906988
+          }
+        },
+        "lost": [],
+        "name": "jb1602tuq",
+        "receipt": "3bd1446489fc66458e3834116110a707b05d6291b4a8962ece6a6f3a93f5b4e0",
+        "scores": {
+          "1": 8.081862215121873,
+          "2": 15.40775254592154
+        },
+        "states": {
+          "1": "partial",
+          "2": "partial"
+        },
+        "table": "1c857f9c3d9f733e14c2b8629a5d75633a15e3ce49bd014fd8de182d4523e2e2"
+      }
+    ],
+    "original": false,
+    "perturbation": {
+      "cost_upper": null,
+      "epoch_sha256": "bbf8e36afc7831210edb1a3b1c5dce51268ad6829db8cade08a1215eb792a640",
+      "largest_id": "6078982194057123840",
+      "largest_step": [
+        0.003687665621979679,
+        -0.005720621412341782,
+        0.0,
+        0.003687665621979679,
+        -0.005720621412341782
+      ]
+    },
+    "recipe": {
+      "field": "RUPRECHT106",
+      "mode": "frame",
+      "orientation_mas": 0.01,
+      "spin_mas_yr": 0.01
+    }
+  }
+}

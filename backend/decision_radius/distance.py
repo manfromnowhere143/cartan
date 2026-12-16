@@ -39,7 +39,7 @@ def weights(refs, checks):
 
 @dataclass
 class Rows:
-    # Unsigned component errors are (b + g q) / d. Test both signs.
+    # Signed component errors are (b + g q) / d. Test both signs.
     b: np.ndarray
     g: np.ndarray
     d: int
@@ -100,7 +100,12 @@ def entry_multipliers(b, g):
         options={"ftol": 1e-15, "gtol": 1e-11, "maxiter": 5000},
     )
     plus, minus = np.split(np.maximum(sol.x, 0), 2)
-    return integers(minus - plus, MULT)
+    # An infeasible primal can send dual iterates to infinity. Scaling a
+    # finite ray preserves its separation bound. It need not give entry.
+    ray = minus - plus
+    if not np.isfinite(ray).all():
+        return np.zeros(len(b), object)
+    return integers(ray / max(1.0, np.max(abs(ray)) / 1000), MULT)
 
 
 def certify(rows):

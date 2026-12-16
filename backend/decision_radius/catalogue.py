@@ -74,7 +74,9 @@ class Population:
         all_ids = self.field.catalog.ids
         ix = np.searchsorted(all_ids, ids)
         require(
-            len(np.unique(ids)) == len(ids) and np.array_equal(all_ids[ix], ids),
+            len(np.unique(ids)) == len(ids)
+            and np.all(ix < len(all_ids))
+            and np.array_equal(all_ids[ix], ids),
             "unknown or repeated ID",
         )
         return ix

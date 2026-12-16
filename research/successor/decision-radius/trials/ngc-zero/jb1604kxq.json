@@ -1,0 +1,151 @@
+{
+  "chips": [
+    {
+      "audit": {
+        "delivered_max_mas": 2.1558129668520102e-07,
+        "idc_max_mas": 2.188285281756089e-07,
+        "refits_px": [
+          6.926613593805087e-08,
+          2.4938344722613692e-09,
+          5.153196980245411e-09,
+          6.177117484185146e-09,
+          5.604306352324784e-09,
+          4.709818313131109e-09
+        ]
+      },
+      "chip": 2,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "distance": 22,
+        "faint": 10,
+        "flagged": 17
+      },
+      "matches": {
+        "reference": {
+          "accepted": 44,
+          "flagged": 83,
+          "shape": 1
+        },
+        "score": {
+          "accepted": 20,
+          "flagged": 29
+        }
+      },
+      "search": {
+        "initial_failure": "fewer than 20 coarse supporters",
+        "mode": [
+          -15,
+          9
+        ],
+        "peak": 78,
+        "runner_up": 4,
+        "search_px": 40,
+        "support": 78
+      },
+      "selection": {
+        "catalog_excluded": 1,
+        "eligible": 177,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 7.993605777301127e-08,
+        "not_isolated": 0,
+        "outside_linear_guard": 463,
+        "outside_margin": 114
+      },
+      "shift": [
+        -15.31886045301701,
+        8.797448713950203
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    },
+    {
+      "audit": {
+        "delivered_max_mas": 2.1102582577420508e-07,
+        "idc_max_mas": 2.0987915103874283e-07,
+        "refits_px": [
+          8.048232302826364e-09,
+          7.682956493226811e-09,
+          2.9186139727244154e-08,
+          1.635066837479826e-08,
+          3.3903233997989446e-08,
+          8.902406989363953e-08
+        ]
+      },
+      "chip": 1,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "distance": 34,
+        "faint": 20,
+        "flagged": 11
+      },
+      "matches": {
+        "reference": {
+          "accepted": 46,
+          "flagged": 84,
+          "shape": 1
+        },
+        "score": {
+          "accepted": 25,
+          "flagged": 39,
+          "shape": 1
+        }
+      },
+      "search": {
+        "initial_failure": "fewer than 20 coarse supporters",
+        "mode": [
+          -15,
+          9
+        ],
+        "peak": 80,
+        "runner_up": 3,
+        "search_px": 40,
+        "support": 80
+      },
+      "selection": {
+        "catalog_excluded": 1,
+        "eligible": 196,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 6.075140390748858e-08,
+        "not_isolated": 0,
+        "outside_linear_guard": 467,
+        "outside_margin": 91
+      },
+      "shift": [
+        -15.335770130496257,
+        9.066480655827277
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    }
+  ],
+  "epoch_sha256": "e650d458bab7ccd254aaef9615aeb785f5062f12a393befb0a8d83a01c95ab66",
+  "field": "NGC6426",
+  "fits_bytes": 168448320,
+  "fits_sha256": "6ccf3cfd7837c4fb3d11313daa5b66ccfee1bad0a524e5eb14571d95d2c445bc",
+  "gaia": "e4f604d5421cdc4537763165344b1d96a0487683087792a8516d83ea129ed5c6",
+  "gzip_bytes": 119126537,
+  "gzip_sha256": "261c5f187b8c8c8638be49877be50f34ff924043330cdb826e9d54c9dc177d69",
+  "headers": {
+    "APERTURE": "WFCENTER",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-20",
+    "EXPEND": 55047.60213701,
+    "EXPSTART": 55047.60160414,
+    "IDCTAB": "jref$4bb1536cj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": -8.0,
+    "POSTARG2": 8.0,
+    "QUALITY": ""
+  },
+  "name": "jb1604kxq",
+  "program": 11586,
+  "protocol": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "scenario": {
+    "field": "NGC6426",
+    "mode": "zero"
+  },
+  "table_sha256": "b9706f1a0eec6a9e8f7ce2b4cd82ed8a473bc7c16f051ccb2fc8889eae95b9db"
+}

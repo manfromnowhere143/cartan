@@ -1,0 +1,114 @@
+{
+  "ic-exit": {
+    "field": "IC4499",
+    "mode": "face",
+    "radius": 1.81667
+  },
+  "ic-inside": {
+    "field": "IC4499",
+    "mode": "face",
+    "radius": 1.81658
+  },
+  "ic-motion": {
+    "field": "IC4499",
+    "id": "5771812558310891904",
+    "mode": "star",
+    "offset": [
+      0,
+      0,
+      0,
+      0,
+      1.02
+    ]
+  },
+  "ic-zero": {
+    "field": "IC4499",
+    "mode": "zero"
+  },
+  "ic4499-branch": {
+    "field": "IC4499",
+    "id": "5771813069408832128",
+    "mode": "star",
+    "offset": [
+      0.0019117487256978703,
+      0.0008346587636688554,
+      -0.0014989308502924212,
+      -0.0054183723767281455,
+      -0.0025055623358108967
+    ]
+  },
+  "ic4499-frame": {
+    "field": "IC4499",
+    "mode": "frame",
+    "orientation_mas": 0.01,
+    "spin_mas_yr": 0.01
+  },
+  "ngc-entry": {
+    "field": "NGC6426",
+    "mode": "face",
+    "radius": 1.274445
+  },
+  "ngc-inside": {
+    "field": "NGC6426",
+    "mode": "face",
+    "radius": 1.2744
+  },
+  "ngc-motion": {
+    "field": "NGC6426",
+    "id": "4376297728730163072",
+    "mode": "star",
+    "offset": [
+      0,
+      0,
+      0,
+      -0.5,
+      -1.2
+    ]
+  },
+  "ngc-zero": {
+    "field": "NGC6426",
+    "mode": "zero"
+  },
+  "ngc6426-branch": {
+    "field": "NGC6426",
+    "id": "4376297930590492416",
+    "mode": "star",
+    "offset": [
+      0.002561325672421714,
+      0.003410851395635722,
+      -0.000509566866713762,
+      -0.00414108003277981,
+      -0.004802259827529099
+    ]
+  },
+  "ngc6426-frame": {
+    "field": "NGC6426",
+    "mode": "frame",
+    "orientation_mas": 0.01,
+    "spin_mas_yr": 0.01
+  },
+  "ngc7006-frame": {
+    "field": "NGC7006",
+    "mode": "frame",
+    "orientation_mas": 0.01,
+    "spin_mas_yr": 0.01
+  },
+  "palomar15-frame": {
+    "field": "PALOMAR15",
+    "mode": "frame",
+    "orientation_mas": 0.01,
+    "spin_mas_yr": 0.01
+  },
+  "pyxis-frame": {
+    "field": "PYXIS",
+    "mode": "frame",
+    "orientation_mas": 0.01,
+    "spin_mas_yr": 0.01
+  },
+  "ruprecht106-frame": {
+    "field": "RUPRECHT106",
+    "mode": "frame",
+    "orientation_mas": 0.01,
+    "spin_mas_yr": 0.01
+  }
+}

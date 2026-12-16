@@ -1,0 +1,146 @@
+{
+  "chips": [
+    {
+      "audit": {
+        "delivered_max_mas": 1.1042320886581471e-07,
+        "idc_max_mas": 1.060133090050061e-07,
+        "refits_px": [
+          3.376499080331996e-09,
+          4.866706149186939e-09,
+          1.2516920833149925e-09,
+          3.325567377032712e-09,
+          3.639797796495259e-09,
+          3.1752733775647357e-09
+        ]
+      },
+      "chip": 2,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "distance": 40,
+        "faint": 17,
+        "flagged": 26
+      },
+      "matches": {
+        "reference": {
+          "accepted": 60,
+          "flagged": 136,
+          "shape": 1
+        },
+        "score": {
+          "accepted": 27,
+          "flagged": 56
+        }
+      },
+      "search": {
+        "search_px": 8,
+        "support": 99
+      },
+      "selection": {
+        "catalog_excluded": 5,
+        "eligible": 280,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.5410354415486907e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 609,
+        "outside_margin": 143
+      },
+      "shift": [
+        -1.348316071514546,
+        -2.889348647330735
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    },
+    {
+      "audit": {
+        "delivered_max_mas": 1.541052990184382e-07,
+        "idc_max_mas": 1.0600804122123151e-07,
+        "refits_px": [
+          2.6351756332587684e-09,
+          3.3535343391122296e-09,
+          2.5505642042844556e-09,
+          7.344624464167282e-09,
+          3.049308361369185e-09,
+          2.8458089218474925e-09
+        ]
+      },
+      "chip": 1,
+      "delivered": "IDC_4bb1536cj-FIT_REL_GAIAeDR3",
+      "displaced": {
+        "accepted": 1,
+        "distance": 47,
+        "faint": 29,
+        "flagged": 20,
+        "outside_shift": 1
+      },
+      "matches": {
+        "reference": {
+          "accepted": 56,
+          "distance": 1,
+          "flagged": 155
+        },
+        "score": {
+          "accepted": 35,
+          "flagged": 63
+        }
+      },
+      "search": {
+        "search_px": 8,
+        "support": 103
+      },
+      "selection": {
+        "catalog_excluded": 5,
+        "eligible": 310,
+        "failed_inverse_or_round_trip": 0,
+        "max_round_trip_mas": 1.540993020701044e-07,
+        "not_isolated": 0,
+        "outside_linear_guard": 572,
+        "outside_margin": 150
+      },
+      "shift": [
+        -1.0880265101289979,
+        -3.0081689700458867
+      ],
+      "state": "measured",
+      "unaligned": "IDC_4bb1536cj"
+    }
+  ],
+  "epoch_sha256": "2afea9bf4eacfd8109c49e97009ec35b4a6c517d2a23c364591b73062a5f8fe1",
+  "field": "IC4499",
+  "fits_bytes": 168448320,
+  "fits_sha256": "1571a7e4d099cb3d351504535124f5af4857e11ee9d84b295a7d9aae4c6c09a2",
+  "gaia": "ca2734b617395f1a4781f3588ebaa3ed62589c38e4228a522e6bcf1fde3944d6",
+  "gzip_bytes": 119629910,
+  "gzip_sha256": "ec5c3e1c6511bdd43ab7c068fcc6303da10c1fcfcee0eee9f92fd72f75682493",
+  "headers": {
+    "APERTURE": "WFCENTER",
+    "CAL_VER": "10.4.1 (08-Aug-2025)",
+    "D2IMFILE": "jref$4bb15371j_d2i.fits",
+    "DATE": "2026-05-12",
+    "EXPEND": 55378.90690082,
+    "EXPSTART": 55378.90619462,
+    "IDCTAB": "jref$4bb1536cj_idc.fits",
+    "NPOLFILE": "jref$4bb1536ej_npl.fits",
+    "PCTETAB": "jref$8ch1518tj_cte.fits",
+    "POSTARG1": -8.0,
+    "POSTARG2": 8.0,
+    "QUALITY": ""
+  },
+  "name": "jb1603cqq",
+  "program": 11586,
+  "protocol": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",
+  "psf": "6f0438f15faa7d6abe3924cc3b43073d8e46047a27abe96fbce6d2553c70a1d4",
+  "scenario": {
+    "field": "IC4499",
+    "id": "5771813069408832128",
+    "mode": "star",
+    "offset": [
+      0.0019117487256978703,
+      0.0008346587636688554,
+      -0.0014989308502924212,
+      -0.0054183723767281455,
+      -0.0025055623358108967
+    ]
+  },
+  "table_sha256": "0bf40f24749e99db61b009cbacf521788dc562f921b527b1ffa5e34bcca2afde"
+}
