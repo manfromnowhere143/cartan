@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-16T07:12:55.767725+00:00",
+  "main": "32670dec83ab30ae986b6bb738c11299fe8a2670",
+  "tree": "0167ad5fec55ed2b72b4cdb3a458521dd200023f",
+  "matched_git_files": 1661,
+  "raw_sha256": {
+    "README.md": "bfa36b7358fe492c51f293cb92e5c8b358a8648c4fc1ee8bb805f930e995d853",
+    "backend/README.md": "4c810cde28ac5bc348ecf9e2cf506b4c9a3666dd30c1ac2cc25345ea048fbc0f",
+    "research/decisions/ADR-019.md": "9dc90857af3d70352c93cbb3348d4a10a4cc126db2ff02a7895c751bb8acba53",
+    "research/decisions/ADR-020.md": "2657b2c5135a07ce415ca9fd72ffeb00a26e876d01642970cb82bec9c9b8f1e5",
+    "backend/servicing/README.md": "90b9ab59fa88ea0c7603b65b3c1a27bc2b774b9f5bf0d6ebeddad293ec5d2ec2",
+    "research/successor/servicing/README.md": "43841db5a263ca855058afcd7cb98c7a8a03c264e3bd4652ff8b9e47e583855b",
+    "research/successor/servicing/PROTOCOL.md": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",
+    "research/successor/servicing/INFERENCE.md": "3303bdafbd65f1be27e3abced09ae89a74e7e352cac626df4e07b2a7f1149c4c",
+    "research/successor/servicing/measurements/manifest.json": "93bc6772ae3bcb278288c3192c2850f9c459035bf1dfd4796e5f2799241f3b23",
+    "research/successor/servicing/broad/manifest.json": "e2b9625e84612d203c13786564ccb2952d0ab2768dff391899e7a7d120e1d1cf",
+    "research/successor/servicing/measurements/jb1605jeq.csv.gz": "7085bc0874ee2200d96fb4932920e702b24a46880be22c509813445306c3669a",
+    "research/successor/servicing/results.json": "35349338a1e3d15a3a584f2db5f537157b2b99934c43ffbbeff54dbf067de05e",
+    "research/successor/servicing/images.json": "d45b0b60409fce6e4ab528d31a9898afde7d7e8b29fd1f1b17d600b7780e2f37",
+    "research/successor/servicing/repeats.json": "97c9d3cd829d3eef01d98c9668b357ecd6361601173e53a05defcd18812fa1c2",
+    "research/successor/servicing/windows.json": "526692da7441f6a2175cdaa297cfa18f36b78c4c1b877f288813eb76bd950732",
+    "research/successor/servicing/positions.svg": "647314f5dd04d42b15cafc98bb298f732e89e9c3ac61b2621b4d27eda893ed18",
+    "research/successor/servicing/ledger.svg": "21e9825b659299a4460d144d0e08e149661625ecdccd9df3cc495d06d0d4bbb5",
+    "docs/qa/servicing-20261216/progression.svg": "4bfd8e8077b830676d565429bc09392be1dd2c8a0d6792e9da0356f07f05a4dd"
+  }
+}

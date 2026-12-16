@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "fits": 76,
+    "frames": 35,
+    "positions": 2136,
+    "reversals": 33
+  },
+  "jacobian_columns_mas_per_unit": [
+    7.1967275592221824e-06,
+    1.5219857772120983e-07,
+    2.0601896411065468e-07,
+    1.953900801154873e-07,
+    1.6418740592626102e-07
+  ],
+  "maximum_absolute_differences": {
+    "plane_mas": 2.3035681806504726e-07,
+    "polynomial_px": 1.5916157281026244e-12,
+    "score_mas": 5.820766091346741e-11,
+    "sigma_mas": 4.599904901425589e-07,
+    "witness_mas": 8.731149137020111e-11
+  }
+}

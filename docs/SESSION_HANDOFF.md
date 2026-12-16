@@ -1,5 +1,17 @@
 # CARTAN session handoff
 
+## Imaging after repair · 16 December 2026
+
+[ADR-019](../research/decisions/ADR-019.md) tested [35 Hubble exposures](../research/successor/servicing/README.md).
+Three supported checks on both chips. One field met the trial limit at
+exposure end. Four lacked coverage. Keep both calibrations under review.
+The [ADR-020](../research/decisions/ADR-020.md) search rule added no
+covered image in five new fields. Next compare a planned edge check
+with ordinary reacquisition at equal total time, including validation
+and recovery. Keep the incumbent usable.
+[Checkpoint](../memory/checkpoints/research-20261216T0713Z-servicing.md) ·
+[Replay and public verification](qa/servicing-20261216/REVIEW.md)
+
 ## Individual images and unreliable references · 15 December 2026
 
 [ADR-017](../research/decisions/ADR-017.md) carried the [calibration test](../research/successor/exposure-replay/README.md)

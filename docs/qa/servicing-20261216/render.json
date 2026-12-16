@@ -1,0 +1,51 @@
+{
+  "browser": "Chrome/159.0.8154.60",
+  "mermaid_with_titles_and_descriptions": 12,
+  "pages": [
+    {
+      "bounds": [
+        [
+          1012,
+          43.65625
+        ]
+      ],
+      "equations": 1,
+      "images": [],
+      "math_errors": false,
+      "url": "https://github.com/manfromnowhere143/cartan/blob/32670dec83ab30ae986b6bb738c11299fe8a2670/research/successor/servicing/PROTOCOL.md"
+    },
+    {
+      "bounds": [],
+      "equations": 0,
+      "images": [
+        [
+          "Seven observation sequences show which images had check stars across both chips. Three images passed. Two of the 30 reserved for the search test passed under each method.",
+          1160,
+          772
+        ]
+      ],
+      "math_errors": false,
+      "url": "https://github.com/manfromnowhere143/cartan/blob/32670dec83ab30ae986b6bb738c11299fe8a2670/research/successor/servicing/README.md"
+    },
+    {
+      "bounds": [],
+      "equations": 0,
+      "images": [
+        [
+          "Positions after searching farther. On the second exposure each chip still has a quadrant without a withheld star.",
+          1160,
+          626
+        ]
+      ],
+      "math_errors": false,
+      "url": "https://github.com/manfromnowhere143/cartan/blob/32670dec83ab30ae986b6bb738c11299fe8a2670/research/successor/servicing/DESIGN-FIELD.md"
+    }
+  ],
+  "revision": "32670dec83ab30ae986b6bb738c11299fe8a2670",
+  "updated_progression": {
+    "desc": "Models and Hubble images lead to two checks after repair. Measure when both detectors have enough reference stars and whether a search stopped at its own boundary. Delivery and recovery still require an independent trial.",
+    "error": false,
+    "title": "From a physical change to a checkable image",
+    "viewBox": "-36 -36 680 2224"
+  }
+}

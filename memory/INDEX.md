@@ -1,6 +1,9 @@
 # CARTAN memory
 
-Latest research · [Image calibration and unreliable references](checkpoints/research-20261215T2120Z-exposures.md).
+Latest research · [Images after a physical repair](checkpoints/research-20261216T0713Z-servicing.md).
+ADR-019 and ADR-020, 35 exposures, simultaneous detector checks and calibration uncertainty.
+
+Earlier research · [Image calibration and unreliable references](checkpoints/research-20261215T2120Z-exposures.md).
 ADR-017 and ADR-018, 36 Hubble images, mixed placement results and exact recovery limits.
 
 Earlier research · [Calibration transfer across a detector](checkpoints/research-20261215T1855Z-calibration.md).

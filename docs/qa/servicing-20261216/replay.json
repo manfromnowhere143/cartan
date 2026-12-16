@@ -1,0 +1,206 @@
+{
+  "archives": 35,
+  "direct_detector_comparisons": 70,
+  "gzip_bytes": 4073001587,
+  "measurement_checks": {
+    "boundary": {
+      "association": {
+        "measured": 51,
+        "unavailable": 19
+      },
+      "check_appearances": 825,
+      "check_ids": 356,
+      "chip_count": 70,
+      "max_centroid_shift_px": 8.902406989363953e-08,
+      "projection_max_mas": 3.9326854803107955e-07,
+      "refit_count": 303,
+      "star_appearances": 2462,
+      "unique_ids": 1059,
+      "wide_searches": 31
+    },
+    "broad": {
+      "association": {
+        "measured": 50,
+        "unavailable": 20
+      },
+      "check_appearances": 813,
+      "check_ids": 353,
+      "chip_count": 70,
+      "max_centroid_shift_px": 8.902406989363953e-08,
+      "projection_max_mas": 3.9326854803107955e-07,
+      "refit_count": 297,
+      "star_appearances": 2426,
+      "unique_ids": 1054,
+      "wide_searches": 70
+    },
+    "original": {
+      "association": {
+        "measured": 51,
+        "unavailable": 19
+      },
+      "check_appearances": 722,
+      "check_ids": 340,
+      "chip_count": 70,
+      "max_centroid_shift_px": 8.902406989363953e-08,
+      "projection_max_mas": 3.9326854803107955e-07,
+      "refit_count": 269,
+      "star_appearances": 2136,
+      "unique_ids": 992,
+      "wide_searches": 24
+    }
+  },
+  "one_worker_runs": {
+    "boundary-0": {
+      "elapsed_s": 6.19,
+      "peak_rss_bytes": 337346560
+    },
+    "boundary-1": {
+      "elapsed_s": 5.55,
+      "peak_rss_bytes": 236142592
+    },
+    "boundary-2": {
+      "elapsed_s": 4.91,
+      "peak_rss_bytes": 263471104
+    },
+    "boundary-3": {
+      "elapsed_s": 4.66,
+      "peak_rss_bytes": 283983872
+    },
+    "boundary-4": {
+      "elapsed_s": 4.32,
+      "peak_rss_bytes": 277463040
+    },
+    "boundary-5": {
+      "elapsed_s": 6.14,
+      "peak_rss_bytes": 276709376
+    },
+    "boundary-6": {
+      "elapsed_s": 5.02,
+      "peak_rss_bytes": 232554496
+    },
+    "broad-0": {
+      "elapsed_s": 6.23,
+      "peak_rss_bytes": 333791232
+    },
+    "broad-1": {
+      "elapsed_s": 5.86,
+      "peak_rss_bytes": 314851328
+    },
+    "broad-2": {
+      "elapsed_s": 5.2,
+      "peak_rss_bytes": 332169216
+    },
+    "broad-3": {
+      "elapsed_s": 4.51,
+      "peak_rss_bytes": 284606464
+    },
+    "broad-4": {
+      "elapsed_s": 4.36,
+      "peak_rss_bytes": 267272192
+    },
+    "broad-5": {
+      "elapsed_s": 7.06,
+      "peak_rss_bytes": 348733440
+    },
+    "broad-6": {
+      "elapsed_s": 5.53,
+      "peak_rss_bytes": 330743808
+    },
+    "broad-repeat-0": {
+      "elapsed_s": 6.13,
+      "peak_rss_bytes": 340131840
+    },
+    "broad-repeat-1": {
+      "elapsed_s": 5.88,
+      "peak_rss_bytes": 315179008
+    },
+    "broad-repeat-2": {
+      "elapsed_s": 5.11,
+      "peak_rss_bytes": 335446016
+    },
+    "broad-repeat-3": {
+      "elapsed_s": 4.63,
+      "peak_rss_bytes": 287358976
+    },
+    "broad-repeat-4": {
+      "elapsed_s": 4.28,
+      "peak_rss_bytes": 264585216
+    },
+    "broad-repeat-5": {
+      "elapsed_s": 7.08,
+      "peak_rss_bytes": 345948160
+    },
+    "broad-repeat-6": {
+      "elapsed_s": 5.54,
+      "peak_rss_bytes": 339574784
+    },
+    "original-0": {
+      "elapsed_s": 5.63,
+      "peak_rss_bytes": 320880640
+    },
+    "original-1": {
+      "elapsed_s": 6.19,
+      "peak_rss_bytes": 234553344
+    },
+    "original-2": {
+      "elapsed_s": 5.56,
+      "peak_rss_bytes": 274219008
+    },
+    "original-3": {
+      "elapsed_s": 4.99,
+      "peak_rss_bytes": 279478272
+    },
+    "original-4": {
+      "elapsed_s": 5.06,
+      "peak_rss_bytes": 273432576
+    },
+    "original-5": {
+      "elapsed_s": 6.94,
+      "peak_rss_bytes": 260161536
+    },
+    "original-6": {
+      "elapsed_s": 5.47,
+      "peak_rss_bytes": 233963520
+    },
+    "original-repeat-0": {
+      "elapsed_s": 5.03,
+      "peak_rss_bytes": 328351744
+    },
+    "original-repeat-1": {
+      "elapsed_s": 5.45,
+      "peak_rss_bytes": 237961216
+    },
+    "original-repeat-2": {
+      "elapsed_s": 4.94,
+      "peak_rss_bytes": 270352384
+    },
+    "original-repeat-3": {
+      "elapsed_s": 4.74,
+      "peak_rss_bytes": 287014912
+    },
+    "original-repeat-4": {
+      "elapsed_s": 4.49,
+      "peak_rss_bytes": 264126464
+    },
+    "original-repeat-5": {
+      "elapsed_s": 6.07,
+      "peak_rss_bytes": 273809408
+    },
+    "original-repeat-6": {
+      "elapsed_s": 5.08,
+      "peak_rss_bytes": 248446976
+    },
+    "score": {
+      "elapsed_s": 0.88,
+      "peak_rss_bytes": 89718784
+    },
+    "window": {
+      "elapsed_s": 1.11,
+      "peak_rss_bytes": 98877440
+    }
+  },
+  "sky_queries": 6,
+  "sky_rows": 4023,
+  "uncompressed_bytes": 5895691200,
+  "verified_second_pass_files": 140
+}
