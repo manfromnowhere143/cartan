@@ -64,11 +64,11 @@ def compute(tables):
     return {"images.json": images, "repeats.json": pairs, "results.json": meta}
 
 
-def seal(tables):
+def seal(tables, method="original"):
     frames, catalogs = inventory()
     # Missing files are absent observations. Half-written pairs are errors.
     for frame in frames:
-        read(tables, frame, catalogs[frame.field])
+        read(tables, frame, catalogs[frame.field], method)
     hashes = manifest(tables, frames)
     with (tables / "manifest.json").open("xb") as dest:
         dest.write(encoded(hashes))

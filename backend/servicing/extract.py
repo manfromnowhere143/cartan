@@ -17,7 +17,7 @@ from backend.exposures.projection import angular_mas, candidates, solutions
 from backend.exposures.sample import PSF_HASH, digest, require
 
 from .association import associate
-from .sample import COLUMNS, PINS, inventory
+from .sample import COLUMNS, PINS, WINDOW_PROTOCOL, inventory
 from .sky import Field, plane
 
 
@@ -95,14 +95,14 @@ def audit(hdus, version, key, at, measured, roles, mapped, models, image):
     return checks
 
 
-def extract_chip(hdus, version, field, sky, uncertainty, psf, models):
+def extract_chip(hdus, version, field, sky, uncertainty, psf, models, method):
     chip = hdus["SCI", version].header["CCDCHIP"]
     image = Image(*(hdus[k, version].data for k in ("SCI", "ERR", "DQ")), chip)
     unaligned, delivered, key = solutions(hdus, version)
     catalog = field.catalog
     ids, pos, selection = candidates(catalog, sky, unaligned)
     held = catalog.held[ids]
-    shift, search = associate(image, pos[~held])
+    shift, search = associate(image, pos[~held], method)
     desc = {
         "chip": chip,
         "selection": selection,
@@ -160,7 +160,7 @@ def extract_chip(hdus, version, field, sky, uncertainty, psf, models):
     return desc, rows
 
 
-def extract(frame, raw, field, meta, psf, models):
+def extract(frame, raw, field, meta, psf, models, method="original"):
     record = {
         "name": frame.name,
         "field": frame.field,
@@ -170,6 +170,8 @@ def extract(frame, raw, field, meta, psf, models):
         "psf": PSF_HASH,
         "chips": [],
     }
+    if method != "original":
+        record.update(search_policy=method, window_protocol=WINDOW_PROTOCOL)
     rows = []
     with tempfile.NamedTemporaryFile(dir=raw, suffix=".fits") as tmp:
         record.update(unpack(frame, raw / "public" / frame.filename, tmp))
@@ -177,7 +179,9 @@ def extract(frame, raw, field, meta, psf, models):
             h = record["headers"] = headers(frame, hdus)
             sky, sigma = field.at((h["EXPSTART"] + h["EXPEND"]) / 2)
             for v in (1, 2):
-                desc, table = extract_chip(hdus, v, field, sky, sigma, psf, models)
+                desc, table = extract_chip(
+                    hdus, v, field, sky, sigma, psf, models, method
+                )
                 record["chips"].append(desc)
                 rows.extend(table)
     require(len({r[1] for r in rows}) == len(rows), "ID straddles detectors")
@@ -195,6 +199,9 @@ def main():
     p.add_argument("raw", type=Path)
     p.add_argument("destination", type=Path)
     p.add_argument("--frame", help="only this one observation")
+    p.add_argument(
+        "--method", choices=("original", "broad", "boundary"), default="original"
+    )
     args = p.parse_args()
     frames, catalogs = inventory()
     selected = [e for e in frames if args.frame in (None, e.name)]
@@ -212,7 +219,9 @@ def main():
                 continue
             meta = catalogs[frame.field]
             field = Field.read(args.raw, frame.field, meta)
-            record, table = extract(frame, args.raw, field, meta, psf, models)
+            record, table = extract(
+                frame, args.raw, field, meta, psf, models, args.method
+            )
             write_frame(args.destination, record, table)
             print(
                 frame.name,

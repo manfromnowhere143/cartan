@@ -60,16 +60,24 @@ def consensus(predicted, groups, radius=40):
         "peak": peak,
         "runner_up": second,
         "support": n,
-        "initial_failure": "fewer than 20 coarse supporters",
     }
     return (np.median(shifts, axis=0) if n >= 20 and peak >= 2 * second else None), info
 
 
-def associate(image, predicted):
+def associate(image, predicted, method="original"):
+    if method == "broad":
+        return consensus(predicted, list(peaks(image, predicted)))
+    if method not in ("original", "boundary"):
+        raise ValueError("unknown search policy")
     try:
         shift, n = coarse(image, predicted)
+        if method == "boundary" and np.abs(shift).max() >= 7:
+            return consensus(predicted, list(peaks(image, predicted)))
         return shift, {"search_px": 8, "support": n}
     except ValueError as exc:
         if str(exc) != "fewer than 20 coarse supporters":
             raise
-    return consensus(predicted, list(peaks(image, predicted)))
+    shift, info = consensus(predicted, list(peaks(image, predicted)))
+    if method == "original":
+        info["initial_failure"] = "fewer than 20 coarse supporters"
+    return shift, info

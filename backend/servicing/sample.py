@@ -9,6 +9,7 @@ from pathlib import Path
 from backend.exposures.sample import pinned, require
 
 ROOT = Path(__file__).resolve().parents[2] / "research/successor/servicing"
+WINDOW_PROTOCOL = "2657b2c5135a07ce415ca9fd72ffeb00a26e876d01642970cb82bec9c9b8f1e5"
 PINS = {
     "INFERENCE.md": "3303bdafbd65f1be27e3abced09ae89a74e7e352cac626df4e07b2a7f1149c4c",
     "PROTOCOL.md": "da88c759f849102c7e0c92174b22e3eb0c19fc280e29b5c53aaafce8513e60bb",

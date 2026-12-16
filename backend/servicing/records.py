@@ -13,7 +13,7 @@ from backend.exposures.fit import WIDTH
 from backend.exposures.records import counts_ok
 from backend.exposures.sample import PSF_HASH, digest, require, scoring
 
-from .sample import COLUMNS, PINS
+from .sample import COLUMNS, PINS, WINDOW_PROTOCOL
 
 MAX_TABLE = 4_000_000
 
@@ -68,7 +68,7 @@ def manifest(root, frames):
     return {name: digest((root / name).read_bytes()) for name in sorted(found)}
 
 
-def validate_counts(info, stars, n):
+def validate_counts(info, stars, n, method):
     selection = info["selection"]
     cuts = (
         "catalog_excluded",
@@ -91,7 +91,8 @@ def validate_counts(info, stars, n):
     )
     if search["search_px"] == 40:
         require(
-            search["peak"] >= 2 * search["runner_up"] and search["initial_failure"],
+            search["peak"] >= 2 * search["runner_up"]
+            and (method != "original" or search.get("initial_failure")),
             "ambiguous shift",
         )
     reference, score = (info["matches"][k] for k in ("reference", "score"))
@@ -121,12 +122,24 @@ def validate_counts(info, stars, n):
         )
 
 
-def read(root, frame, catalog):
+def read(root, frame, catalog, method="original"):
     receipt, table = (root / (frame.name + ext) for ext in (".json", ".csv.gz"))
     if not receipt.exists() and not table.exists():
         return None, {}
     require(receipt.is_file() and table.is_file(), "partial observation")
     meta = json.loads(receipt.read_bytes())
+    require(
+        method in ("original", "broad", "boundary")
+        and meta.get("search_policy", "original") == method,
+        "wrong search policy",
+    )
+    if method != "original":
+        require(meta["window_protocol"] == WINDOW_PROTOCOL, "search protocol mismatch")
+    if method == "broad":
+        require(
+            all(d["search"]["search_px"] == 40 for d in meta["chips"]),
+            "unexpected narrow search",
+        )
     expected = {
         "name": frame.name,
         "field": frame.field,
@@ -180,6 +193,6 @@ def read(root, frame, catalog):
         ids = np.array([r[0] for r in rows[chip]], dtype=np.int64)
         values = np.array([r[1] for r in rows[chip]], dtype=float).reshape(-1, 10)
         stars = Stars(ids, *np.split(values, 5, axis=1))
-        validate_counts(info, stars, catalog["count"])
+        validate_counts(info, stars, catalog["count"], method)
         cells[chip] = stars
     return meta, cells
