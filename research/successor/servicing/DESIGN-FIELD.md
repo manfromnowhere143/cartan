@@ -35,5 +35,7 @@ The original four tables and receipts reproduced byte for byte after
 the second method was added. Direct boundary extraction agreed with
 selection from the original and broad tables on all ten detector cases.
 The [catalogue sensitivity check](INFERENCE.md) also matters on the
-first image. One chip kept the old shape ahead. On the other a shared
-catalogue perturbation exchanged the order. No operator action follows.
+first image. On chip 1 the post-repair shape stayed ahead under the specified
+perturbations. On chip 2 the pre-repair shape initially led. A shared
+catalogue perturbation exchanged that order. An earlier draft reversed
+the label for chip 1. The signed differences and scores are unchanged.
