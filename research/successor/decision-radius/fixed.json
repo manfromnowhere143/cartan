@@ -1,0 +1,1649 @@
+{
+  "counts": {
+    "comparable": 38,
+    "covered_chips_per_image": {
+      "0": 23,
+      "1": 9,
+      "2": 3
+    },
+    "detectors": {
+      "covered": 15,
+      "insufficient": 13,
+      "partial": 23,
+      "unavailable": 19
+    },
+    "fields": 6,
+    "images": 35,
+    "outer_only": 19,
+    "ranking_reversals": 12,
+    "valid_ids": 4000
+  },
+  "fields": {
+    "IC4499": {
+      "accept": true,
+      "fixed_radius": {
+        "formal": {
+          "lower": 1.81665538,
+          "multipliers": [
+            [
+              43,
+              600150769338
+            ]
+          ],
+          "state": "exit",
+          "upper": 1.81665542
+        },
+        "inflated": {
+          "lower": 1.51386317,
+          "multipliers": [
+            [
+              43,
+              416762388601
+            ]
+          ],
+          "state": "exit",
+          "upper": 1.51386321
+        },
+        "joint": {
+          "lower": 1.8166272,
+          "multipliers": [
+            [
+              43,
+              600132150675
+            ]
+          ],
+          "state": "exit",
+          "upper": 1.81662724
+        }
+      },
+      "timely": [
+        "jb1603cqq",
+        "jb1603crq"
+      ]
+    },
+    "NGC6426": {
+      "accept": false,
+      "fixed_radius": {
+        "formal": {
+          "lower": 1.27443648,
+          "multipliers": [
+            [
+              19,
+              -214713280372
+            ]
+          ],
+          "state": "entry",
+          "upper": 1.27443666
+        },
+        "inflated": {
+          "lower": 1.06202496,
+          "multipliers": [
+            [
+              19,
+              -149104917298
+            ]
+          ],
+          "state": "entry",
+          "upper": 1.06202511
+        },
+        "joint": {
+          "lower": 1.27442708,
+          "multipliers": [
+            [
+              19,
+              -214710113166
+            ]
+          ],
+          "state": "entry",
+          "upper": 1.27442726
+        }
+      },
+      "timely": [
+        "jb1604kxq",
+        "jb1604kyq"
+      ]
+    },
+    "NGC7006": {
+      "accept": false,
+      "fixed_radius": "infinite_no_eligible_image",
+      "timely": [
+        "jb1605iuq",
+        "jb1605ivq"
+      ]
+    },
+    "PALOMAR15": {
+      "accept": false,
+      "fixed_radius": "infinite_no_eligible_image",
+      "timely": [
+        "jb1606bwq",
+        "jb1606bxq"
+      ]
+    },
+    "PYXIS": {
+      "accept": false,
+      "fixed_radius": "infinite_no_eligible_image",
+      "timely": [
+        "jb1601g8q",
+        "jb1601g9q"
+      ]
+    },
+    "RUPRECHT106": {
+      "accept": false,
+      "fixed_radius": "infinite_no_eligible_image",
+      "timely": [
+        "jb1602ttq",
+        "jb1602tuq"
+      ]
+    }
+  },
+  "images": [
+    {
+      "accept": true,
+      "control": true,
+      "covered": 2,
+      "end_s": 61.01568,
+      "field": "IC4499",
+      "name": "jb1603cqq",
+      "score": {
+        "1": {
+          "condition": 1.6427761639156222,
+          "joint": {
+            "lower": 1.8166272,
+            "multipliers": [
+              [
+                43,
+                600132150675
+              ]
+            ],
+            "state": "exit",
+            "upper": 1.81662724
+          },
+          "mask": {
+            "interior_max": 19.500987065715066,
+            "other_gates": true,
+            "outer_ids": [
+              "5771812283430158720",
+              "5771812455229064064",
+              "5771812558308429440"
+            ],
+            "outer_max": 11.50601922839913
+          },
+          "max_at_one": 22.528032417534813,
+          "max_at_three": 28.582123121174313,
+          "max_mas": 19.500987065715066
+        },
+        "2": {
+          "condition": 1.6985603055892369,
+          "joint": {
+            "lower": 4.81199526,
+            "multipliers": [
+              [
+                37,
+                1901958167329
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.81199531
+          },
+          "mask": {
+            "interior_max": 12.825547877971363,
+            "other_gates": true,
+            "outer_ids": [
+              "5771812867546040576",
+              "5771813211143643008"
+            ],
+            "outer_max": 2.988787351676315
+          },
+          "max_at_one": 15.355569510335329,
+          "max_at_three": 20.41561277506326,
+          "max_mas": 12.825547877971363
+        },
+        "both": {
+          "formal": {
+            "lower": 1.81665538,
+            "multipliers": [
+              [
+                43,
+                600150769338
+              ]
+            ],
+            "state": "exit",
+            "upper": 1.81665542
+          },
+          "inflated": {
+            "lower": 1.51386317,
+            "multipliers": [
+              [
+                43,
+                416762388601
+              ]
+            ],
+            "state": "exit",
+            "upper": 1.51386321
+          },
+          "joint": {
+            "lower": 1.8166272,
+            "multipliers": [
+              [
+                43,
+                600132150675
+              ]
+            ],
+            "state": "exit",
+            "upper": 1.81662724
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        0,
+        1
+      ],
+      "control": true,
+      "covered": 1,
+      "edge_only": true,
+      "end_s": 804.05568,
+      "field": "IC4499",
+      "name": "jb1603crq",
+      "score": {
+        "1": {
+          "condition": 1.7413350395677993,
+          "joint": {
+            "lower": 1.78295944,
+            "multipliers": [
+              [
+                39,
+                584292184322
+              ]
+            ],
+            "state": "exit",
+            "upper": 1.78295948
+          },
+          "mask": {
+            "interior_max": 19.559324060005025,
+            "other_gates": true,
+            "outer_ids": [
+              "5771812283430158720",
+              "5771812455229064064",
+              "5771812558308429440"
+            ],
+            "outer_max": 12.961364115669467
+          },
+          "max_at_one": 22.610810152597242,
+          "max_at_three": 28.713782337781677,
+          "max_mas": 19.559324060005025
+        },
+        "2": {
+          "condition": 1.807324322244693,
+          "joint": {
+            "lower": 5.13838737,
+            "multipliers": [
+              [
+                29,
+                2012580976791
+              ]
+            ],
+            "state": "exit",
+            "upper": 5.13838742
+          },
+          "max_at_one": 15.149259962609918,
+          "max_at_three": 19.844709945749123,
+          "max_mas": 12.801534971040313
+        },
+        "both": {
+          "joint": {
+            "lower": 1.78295944,
+            "multipliers": [
+              [
+                39,
+                584292184322
+              ]
+            ],
+            "state": "exit",
+            "upper": 1.78295948
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        1,
+        1
+      ],
+      "control": true,
+      "covered": 0,
+      "edge_only": true,
+      "end_s": 1572.055776,
+      "field": "IC4499",
+      "name": "jb1603cwq",
+      "score": {
+        "1": {
+          "condition": 1.6728883327663056,
+          "joint": {
+            "lower": 0.67083026,
+            "multipliers": [
+              [
+                6,
+                -318217331118
+              ]
+            ],
+            "state": "exit",
+            "upper": 0.67083031
+          },
+          "max_at_one": 25.693918954272835,
+          "max_at_three": 29.910096029165057,
+          "max_mas": 23.585830416826724
+        },
+        "2": {
+          "condition": 1.7240294846409163,
+          "joint": {
+            "lower": 4.18588113,
+            "multipliers": [
+              [
+                32,
+                1724339908056
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.18588118
+          },
+          "max_at_one": 17.266188480420755,
+          "max_at_three": 22.121241887050346,
+          "max_mas": 14.838661777105962
+        },
+        "both": {
+          "joint": {
+            "lower": 0.67083026,
+            "multipliers": [
+              [
+                6,
+                -318217331118
+              ]
+            ],
+            "state": "exit",
+            "upper": 0.67083031
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        0,
+        1
+      ],
+      "control": true,
+      "covered": 1,
+      "edge_only": true,
+      "end_s": 2340.055872,
+      "field": "IC4499",
+      "name": "jb1603czq",
+      "score": {
+        "1": {
+          "condition": 1.8114327204035725,
+          "joint": {
+            "lower": 0.18662573,
+            "multipliers": [
+              [
+                8,
+                -87046485486
+              ]
+            ],
+            "state": "exit",
+            "upper": 0.18662579
+          },
+          "mask": {
+            "interior_max": 24.5998784499375,
+            "other_gates": true,
+            "outer_ids": [
+              "5771812176058463872",
+              "5771813279862895744"
+            ],
+            "outer_max": 4.920777501676571
+          },
+          "max_at_one": 26.74385684680725,
+          "max_at_three": 31.03181364054675,
+          "max_mas": 24.5998784499375
+        },
+        "2": {
+          "condition": 1.703410672954141,
+          "joint": {
+            "lower": 4.63807145,
+            "multipliers": [
+              [
+                44,
+                1907506927537
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.6380715
+          },
+          "max_at_one": 16.154089512710097,
+          "max_at_three": 21.017056384720536,
+          "max_mas": 13.722606076704876
+        },
+        "both": {
+          "joint": {
+            "lower": 0.18662573,
+            "multipliers": [
+              [
+                8,
+                -87046485486
+              ]
+            ],
+            "state": "exit",
+            "upper": 0.18662579
+          }
+        }
+      }
+    },
+    {
+      "accept": true,
+      "control": true,
+      "covered": 2,
+      "end_s": 3108.055968,
+      "field": "IC4499",
+      "name": "jb1603d1q",
+      "score": {
+        "1": {
+          "condition": 1.8762960436318916,
+          "joint": {
+            "lower": 0.44418293,
+            "multipliers": [
+              [
+                8,
+                -209943518679
+              ]
+            ],
+            "state": "exit",
+            "upper": 0.44418299
+          },
+          "mask": {
+            "interior_max": 24.060230562615292,
+            "other_gates": true,
+            "outer_ids": [
+              "5771812455229032320",
+              "5771813378646480128"
+            ],
+            "outer_max": 3.544973142642649
+          },
+          "max_at_one": 26.175956672974912,
+          "max_at_three": 30.407408893694154,
+          "max_mas": 24.060230562615292
+        },
+        "2": {
+          "condition": 1.7352241996671298,
+          "joint": {
+            "lower": 4.15885971,
+            "multipliers": [
+              [
+                35,
+                1626868357235
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.15885975
+          },
+          "mask": {
+            "interior_max": 14.3684610840029,
+            "other_gates": true,
+            "outer_ids": [
+              "5771812042912207616",
+              "5771812347857110016",
+              "5771812455228828672"
+            ],
+            "outer_max": 5.157316294407731
+          },
+          "max_at_one": 16.924820196123786,
+          "max_at_three": 22.037538420365557,
+          "max_mas": 14.3684610840029
+        },
+        "both": {
+          "formal": {
+            "lower": 0.44419986,
+            "multipliers": [
+              [
+                8,
+                -209959520079
+              ]
+            ],
+            "state": "exit",
+            "upper": 0.44419992
+          },
+          "inflated": {
+            "lower": 0.37015675,
+            "multipliers": [
+              [
+                8,
+                -145797505380
+              ]
+            ],
+            "state": "exit",
+            "upper": 0.3701568
+          },
+          "joint": {
+            "lower": 0.44418293,
+            "multipliers": [
+              [
+                8,
+                -209943518679
+              ]
+            ],
+            "state": "exit",
+            "upper": 0.44418299
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "control": true,
+      "covered": 2,
+      "end_s": 46.039968,
+      "field": "NGC6426",
+      "name": "jb1604kxq",
+      "score": {
+        "1": {
+          "condition": 1.8169273594906667,
+          "joint": {
+            "lower": 1.27442708,
+            "multipliers": [
+              [
+                19,
+                -214710113166
+              ]
+            ],
+            "state": "entry",
+            "upper": 1.27442726
+          },
+          "mask": {
+            "interior_max": 12.391514622429918,
+            "other_gates": true,
+            "outer_ids": [
+              "4376297728726105472",
+              "4376297728730163072",
+              "4376297831805329792"
+            ],
+            "outer_max": 32.56445328376873
+          },
+          "max_at_one": 38.500024920161835,
+          "max_at_three": 50.37116819294805,
+          "max_mas": 32.56445328376873
+        },
+        "2": {
+          "condition": 1.6027255076381615,
+          "joint": {
+            "lower": 4.98469678,
+            "multipliers": [
+              [
+                6,
+                1377840966504
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.98469682
+          },
+          "mask": {
+            "interior_max": 6.966567424908894,
+            "other_gates": true,
+            "outer_ids": [
+              "4376297690072232832",
+              "4376297728726108544"
+            ],
+            "outer_max": 8.38245895410954
+          },
+          "max_at_one": 11.285010232070086,
+          "max_at_three": 17.819844979579457,
+          "max_mas": 8.38245895410954
+        },
+        "both": {
+          "formal": {
+            "lower": 1.27443648,
+            "multipliers": [
+              [
+                19,
+                -214713280372
+              ]
+            ],
+            "state": "entry",
+            "upper": 1.27443666
+          },
+          "inflated": {
+            "lower": 1.06202496,
+            "multipliers": [
+              [
+                19,
+                -149104917298
+              ]
+            ],
+            "state": "entry",
+            "upper": 1.06202511
+          },
+          "joint": {
+            "lower": 1.27442708,
+            "multipliers": [
+              [
+                19,
+                -214710113166
+              ]
+            ],
+            "state": "entry",
+            "upper": 1.27442726
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 686.040192,
+      "field": "NGC6426",
+      "name": "jb1604kyq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 1351.03248,
+      "field": "NGC6426",
+      "name": "jb1604l0q",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 2016.055872,
+      "field": "NGC6426",
+      "name": "jb1604l2q",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 2681.04816,
+      "field": "NGC6426",
+      "name": "jb1604l4q",
+      "score": {
+        "1": {
+          "condition": 1.589688152534511,
+          "joint": {
+            "lower": 2.84972444,
+            "multipliers": [
+              [
+                8,
+                -800784321469
+              ]
+            ],
+            "state": "exit",
+            "upper": 2.84972448
+          },
+          "max_at_one": 18.417447246167328,
+          "max_at_three": 25.53478059346269,
+          "max_mas": 14.858780572519647
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        1,
+        1
+      ],
+      "control": true,
+      "covered": 0,
+      "edge_only": true,
+      "end_s": 46.039968,
+      "field": "NGC7006",
+      "name": "jb1605iuq",
+      "score": {
+        "1": {
+          "condition": 1.1643698318564095,
+          "joint": {
+            "lower": 4.01509258,
+            "multipliers": [
+              [
+                48,
+                -1673495566695
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.01509263
+          },
+          "max_at_one": 17.766114077569526,
+          "max_at_three": 22.564564349719642,
+          "max_mas": 15.36688894149447
+        },
+        "2": {
+          "condition": 1.1405076859130219,
+          "joint": {
+            "lower": 3.6143825,
+            "multipliers": [
+              [
+                17,
+                -885175256206
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.61438253
+          },
+          "max_at_one": 14.324850232081094,
+          "max_at_three": 22.4913291318029,
+          "max_mas": 10.24161078222019
+        },
+        "both": {
+          "joint": {
+            "lower": 3.6143825,
+            "multipliers": [
+              [
+                81,
+                -885175256206
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.61438253
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        1,
+        1
+      ],
+      "control": false,
+      "covered": 0,
+      "edge_only": true,
+      "end_s": 691.03152,
+      "field": "NGC7006",
+      "name": "jb1605ivq",
+      "score": {
+        "1": {
+          "condition": 1.029646574362574,
+          "joint": {
+            "lower": 3.60228484,
+            "multipliers": [
+              [
+                30,
+                -958509747149
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.60228488
+          },
+          "max_at_one": 17.807477955652676,
+          "max_at_three": 23.06477411905135,
+          "max_mas": 15.73964603466707
+        },
+        "2": {
+          "condition": 1.8003463567943245,
+          "joint": {
+            "lower": 3.71562887,
+            "multipliers": [
+              [
+                11,
+                -907551032808
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.7156289
+          },
+          "max_at_one": 13.88187137735084,
+          "max_at_three": 22.070124738272806,
+          "max_mas": 9.889027894927072
+        },
+        "both": {
+          "joint": {
+            "lower": 3.60228484,
+            "multipliers": [
+              [
+                30,
+                -958509747149
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.60228488
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        2,
+        0
+      ],
+      "control": true,
+      "covered": 1,
+      "edge_only": true,
+      "end_s": 1361.047968,
+      "field": "NGC7006",
+      "name": "jb1605jcq",
+      "score": {
+        "1": {
+          "condition": 1.0514444107325087,
+          "joint": {
+            "lower": 4.70185252,
+            "multipliers": [
+              [
+                27,
+                -735526659355
+              ],
+              [
+                34,
+                -133296902880
+              ]
+            ],
+            "state": "entry",
+            "upper": 4.70185272
+          },
+          "max_at_one": 60.74777368489923,
+          "max_at_three": 73.3973330942749,
+          "max_mas": 54.4229939802114
+        },
+        "2": {
+          "condition": 1.0161370375929781,
+          "joint": {
+            "lower": 2.44466861,
+            "multipliers": [
+              [
+                10,
+                -283692180956
+              ]
+            ],
+            "state": "exit",
+            "upper": 2.44466863
+          },
+          "mask": {
+            "interior_max": 6.9877431749747165,
+            "other_gates": true,
+            "outer_ids": [
+              "1763620224367444992",
+              "1763623286678188800"
+            ],
+            "outer_max": 9.6934112156255
+          },
+          "max_at_one": 13.222483783345233,
+          "max_at_three": 29.785472774439306,
+          "max_mas": 9.6934112156255
+        },
+        "both": {
+          "joint": {
+            "lower": 4.70185252,
+            "multipliers": [
+              [
+                27,
+                -735526659355
+              ],
+              [
+                34,
+                -133296902880
+              ]
+            ],
+            "state": "entry",
+            "upper": 4.70185272
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        0,
+        1
+      ],
+      "control": false,
+      "covered": 1,
+      "edge_only": true,
+      "end_s": 2031.063552,
+      "field": "NGC7006",
+      "name": "jb1605jeq",
+      "score": {
+        "1": {
+          "condition": 1.1872896148012166,
+          "joint": {
+            "lower": 4.70330921,
+            "multipliers": [
+              [
+                23,
+                -740329340624
+              ],
+              [
+                32,
+                -77264478909
+              ]
+            ],
+            "state": "entry",
+            "upper": 4.7033094
+          },
+          "mask": {
+            "interior_max": 54.67080093524743,
+            "other_gates": false,
+            "outer_ids": [
+              "1763619983849148800",
+              "1763620331740537472"
+            ],
+            "outer_max": 10.605535843457346
+          },
+          "max_at_one": 61.001926188273856,
+          "max_at_three": 73.6641766943267,
+          "max_mas": 54.67080093524743
+        },
+        "2": {
+          "condition": 1.0887496905025962,
+          "joint": {
+            "lower": 2.50148895,
+            "multipliers": [
+              [
+                12,
+                -289979360470
+              ]
+            ],
+            "state": "exit",
+            "upper": 2.50148897
+          },
+          "max_at_one": 15.163174975581807,
+          "max_at_three": 29.30037462490665,
+          "max_mas": 13.496793207893383
+        },
+        "both": {
+          "joint": {
+            "lower": 4.70330921,
+            "multipliers": [
+              [
+                23,
+                -740329340624
+              ],
+              [
+                32,
+                -77264478909
+              ]
+            ],
+            "state": "entry",
+            "upper": 4.7033094
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        1,
+        0
+      ],
+      "control": false,
+      "covered": 1,
+      "edge_only": false,
+      "end_s": 2701.048032,
+      "field": "NGC7006",
+      "name": "jb1605jgq",
+      "score": {
+        "1": {
+          "condition": 1.065651817403899,
+          "joint": {
+            "lower": 0.41956012,
+            "multipliers": [
+              [
+                18,
+                -46880390993
+              ],
+              [
+                19,
+                -68323471941
+              ]
+            ],
+            "state": "entry",
+            "upper": 0.4195604
+          },
+          "max_at_one": 31.59372012914923,
+          "max_at_three": 41.783470852652684,
+          "max_mas": 26.683509090063808
+        },
+        "2": {
+          "condition": 1.2893239535406849,
+          "joint": {
+            "lower": 1.77663589,
+            "multipliers": [
+              [
+                6,
+                234681533783
+              ]
+            ],
+            "state": "entry",
+            "upper": 1.77663603
+          },
+          "mask": {
+            "interior_max": 38.449866597956785,
+            "other_gates": true,
+            "outer_ids": [
+              "1763620434821364224",
+              "1763623351103658368"
+            ],
+            "outer_max": 4.4363959230853345
+          },
+          "max_at_one": 46.02027912269234,
+          "max_at_three": 61.161104172163434,
+          "max_mas": 38.449866597956785
+        },
+        "both": {
+          "joint": {
+            "lower": 1.82550441,
+            "multipliers": [
+              [
+                18,
+                -46880620663
+              ],
+              [
+                19,
+                -68323468499
+              ],
+              [
+                28,
+                234681555574
+              ]
+            ],
+            "state": "entry",
+            "upper": 1.82550461
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "control": true,
+      "covered": 0,
+      "end_s": 11.032416,
+      "field": "PALOMAR15",
+      "name": "jb1606bwq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 701.048736,
+      "field": "PALOMAR15",
+      "name": "jb1606bxq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 1416.056256,
+      "field": "PALOMAR15",
+      "name": "jb1606cfq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 2131.06464,
+      "field": "PALOMAR15",
+      "name": "jb1606chq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 2846.040192,
+      "field": "PALOMAR15",
+      "name": "jb1606cjq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": true,
+      "covered": 0,
+      "end_s": 5764.023936,
+      "field": "PALOMAR15",
+      "name": "jb1606cmq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 6454.040256,
+      "field": "PALOMAR15",
+      "name": "jb1606cnq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 7169.04864,
+      "field": "PALOMAR15",
+      "name": "jb1606cqq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 7884.05616,
+      "field": "PALOMAR15",
+      "name": "jb1606csq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 8599.032576,
+      "field": "PALOMAR15",
+      "name": "jb1606cuq",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        0,
+        1
+      ],
+      "control": true,
+      "covered": 1,
+      "edge_only": true,
+      "end_s": 51.03216,
+      "field": "PYXIS",
+      "name": "jb1601g8q",
+      "score": {
+        "1": {
+          "condition": 1.0483219550595584,
+          "joint": {
+            "lower": 7.93117588,
+            "multipliers": [
+              [
+                5,
+                2971993528217
+              ]
+            ],
+            "state": "exit",
+            "upper": 7.93117592
+          },
+          "mask": {
+            "interior_max": 4.317881081289065,
+            "other_gates": true,
+            "outer_ids": [
+              "5623105633583700352",
+              "5623106668670107136",
+              "5623108141844812800"
+            ],
+            "outer_max": 3.7462530289642757
+          },
+          "max_at_one": 6.5031982029365185,
+          "max_at_three": 11.840474911743547,
+          "max_mas": 4.317881081289065
+        },
+        "2": {
+          "condition": 1.3309708152810642,
+          "joint": {
+            "lower": 6.77093217,
+            "multipliers": [
+              [
+                0,
+                2633376450928
+              ]
+            ],
+            "state": "exit",
+            "upper": 6.77093222
+          },
+          "max_at_one": 10.161790837493744,
+          "max_at_three": 15.304186800418393,
+          "max_mas": 7.59059285603142
+        },
+        "both": {
+          "joint": {
+            "lower": 6.77093217,
+            "multipliers": [
+              [
+                28,
+                2633376450928
+              ]
+            ],
+            "state": "exit",
+            "upper": 6.77093222
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "control": false,
+      "covered": 0,
+      "end_s": 708.05664,
+      "field": "PYXIS",
+      "name": "jb1601g9q",
+      "score": {}
+    },
+    {
+      "accept": false,
+      "control": true,
+      "covered": 1,
+      "end_s": 1390.040352,
+      "field": "PYXIS",
+      "name": "jb1601gbq",
+      "score": {
+        "1": {
+          "condition": 1.5381022822697006,
+          "joint": {
+            "lower": 8.35133097,
+            "multipliers": [
+              [
+                5,
+                3095343284104
+              ]
+            ],
+            "state": "exit",
+            "upper": 8.35133102
+          },
+          "mask": {
+            "interior_max": 4.9448783917216925,
+            "other_gates": false,
+            "outer_ids": [
+              "5623106561296784512",
+              "5623106664376060544",
+              "5623107317211006848"
+            ],
+            "outer_max": 4.140012750873224
+          },
+          "max_at_one": 6.9263824262418385,
+          "max_at_three": 11.173117426743941,
+          "max_mas": 4.9448783917216925
+        }
+      }
+    },
+    {
+      "accept": false,
+      "control": true,
+      "covered": 0,
+      "end_s": 2072.056032,
+      "field": "PYXIS",
+      "name": "jb1601gdq",
+      "score": {
+        "1": {
+          "condition": 1.0196083562610856,
+          "joint": {
+            "lower": 7.16671943,
+            "multipliers": [
+              [
+                9,
+                -2544366957084
+              ]
+            ],
+            "state": "exit",
+            "upper": 7.16671947
+          },
+          "max_at_one": 7.630198800147917,
+          "max_at_three": 13.26359963413938,
+          "max_mas": 5.082313906393301
+        }
+      }
+    },
+    {
+      "accept": false,
+      "control": true,
+      "covered": 0,
+      "end_s": 2754.072576,
+      "field": "PYXIS",
+      "name": "jb1601gfq",
+      "score": {
+        "1": {
+          "condition": 1.0777746257241554,
+          "joint": {
+            "lower": 6.5276061,
+            "multipliers": [
+              [
+                19,
+                -2196533057144
+              ]
+            ],
+            "state": "exit",
+            "upper": 6.52760615
+          },
+          "max_at_one": 8.573188004097272,
+          "max_at_three": 14.516741751092177,
+          "max_mas": 5.601411130599819
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        2,
+        1
+      ],
+      "control": true,
+      "covered": 0,
+      "edge_only": true,
+      "end_s": 56.05632,
+      "field": "RUPRECHT106",
+      "name": "jb1602ttq",
+      "score": {
+        "1": {
+          "condition": 1.411071315583311,
+          "joint": {
+            "lower": 3.03359978,
+            "multipliers": [
+              [
+                29,
+                393505300023
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.0335998
+          },
+          "max_at_one": 9.376905882298987,
+          "max_at_three": 24.740973500057173,
+          "max_mas": 7.72049777152506
+        },
+        "2": {
+          "condition": 1.6830263016854268,
+          "joint": {
+            "lower": 4.77292462,
+            "multipliers": [
+              [
+                39,
+                2472611435424
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.77292468
+          },
+          "max_at_one": 17.717058263978494,
+          "max_at_three": 21.577692899360137,
+          "max_mas": 15.786740946287672
+        },
+        "both": {
+          "joint": {
+            "lower": 3.03359978,
+            "multipliers": [
+              [
+                29,
+                393505300023
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.0335998
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        2,
+        1
+      ],
+      "control": true,
+      "covered": 0,
+      "edge_only": true,
+      "end_s": 745.835904,
+      "field": "RUPRECHT106",
+      "name": "jb1602tuq",
+      "score": {
+        "1": {
+          "condition": 1.4086927219843541,
+          "joint": {
+            "lower": 3.09600944,
+            "multipliers": [
+              [
+                17,
+                401554438449
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.09600947
+          },
+          "max_at_one": 9.747565717411163,
+          "max_at_three": 24.259761231322443,
+          "max_mas": 8.081862229453593
+        },
+        "2": {
+          "condition": 1.468154970968708,
+          "joint": {
+            "lower": 4.94005254,
+            "multipliers": [
+              [
+                29,
+                2544150305703
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.9400526
+          },
+          "max_at_one": 17.34948234509452,
+          "max_at_three": 21.232942051283647,
+          "max_mas": 15.407752491999952
+        },
+        "both": {
+          "joint": {
+            "lower": 3.09600944,
+            "multipliers": [
+              [
+                17,
+                401554438449
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.09600947
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        0,
+        1
+      ],
+      "control": true,
+      "covered": 1,
+      "edge_only": true,
+      "end_s": 1461.048192,
+      "field": "RUPRECHT106",
+      "name": "jb1602txq",
+      "score": {
+        "1": {
+          "condition": 1.1916923258295584,
+          "joint": {
+            "lower": 4.17176986,
+            "multipliers": [
+              [
+                24,
+                993224025560
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.17176989
+          },
+          "mask": {
+            "interior_max": 7.477604796317852,
+            "other_gates": false,
+            "outer_ids": [
+              "6078980854019157120",
+              "6078980952802950912"
+            ],
+            "outer_max": 3.5079946500978294
+          },
+          "max_at_one": 11.677835339426606,
+          "max_at_three": 20.078296425644112,
+          "max_mas": 7.477604796317852
+        },
+        "2": {
+          "condition": 1.1845582870559943,
+          "joint": {
+            "lower": 4.61336673,
+            "multipliers": [
+              [
+                35,
+                2383762253137
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.61336679
+          },
+          "max_at_one": 18.006942682735367,
+          "max_at_three": 21.877602836538387,
+          "max_mas": 16.07161260583386
+        },
+        "both": {
+          "joint": {
+            "lower": 4.17176986,
+            "multipliers": [
+              [
+                24,
+                993224025560
+              ]
+            ],
+            "state": "exit",
+            "upper": 4.17176989
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        0,
+        1
+      ],
+      "control": true,
+      "covered": 0,
+      "edge_only": false,
+      "end_s": 2175.959808,
+      "field": "RUPRECHT106",
+      "name": "jb1602tzq",
+      "score": {
+        "1": {
+          "condition": 1.4452172598685789,
+          "joint": {
+            "lower": 3.08251903,
+            "multipliers": [
+              [
+                23,
+                399718701225
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.08251905
+          },
+          "max_at_one": 12.824833396587454,
+          "max_at_three": 24.36363622949451,
+          "max_mas": 10.564175275095112
+        },
+        "2": {
+          "condition": 1.5835073841613252,
+          "joint": {
+            "lower": 3.72706475,
+            "multipliers": [
+              [
+                25,
+                1898513837849
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.72706481
+          },
+          "max_at_one": 19.6463666245558,
+          "max_at_three": 23.572663844660205,
+          "max_mas": 17.6832180145036
+        },
+        "both": {
+          "joint": {
+            "lower": 3.08251903,
+            "multipliers": [
+              [
+                23,
+                399718701225
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.08251905
+          }
+        }
+      }
+    },
+    {
+      "accept": false,
+      "additional_edges": [
+        2,
+        0
+      ],
+      "control": true,
+      "covered": 1,
+      "edge_only": true,
+      "end_s": 2891.064096,
+      "field": "RUPRECHT106",
+      "name": "jb1602u1q",
+      "score": {
+        "1": {
+          "condition": 1.4808597084911,
+          "joint": {
+            "lower": 3.04599317,
+            "multipliers": [
+              [
+                23,
+                394990965263
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.04599319
+          },
+          "max_at_one": 9.222218165014938,
+          "max_at_three": 24.64532125567915,
+          "max_mas": 6.269932367582466
+        },
+        "2": {
+          "condition": 1.551795155576995,
+          "joint": {
+            "lower": 5.37248595,
+            "multipliers": [
+              [
+                33,
+                2726571647700
+              ]
+            ],
+            "state": "exit",
+            "upper": 5.37248601
+          },
+          "mask": {
+            "interior_max": 14.413956656900147,
+            "other_gates": true,
+            "outer_ids": [
+              "6078980647859159680",
+              "6078980647859175808"
+            ],
+            "outer_max": 1.8961054090253502
+          },
+          "max_at_one": 16.384374714021497,
+          "max_at_three": 20.325210828264197,
+          "max_mas": 14.413956656900147
+        },
+        "both": {
+          "joint": {
+            "lower": 3.04599317,
+            "multipliers": [
+              [
+                23,
+                394990965263
+              ]
+            ],
+            "state": "exit",
+            "upper": 3.04599319
+          }
+        }
+      }
+    }
+  ]
+}
