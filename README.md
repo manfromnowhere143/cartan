@@ -20,7 +20,8 @@ advantage remain research questions. No physical prototype or flight capability
 is established by these artifacts.
 
 [Founding architecture](research/decisions/ADR-009.md) ·
-[Current decision](research/decisions/ADR-018.md) ·
+[Post-repair images](research/successor/servicing/README.md) ·
+[Acquisition decision](research/decisions/ADR-020.md) ·
 [Missing and unreliable references](research/successor/reference-loss/README.md) ·
 [Hubble image comparison](research/successor/exposure-replay/README.md) ·
 [Calibration transfer](research/successor/calibration-transfer/README.md) ·
@@ -44,7 +45,7 @@ is established by these artifacts.
 and [test what the reference points can reveal](https://cartan.danielwahnich.dev/evolution/?view=laboratory&study=alignment).
 The drawing illustrates the question. The calculation uses an independent geometric model.
 
-## Current position — 15 December 2026
+## Current position — 16 December 2026
 
 [ADR-009](research/decisions/ADR-009.md) establishes cumulative physical capability
 evolution as the founding mission. [ADR-008](research/decisions/ADR-008.md) selects
@@ -62,6 +63,7 @@ experiment is an instrument for this research, not the limit of the architecture
 
 | Work | Finding or decision | Engineering consequence |
 |---|---|---|
+| [Images after a repair](research/successor/servicing/README.md) | In 35 Hubble exposures of six star clusters, three supported a check across both detectors at once. In 12 of 15 individually covered chip cases, shifts within the catalogue sensitivity test could reverse which calibration led. | Budget independent checks across the field and time to restore service before releasing the incumbent. |
 | [Individual Hubble images](research/successor/exposure-replay/README.md) | Wider reference spacing improved the worst prediction in 19 of 21 model comparisons and only 9 of the same 21 image comparisons. Another 39 cases lacked the required evidence. | Keep both layouts available. Record which stars can actually be used and where the correction can be checked. |
 | [Missing and unreliable references](research/successor/reference-loss/README.md) | One missing reference and one wrong report can leave a regular nine-point grid with no uniform quadratic error bound. An irregular design restores a finite bound at high sensitivity to error. | Check both whether the field can be identified and how much ordinary error can grow. A single correction cannot authorize the handover. |
 | [Calibration across a change](research/successor/calibration-transfer/README.md) | With two published Hubble calibration models, spreading the same nine simulated references farther apart reduced the worst quadratic fit discrepancy by 38.4%. Losing a row left six points and no unique quadratic. | Check the geometry, uncertainty and availability of references before relying on an image correction. The model comparison alone cannot establish exposure accuracy. |
@@ -80,6 +82,21 @@ experiment is an instrument for this research, not the limit of the architecture
 | Earlier minimum-support investigation, retained in ADR-014 | ISS servicing records distinguish service preservation from recovery. A removable common power connection remains a cut despite additional upstream sources. | Retain the shared-cut constraint while accounting for induced failures, capability gains and finite logistics. The support/reference decision extends this result without establishing a hardware winner. |
 | Earlier retention and RCA-1 | Ordinary recovery suffices in SYN-RC-1; some decisions need behavior, others absolute physical scale. No retention archive is admitted. | Preserve null findings and decision-specific calibration requirements. |
 | [Visual laboratory](#visual-laboratory) | The Observatory connects the assembly to three worked questions about time, heat and alignment. Research links each finding to its assumptions and sources. | The build checks the study inputs against a fixed research revision. The earlier exchange viewer keeps its separate synthetic fixture. |
+
+[ADR-019](research/decisions/ADR-019.md) follows a camera after its
+electronics and power supply were replaced in orbit. One field met our
+trial 25 milliarcsecond limit within 900 seconds using an ordinary image
+correction. Another missed the error limit. For four fields the pair of
+detectors never supplied enough evidence to decide. Exposure end leaves
+processing and recovery time unmeasured.
+
+The [search experiment](research/decisions/ADR-020.md) illustrates the
+difference between finding more stars and checking the whole field. In
+the design example below the larger search found 32 check stars in place
+of one. Each detector still had a quadrant without an independent check.
+The new trigger added no covered images in five further fields.
+
+[![Measured star positions in NGC 6426 show an unchecked quadrant on each chip despite the additional matches.](research/successor/servicing/positions.svg)](research/successor/servicing/DESIGN-FIELD.md)
 
 [ADR-017](research/decisions/ADR-017.md) takes the calibration question
 to **individual Hubble images**. Six exposures were set aside for engineering
@@ -1022,8 +1039,8 @@ config:
     htmlLabels: true
 ---
 flowchart TB
-    accTitle: From spacecraft renewal to image calibration with incomplete references
-    accDescr: The service question leads from physical support to calibration models, Hubble image measurements and bounds on unreliable references. A timed observation after an actual change remains open.
+    accTitle: From a physical change to a checkable image
+    accDescr: Models and Hubble images lead to two checks after repair. Measure when both detectors have enough reference stars and whether a search stopped at its own boundary. Delivery and recovery still require an independent trial.
     M["ADR-009 · Mission<br/>Gain useful capabilities<br/>after launch"]
     M --> R["Imaging · 008 and 010<br/>What must the next<br/>image deliver?"]
     M --> J["Renewal · 011 and 012<br/>Can the next change<br/>still be completed?"]
@@ -1037,23 +1054,28 @@ flowchart TB
     A --> K["ADR-016 · Calibration<br/>Which references<br/>remain usable?"]
     K --> E["ADR-017 · Images<br/>Predict the positions<br/>of withheld stars"]
     K --> G["ADR-018 · Recovery<br/>One reference missing<br/>and another wrong"]
-    E --> C["Independent field trial<br/>Does the image meet<br/>its deadline and error limit?"]
-    G --> C
+    E --> T["ADR-019 · After repair<br/>Check both chips<br/>on the same image"]
+    G --> T
+    T --> S["ADR-020 · Acquisition<br/>Did the search stop<br/>at its own boundary?"]
+    T --> L["Observation clock<br/>How much time remains<br/>after the exposure?"]
+    S --> C["Independent service trial<br/>Can we deliver on time<br/>and still recover?"]
+    L --> C
     C --> Y["If sufficient<br/>Compare field coverage,<br/>blur and full cost"]
     C --> N["If insufficient<br/>Measure joint rotation<br/>and optical drift"]
-    Y -.-> P["Proposed service trial<br/>Renew support, recover<br/>and deliver an upgrade"]
+    Y -.-> P["Proposed sequence<br/>Renew support, recover<br/>and deliver an upgrade"]
     N -.-> P
     classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
     classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
     classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
     classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
     class M,R,J,F model;
-    class B,H,I,E,G evidence;
+    class B,H,I,E,G,T,S,L evidence;
     class A,K,C open;
     class Y,N,P future;
 ```
 
-[Full-size diagram](docs/qa/exposures-20261215/progression.svg) · [PNG](docs/qa/exposures-20261215/progression.png) ·
+[Full-size diagram](docs/qa/servicing-20261216/progression.svg) · [PNG](docs/qa/servicing-20261216/progression.png) ·
+[ADR-018 progression](docs/qa/exposures-20261215/progression.svg) ·
 [ADR-016 progression](docs/qa/calibration-20261215/progression.svg) ·
 [ADR-015 progression](docs/qa/registration-20261215/progression.svg) ·
 [Earlier progression through ECA-1–3 and the support study](docs/qa/physical-support-20261210/progression.svg)
@@ -1071,6 +1093,10 @@ successful software check. Recovery, safety, mass, power, engineering effort and
 economic benefit remain unmeasured.
 
 ## Reproduction
+
+[Recompute the post-repair study](backend/servicing/README.md) from the
+retained positions. The two offline runs test calibration sensitivity and
+the separate search policy. Optional checks start from the public images.
 
 The [image replay](backend/exposures/README.md) checks the withheld-star
 comparison from derived positions. The [reference-loss verification](backend/reference_loss/README.md)
@@ -1160,6 +1186,8 @@ Architecture decisions [001](research/decisions/ADR-001.md),
 [016](research/decisions/ADR-016.md) asks which corrections and reference layouts can transfer a calibration across the detector.
 [017](research/decisions/ADR-017.md) tests those choices on withheld stars in later Hubble images.
 [018](research/decisions/ADR-018.md) distinguishes known losses from undetected errors and bounds the ambiguity they leave.
+[019](research/decisions/ADR-019.md) checks the timing and accuracy of images from six fields after a physical repair.
+[020](research/decisions/ADR-020.md) tests whether to extend a search near its boundary.
 The independent [foundations decision](research/foundations/renewal-boundaries/DECISION.md)
 defines the deadline investigation without selecting a new physical architecture.
 The [inverse-design decision](research/foundations/inverse-renewal/DECISION.md)

@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="772" viewBox="0 0 1160 772" role="img" aria-labelledby="title desc">
+<title id="title">When could both detectors be checked?</title><desc id="desc">Seven sequences of five exposures. Each search policy is shown in exposure order. The design field stays separate.</desc>
+<rect width="100%" height="100%" fill="#fff"/><g font-family="Arial, sans-serif">
+<text x="35" y="53" font-size="32" font-weight="700" fill="#103145" text-anchor="start">When could both detectors be checked?</text>
+<text x="36" y="87" font-size="20" font-weight="400" fill="#456171" text-anchor="start">Hubble ACS/WFC  ·  Six clusters after servicing  ·  Read each group from the short exposure to the fourth long one.</text>
+<circle cx="46" cy="135" r="9" fill="#006e70"/>
+<text x="67" y="142" font-size="18" font-weight="400" fill="#103145" text-anchor="start">Both chips and control</text>
+<path d="M325 126l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<text x="346" y="142" font-size="18" font-weight="400" fill="#103145" text-anchor="start">One chip only</text>
+<path d="M528 128l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<text x="556" y="142" font-size="18" font-weight="400" fill="#103145" text-anchor="start">Neither chip</text>
+<path d="M749 125l10 10 -10 10 -10 -10z" fill="#ac411c"/>
+<text x="770" y="142" font-size="18" font-weight="400" fill="#103145" text-anchor="start">Both chips, control failed</text>
+<path d="M36 166 L1124 166" stroke="#c7d8dc" fill="none"/>
+<text x="36" y="207" font-size="20" font-weight="700" fill="#103145" text-anchor="start">Target</text>
+<text x="383" y="207" font-size="20" font-weight="700" fill="#103145" text-anchor="middle">Original search</text>
+<text x="285" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">S</text>
+<text x="334" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">1</text>
+<text x="383" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">2</text>
+<text x="432" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">3</text>
+<text x="481" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">4</text>
+<text x="689" y="207" font-size="20" font-weight="700" fill="#103145" text-anchor="middle">Check the boundary</text>
+<text x="591" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">S</text>
+<text x="640" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">1</text>
+<text x="689" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">2</text>
+<text x="738" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">3</text>
+<text x="787" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">4</text>
+<text x="995" y="207" font-size="20" font-weight="700" fill="#103145" text-anchor="middle">Always broad</text>
+<text x="897" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">S</text>
+<text x="946" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">1</text>
+<text x="995" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">2</text>
+<text x="1044" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">3</text>
+<text x="1093" y="239" font-size="16" font-weight="400" fill="#456171" text-anchor="middle">4</text>
+<rect x="26" y="256" width="1108" height="46" rx="4" fill="#edf3f5"/>
+<text x="36" y="286" font-size="19" font-weight="700" fill="#103145" text-anchor="start">NGC 6426  ·  design</text>
+<circle cx="285" cy="279" r="9" fill="#006e70"/>
+<path d="M327 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M376 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M425 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M474 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<circle cx="591" cy="279" r="9" fill="#006e70"/>
+<path d="M633 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M682 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M731 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M780 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<circle cx="897" cy="279" r="9" fill="#006e70"/>
+<path d="M939 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M988 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M1037 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M1086 272l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M36 306 L1124 306" stroke="#c7d8dc" fill="none"/>
+<text x="36" y="341" font-size="19" font-weight="700" fill="#103145" text-anchor="start">NGC 7006</text>
+<path d="M278 327l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M327 327l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M383 325l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M432 325l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M481 325l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M584 327l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M633 327l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M689 325l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M738 325l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M787 325l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M890 327l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M939 327l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M995 325l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M1044 325l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M1086 327l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M36 361 L1124 361" stroke="#c7d8dc" fill="none"/>
+<text x="36" y="396" font-size="19" font-weight="700" fill="#103145" text-anchor="start">Pyxis</text>
+<path d="M285 380l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M327 382l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M383 380l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M425 382l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M474 382l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M591 380l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M633 382l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M689 380l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M731 382l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M780 382l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M897 380l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M939 382l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M995 380l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M1037 382l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M1086 382l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M36 416 L1124 416" stroke="#c7d8dc" fill="none"/>
+<text x="36" y="451" font-size="19" font-weight="700" fill="#103145" text-anchor="start">Palomar 15  ·  1</text>
+<path d="M278 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M327 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M376 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M425 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M474 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M584 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M633 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M682 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M731 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M780 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M890 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M939 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M988 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M1037 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M1086 437l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M36 471 L1124 471" stroke="#c7d8dc" fill="none"/>
+<text x="36" y="506" font-size="19" font-weight="700" fill="#103145" text-anchor="start">Palomar 15  ·  2</text>
+<path d="M278 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M327 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M376 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M425 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M474 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M584 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M633 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M682 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M731 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M780 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M890 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M939 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M988 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M1037 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M1086 492l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M36 526 L1124 526" stroke="#c7d8dc" fill="none"/>
+<text x="36" y="561" font-size="19" font-weight="700" fill="#103145" text-anchor="start">IC 4499</text>
+<circle cx="285" cy="554" r="9" fill="#006e70"/>
+<path d="M334 545l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M376 547l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M432 545l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<circle cx="481" cy="554" r="9" fill="#006e70"/>
+<circle cx="591" cy="554" r="9" fill="#006e70"/>
+<path d="M640 545l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M682 547l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M738 545l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<circle cx="787" cy="554" r="9" fill="#006e70"/>
+<circle cx="897" cy="554" r="9" fill="#006e70"/>
+<path d="M946 545l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M988 547l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M1044 545l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<circle cx="1093" cy="554" r="9" fill="#006e70"/>
+<path d="M36 581 L1124 581" stroke="#c7d8dc" fill="none"/>
+<text x="36" y="616" font-size="19" font-weight="700" fill="#103145" text-anchor="start">Ruprecht 106</text>
+<path d="M278 602l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M327 602l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M383 600l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M425 602l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M481 600l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M584 602l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M633 602l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M689 600l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M731 602l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M787 600l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M890 602l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M939 602l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M995 600l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M1037 602l14 14m0 -14l-14 14" stroke="#456171" stroke-width="3"/>
+<path d="M1093 600l10 18h-20z" fill="white" stroke="#ac411c" stroke-width="2.8"/>
+<path d="M36 636 L1124 636" stroke="#c7d8dc" fill="none"/>
+<text x="36" y="678" font-size="19" font-weight="700" fill="#103145" text-anchor="start">Test images covered</text>
+<text x="383" y="678" font-size="22" font-weight="700" fill="#006e70" text-anchor="middle">2 / 30</text>
+<text x="689" y="678" font-size="22" font-weight="700" fill="#006e70" text-anchor="middle">2 / 30</text>
+<text x="995" y="678" font-size="22" font-weight="700" fill="#006e70" text-anchor="middle">2 / 30</text>
+<text x="36" y="723" font-size="18" font-weight="400" fill="#456171" text-anchor="start">Palomar 15 supplied two sequences. The test totals exclude the five images used to design the boundary rule.</text>
+<text x="36" y="750" font-size="18" font-weight="400" fill="#456171" text-anchor="start">Coverage requires enough withheld stars across the field. A covered image can still miss its accuracy or timing target.</text>
+</g></svg>

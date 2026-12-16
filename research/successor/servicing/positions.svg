@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="626" viewBox="0 0 1160 626" role="img" aria-labelledby="title desc">
+<title id="title">More matches can still leave a blind spot</title><desc id="desc">Both detectors have an empty quadrant among the withheld stars after a wider search. Axes follow the native detector pixels.</desc>
+<rect width="100%" height="100%" fill="#fff"/><g font-family="Arial, sans-serif">
+<text x="35" y="53" font-size="32" font-weight="700" fill="#103145" text-anchor="start">More matches can still leave a blind spot</text>
+<text x="36" y="87" font-size="20" font-weight="400" fill="#456171" text-anchor="start">NGC 6426  ·  Second exposure, 500 seconds  ·  Design field only</text>
+<circle cx="44" cy="137" r="7" fill="#006e70"/><circle cx="270" cy="137" r="4.5" fill="#647e8d"/><rect x="511" y="128" width="23" height="18" fill="#f8e4d7"/>
+<text x="61" y="144" font-size="18" font-weight="400" fill="#103145" text-anchor="start">Withheld check star</text>
+<text x="285" y="144" font-size="18" font-weight="400" fill="#103145" text-anchor="start">Reference used in fit</text>
+<text x="545" y="144" font-size="18" font-weight="400" fill="#103145" text-anchor="start">No check star in quadrant</text>
+<text x="36" y="194" font-size="22" font-weight="700" fill="#103145" text-anchor="start">Chip 1</text>
+<text x="555" y="194" font-size="21" font-weight="700" fill="#006e70" text-anchor="end">1 → 17 checks</text>
+<rect x="296" y="223" width="260" height="130" fill="#f8e4d7"/>
+<rect x="36" y="223" width="520" height="260" fill="none" stroke="#536f7f"/>
+<path d="M296 223 L296 483" stroke="#c7d8dc" fill="none"/>
+<path d="M36 353 L556 353" stroke="#c7d8dc" fill="none"/>
+<circle cx="145.04" cy="253.39" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="55.00" cy="376.30" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="200.01" cy="353.70" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="171.09" cy="470.30" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="194.33" cy="438.09" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="217.52" cy="454.14" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="291.39" cy="302.43" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="243.70" cy="356.88" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="408.43" cy="319.56" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="433.05" cy="308.58" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="315.13" cy="381.48" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="239.75" cy="412.80" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="276.65" cy="419.28" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="310.29" cy="415.26" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="260.79" cy="440.65" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="366.59" cy="412.74" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="314.63" cy="441.94" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="359.68" cy="421.33" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="296.55" cy="449.65" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="257.10" cy="426.82" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="325.35" cy="394.18" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="464.19" cy="306.23" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="445.91" cy="409.06" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="487.00" cy="455.59" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="535.32" cy="414.64" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="98.30" cy="302.68" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="97.96" cy="447.12" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="64.23" cy="362.11" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="186.40" cy="386.50" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="194.18" cy="425.50" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="227.17" cy="479.40" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="227.39" cy="258.27" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="251.37" cy="404.97" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="348.45" cy="402.87" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="331.53" cy="412.64" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="316.10" cy="424.73" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="354.07" cy="410.84" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="259.07" cy="451.38" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="302.30" cy="475.05" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="266.25" cy="396.85" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="382.54" cy="363.17" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="374.00" cy="395.20" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<text x="36" y="521" font-size="18" font-weight="400" fill="#456171" text-anchor="start">25 fitted stars   ·   17 withheld   ·   2 near an edge</text>
+<text x="604" y="194" font-size="22" font-weight="700" fill="#103145" text-anchor="start">Chip 2</text>
+<text x="1123" y="194" font-size="21" font-weight="700" fill="#006e70" text-anchor="end">0 → 15 checks</text>
+<rect x="864" y="353" width="260" height="130" fill="#f8e4d7"/>
+<rect x="604" y="223" width="520" height="260" fill="none" stroke="#536f7f"/>
+<path d="M864 223 L864 483" stroke="#c7d8dc" fill="none"/>
+<path d="M604 353 L1124 353" stroke="#c7d8dc" fill="none"/>
+<circle cx="665.57" cy="251.92" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="752.08" cy="301.74" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="669.69" cy="372.81" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="636.88" cy="448.04" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="716.84" cy="384.30" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="705.05" cy="367.82" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="718.45" cy="341.21" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="799.78" cy="291.67" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="751.97" cy="311.12" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="756.27" cy="335.44" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="830.19" cy="278.15" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="856.06" cy="324.62" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="850.89" cy="267.77" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="852.65" cy="264.18" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="930.80" cy="232.55" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="949.94" cy="288.11" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="912.40" cy="311.03" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="877.75" cy="365.60" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="882.33" cy="302.14" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="956.34" cy="329.22" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="1086.33" cy="298.23" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="902.96" cy="461.19" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="944.85" cy="377.26" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="1020.86" cy="424.73" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="973.49" cy="356.53" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="945.17" cy="418.94" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="999.65" cy="467.47" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="885.10" cy="395.56" r="4.5" fill="#647e8d" stroke="#fff" stroke-width="1.3"/>
+<circle cx="622.36" cy="274.71" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="767.77" cy="230.18" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="835.53" cy="267.85" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="813.64" cy="245.98" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="866.24" cy="247.46" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="631.23" cy="384.18" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="670.09" cy="347.59" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="833.28" cy="369.79" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="829.05" cy="292.03" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="870.90" cy="272.87" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="870.07" cy="335.03" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="887.46" cy="340.02" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="910.08" cy="337.68" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="967.08" cy="326.70" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<circle cx="939.24" cy="344.76" r="7" fill="#006e70" stroke="#fff" stroke-width="1.3"/>
+<text x="604" y="521" font-size="18" font-weight="400" fill="#456171" text-anchor="start">28 fitted stars   ·   15 withheld   ·   1 near an edge</text>
+<path d="M36 546 L1124 546" stroke="#c7d8dc" fill="none"/>
+<text x="36" y="579" font-size="18" font-weight="400" fill="#103145" text-anchor="start">The count above each detector shows the change from the original search to the boundary check.</text>
+<text x="36" y="606" font-size="18" font-weight="400" fill="#456171" text-anchor="start">Both panels show the wider search. Detector axes span 4,096 × 2,048 pixels. These are separate chip coordinates.</text>
+</g></svg>

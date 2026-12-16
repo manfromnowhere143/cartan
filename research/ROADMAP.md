@@ -1,5 +1,33 @@
 # CARTAN research priorities
 
+## Can a deliberate check exposure earn its time? · 16 December 2026
+
+[The six-field study](successor/servicing/README.md) provides a real
+post-repair observation sequence. Its clocks start with an exposure,
+months after repair. The [boundary test](decisions/ADR-020.md) added no
+covered images on the five test fields. Among 23 primary chip cases with
+enough stars for a comparison but incomplete coverage, 22 lacked enough
+outer checks. A larger match list alone cannot close the service question.
+
+1. Define a time-stamped first product, field and recovery obligation.
+   Identify a data source or separately authorized trial with a measured
+   change, independent positions near the field edge and before/after
+   readout, validation and restoration times. Record where catalogue and
+   calibration inputs overlap. Preserve a no-change sequence.
+2. Compare an ordinary exposure, reacquisition, a deliberately offset or
+   differently exposed check frame and an independent optical reference.
+   Give each the same total time and access to the incumbent. Include
+   fields where the second exposure cannot arrive before recovery is due.
+3. Freeze the spatial and timing requirements before scoring. Test
+   independent residual curvature and common error. Retain unknowns if
+   simultaneous coverage or recovery is missing. Require improved usable
+   service after accounting for the added acquisition, hardware and renewal
+   burden before preferring an additional reference.
+
+The older questions below remain open where shared catalogue errors,
+unknown processing time or lack of a controlled physical change prevent
+a test. The archived images establish no CARTAN commissioning decision.
+
 ## Qualify the first image independently · 15 December 2026
 
 The [exposure replay](successor/exposure-replay/README.md) tested later

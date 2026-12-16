@@ -26,6 +26,8 @@ The actual image matches have no such truth labels.
 | jb1604l2q | 1 / 1 | 11 / 17 | Neither |
 | jb1604l4q | 13 / 2 | 13 / 14 | Neither |
 
+![Positions after searching farther. On the second exposure each chip still has a quadrant without a withheld star.](positions.svg)
+
 On the second image the broader method still lacked a check in one
 quadrant of each detector. A larger matched list did not deliver a
 second covered image. The short image missed the 25 mas test after

@@ -1,15 +1,23 @@
 # CARTAN offline research
 
-The nine offline studies cover [abstract exchange](#bounded-abstract-verification),
+The offline studies cover [abstract exchange](#bounded-abstract-verification),
 [report certificates](certificates/README.md),
 [interface evidence](interface_evidence/README.md),
 [physical observation calculations](../research/block-4/specification.md),
 [synthetic retention](retention_case/README.md),
 [image registration](../research/successor/image-registration/README.md),
 [calibration transfer](../research/successor/calibration-transfer/README.md),
-[exposure replay](exposures/README.md) and
-[reference loss](reference_loss/README.md).
+[exposure replay](exposures/README.md),
+[reference loss](reference_loss/README.md) and
+[images after servicing](servicing/README.md).
 Read the [current research index](../research/README.md) for results.
+
+## After a repair
+
+[Replay both post-repair studies](servicing/README.md). The first follows
+the same catalogue errors through two plate fits and checks both chips
+on a common clock. The second examines the effect of the search window
+using the same images and the same quality cuts.
 
 ## Individual images and missing references
 

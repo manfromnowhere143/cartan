@@ -1,0 +1,56 @@
+---
+config:
+  theme: base
+  look: classic
+  fontFamily: Arial
+  themeVariables:
+    fontFamily: Arial
+    fontSize: 16px
+    primaryColor: "#eef3f7"
+    primaryTextColor: "#172b3a"
+    primaryBorderColor: "#607787"
+    lineColor: "#607787"
+    clusterBkg: "#f8fafc"
+    clusterBorder: "#c6d1da"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: linear
+    nodeSpacing: 26
+    rankSpacing: 34
+    padding: 12
+    htmlLabels: true
+---
+flowchart TB
+    accTitle: From a physical change to a checkable image
+    accDescr: Models and Hubble images lead to two checks after repair. Measure when both detectors have enough reference stars and whether a search stopped at its own boundary. Delivery and recovery still require an independent trial.
+    M["ADR-009 · Mission<br/>Gain useful capabilities<br/>after launch"]
+    M --> R["Imaging · 008 and 010<br/>What must the next<br/>image deliver?"]
+    M --> J["Renewal · 011 and 012<br/>Can the next change<br/>still be completed?"]
+    M --> F["Foundations · 013<br/>Which resources must<br/>survive each change?"]
+    R --> B["ADR-014 · Reference<br/>Power alone cannot<br/>preserve calibration"]
+    J --> H["Heat and structure<br/>The long tube carries<br/>1.43 W of 100 W needed"]
+    F --> I["Time and supplies<br/>Count the work to<br/>renew the helper"]
+    B --> A["ADR-015 · Pointing<br/>Resize both supports<br/>at equal mass"]
+    H --> A
+    I --> A
+    A --> K["ADR-016 · Calibration<br/>Which references<br/>remain usable?"]
+    K --> E["ADR-017 · Images<br/>Predict the positions<br/>of withheld stars"]
+    K --> G["ADR-018 · Recovery<br/>One reference missing<br/>and another wrong"]
+    E --> T["ADR-019 · After repair<br/>Check both chips<br/>on the same image"]
+    G --> T
+    T --> S["ADR-020 · Acquisition<br/>Did the search stop<br/>at its own boundary?"]
+    T --> L["Observation clock<br/>How much time remains<br/>after the exposure?"]
+    S --> C["Independent service trial<br/>Can we deliver on time<br/>and still recover?"]
+    L --> C
+    C --> Y["If sufficient<br/>Compare field coverage,<br/>blur and full cost"]
+    C --> N["If insufficient<br/>Measure joint rotation<br/>and optical drift"]
+    Y -.-> P["Proposed sequence<br/>Renew support, recover<br/>and deliver an upgrade"]
+    N -.-> P
+    classDef model fill:#eef3f7,stroke:#607787,color:#172b3a,stroke-width:1.4px;
+    classDef evidence fill:#e9f4ef,stroke:#417563,color:#183e32,stroke-width:1.6px;
+    classDef open fill:#fff4e5,stroke:#a67532,color:#5f3d13,stroke-width:1.4px;
+    classDef future fill:#f6f8fa,stroke:#788894,color:#334b5b,stroke-dasharray:5 4;
+    class M,R,J,F model;
+    class B,H,I,E,G,T,S,L evidence;
+    class A,K,C open;
+    class Y,N,P future;

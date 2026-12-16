@@ -1,5 +1,14 @@
 # CARTAN research
 
+[ADR-019](decisions/ADR-019.md) · [ADR-020](decisions/ADR-020.md) · 16 December 2026 ·
+[When could a repaired camera supply a checkable image?](successor/servicing/README.md)
+
+After a documented repair, three of 35 Hubble exposures supported a
+two-detector check. Twelve of 15 individual covered chips changed the
+calibration ranking under a common catalogue perturbation. The separate
+boundary rule added no covered images on five test fields. Keep ordinary
+registration and the incumbent available. Delivery time remains unknown.
+
 [ADR-018](decisions/ADR-018.md) · 15 December 2026 ·
 [What if one reference is missing and another is wrong?](successor/reference-loss/README.md)
 
